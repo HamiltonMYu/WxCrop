@@ -26,7 +26,7 @@ WxCrop runs entirely on your computer and opens in your browser. Nothing you do 
    | Linux | run **`./start-wxcrop.sh`** |
 
 3. Say yes when the window offers to install the chat tool, and sign in with your ChatGPT account in the browser tab that opens.
-4. If the page does not open or the chat stays off after the sign-in, close the window and start WxCrop again.
+4. If WxCrop does not open by itself after the sign-in, run the start file again.
 
 The first start sets everything up by itself and takes several minutes: a private copy of Python if your computer has none, the Python packages, and on request the Codex CLI that answers the chat with your own ChatGPT subscription. Later starts take seconds. The page opens at `http://127.0.0.1:8200`. Keep the window open while you use WxCrop and close it to stop. The **Connections** button on the page shows what is connected. No data key is needed, every weather source is public. Without the chat tool the maps and loss estimates work and only the chat is off.
 
