@@ -21,6 +21,12 @@ class FailureReasons(unittest.TestCase):
         self.assertEqual(len(answer.failure_reasons(many)), 3)
         self.assertEqual(len(answer.failure_reasons([failed('t', 'x' * 900)])[0]), len('t: ') + 280)
 
+    def test_a_tool_sentence_is_the_reason_and_its_error_code_is_not(self):
+        packet = {'id': 'evidence_1', 'tool': 'get_weather', 'args': {'date': '2031-01-01'}, 'error': 'weather_unavailable',
+                  'result': {'error': 'weather_unavailable', 'message': 'Forecast dates must be today or within the next seven UTC calendar days'}}
+        self.assertEqual(answer.failure_reasons([packet]), ['get_weather: Forecast dates must be today or within the next seven UTC calendar days'])
+        self.assertEqual(answer.failure_reasons([failed('tool_a', 'plain message')]), ['tool_a: plain message'])
+
     def test_materialize_attaches_tool_reasons_only_when_something_is_unavailable(self):
         packet = failed('any_tool', 'the requested period is outside the data range')
         _, reply, _ = answer.materialize(crop, {'selection_ids': [], 'narrative': '', 'unavailable': ['the requested value']}, [packet], SOURCE)

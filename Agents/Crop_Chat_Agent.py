@@ -17,7 +17,7 @@ import threading
 from copy import deepcopy
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any, Dict, List
+from typing import Any, Dict, List, Tuple
 
 from Agents import Crop_Query_Contracts as query_contracts
 from Agents import Crop_Planning_Contracts as planning_contracts
@@ -1558,6 +1558,20 @@ def _artifact_signature():
     return tuple(signature)
 
 
+def _spelling_variants(names) -> Dict[str, str]:
+    """Spellings of one specific crop inside a release that differ only in case, spaces or punctuation
+    (FSAID XIII holds "DryBeans" and "Dry Beans") are one crop. Maps every other spelling to the one with
+    the most fields, the first in alphabetical order on a tie. Without this the exact-name lookup, which
+    accepts a name only when its normalised key is unique, finds neither spelling."""
+    by_key: Dict[str, List[Tuple[int, str]]] = {}
+    for name, fields in names.dropna().astype(str).value_counts().items():
+        key = _normalize_entity(name)
+        if key:
+            by_key.setdefault(key, []).append((-int(fields), name))
+    return {name: sorted(group)[0][1] for group in by_key.values() if len(group) > 1
+            for _, name in sorted(group)[1:]}
+
+
 def _build_df():
     """Build a fresh joined parcel table without mutating the live cache."""
     import pandas as pd
@@ -1572,6 +1586,10 @@ def _build_df():
         canonical: fields[names.index(selected.field_map[canonical])]
         for canonical in cols
     })
+    variants = _spelling_variants(frame["Crop"])
+    if variants:
+        frame["Crop"] = frame["Crop"].replace(variants)
+    frame.attrs["crop_spelling_variants"] = variants
     frame["FSAID_BASE_YEAR"] = selected.base_year
     frame["FSAID_VERSION"] = selected.version
     base = _DATA_DIR
@@ -1687,6 +1705,9 @@ def _df_for_bbox(bbox) -> Any:
         canonical: fields[names.index(selected.field_map[canonical])]
         for canonical in cols
     })
+    variants = _df().attrs.get("crop_spelling_variants") or {}      # the spellings merged in the full table of this release
+    if variants:
+        frame["Crop"] = frame["Crop"].replace(variants)
     frame["FSAID_BASE_YEAR"] = selected.base_year
     frame["FSAID_VERSION"] = selected.version
     base = _DATA_DIR

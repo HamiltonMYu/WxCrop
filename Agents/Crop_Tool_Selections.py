@@ -102,6 +102,8 @@ def project(packet, source):
         return [_view(packet, 'view_over_county', scope=result.get('scope'), county=result['county'],
                       bbox=result['bbox'], crop_filter=selected, county_acres=county,
                       view_acres=view, value=pct, unit='percent')]
+    if tool == 'place_stats' and not args.get('crop'):
+        return _place_total_views(packet)
     if tool == 'place_stats' and args.get('crop'):
         selected, acres, count = result.get('crop_filter'), result.get('crop_acres'), result.get('crop_parcels')
         if (isinstance(selected, dict) and selected.get('level') in {'class', 'subclass'}
@@ -120,7 +122,7 @@ def project(packet, source):
     if tool == 'storm_assessment':
         return _storm_views(packet)
     if tool == 'crop_taxonomy':
-        return _class_views(packet)
+        return _class_list_views(packet) if not args.get('coarse_class') else _class_views(packet)
     if tool == 'get_crop_stage':
         if (isinstance(result.get('date'), str) and isinstance(result.get('crop_class'), str)
                 and isinstance(result.get('representative_stage'), str)
@@ -141,6 +143,35 @@ def project(packet, source):
                           calendar_source=text('calendar_source'), no_stage=none,
                           value=result['representative_stage'], unit='stage')]
     return []
+
+
+def _place_total_views(packet):
+    """The crop totals of a Census place envelope when no crop is named: cropland without fallow, all agricultural land with it."""
+    result = packet['result']
+    cropland, all_ag, idle, count = (result.get(key) for key in ('cropland_acres_excluding_fallow', 'all_agland_acres', 'idle_fallow_acres', 'matched_parcels'))
+    if not (all(_number(v) and v >= 0 for v in (cropland, all_ag, idle)) and type(count) is int and count >= 0
+            and cropland <= all_ag + 0.15 and abs(cropland + idle - all_ag) <= 0.15
+            and isinstance(result.get('place'), str) and len(result.get('bbox', [])) == 4 and not result.get('crop_filter')):
+        return []
+    return [_view(packet, 'place_cropland_acres', scope=result.get('scope'), place=result['place'], bbox=result['bbox'],
+                  value=cropland, all_agland_acres=all_ag, idle_acres=idle, matched_parcels=count, unit='acres')]
+
+
+def _class_list_views(packet):
+    """Every coarse class with its subclasses, as the taxonomy tool returns them when no class or crop is named."""
+    result = packet['result']
+    classes = result.get('classes')
+    if not (isinstance(classes, list) and classes and result.get('n_classes') == len(classes)):
+        return []
+    names = [row.get('class') if isinstance(row, dict) else None for row in classes]
+    if not all(isinstance(name, str) and name for name in names) or len(set(names)) != len(names):
+        return []
+    for row in classes:
+        subclasses = row.get('subclasses')
+        if not (isinstance(subclasses, list) and subclasses and all(isinstance(name, str) and name for name in subclasses)
+                and len(set(subclasses)) == len(subclasses) and row.get('n_subclasses') == len(subclasses)):
+            return []
+    return [_view(packet, 'crop_class_list', scope='all crop classes', value=names, unit='classes')]
 
 
 def _class_views(packet):
@@ -176,6 +207,13 @@ def _render_class(view, source):
         line += (f" The {_listed(years)} release{'s' if len(years) > 1 else ''} of the inventory "
                  f"list{'' if len(years) > 1 else 's'} it under {_listed(listed)}.")
     return line + f"\nSource: {source['fsaid_dataset']} (base year {source['fsaid_base_year']})."
+
+
+def _render_class_list(view, source):
+    """One line per coarse class, the largest first as the tool orders them, each with all of its subclasses."""
+    lines = [f"**{row['class']}**: {', '.join(row['subclasses'])}" for row in view['packet']['result']['classes']]
+    return ('The crop classes and their subclasses:\n\n' + '\n'.join(lines) +
+            f"\nSource: {source['fsaid_dataset']} (base year {source['fsaid_base_year']}).")
 
 
 _MONTHS = ('January', 'February', 'March', 'April', 'May', 'June', 'July', 'August',
@@ -303,6 +341,11 @@ def _render_static(view):
     if metric.startswith('calendar_planting_'):
         return (f"{scope}, {_REGIONS[view['region']]} Florida, planting {view['index']}: starts **{_month_day(value)}**, "
                 f"**{view['maturity_days']} days** to maturity." + tail)
+    if metric == 'place_cropland_acres':
+        return (f"{view['scope']}, all crops: **{wording.grouped(float(value))} mapped acres** of cropland excluding fallow, "
+                f"**{wording.grouped(float(view['all_agland_acres']))} mapped acres** of all agricultural land including "
+                f"{wording.grouped(float(view['idle_acres']))} fallow acres, in {wording.grouped(view['matched_parcels'])} polygons intersecting the place's bounding box. "
+                'Each polygon contributes its full mapped area, not the clipped portion.')
     crop = view['crop_filter']['canonical']
     base = f"{view['scope']}, {crop}: "
     if metric == 'place_crop_acres':
@@ -755,7 +798,7 @@ def render(view, source, chinese=False):
     if view['tool'] == 'rank_crops':
         return _render_ranking(view, source)
     if view['tool'] == 'crop_taxonomy':
-        return _render_class(view, source)
+        return _render_class_list(view, source) if view['metric'] == 'crop_class_list' else _render_class(view, source)
     if view['tool'] in {'usda_citrus', 'get_calendar', 'place_stats'}:
         line = _render_static(view)
         if view['tool'] == 'place_stats':

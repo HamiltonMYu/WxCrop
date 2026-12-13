@@ -24,6 +24,15 @@ class ForecastWeatherTests(unittest.TestCase):
         self.assertTrue(forecast_day(date(2026, 10, 11), now))
         self.assertFalse(forecast_day(date(2026, 10, 12), now))
 
+    def test_night_layers_refuse_a_date_past_the_window_before_asking_for_guidance(self):
+        from Agents import Hazard_Layers as layers
+        today = datetime.now(timezone.utc).date()
+        layers._within_forecast_window(today + timedelta(days=7))
+        for provider in (layers.PrismTminProvider(), layers.CloudNightProvider()):
+            with patch.object(layers._NbmExtra, "get_many", side_effect=AssertionError("guidance was requested")), self.assertRaises(WeatherDataError) as raised:
+                provider.fetch(today + timedelta(days=30), FLORIDA_BBOX)
+            self.assertEqual(str(raised.exception), "Forecast dates must be today or within the next seven UTC calendar days")
+
     def test_eighth_future_day_is_rejected(self):
         with self.assertRaises(WeatherDataError):
             check_forecast_day(datetime.now(timezone.utc).date() + timedelta(days=8))

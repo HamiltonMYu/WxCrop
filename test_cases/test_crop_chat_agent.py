@@ -642,6 +642,20 @@ class EntityAndEvidenceHardeningTests(unittest.TestCase):
             _parcel("a1", "MiamiDade", "Avocados", "Fruit (Non-citrus)", 3.0),
         ])
 
+    def test_spellings_that_differ_only_in_case_or_spaces_are_one_crop(self):
+        names = pd.Series(["DryBeans"] * 3 + ["Dry Beans", "Avocados", "Fallow_melons", "Fallow_Melons", None])
+        self.assertEqual(agent._spelling_variants(names), {"Dry Beans": "DryBeans", "Fallow_melons": "Fallow_Melons"})
+        frame = pd.DataFrame([
+            _parcel("d1", "Jackson", "DryBeans", "Field Crops", 40.0), _parcel("d2", "Jackson", "DryBeans", "Field Crops", 30.0),
+            _parcel("d3", "Jackson", "Dry Beans", "Field Crops", 3.0), _parcel("a1", "MiamiDade", "Avocados", "Fruit (Non-citrus)", 3.0),
+        ])
+        self.assertIsNone(agent._resolve_crop(frame, "DryBeans"))      # two spellings share one key: neither is found
+        frame["Crop"] = frame["Crop"].replace(agent._spelling_variants(frame["Crop"]))
+        for asked in ("DryBeans", "Dry Beans", "dry beans"):
+            self.assertEqual(agent._resolve_crop(frame, asked), ("subclass", "DryBeans"))
+        self.assertEqual(float(frame.loc[frame["Crop"] == "DryBeans", "ACRES2023"].sum()), 73.0)
+        self.assertEqual(agent._resolve_crop(frame, "Avocados"), ("subclass", "Avocados"))
+
     def test_crop_resolution_is_exact_or_explicit_alias_only(self):
         self.assertEqual(agent._resolve_crop(self.frame, "Orange"), ("class", "Citrus"))
         self.assertEqual(agent._resolve_crop(self.frame, "Sugar Cane"), ("class", "Sugarcane"))

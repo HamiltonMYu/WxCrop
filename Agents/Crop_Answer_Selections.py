@@ -114,6 +114,9 @@ def failure_reasons(ledger, limit=3, width=280):
         error = packet.get('error')
         if not isinstance(error, str) or not error.strip():
             continue
+        result = packet.get('result')      # a tool that returns an error code with a sentence: the sentence is the reason, the code is not
+        if isinstance(result, dict) and result.get('error') == error and isinstance(result.get('message'), str) and result['message'].strip():
+            error = result['message']
         parts = list(dict.fromkeys(x.strip() for x in error.split('; ') if x.strip()))      # providers repeat the same message once per day
         if parts and ': ' in parts[0]:                                                       # the first copy carries the prefix, later copies do not
             tail = parts[0].split(': ', 1)[1]

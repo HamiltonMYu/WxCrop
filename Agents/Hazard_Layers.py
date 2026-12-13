@@ -126,6 +126,11 @@ def _utc_today() -> date:
     return datetime.now(timezone.utc).date()
 
 
+def _within_forecast_window(day: date) -> None:
+    """A date past the forecast window is refused with the window itself, before any guidance is requested."""
+    if day > _utc_today() + timedelta(days=7): raise WeatherDataError("Forecast dates must be today or within the next seven UTC calendar days", status_code=404)
+
+
 def _dt(day: date, hour: int = 0) -> datetime:
     return datetime(day.year, day.month, day.day, tzinfo=timezone.utc) + timedelta(hours=hour)
 
@@ -395,6 +400,7 @@ class PrismTminProvider:
     def fetch(self, selected_date: date, bbox) -> RasterGrid:
         """The night labelled `selected_date`: its low is reached on the morning of the next day."""
         import dataclasses
+        _within_forecast_window(selected_date)
         m = selected_date + timedelta(days=1); g = self.fetch_morning(m, bbox)
         return dataclasses.replace(g, aggregation=f"minimum of the night of {selected_date.isoformat()}, low on the morning of {m.isoformat()}")
 
@@ -418,6 +424,7 @@ class CloudNightProvider:
                 "availability": [{"start": "1940-01-01", "end": "ERA5T (about 5 days behind)"}], "forecast_source": "NOAA NBM total cloud cover (also fills the last ~5 days)", "lazy": True, "persistence": "memory only"}
 
     def fetch(self, selected_date: date, bbox) -> RasterGrid:
+        _within_forecast_window(selected_date)
         try: return self._era5(selected_date, bbox)
         except Exception as exc:
             if selected_date < _utc_today() - timedelta(days=30): raise   # old dates: ERA5 should exist, surface real errors
