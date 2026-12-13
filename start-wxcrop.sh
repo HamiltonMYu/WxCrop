@@ -68,7 +68,7 @@ if ! command -v codex >/dev/null 2>&1 && [ -t 0 ]; then
   read -r answer
   case "$answer" in
     n|N|no|No|NO) ;;
-    *) curl -fsSL https://chatgpt.com/codex/install.sh | sh || say "The Codex CLI could not be installed." ;;
+    *) curl -fsSL https://chatgpt.com/codex/install.sh | CODEX_NON_INTERACTIVE=1 sh || say "The Codex CLI could not be installed." ;;
   esac
 fi
 if command -v codex >/dev/null 2>&1; then

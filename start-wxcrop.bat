@@ -58,7 +58,10 @@ echo The chat answers with your own ChatGPT subscription through the Codex CLI, 
 echo Install it now? It starts by itself in 15 seconds. Press N to skip.
 choice /c YN /t 15 /d Y /m "Install"
 if errorlevel 2 goto :nocodex
+rem CODEX_NON_INTERACTIVE=1 stops the installer from asking to launch Codex, which would take over this window.
+set "CODEX_NON_INTERACTIVE=1"
 powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://chatgpt.com/codex/install.ps1 | iex"
+set "CODEX_NON_INTERACTIVE="
 for /f "delims=" %%P in ('powershell -NoProfile -Command "[Environment]::GetEnvironmentVariable('Path','User')"') do set "PATH=%PATH%;%%P"
 where codex >nul 2>nul
 if errorlevel 1 goto :nocodex
