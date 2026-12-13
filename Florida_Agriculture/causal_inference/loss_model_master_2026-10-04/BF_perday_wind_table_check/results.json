@@ -1,0 +1,256 @@
+{
+ "n_county_days": 513957,
+ "cyclone_county_days": 1760,
+ "storm_days_any_county": 284,
+ "deployed_table_reproduced_max_abs_diff_ms": 3.564702367953032e-06,
+ "params": {
+  "w0": 4.73,
+  "a": 0.221,
+  "rho": 2.0,
+  "gamma": 0.453
+ },
+ "deployed": {
+  "detection": {
+   "auc_H_all_county_days": 0.9813,
+   "auc_wind_all_county_days": 0.9802,
+   "auc_H_on_days_with_a_storm_near_florida": 0.9222,
+   "auc_H_within_3_days_of_a_storm": 0.9519
+  },
+  "external_through_S": {
+   "ufifas_concord": 0.703,
+   "nass_spearman": 0.634,
+   "TC_auc": 0.985,
+   "rma_storm_spearman": 0.408,
+   "n_ufifas": 237,
+   "n_nass": 110,
+   "n_rma_storm_rows": 1837
+  },
+  "ufifas_concord_H_window_max": 0.704,
+  "county_days_by_tier": {
+   "baseline": 511409,
+   "elevated": 1447,
+   "likely": 662,
+   "severe": 439
+  },
+  "cyclone_share_of_county_days_by_tier": {
+   "baseline": 0.001,
+   "elevated": 0.341,
+   "likely": 0.476,
+   "severe": 0.54
+  },
+  "vs_deployed_daily": {
+   "county_days_with_another_tier": 0,
+   "of_those_lower_than_deployed": 0,
+   "of_those_higher_than_deployed": 0,
+   "deployed_days_at_or_above_elevated": 2548,
+   "of_which_keep_their_tier": 2548
+  },
+  "vs_deployed_county_month_max": {
+   "spearman_all": 1.0,
+   "spearman_where_either_ge_1": 1.0,
+   "n_either_ge_1": 1178,
+   "same_tier_where_either_ge_1": 1.0,
+   "median_abs_diff_where_either_ge_1": 0.0,
+   "n_ge_1": [
+    1178,
+    1178
+   ],
+   "n_ge_2": [
+    530,
+    530
+   ],
+   "n_ge_4": [
+    228,
+    228
+   ]
+  },
+  "vs_deployed_30_day_max": {
+   "county_days_where_either_ge_1": 36497,
+   "same_tier_there": 1.0,
+   "spearman_there": 1.0
+  }
+ },
+ "perday": {
+  "detection": {
+   "auc_H_all_county_days": 0.9753,
+   "auc_wind_all_county_days": 0.9741,
+   "auc_H_on_days_with_a_storm_near_florida": 0.9277,
+   "auc_H_within_3_days_of_a_storm": 0.9551
+  },
+  "external_through_S": {
+   "ufifas_concord": 0.695,
+   "nass_spearman": 0.613,
+   "TC_auc": 0.979,
+   "rma_storm_spearman": 0.423,
+   "n_ufifas": 237,
+   "n_nass": 110,
+   "n_rma_storm_rows": 1837
+  },
+  "ufifas_concord_H_window_max": 0.694,
+  "county_days_by_tier": {
+   "baseline": 512303,
+   "elevated": 949,
+   "likely": 441,
+   "severe": 264
+  },
+  "cyclone_share_of_county_days_by_tier": {
+   "baseline": 0.002,
+   "elevated": 0.487,
+   "likely": 0.644,
+   "severe": 0.663
+  },
+  "vs_deployed_daily": {
+   "county_days_with_another_tier": 1331,
+   "of_those_lower_than_deployed": 1194,
+   "of_those_higher_than_deployed": 137,
+   "deployed_days_at_or_above_elevated": 2548,
+   "of_which_keep_their_tier": 1340
+  },
+  "vs_deployed_county_month_max": {
+   "spearman_all": 0.9884,
+   "spearman_where_either_ge_1": 0.9584,
+   "n_either_ge_1": 1206,
+   "same_tier_where_either_ge_1": 0.8972,
+   "median_abs_diff_where_either_ge_1": 0.0,
+   "n_ge_1": [
+    1178,
+    1163
+   ],
+   "n_ge_2": [
+    530,
+    532
+   ],
+   "n_ge_4": [
+    228,
+    224
+   ]
+  },
+  "vs_deployed_30_day_max": {
+   "county_days_where_either_ge_1": 37443,
+   "same_tier_there": 0.8766,
+   "spearman_there": 0.9217
+  }
+ },
+ "perday_rows": {
+  "detection": {
+   "auc_H_all_county_days": 0.9684,
+   "auc_wind_all_county_days": 0.9669,
+   "auc_H_on_days_with_a_storm_near_florida": 0.9283,
+   "auc_H_within_3_days_of_a_storm": 0.952
+  },
+  "external_through_S": {
+   "ufifas_concord": 0.695,
+   "nass_spearman": 0.613,
+   "TC_auc": 0.972,
+   "rma_storm_spearman": 0.423,
+   "n_ufifas": 237,
+   "n_nass": 110,
+   "n_rma_storm_rows": 1837
+  },
+  "ufifas_concord_H_window_max": 0.694,
+  "county_days_by_tier": {
+   "baseline": 512303,
+   "elevated": 949,
+   "likely": 441,
+   "severe": 264
+  },
+  "cyclone_share_of_county_days_by_tier": {
+   "baseline": 0.002,
+   "elevated": 0.487,
+   "likely": 0.644,
+   "severe": 0.663
+  },
+  "vs_deployed_daily": {
+   "county_days_with_another_tier": 1331,
+   "of_those_lower_than_deployed": 1194,
+   "of_those_higher_than_deployed": 137,
+   "deployed_days_at_or_above_elevated": 2548,
+   "of_which_keep_their_tier": 1340
+  },
+  "vs_deployed_county_month_max": {
+   "spearman_all": 0.987,
+   "spearman_where_either_ge_1": 0.9584,
+   "n_either_ge_1": 1206,
+   "same_tier_where_either_ge_1": 0.8972,
+   "median_abs_diff_where_either_ge_1": 0.0,
+   "n_ge_1": [
+    1178,
+    1163
+   ],
+   "n_ge_2": [
+    530,
+    532
+   ],
+   "n_ge_4": [
+    228,
+    224
+   ]
+  },
+  "vs_deployed_30_day_max": {
+   "county_days_where_either_ge_1": 37443,
+   "same_tier_there": 0.8766,
+   "spearman_there": 0.9217
+  }
+ },
+ "closest_only": {
+  "detection": {
+   "auc_H_all_county_days": 0.9587,
+   "auc_wind_all_county_days": 0.9532,
+   "auc_H_on_days_with_a_storm_near_florida": 0.9042,
+   "auc_H_within_3_days_of_a_storm": 0.9401
+  },
+  "external_through_S": {
+   "ufifas_concord": 0.68,
+   "nass_spearman": 0.573,
+   "TC_auc": 0.964,
+   "rma_storm_spearman": 0.405,
+   "n_ufifas": 237,
+   "n_nass": 110,
+   "n_rma_storm_rows": 1837
+  },
+  "ufifas_concord_H_window_max": 0.68,
+  "county_days_by_tier": {
+   "baseline": 512648,
+   "elevated": 710,
+   "likely": 358,
+   "severe": 241
+  },
+  "cyclone_share_of_county_days_by_tier": {
+   "baseline": 0.002,
+   "elevated": 0.445,
+   "likely": 0.612,
+   "severe": 0.639
+  },
+  "vs_deployed_daily": {
+   "county_days_with_another_tier": 1343,
+   "of_those_lower_than_deployed": 1336,
+   "of_those_higher_than_deployed": 7,
+   "deployed_days_at_or_above_elevated": 2548,
+   "of_which_keep_their_tier": 1206
+  },
+  "vs_deployed_county_month_max": {
+   "spearman_all": 0.9848,
+   "spearman_where_either_ge_1": 0.9301,
+   "n_either_ge_1": 1178,
+   "same_tier_where_either_ge_1": 0.848,
+   "median_abs_diff_where_either_ge_1": 0.0,
+   "n_ge_1": [
+    1178,
+    1046
+   ],
+   "n_ge_2": [
+    530,
+    491
+   ],
+   "n_ge_4": [
+    228,
+    213
+   ]
+  },
+  "vs_deployed_30_day_max": {
+   "county_days_where_either_ge_1": 36507,
+   "same_tier_there": 0.8288,
+   "spearman_there": 0.8952
+  }
+ }
+}

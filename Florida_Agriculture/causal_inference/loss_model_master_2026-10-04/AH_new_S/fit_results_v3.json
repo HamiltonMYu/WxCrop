@@ -1,0 +1,97 @@
+{
+ "v3": {
+  "storm_spearman": 0.407,
+  "storm_pooled_ratio": 1.019,
+  "dose_bin_ratio": {
+   "[18, 25)": 0.89,
+   "[25, 33)": 1.4,
+   "[33, 42)": 0.86,
+   "[42, 100)": 1.02
+  },
+  "citrus_ratio": 1.1,
+  "citrus_storm_spearman": 0.641
+ },
+ "v3_citrus_curve": {
+  "storm_spearman": 0.406,
+  "storm_pooled_ratio": 1.009,
+  "dose_bin_ratio": {
+   "[18, 25)": 0.88,
+   "[25, 33)": 1.4,
+   "[33, 42)": 0.84,
+   "[42, 100)": 1.01
+  },
+  "citrus_ratio": 1.09,
+  "citrus_storm_spearman": 0.64
+ },
+ "v2_ref_no_rain_dose": {
+  "storm_spearman": 0.394,
+  "storm_pooled_ratio": 1.021,
+  "dose_bin_ratio": {
+   "[18, 25)": 0.94,
+   "[25, 33)": 1.32,
+   "[33, 42)": 0.85,
+   "[42, 100)": 1.03
+  },
+  "citrus_ratio": 1.12,
+  "citrus_storm_spearman": 0.652
+ },
+ "v3_params": {
+  "theta": {
+   "citrus": 0.1983,
+   "cotton": 0.3448,
+   "grain_oilseed": 0.0373,
+   "other_fruit": 0.0651,
+   "peanut": 0.1485,
+   "sugarcane": 0.0027,
+   "tobacco": 0.2455,
+   "vegetable": 0.1983
+  },
+  "gamma": 0.437,
+  "a": 0.077,
+  "w0": 14.73,
+  "rho": 1.448,
+  "c": 0.1825,
+  "r0_mm": 20.0
+ },
+ "v3_citrus_curve_params": {
+  "gamma": 0.695,
+  "a": 0.093,
+  "w0": 14.361,
+  "rho": 1.485,
+  "c": 0.233,
+  "r0_mm": 20.001
+ },
+ "perm_c": {
+  "c_obs": 0.1825,
+  "null_p95": 0.1399,
+  "p": 0.0
+ },
+ "v3_external": {
+  "nass_spearman": 0.626,
+  "nass_median_ratio_S/kappa_to_dprod": 1.0,
+  "ufifas_cross_event_concord": 0.686,
+  "ufifas_cross_event_spearman": 0.513,
+  "ufifas_by_event": {
+   "Debby": 0.64,
+   "Helene": 0.49,
+   "Ian": 0.71,
+   "Idalia": 0.56,
+   "Milton": 0.8
+  },
+  "stormevents_TC_auc": 0.959
+ },
+ "v3_citrus_curve_external": {
+  "nass_spearman": 0.616,
+  "nass_median_ratio_S/kappa_to_dprod": 1.06,
+  "ufifas_cross_event_concord": 0.689,
+  "ufifas_cross_event_spearman": 0.519,
+  "ufifas_by_event": {
+   "Debby": 0.64,
+   "Helene": 0.52,
+   "Ian": 0.71,
+   "Idalia": 0.6,
+   "Milton": 0.8
+  },
+  "stormevents_TC_auc": 0.962
+ }
+}

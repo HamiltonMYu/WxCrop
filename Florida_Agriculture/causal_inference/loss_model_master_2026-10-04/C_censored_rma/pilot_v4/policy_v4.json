@@ -1,0 +1,15 @@
+{
+  "frozen_utc": "2026-10-04",
+  "status": "frozen before any v4 fit. Motivation seen in v3: vegetables over-predicted 4x in 2017-09 and under-predicted 2.5x in 2024-10; both are months when the in-field vegetable area is changing fast.",
+  "base": "v3 ABC (HURDAT p90 dose, citrus reference ratio R, lambda 0.1, r_sum & r_sum_lag1).",
+  "phenology_weight": "p[g,m] in (0,1] = value-in-field fraction of crop group g in calendar month m, from Florida_Agriculture/crop_calendar.json (UF/IFAS VH021/CV292, NASS usual dates). For each annual calendar and region: a planting window [start, start+maturity_days]; daily value fraction = (days since planting)/maturity_days inside the window, 0 outside; p = mean over days in month and over regions (equal region weights). Group p = liability-weighted mean over the group's RMA commodities mapped to calendars: vegetable = Tomatoes/Peppers/SweetCorn/Potatoes/Cabbage/SnapBeans/Cucurbits by 2004-2025 liability; peanut=Peanuts; cotton=Cotton; grain_oilseed=FieldCorn & Soybeans by liability; tobacco = manual window transplant 03-15 + 120 days (UF/IFAS flue-cured; flagged manual, no calendar entry). Perennial/standing groups (citrus, sugarcane, other_fruit) p=1: their insured value is on the plant year-round. p is floored at 0.02 so a month is never declared risk-free.",
+  "model": "mu = p[g,m]^eta * (1 - exp(-sum theta s)); variant E: eta fixed 1; variant E2: eta learned in [0,2] via 2*sigmoid (tests whether the calendar weight is informative rather than imposing it).",
+  "runs": [
+    "ABC (reference, re-run)",
+    "E",
+    "E2"
+  ],
+  "metrics_and_pass_rule": "identical to policy_v2; additionally report 2017-09 and 2024-10 vegetable totals (the motivating misses) for ABC vs E vs E2.",
+  "cost": "local CPU only",
+  "amendment_1_before_any_fit": "First weight table (seen before any fit) zeroed the harvest months because the window ended at maturity. Definition corrected: once a planting has matured, value-in-field stays 1.0 through the calendar's harvest_months (up to 120 days after maturity). Tobacco manual harvest months 6-8."
+}

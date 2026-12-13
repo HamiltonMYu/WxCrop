@@ -1,0 +1,8 @@
+{
+  "storms_kept": 114,
+  "grid_res_m": 5000,
+  "grid_cells": 67503,
+  "counties": 972,
+  "county_months": 29338,
+  "runtime_s": 39.6
+}

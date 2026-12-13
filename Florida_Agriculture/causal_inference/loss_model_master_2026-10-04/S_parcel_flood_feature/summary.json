@@ -1,0 +1,393 @@
+{
+  "overall": {
+    "v5_full": {
+      "pooled_ratio": 1.2489590237001171,
+      "wRMSE": 0.0288507969636625
+    },
+    "parcel_flood_frac": {
+      "pooled_ratio": 1.2609763857537948,
+      "wRMSE": 0.02989001443156452
+    },
+    "parcel_flood_p90": {
+      "pooled_ratio": 1.2331935876023115,
+      "wRMSE": 0.02875626465318281
+    },
+    "parcel_flood_all": {
+      "pooled_ratio": 1.2276273036325305,
+      "wRMSE": 0.028850033332514444
+    },
+    "no_ponding": {
+      "pooled_ratio": 1.2648432473098277,
+      "wRMSE": 0.02994757271113225
+    }
+  },
+  "nonTC_months": {
+    "v5_full": {
+      "obs_M": 245.14706013999998,
+      "pred_M": 351.9898357465261,
+      "wRMSE": 0.01565909151748821,
+      "wRMSE_zero": 0.015506355038286262
+    },
+    "parcel_flood_frac": {
+      "obs_M": 245.14706013999998,
+      "pred_M": 352.0321085995406,
+      "wRMSE": 0.015659516597606254,
+      "wRMSE_zero": 0.015506355038286262
+    },
+    "parcel_flood_p90": {
+      "obs_M": 245.14706013999998,
+      "pred_M": 351.5943266535701,
+      "wRMSE": 0.015659471399878423,
+      "wRMSE_zero": 0.015506355038286262
+    },
+    "parcel_flood_all": {
+      "obs_M": 245.14706013999998,
+      "pred_M": 351.87301971466894,
+      "wRMSE": 0.0156584684548353,
+      "wRMSE_zero": 0.015506355038286262
+    },
+    "no_ponding": {
+      "obs_M": 245.14706013999998,
+      "pred_M": 352.9428443502502,
+      "wRMSE": 0.015659160315168442,
+      "wRMSE_zero": 0.015506355038286262
+    }
+  },
+  "TC_months": {
+    "v5_full": {
+      "ratio": 1.1760768234160928,
+      "wRMSE": 0.05179154466830014
+    },
+    "parcel_flood_frac": {
+      "ratio": 1.192713831740889,
+      "wRMSE": 0.054182120745807485
+    },
+    "parcel_flood_p90": {
+      "ratio": 1.1547919247024816,
+      "wRMSE": 0.05157250025925952
+    },
+    "parcel_flood_all": {
+      "ratio": 1.1466113508535765,
+      "wRMSE": 0.05179037254393222
+    },
+    "no_ponding": {
+      "ratio": 1.1966398979767625,
+      "wRMSE": 0.05431420760435948
+    }
+  },
+  "by_group_nonTC": {
+    "v5_full": {
+      "citrus": 17.714459376467136,
+      "cotton": 1.5504109930010985,
+      "grain_oilseed": 1.6281003120922415,
+      "other_fruit": 1.7804765253072896,
+      "peanut": 2.2404671037723496,
+      "sugarcane": 104.63898827998749,
+      "tobacco": 0.8020784384585558,
+      "vegetable": 0.611965685128824
+    },
+    "parcel_flood_frac": {
+      "citrus": 17.69298309188783,
+      "cotton": 1.5505488198493518,
+      "grain_oilseed": 1.6284391954582156,
+      "other_fruit": 1.8438142632742636,
+      "peanut": 2.241942368345006,
+      "sugarcane": 104.0590513370633,
+      "tobacco": 0.8020061403838973,
+      "vegetable": 0.6119980694239829
+    },
+    "parcel_flood_p90": {
+      "citrus": 17.663631710808424,
+      "cotton": 1.5499777761353821,
+      "grain_oilseed": 1.6273044380410193,
+      "other_fruit": 1.8110085825869489,
+      "peanut": 2.239418672159737,
+      "sugarcane": 104.03188039368507,
+      "tobacco": 0.801790021919065,
+      "vegetable": 0.6116991516255327
+    },
+    "parcel_flood_all": {
+      "citrus": 17.686768881145124,
+      "cotton": 1.5480068925612633,
+      "grain_oilseed": 1.6268825601824517,
+      "other_fruit": 1.8458465990101478,
+      "peanut": 2.24114003775234,
+      "sugarcane": 104.31353447450698,
+      "tobacco": 0.8021558604104281,
+      "vegetable": 0.6117615467078267
+    },
+    "no_ponding": {
+      "citrus": 17.777012849138767,
+      "cotton": 1.554986106979581,
+      "grain_oilseed": 1.6310291979217515,
+      "other_fruit": 1.7876625466554867,
+      "peanut": 2.246056913861497,
+      "sugarcane": 105.56820079034433,
+      "tobacco": 0.8032201417387702,
+      "vegetable": 0.613058745177644
+    }
+  },
+  "params_full": {
+    "v5_full": {
+      "tau": {
+        "w_h_p90": 21.201,
+        "w_era_nontc": 15.965,
+        "r_max": 27.014,
+        "r_sum": 99.084,
+        "r_sum_lag1": 99.521,
+        "h_max": 6.062,
+        "d_hours": 43.022
+      },
+      "theta_global": {
+        "w_h_p90": 0.5883,
+        "w_era_nontc": 0.0147,
+        "r_max": 0.0409,
+        "r_sum": 0.0487,
+        "r_sum_lag1": 0.0326,
+        "h_max": 0.0,
+        "d_hours": 0.0
+      },
+      "theta_vegetable": {
+        "w_h_p90": 0.5792,
+        "w_era_nontc": 0.3416,
+        "r_max": 0.3209,
+        "r_sum": 0.0903,
+        "r_sum_lag1": 0.2052,
+        "h_max": 0.0,
+        "d_hours": 0.0
+      },
+      "theta_citrus": {
+        "w_h_p90": 1.4438,
+        "w_era_nontc": 0.001,
+        "r_max": 0.0013,
+        "r_sum": 0.0007,
+        "r_sum_lag1": 0.0005,
+        "h_max": 0.0,
+        "d_hours": 0.0
+      },
+      "theta_sugarcane": {
+        "w_h_p90": 0.1477,
+        "w_era_nontc": 0.014,
+        "r_max": 0.0294,
+        "r_sum": 0.0266,
+        "r_sum_lag1": 0.0448,
+        "h_max": 0.0,
+        "d_hours": 0.0
+      }
+    },
+    "parcel_flood_all": {
+      "tau": {
+        "w_h_p90": 21.276,
+        "w_era_nontc": 15.965,
+        "r_max": 27.014,
+        "r_sum": 99.084,
+        "r_sum_lag1": 99.521,
+        "ag_frac_ge50_max": 0.015,
+        "ag_frac_ge100_max": 0.008,
+        "ag_p90_mm_max": 16.985,
+        "flood_days_ge50": 0.002,
+        "wet24_frac_max": 0.011
+      },
+      "theta_global": {
+        "w_h_p90": 0.5758,
+        "w_era_nontc": 0.0153,
+        "r_max": 0.0374,
+        "r_sum": 0.0481,
+        "r_sum_lag1": 0.0327,
+        "ag_frac_ge50_max": 0.0,
+        "ag_frac_ge100_max": 0.0,
+        "ag_p90_mm_max": 0.0,
+        "flood_days_ge50": 0.0519,
+        "wet24_frac_max": 0.0
+      },
+      "theta_vegetable": {
+        "w_h_p90": 0.5802,
+        "w_era_nontc": 0.3422,
+        "r_max": 0.3209,
+        "r_sum": 0.0903,
+        "r_sum_lag1": 0.2054,
+        "ag_frac_ge50_max": 0.0,
+        "ag_frac_ge100_max": 0.0,
+        "ag_p90_mm_max": 0.0,
+        "flood_days_ge50": 0.016,
+        "wet24_frac_max": 0.0
+      },
+      "theta_citrus": {
+        "w_h_p90": 1.372,
+        "w_era_nontc": 0.001,
+        "r_max": 0.0011,
+        "r_sum": 0.0007,
+        "r_sum_lag1": 0.0005,
+        "ag_frac_ge50_max": 0.0,
+        "ag_frac_ge100_max": 0.0,
+        "ag_p90_mm_max": 0.0,
+        "flood_days_ge50": 0.5438,
+        "wet24_frac_max": 0.0
+      },
+      "theta_sugarcane": {
+        "w_h_p90": 0.1448,
+        "w_era_nontc": 0.0146,
+        "r_max": 0.0273,
+        "r_sum": 0.0263,
+        "r_sum_lag1": 0.0441,
+        "ag_frac_ge50_max": 0.0,
+        "ag_frac_ge100_max": 0.0,
+        "ag_p90_mm_max": 0.0,
+        "flood_days_ge50": 0.0457,
+        "wet24_frac_max": 0.0
+      }
+    }
+  },
+  "top_nonTC_county_months": [
+    {
+      "county_code": "021",
+      "loss_ym": "2011-09",
+      "obs": 5126995.5,
+      "v5": 216221.96,
+      "new": 216164.66,
+      "ag_frac": 0.0,
+      "h_max": 1.91,
+      "r_max": 38.35
+    },
+    {
+      "county_code": "081",
+      "loss_ym": "2012-04",
+      "obs": 4990974.4,
+      "v5": 143497.13,
+      "new": 143228.77,
+      "ag_frac": 0.0,
+      "h_max": 0.7,
+      "r_max": 19.42
+    },
+    {
+      "county_code": "081",
+      "loss_ym": "2011-09",
+      "obs": 4752316.6,
+      "v5": 301175.82,
+      "new": 301242.27,
+      "ag_frac": 0.0,
+      "h_max": 1.01,
+      "r_max": 30.28
+    },
+    {
+      "county_code": "081",
+      "loss_ym": "2009-05",
+      "obs": 4750193.63,
+      "v5": 322330.14,
+      "new": 322618.57,
+      "ag_frac": 0.0,
+      "h_max": 1.11,
+      "r_max": 48.72
+    },
+    {
+      "county_code": "063",
+      "loss_ym": "2015-10",
+      "obs": 4430257.79,
+      "v5": 76027.51,
+      "new": 76156.33,
+      "ag_frac": 0.0,
+      "h_max": 0.01,
+      "r_max": 15.02
+    },
+    {
+      "county_code": "081",
+      "loss_ym": "2011-10",
+      "obs": 2880813.0,
+      "v5": 534215.79,
+      "new": 534348.47,
+      "ag_frac": 0.0,
+      "h_max": 0.39,
+      "r_max": 40.57
+    },
+    {
+      "county_code": "021",
+      "loss_ym": "2021-10",
+      "obs": 2794518.0,
+      "v5": 333466.65,
+      "new": 333884.5,
+      "ag_frac": 0.0,
+      "h_max": 0.4,
+      "r_max": 18.91
+    },
+    {
+      "county_code": "021",
+      "loss_ym": "2021-04",
+      "obs": 2257169.0,
+      "v5": 121128.61,
+      "new": 121392.17,
+      "ag_frac": 0.0,
+      "h_max": 0.11,
+      "r_max": 17.78
+    },
+    {
+      "county_code": "081",
+      "loss_ym": "2010-05",
+      "obs": 2257134.35,
+      "v5": 79987.53,
+      "new": 80141.76,
+      "ag_frac": 0.0,
+      "h_max": 0.43,
+      "r_max": 22.68
+    },
+    {
+      "county_code": "063",
+      "loss_ym": "2012-09",
+      "obs": 2219123.0,
+      "v5": 315761.02,
+      "new": 315959.31,
+      "ag_frac": 0.0,
+      "h_max": 0.07,
+      "r_max": 36.91
+    },
+    {
+      "county_code": "021",
+      "loss_ym": "2021-11",
+      "obs": 2203368.71,
+      "v5": 389791.67,
+      "new": 390010.12,
+      "ag_frac": 0.0,
+      "h_max": 2.07,
+      "r_max": 68.73
+    },
+    {
+      "county_code": "063",
+      "loss_ym": "2021-10",
+      "obs": 2186400.4,
+      "v5": 207019.32,
+      "new": 207548.01,
+      "ag_frac": 0.0,
+      "h_max": 0.77,
+      "r_max": 64.85
+    },
+    {
+      "county_code": "051",
+      "loss_ym": "2011-10",
+      "obs": 2037208.2,
+      "v5": 234333.88,
+      "new": 234356.79,
+      "ag_frac": 0.0,
+      "h_max": 1.85,
+      "r_max": 67.25
+    },
+    {
+      "county_code": "081",
+      "loss_ym": "2012-02",
+      "obs": 2026649.0,
+      "v5": 181472.06,
+      "new": 181231.87,
+      "ag_frac": 0.0,
+      "h_max": 0.14,
+      "r_max": 14.35
+    },
+    {
+      "county_code": "021",
+      "loss_ym": "2006-11",
+      "obs": 2024943.0,
+      "v5": 69045.42,
+      "new": 68839.17,
+      "ag_frac": 0.0,
+      "h_max": 0.04,
+      "r_max": 9.06
+    }
+  ]
+}

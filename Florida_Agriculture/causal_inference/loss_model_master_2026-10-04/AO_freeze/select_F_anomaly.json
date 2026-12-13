@@ -1,0 +1,198 @@
+{
+ "A_depth_p02": {
+  "se_auc": 0.935,
+  "n_exposed": 2001,
+  "spearman_exposed": 0.424,
+  "ratio_exposed": 1.017,
+  "citrus": [
+   0.48,
+   1.0,
+   368
+  ],
+  "vegetable": [
+   0.187,
+   0.89,
+   321
+  ],
+  "other_fruit": [
+   0.015,
+   0.8,
+   98
+  ],
+  "citrus_claim_by_F_quintile": [
+   0.095,
+   0.11,
+   0.203,
+   0.397,
+   0.838
+  ]
+ },
+ "A_depth_p05": {
+  "se_auc": 0.981,
+  "n_exposed": 3941,
+  "spearman_exposed": 0.363,
+  "ratio_exposed": 1.145,
+  "citrus": [
+   0.44,
+   1.23,
+   761
+  ],
+  "vegetable": [
+   0.292,
+   1.02,
+   656
+  ],
+  "other_fruit": [
+   0.178,
+   0.86,
+   205
+  ],
+  "citrus_claim_by_F_quintile": [
+   0.026,
+   0.02,
+   0.066,
+   0.158,
+   0.599
+  ]
+ },
+ "A_depth_p01": {
+  "se_auc": 0.873,
+  "n_exposed": 1202,
+  "spearman_exposed": 0.475,
+  "ratio_exposed": 0.857,
+  "citrus": [
+   0.416,
+   0.84,
+   207
+  ],
+  "vegetable": [
+   0.074,
+   0.77,
+   178
+  ],
+  "other_fruit": [
+   -0.152,
+   0.69,
+   56
+  ],
+  "citrus_claim_by_F_quintile": [
+   0.238,
+   0.317,
+   0.39,
+   0.707,
+   0.905
+  ]
+ },
+ "A_depth_p02_cap0": {
+  "se_auc": 0.864,
+  "n_exposed": 1682,
+  "spearman_exposed": 0.427,
+  "ratio_exposed": 0.873,
+  "citrus": [
+   0.427,
+   0.87,
+   263
+  ],
+  "vegetable": [
+   -0.112,
+   0.64,
+   201
+  ],
+  "other_fruit": [
+   -0.036,
+   0.83,
+   73
+  ],
+  "citrus_claim_by_F_quintile": [
+   0.167,
+   0.157,
+   0.357,
+   0.612,
+   0.83
+  ]
+ },
+ "A_depth_p02_x_hours0": {
+  "se_auc": 0.934,
+  "n_exposed": 2001,
+  "spearman_exposed": 0.426,
+  "ratio_exposed": 0.77,
+  "citrus": [
+   0.555,
+   0.84,
+   368
+  ],
+  "vegetable": [
+   0.028,
+   0.42,
+   321
+  ],
+  "other_fruit": [
+   0.216,
+   0.74,
+   98
+  ],
+  "citrus_claim_by_F_quintile": [
+   0.095,
+   0.096,
+   0.122,
+   0.493,
+   0.838
+  ]
+ },
+ "A_depth_p02_sq": {
+  "se_auc": 0.935,
+  "n_exposed": 2001,
+  "spearman_exposed": 0.43,
+  "ratio_exposed": 0.838,
+  "citrus": [
+   0.53,
+   0.82,
+   368
+  ],
+  "vegetable": [
+   0.198,
+   0.67,
+   321
+  ],
+  "other_fruit": [
+   0.084,
+   0.57,
+   98
+  ],
+  "citrus_claim_by_F_quintile": [
+   0.095,
+   0.11,
+   0.203,
+   0.397,
+   0.838
+  ]
+ },
+ "abs_depth0": {
+  "se_auc": 0.87,
+  "n_exposed": 4882,
+  "spearman_exposed": 0.317,
+  "ratio_exposed": 0.757,
+  "citrus": [
+   0.387,
+   0.87,
+   287
+  ],
+  "vegetable": [
+   -0.124,
+   0.52,
+   464
+  ],
+  "other_fruit": [
+   0.15,
+   0.84,
+   145
+  ],
+  "citrus_claim_by_F_quintile": [
+   0.136,
+   0.196,
+   0.316,
+   0.579,
+   0.707
+  ]
+ }
+}

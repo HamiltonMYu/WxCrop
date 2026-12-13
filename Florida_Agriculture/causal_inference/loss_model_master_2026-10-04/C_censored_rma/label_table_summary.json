@@ -1,0 +1,57 @@
+{
+  "sob_files": 22,
+  "cells": 5307,
+  "cells_years": [
+    2004,
+    2025
+  ],
+  "counties": 50,
+  "commodities": 32,
+  "coverage_levels": [
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85
+  ],
+  "liability_share_by_cov_level": {
+    "L_cov_0.50": 0.4347421025060059,
+    "L_cov_0.55": 0.007725065436117455,
+    "L_cov_0.60": 0.13531168092865845,
+    "L_cov_0.65": 0.10844487624031071,
+    "L_cov_0.70": 0.1262519668947782,
+    "L_cov_0.75": 0.13595185884240932,
+    "L_cov_0.80": 0.027085611535159447,
+    "L_cov_0.85": 0.024486837616560498
+  },
+  "cat_liability_share": 0.3127060233526271,
+  "col_indemnity_rows": 8812,
+  "col_rows_unmatched_to_sob_cell": 0,
+  "col_unmatched_usd": 0.0,
+  "col_total_usd": 1636348599.0,
+  "indemnity_by_cause_usd": {
+    "Hurricane/Tropical Depression": 507058126.0,
+    "Excess Moisture/Precipitation/Rain": 443194218.0,
+    "Freeze": 199317935.0,
+    "Drought": 128997717.0,
+    "Hurricane": 105653547.0,
+    "Heat": 82591709.0,
+    "Wind/Excess Wind": 63362178.0,
+    "Post Bloom Fruit Drop": 17140479.0,
+    "Plant Disease": 13883334.0,
+    "Hail": 13055272.0,
+    "Other (Snow, Lightning, Etc.)": 10773642.0,
+    "Tropical Depression": 10514328.0
+  },
+  "loss_month_unknown_usd": 0.0,
+  "input_sha256": {
+    "sobcov_2004_fl.txt.gz": "85195354c3778c9e",
+    "sobcov_2005_fl.txt.gz": "69e7c30c6f56d90b",
+    "sobcov_2006_fl.txt.gz": "8416d1a81d660936",
+    "florida_parsed": "f6d8c31c5317c0d9"
+  },
+  "note": "Deductible from liability-weighted coverage level is an approximation; the model should integrate over the L_cov_* mixture, not use the weighted mean."
+}

@@ -1,0 +1,820 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WxCrop</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="64x64" href="./assets/favicon-64.png" />
+  <link rel="apple-touch-icon" sizes="192x192" href="./assets/favicon-192.png" />
+  <link rel="stylesheet" href="./styles.css?v=20261019" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    .mode-tabs {
+      display: flex;
+      gap: 4px;
+      margin-bottom: 14px;
+    }
+    .mode-tab {
+      padding: 7px 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--card);
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s;
+    }
+    .conv-item.flash { animation: convflash .8s ease-out; }
+    @keyframes convflash { 0% { background: #bae6fd; box-shadow: 0 0 0 2px #38bdf8; } 100% { box-shadow: 0 0 0 0 transparent; } }
+    .mode-tab.active {
+      background: var(--brand);
+      color: #fff;
+      border-color: var(--brand);
+    }
+    .mode-view { display: none; }
+    .mode-view.active { display: block; }
+
+    /* Inundation panel */
+    .inundation-panel {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: 0 10px 24px rgba(16, 42, 67, 0.07);
+    }
+    .inundation-panel h1 {
+      margin: 0 0 4px;
+      font-size: 1.15rem;
+    }
+    .inundation-panel .subtitle {
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin: 0 0 16px;
+    }
+    .inundation-input-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .inundation-input-row input {
+      flex: 1;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 9px 12px;
+      font-size: 0.95rem;
+    }
+    .inundation-input-row button {
+      border: none;
+      border-radius: 8px;
+      background: var(--brand);
+      color: #fff;
+      padding: 9px 18px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .inundation-input-row button:disabled {
+      opacity: 0.6;
+      cursor: default;
+    }
+    .inundation-examples {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    .inundation-examples span {
+      background: #eef4f8;
+      border-radius: 5px;
+      padding: 2px 7px;
+      margin-right: 5px;
+      cursor: pointer;
+      display: inline-block;
+      margin-bottom: 4px;
+    }
+    .inundation-examples span:hover { background: #d8ecf4; }
+    #inundation-status {
+      font-size: 0.85rem;
+      color: var(--muted);
+      min-height: 20px;
+      margin-bottom: 10px;
+    }
+    #inundation-status.error { color: #c0392b; }
+    .inundation-result {
+      display: none;
+    }
+    .inundation-result.visible { display: block; }
+    .inundation-meta {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .inundation-meta span {
+      background: #f0f7fb;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 3px 8px;
+    }
+    .inundation-meta a {
+      color: var(--brand);
+    }
+    .inundation-toggle {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .view-btn {
+      padding: 5px 14px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: var(--card);
+      color: var(--muted);
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.12s, color 0.12s;
+    }
+    .view-btn.active {
+      background: var(--brand);
+      color: #fff;
+      border-color: var(--brand);
+    }
+    #inundation-image {
+      max-width: 100%;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      display: block;
+    }
+
+    /* Live Map */
+    .livemap-panel {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: 0 10px 24px rgba(16,42,67,.07);
+    }
+    .livemap-panel h1 { margin: 0 0 4px; font-size: 1.1rem; }
+    .livemap-panel .subtitle { color: var(--muted); font-size: 0.83rem; margin: 0 0 12px; }
+    .livemap-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: flex-end;
+      margin-bottom: 12px;
+    }
+    .livemap-controls label {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .livemap-controls input[type=date],
+    .livemap-controls select {
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      padding: 6px 9px;
+      font-size: 0.88rem;
+      background: white;
+      color: var(--text);
+    }
+    .livemap-controls input[type=range] {
+      width: 110px;
+      accent-color: var(--brand);
+    }
+    .livemap-controls .apply-btn {
+      border: none;
+      border-radius: 7px;
+      background: var(--brand);
+      color: white;
+      padding: 7px 16px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      align-self: flex-end;
+    }
+    .livemap-controls .apply-btn:hover { background: var(--brand-dark, #095c6b); }
+    #live-map {
+      width: 100%;
+      height: 540px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      overflow: hidden;
+    }
+
+    /* Precipitation panel — reuses inundation styles where possible */
+    .precip-panel {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: 0 10px 24px rgba(16, 42, 67, 0.07);
+    }
+    .precip-panel h1 { margin: 0 0 4px; font-size: 1.15rem; }
+    .precip-panel .subtitle { color: var(--muted); font-size: 0.85rem; margin: 0 0 16px; }
+    #precip-live-map {
+      width: 100%;
+      height: 540px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      overflow: hidden;
+    }
+    #wind-live-map {
+      width: 100%;
+      height: 540px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      overflow: hidden;
+    }
+    #hurricane-map {
+      width: 100%;
+      height: 600px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      overflow: hidden;
+    }
+    .hw-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: flex-start;
+      margin-bottom: 12px;
+      padding: 12px 14px;
+      background: #f4f8fb;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+    }
+
+    /* Layer dropdown picker */
+    .hw-layer-picker { position: relative; }
+    .hw-layer-picker-btn {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 7px 14px;
+      background: white;
+      color: var(--text);
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      min-width: 200px;
+      text-align: left;
+    }
+    .hw-layer-picker-btn:hover { background: #f0f7fb; }
+    .hw-layer-picker-menu {
+      display: none;
+      position: absolute;
+      top: calc(100% + 4px);
+      left: 0;
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      box-shadow: 0 6px 18px rgba(0,0,0,.13);
+      padding: 6px 4px;
+      z-index: 2000;
+      min-width: 220px;
+    }
+    .hw-layer-picker-menu.open { display: block; }
+    .hw-layer-picker-menu label {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 7px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      color: var(--text);
+    }
+    .hw-layer-picker-menu label:hover { background: #eef6fb; }
+    .hw-layer-picker-menu input[type=checkbox] { accent-color: var(--brand); }
+
+    /* Opacity controls */
+    .hw-opacity-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .hw-opacity-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .hw-opacity-row input[type=range] {
+      width: 90px;
+      accent-color: var(--brand);
+    }
+    .hw-opacity-row select {
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 4px 7px;
+      font-size: 0.82rem;
+      background: white;
+      color: var(--text);
+    }
+    #hw-status {
+      font-size: 0.82rem;
+      color: var(--muted);
+      min-height: 18px;
+      margin-bottom: 8px;
+    }
+
+    /* Chat panel */
+    .hw-chat-wrap {
+      margin-top: 12px;
+    }
+    #hw-chat-toggle {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 7px 16px;
+      background: var(--brand);
+      color: white;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin-bottom: 8px;
+    }
+    /* secondary "Export" button shown next to a chat toggle (crop + hurricane chats) */
+    .chat-export-btn {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 7px 12px;
+      background: #fff;
+      color: var(--brand);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin-left: 8px;
+      margin-bottom: 8px;
+    }
+    .chat-export-btn:hover { background: #f0f6fa; }
+    .chat-export-btn:disabled { opacity: 0.45; cursor: default; }
+    #hw-chat-panel {
+      display: none;
+      flex-direction: column;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+      background: var(--card);
+    }
+    #hw-chat-panel.open { display: flex; }
+    #hw-chat-log {
+      height: 260px;
+      overflow-y: auto;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background: #f8fbfd;
+    }
+    .hw-chat-msg {
+      max-width: 85%;
+      padding: 8px 12px;
+      border-radius: 10px;
+      font-size: 0.84rem;
+      line-height: 1.45;
+    }
+    .hw-chat-user {
+      align-self: flex-end;
+      background: var(--brand);
+      color: white;
+      border-bottom-right-radius: 3px;
+    }
+    .hw-chat-assistant {
+      align-self: flex-start;
+      background: white;
+      border: 1px solid var(--line);
+      border-bottom-left-radius: 3px;
+      color: var(--text);
+    }
+    .hw-chat-assistant p { margin: 3px 0; }
+    .hw-chat-table {
+      border-collapse: collapse;
+      font-size: 0.80rem;
+      margin: 6px 0;
+      width: 100%;
+    }
+    .hw-chat-table th, .hw-chat-table td {
+      border: 1px solid #d0dde8;
+      padding: 4px 8px;
+      text-align: left;
+    }
+    .hw-chat-table th { background: #eef4fa; font-weight: 700; }
+    .hw-chat-typing span {
+      display: inline-block;
+      width: 7px; height: 7px;
+      margin: 0 2px;
+      background: #aab8c6;
+      border-radius: 50%;
+      animation: hw-blink 1.2s infinite;
+    }
+    .hw-chat-typing span:nth-child(2) { animation-delay: 0.2s; }
+    .hw-chat-typing span:nth-child(3) { animation-delay: 0.4s; }
+    @keyframes hw-blink {
+      0%,80%,100% { opacity: 0.2; transform: scale(0.9); }
+      40% { opacity: 1; transform: scale(1.1); }
+    }
+    .hw-chat-input-row {
+      display: flex;
+      border-top: 1px solid var(--line);
+      background: white;
+    }
+    #hw-chat-input {
+      flex: 1;
+      border: none;
+      padding: 10px 12px;
+      font-size: 0.88rem;
+      outline: none;
+      resize: none;
+    }
+    #hw-chat-send {
+      border: none;
+      border-left: 1px solid var(--line);
+      background: var(--brand);
+      color: white;
+      padding: 0 16px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    #hw-chat-send:disabled { opacity: 0.5; cursor: default; }
+    #hw-chat-send:hover:not(:disabled) { background: var(--brand-dark, #095c6b); }
+    /* Entry screen: the logo first, the app after one click (markup right after <body>). */
+    #wx-entry { position: fixed; inset: 0; z-index: 20000; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 22px; padding: 24px; text-align: center; cursor: pointer; opacity: 1; transition: opacity .35s ease;
+      background: radial-gradient(ellipse at 50% 38%, #ffffff 0%, #f4f8fb 55%, #e3eef3 100%); }
+    #wx-entry.leaving { opacity: 0; pointer-events: none; }
+    #wx-entry img { width: min(760px, 84vw); height: auto; user-select: none; -webkit-user-drag: none; }
+    #wx-entry p { margin: 0; max-width: 720px; font-size: clamp(1rem, 1.6vw, 1.25rem); color: #486581; line-height: 1.5; }
+    #wx-entry button { margin-top: 6px; padding: 13px 46px; font-size: 1.1rem; font-weight: 700; color: #fff; background: var(--brand, #0b7285);
+      border: none; border-radius: 999px; cursor: pointer; box-shadow: 0 6px 18px rgba(11, 114, 133, .28); transition: transform .15s ease, box-shadow .15s ease; }
+    #wx-entry button:hover, #wx-entry button:focus-visible { transform: translateY(-1px); box-shadow: 0 9px 22px rgba(11, 114, 133, .36); outline: none; }
+    body.wx-entry-open { overflow: hidden; }
+  </style>
+
+</head>
+<body class="wx-entry-open">
+  <!-- Entry screen: shown once per browser tab (not again on refresh; again in a new tab or after the tab was closed). One click, Enter or Space
+       opens the app. To drop it, delete this block and the #wx-entry style rules. -->
+  <div id="wx-entry" role="dialog" aria-modal="true" aria-label="WxCrop">
+    <img src="./assets/wxcrop_logo_wordmark.png" alt="WxCrop" width="1500" height="576" />
+    <p>County-level weather hazards and calibrated crop-loss estimates for any past or forecast date.</p>
+    <button type="button" id="wx-entry-go" autofocus>Enter</button>
+  </div>
+  <script>
+    (function () {
+      var entry = document.getElementById("wx-entry");
+      if (!entry) return;
+      var KEY = "wxcrop_entered";   // sessionStorage: kept through a refresh, gone when the tab is closed
+      var seen = false;
+      try { seen = sessionStorage.getItem(KEY) === "1"; } catch (e) {}
+      if (seen) {   // a refresh in the same tab: straight to the app, before anything is painted
+        entry.remove();
+        document.body.classList.remove("wx-entry-open");
+        return;
+      }
+      function enter() {
+        if (entry.classList.contains("leaving")) return;
+        entry.classList.add("leaving");
+        try { sessionStorage.setItem(KEY, "1"); } catch (e) {}
+        document.body.classList.remove("wx-entry-open");
+        document.removeEventListener("keydown", onKey);
+        setTimeout(function () { entry.remove(); window.dispatchEvent(new Event("resize")); }, 380);
+      }
+      function onKey(e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); enter(); } }
+      entry.addEventListener("click", enter);
+      document.addEventListener("keydown", onKey);
+    })();
+  </script>
+  <main class="app-layout">
+    <aside class="sidebar">
+      <!-- Client-side conversation list for the WxCrop chat (chat_convos.js, localStorage) -->
+      <div class="conv-panel" data-mode="crop">
+        <div class="sidebar-top"><h2>Chats</h2><button class="conv-new" data-mode="crop" type="button">New</button></div>
+        <div class="conv-list" data-mode="crop"></div>
+      </div>
+    </aside>
+
+    <section class="main">
+      <!-- WxCrop: single view, formerly the "Agricultural Damage Map" tab of NASA-Graph-Agent (split out 2026-10-19) -->
+      <div class="mode-view active" id="view-crop">
+        <style>
+          #crop-map { width: 100%; height: 600px; border-radius: 10px;
+                      border: 1px solid var(--line); overflow: hidden; }
+          .crop-controls { display: flex; flex-wrap: wrap; gap: 14px;
+                           align-items: center; margin-bottom: 10px; }
+          .crop-controls label { font-size: 0.82rem; color: var(--muted); }
+          .crop-controls input, .crop-controls select {
+            font-size: 12px; padding: 2px 6px; border: 1px solid #bbb;
+            border-radius: 4px; background: #fff; margin-left: 4px; }
+          #crop-status { font-size: 0.85rem; color: var(--muted); min-height: 20px; margin: 8px 0; }
+          #crop-hazard-status { font-size: 0.78rem; color: var(--muted); min-height: 18px; }
+          .crop-layer-controls { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center;
+            padding: 8px 10px; margin: 6px 0; background: #f8fafc; border: 1px solid var(--line);
+            border-radius: 8px; }
+          .crop-layer-controls.crop-weather-panel { display:block; padding:12px 14px; }
+          .crop-weather-heading { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:10px; }
+          .crop-weather-heading strong { font-size:0.9rem; }
+          .crop-weather-panel button { border:1px solid #cbd5e1; border-radius:6px; padding:6px 10px; background:#fff; color:var(--text); font-size:12px; cursor:pointer; }
+          .crop-weather-panel button:hover { background:#eff6ff; border-color:#93c5fd; }
+          .crop-weather-table { border:1px solid #e2e8f0; border-radius:7px; overflow:hidden; background:#fff; }
+          .crop-weather-column-head, .crop-weather-option { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
+          .crop-weather-column-head { background:#edf2f7; color:#475569; font-size:11px; font-weight:600; }
+          .crop-weather-column-head span { padding:7px 10px; }
+          .crop-weather-option { border-top:1px solid #e8edf3; }
+          .crop-weather-panel .crop-weather-option label { display:flex; align-items:center; gap:8px; padding:9px 10px; margin:0; min-width:0; white-space:normal; font-size:12px; line-height:1.35; color:var(--text); cursor:pointer; }
+          .crop-weather-option label + label, .crop-weather-column-head span + span { border-left:1px solid #e8edf3; }
+          .crop-weather-option label:hover { background:#f0f7ff; }
+          .crop-weather-option label:has(input:checked) { background:#eaf4ff; }
+          .crop-weather-option input[type=checkbox], #crop-county-loss-toggle { width:14px; height:14px; min-height:0; margin:0; padding:0; flex:none; accent-color:#087f94; }
+          .crop-weather-tag { display:inline-block; font-size:10px; color:#64748b; background:#f1f5f9; padding:1px 5px; border-radius:4px; margin-left:4px; }
+          .crop-weather-toolbar { display:flex; align-items:center; flex-wrap:wrap; gap:8px 16px; margin-top:11px; }
+          .crop-weather-panel .crop-weather-opacity { display:flex; align-items:center; gap:10px; font-size:12px; }
+          .crop-weather-opacity input[type=range] { width:140px; height:18px; padding:0; margin:0; min-height:0; border:0; box-shadow:none; accent-color:#087f94; }
+          #crop-hazard-opacity-value { min-width:32px; font-variant-numeric:tabular-nums; }
+          #crop-county-loss-control:not([hidden]) { display:flex; align-items:center; gap:7px; font-size:12px; }
+          @media (max-width:600px) {
+            .crop-layer-controls.crop-weather-panel { padding:10px; }
+            .crop-weather-panel .crop-weather-option label { padding:8px 7px; font-size:11px; gap:6px; }
+            .crop-weather-tag { margin:3px 0 0; }
+          }
+          #crop-county-back[hidden], #crop-county-loss-control[hidden] { display:none; }
+          #crop-loss-compute:not([hidden]) { display:flex; flex-direction:column; gap:6px; font-size:0.78rem; color:var(--muted); margin:4px 0; }
+          #crop-loss-compute[hidden] { display:none; }
+          .crop-weather-levels { margin:6px 0; border-collapse:collapse; width:100%; font-size:12px; }
+          .crop-weather-levels td { padding:3px 6px; text-align:right; white-space:nowrap; }
+          .crop-weather-levels td:first-child { text-align:left; white-space:normal; padding-left:0; }
+    .crop-hazard-select { display:flex; gap:12px; flex-wrap:wrap; align-items:center; margin:4px 0 6px; font-size:0.85rem; }
+    .crop-hazard-select .crop-level-switch { margin-left:auto; font-weight:600; }
+    .crop-weather-panel .crop-weather-option .crop-county-option { display:none !important; }
+    .crop-weather-panel .crop-weather-option { grid-template-columns:minmax(0,1fr); }
+    .crop-weather-column-head { display:none; }
+          .crop-weather-level { display:inline-block; padding:2px 6px; border-radius:4px;
+            color:#0f172a; border:1px solid #94a3b8; font-weight:600; }
+          .crop-weather-level[data-level="6"] { color:#fff; }
+          .crop-weather-level-missing, .crop-weather-level-note { color:#64748b; font-size:11px; }
+          .crop-weather-tooltip { white-space:normal; width:410px; max-width:calc(100vw - 40px); }
+          .crop-county-state-detail { font-size:12px; line-height:1.45; white-space:normal; min-width:260px; max-width:410px; }
+          .crop-county-state-detail table { width:100%; border-collapse:collapse; margin:7px 0; }
+          .crop-county-state-detail caption { text-align:left; font-weight:600; color:#334155; }
+          .crop-county-state-detail td { padding:2px 6px 2px 0; }
+          .crop-county-state-detail td:not(:first-child) { text-align:right; white-space:nowrap; }
+          .crop-county-state-detail i { display:inline-block; width:10px; height:10px; margin-right:5px; }
+          .crop-county-state-note { color:#64748b; font-size:11px; margin-top:5px; }
+          #crop-county-state-status { flex-basis:100%; font-size:0.78rem; color:var(--muted); }
+          #crop-county-state-status:empty { display:none; }
+          .crop-layer-controls label.crop-county-state-control { display:inline-flex; align-items:center; gap:7px; }
+          #crop-county-state-toggle { width:14px; height:14px; min-height:0; margin:0; padding:0; flex:none; accent-color:#087f94; }
+          .crop-layer-controls strong { font-size: 0.8rem; color: var(--text); }
+          .crop-layer-controls label { margin: 0; white-space: nowrap; }
+          #crop-wrap { position: relative; }
+          #crop-weather-statewide { position:absolute; top:12px; right:12px; z-index:800;
+            padding:8px 12px; border:1px solid rgba(100,116,139,.3); border-radius:7px;
+            background:rgba(255,255,255,.58); color:#334155;
+            font-family:inherit; font-size:12px; line-height:1.3; font-weight:500;
+            box-shadow:0 1px 5px rgba(15,23,42,.1); cursor:pointer;
+            backdrop-filter:blur(3px); -webkit-backdrop-filter:blur(3px);
+            transition:background-color .16s ease, border-color .16s ease, box-shadow .16s ease; }
+          #crop-weather-statewide:hover, #crop-weather-statewide:focus-visible {
+            background:rgba(255,255,255,.9); border-color:rgba(100,116,139,.55);
+            box-shadow:0 2px 7px rgba(15,23,42,.16); }
+          #crop-weather-statewide:focus-visible { outline:2px solid #087f94; outline-offset:2px; }
+          @media (prefers-reduced-motion:reduce) { #crop-weather-statewide { transition:none; } }
+          #crop-legend { position: absolute; bottom: 16px; left: 12px; z-index: 500;
+            background: #fff; padding: 8px 10px; border-radius: 8px; font-size: 12px;
+            box-shadow: 0 1px 6px rgba(0,0,0,.3); max-height: 46%; overflow: auto; }
+          /* Help tooltip */
+          .crop-help { position: relative; display: inline-block; margin-left: 8px;
+            width: 19px; height: 19px; line-height: 17px; text-align: center; font-size: 0.78rem;
+            font-weight: 700; color: var(--brand); border: 1.5px solid var(--brand);
+            border-radius: 50%; cursor: help; vertical-align: middle; }
+          .crop-help-pop { display: none; position: absolute; top: 24px; left: 0; z-index: 1200;
+            width: 390px; max-height: 72vh; overflow: auto; text-align: left; font-weight: 400;
+            background: #fff; color: var(--text); border: 1px solid var(--line); border-radius: 10px;
+            box-shadow: 0 8px 28px rgba(0,0,0,.20); padding: 14px 16px; font-size: 0.8rem; line-height: 1.5;
+            cursor: default; white-space: normal; }
+          .crop-help:hover .crop-help-pop, .crop-help:focus .crop-help-pop { display: block; }
+          .leaflet-tooltip.crop-county-tip { white-space: normal; width: 190px; line-height: 1.35; font-size: 0.78rem; }
+          .crop-help-pop h4 { margin: 9px 0 3px; font-size: 0.84rem; color: var(--brand); }
+          .crop-help-pop h4:first-child { margin-top: 0; }
+          .crop-help-pop ul { margin: 3px 0; padding-left: 18px; }
+          .crop-help-pop li { margin: 2px 0; }
+          .crop-help-pop b { color: var(--text); }
+          .crop-help-langs { display: flex; gap: 4px; margin-bottom: 8px; }
+          .crop-help-langs button { font-size: 0.72rem; padding: 2px 9px; border: 1px solid var(--line);
+            border-radius: 6px; background: #fff; cursor: pointer; color: var(--muted); }
+          .crop-help-langs button.active { background: var(--brand); color: #fff; border-color: var(--brand); }
+          .crop-help-pop .crop-help-zh { display: none; }
+          .crop-help-pop.show-zh .crop-help-en { display: none; }
+          .crop-help-pop.show-zh .crop-help-zh { display: block; }
+          /* Chat (reuses global .hw-chat-* classes for messages/tables/typing) */
+          #crop-chat-toggle { border: 1px solid var(--line); border-radius: 8px; padding: 7px 16px;
+            background: var(--brand); color: #fff; font-size: 0.86rem; font-weight: 600;
+            cursor: pointer; margin-bottom: 8px; }
+          #crop-chat-panel { display: none; flex-direction: column; border: 1px solid var(--line);
+            border-radius: 10px; overflow: hidden; background: var(--card); }
+          #crop-chat-panel.open { display: flex; }
+          #crop-chat-log { height: 260px; min-height: 140px; max-height: 75vh; overflow-y: auto;
+            resize: vertical; padding: 12px; display: flex;
+            flex-direction: column; gap: 8px; background: #f8fbfd; }
+          #crop-chat-input { flex: 1; border: none; padding: 10px 12px; font-size: 0.88rem;
+            outline: none; resize: none; }
+          #crop-chat-send { border: none; border-left: 1px solid var(--line); background: var(--brand);
+            color: #fff; padding: 0 16px; font-size: 0.88rem; font-weight: 600; cursor: pointer; }
+          #crop-chat-send:disabled { opacity: 0.5; cursor: default; }
+        </style>
+        <div class="precip-panel">
+          <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+          <h1 style="margin:0;display:flex;align-items:center;gap:8px"><img src="./assets/wxcrop_logo_transparent.svg" alt="WxCrop logo" style="height:2.6em;width:auto" /><span style="color:#3f4a5a">Wx<span style="color:#5a9a4a">Crop</span></span></h1>
+          <div class="crop-help" tabindex="0">?<div class="crop-help-pop">
+            <div class="crop-help-langs">
+              <button data-lang="en" class="active">EN</button>
+              <button data-lang="zh">中文</button>
+            </div>
+            <div class="crop-help-en">
+            <h4>What this shows</h4>
+            One map combines version-routed FSAID agricultural parcels, on-demand weather and hazard
+            layers for hurricanes, freezes and dry heat, and county crop-loss estimates.
+            <h4>Getting started</h4>
+            <ul>
+              <li><b>Zoom in</b> to county/city level to load parcels (too many to draw statewide).</li>
+              <li><b>Click a parcel</b> to open its detail popup.</li>
+            </ul>
+            <h4>Controls (top bar)</h4>
+            <ul>
+              <li><b>Date</b> — query date; drives the calendar-based growth-stage estimate in the popup.</li>
+              <li><b>Basemap</b> — Light / Satellite / OpenStreetMap.</li>
+              <li><b>Hazard layers</b> — for the selected date and hazard: wind, 7-day rain and the hurricane index H; minimum temperature, night cloud and the freeze index Fz; water deficit, heat and the drought-heat index Dz; and the county crop-loss layer.</li>
+              <li><b>Loss results</b> — load a damage-batch JSON file or apply records through the map API.</li>
+            </ul>
+            <h4>Parcel popup</h4>
+            <ul>
+              <li><b>Specific crop</b> (FSAID) + coarse class, region, county, WMD, area (acres), irrigation, source, ID.</li>
+              <li><b>Lifecycle tag</b> — 🌳 Perennial / semi-perennial / continuous = standing crop (damage outside the harvest window is still a loss); 🌱 Annual = off-season is bare field.</li>
+              <li><b>Growth stage</b> — calendar-based estimate for the selected date.</li>
+            </ul>
+            <h4>Growth-stage labels</h4>
+            <ul>
+              <li><i>Annual</i>: Just planted → Vegetative → Flowering/fruiting → Near maturity → <b>Harvest</b>; unknown when a planting date is unavailable.</li>
+              <li><i>Perennial with a supported shared harvest window</i>: red <b>Harvest / production</b> vs green <b>Growing</b> (outside harvest while the calendar shows an active phase such as bloom, fruit set or fruit development; standing plants and developing fruit can still be damaged); <b>Off-season</b> only when the calendar shows no active phase. Mixed species without a shared window remain unclassified.</li>
+              <li>Others: <i>Year-round</i> (greenhouse/nursery), <i>Off-season (fallow)</i> for idle land, <i>No crop cycle</i> (livestock / aquaculture).</li>
+            </ul>
+            <h4>Reading the map</h4>
+            <ul>
+              <li>Click a parcel for its crop, growth stage and vulnerability; the vulnerability percentage is in each parcel popup, and the parcel's FSAID version is listed there too.</li>
+              <li><b>Vulnerability</b> is the share of the season's expected value at risk on the date. Perennials: standing-plant value plus the growing fruit, v = f + (1 − f)·p. Annuals: growth progress with a floor at the establishment cost already sunk on planting day (seed or transplants, fumigation, mulch, land preparation; 13–30% of season cost from UF/IFAS and UGA budgets), v = max(p, s) while a planting is in the field. The loss models use the same floor.</li>
+              <li>Parcel boundaries load only when zoomed to county/city scale.</li>
+              <li><b>Crop Summary (County)</b>: crop composition by acreage. Hover for a summary, click to open that county's parcels.</li>
+              <li><b>Hazard layers</b>: pick a hazard (hurricane, freeze, drought &amp; heat). Its two weather layers and its hazard index load on demand for the selected date, 2004 to present. Nothing is fetched until you tick a layer.</li>
+            </ul>
+            <h4>Ask AI (bottom)</h4>
+            Ask data questions (e.g. "How much citrus is in Hendry County?") or control the map
+            (e.g. "Zoom to Sarasota County").
+            <h4>Notes &amp; caveats</h4>
+            <ul>
+              <li>Crop acreage is FSAID's <b>modeled</b> value (compare with USDA NASS for ground truth).</li>
+              <li>Growth stage is a <b>calendar estimate</b>; Florida planting/harvest windows vary by region (N/C/S FL).</li>
+              <li>FSAID is selected from the event timeline and disclosed in every parcel popup.</li>
+            </ul>
+            </div>
+            <div class="crop-help-zh">
+            <h4>这是什么</h4>
+            一张地图同时展示按时间选择的 FSAID 农业地块、按需读取的飓风、冻害和干热三类灾害的气象与指数图层，以及县级作物损失估计。
+            <h4>开始使用</h4>
+            <ul>
+              <li><b>放大</b>到县/城市级别才会加载地块(全州一次太多,画不下)。</li>
+              <li><b>点击地块</b>打开详情弹窗。</li>
+            </ul>
+            <h4>顶部控件</h4>
+            <ul>
+              <li><b>Date</b> — 查询日期;驱动弹窗里"日历法生长阶段"估计。</li>
+              <li><b>Basemap</b> — 浅色 / 卫星 / OpenStreetMap。</li>
+              <li><b>灾害图层</b> — 按所选日期和灾害类型读取：风、7 日降水和飓风指数 H；最低气温、夜间云量和冻害指数 Fz；水分亏缺、高温和干热指数 Dz；以及县级作物损失图层。</li>
+              <li><b>Loss results</b> — 可导入 damage-batch JSON，或由地图 API 直接接收结果。</li>
+            </ul>
+            <h4>地块弹窗</h4>
+            <ul>
+              <li><b>具体作物</b>(FSAID)+ 粗类、区域、县、水管区(WMD)、面积(英亩)、灌溉、来源、ID。</li>
+              <li><b>生命周期标签</b> — 🌳 多年生/半多年生/常年 = 常立作物(非季被毁也算损失);🌱 一年生 = 非季是空地。</li>
+              <li><b>生长阶段</b> — 按选定日期的日历法估计。</li>
+            </ul>
+            <h4>生长阶段标签</h4>
+            <ul>
+              <li><i>一年生</i>:刚种下 → 营养生长 → 开花结实 → 接近成熟 → <b>Harvest 收获</b>；没有可靠播种日期时状态未知。</li>
+              <li><i>有可靠共同采收期的多年生</i>：红色 <b>Harvest / production 采收期</b>、绿色 <b>Growing 生长期</b>（非采收期但日历显示处于开花、坐果或果实发育等活跃阶段，植株和发育中的果实仍可能受损）；日历显示无活跃阶段时才为 <b>Off-season 休眠期</b>；无共同采收期的混合作物不硬判。</li>
+              <li>其它:<i>Year-round</i>(温室/苗圃)、<i>No crop cycle</i>(休耕/畜牧/水产)。</li>
+            </ul>
+            <h4>读图说明</h4>
+            <ul>
+              <li>点击地块查看作物、生长阶段和脆弱度；脆弱度百分比与该地块的 FSAID 版本都在地块弹窗中。</li>
+              <li><b>脆弱度</b>是当日处于风险中的当季预期价值占比。多年生：树体价值加当季果实，v = f + (1 − f)·p。一年生：生长进度，并以播种日已沉没的建立成本为下限（种苗、熏蒸、地膜、整地，占当季成本 13–30%，来自 UF/IFAS 与 UGA 预算），田里有作物时 v = max(p, s)。损失模型用同一个下限。</li>
+              <li>地块边界只在放大到县/城市级别时加载。</li>
+              <li><b>Crop Summary (County)</b>：按面积的作物构成。悬停看摘要，点击打开该县地块。</li>
+              <li><b>Hazard layers</b>：选一种灾害（飓风、冻害、干旱与高温），其两个气象层和灾害指数按所选日期（2004 至今）按需加载，勾选前不会读取任何数据。</li>
+            </ul>
+            <h4>Ask AI(底部)</h4>
+            可问数据(如"How much citrus is in Hendry County?")或控制地图(如"Zoom to Sarasota County")。
+            <h4>说明与注意</h4>
+            <ul>
+              <li>作物面积是 FSAID <b>模型值</b>(地面真值可对比 USDA NASS)。</li>
+              <li>生长阶段是<b>日历估计</b>;佛州播种/收获期分区域(北/中/南)不同。</li>
+              <li>FSAID 版本由事件时间选择，并在每个地块弹窗标注。</li>
+            </ul>
+            </div>
+            <div id="crop-help-source" class="crop-help-source" style="display:none">
+              <h4>Data source for the current view</h4>
+              <div id="crop-help-source-parcel"></div>
+              <div id="crop-help-source-county"></div>
+            </div>
+          </div></div>
+          </div>
+          <div class="crop-controls">
+            <label>Date
+              <input type="date" id="crop-date" autocomplete="off" min="1979-02-07"
+                aria-label="Date" />
+            </label>
+            <label>Basemap
+              <select id="crop-basemap">
+                <option value="carto-light">⬜ Light</option>
+                <option value="esri-sat">🛰 Satellite</option>
+                <option value="osm">🌍 OpenStreetMap</option>
+              </select>
+            </label>
+          </div>
+          <section class="crop-layer-controls" aria-label="County crop layer controls">
+            <strong>Crop Summary (County)</strong>
+            <label class="crop-county-state-control"><input type="checkbox" id="crop-county-state-toggle" disabled /> Show county crop summary</label>
+            <div id="crop-county-state-status" role="status"></div>
+          </section>
+          <section class="crop-layer-controls crop-weather-panel" aria-label="On-demand NOAA weather overlay controls">
+            <div class="crop-weather-heading">
+              <strong>Hazard layers</strong>
+            </div>
+            <div class="crop-hazard-select" role="radiogroup" aria-label="Hazard">
+              <label><input type="radio" name="crop-hazard" value="hurricane" checked /> Hurricane</label>
+              <label><input type="radio" name="crop-hazard" value="freeze" /> Freeze</label>
+              <label><input type="radio" name="crop-hazard" value="drought" /> Drought &amp; heat</label>
+              <label class="crop-level-switch" title="Show the selected layers as county values instead of the native grid"><input type="checkbox" id="crop-level-county" /> County level</label>
+            </div>
+            <div class="crop-weather-table" role="table" aria-label="Hazard layers">
+              <div id="crop-hazard-rows"></div>
+            </div>
+            <div class="crop-weather-toolbar">
+              <label class="crop-weather-opacity" for="crop-hazard-opacity"><span>Opacity</span><input type="range" id="crop-hazard-opacity" min="0" max="100" value="45" /><span id="crop-hazard-opacity-value">45%</span></label>
+              <button type="button" id="crop-county-back" hidden>← County map</button>
+              <label id="crop-county-loss-control" hidden><input type="checkbox" id="crop-county-loss-toggle" /> County loss layer</label>
+              <label id="crop-loss-group-control" hidden>Crop group <select id="crop-loss-group">
+                <option value="all">All crops, value-weighted</option><option value="citrus">Citrus</option><option value="vegetable">Vegetables</option>
+                <option value="other_fruit">Other fruit</option><option value="peanut">Peanuts</option><option value="cotton">Cotton</option>
+                <option value="grain_oilseed">Grains and oilseeds</option><option value="sugarcane">Sugarcane</option><option value="tobacco">Tobacco</option>
+              </select></label>
+            </div>
+          </section>
+          <div id="crop-hazard-status"></div>
+          <div id="crop-loss-compute" hidden><span class="crop-loss-compute-msg"></span><button type="button" style="align-self:flex-start">Compute this date</button></div>
+          <div id="crop-status"></div>
+          <div id="crop-wrap">
+            <div id="crop-map"></div>
+            <button type="button" id="crop-weather-statewide" title="Return to the full Florida extent and clear the selected county">Return to full map</button>
+            <div id="crop-legend"></div>
+          </div>
+
+          <div class="hw-chat-wrap">
+            <button id="crop-chat-toggle">💬 Ask AI</button>
+            <button id="crop-chat-html" class="chat-export-btn" title="Export chat as HTML">⬇ HTML</button>
+            <button id="crop-chat-pdf" class="chat-export-btn" title="Export chat as PDF (opens print dialog → Save as PDF)">🖨 PDF</button>
+            <div id="crop-chat-panel">
+              <div id="crop-chat-log"></div>
+              <div class="hw-chat-input-row">
+                <textarea id="crop-chat-input" rows="1" placeholder="Ask about crops, weather, hazard risk, or the current map view…"></textarea>
+                <button id="crop-chat-send">Send</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<!-- Must load before the page scripts: makes "/api/..." calls work when the page is served under a sub-path. -->
+<script src="./chat_convos.js?v=20261019-wxcrop"></script>
+<script src="./county-geometry.js?v=20260929selection"></script>
+<script src="./crop.js?v=20261123-retired"></script>
+<script src="./crop_county_state.js?v=20261012-help"></script>
+<script src="./crop_chat.js?v=20261123-plugin-hook"></script>
+<!-- Optional plug-in: user-initiated chat sharing (chat_share.py). Delete this tag and the file to remove it. -->
+<!-- Shows which model login the chat uses when the page is served by local_app.py; does nothing on the shared server. -->
+<script src="./local_mode.js?v=20261123-local2"></script>
+<!-- Optional plug-in: switches features off when their account is not connected and shows how to connect it (connections.py). -->
+<script src="./connections.js?v=20261123-conn3"></script>
+</body>
+</html>

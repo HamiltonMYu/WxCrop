@@ -1,0 +1,53 @@
+{
+ "storm_county_months": 2436,
+ "deployed": {
+  "rows_either_ge_1": 690,
+  "spearman": 0.9593,
+  "same_tier": 0.8536,
+  "month_below_panel_tier": 0.142,
+  "month_above_panel_tier": 0.0043,
+  "mean_abs_log_ratio": 0.0872,
+  "mean_log_ratio": -0.0818,
+  "sum_H_month_over_sum_H_panel": 0.9533
+ },
+ "perday_own_rain": {
+  "rows_either_ge_1": 689,
+  "spearman": 0.9592,
+  "same_tier": 0.8578,
+  "month_below_panel_tier": 0.1393,
+  "month_above_panel_tier": 0.0029,
+  "mean_abs_log_ratio": 0.087,
+  "mean_log_ratio": -0.0827,
+  "sum_H_month_over_sum_H_panel": 0.9529
+ },
+ "perday_both_neighbours": {
+  "rows_either_ge_1": 690,
+  "spearman": 0.9802,
+  "same_tier": 0.9232,
+  "month_below_panel_tier": 0.0725,
+  "month_above_panel_tier": 0.0043,
+  "mean_abs_log_ratio": 0.0407,
+  "mean_log_ratio": -0.0352,
+  "sum_H_month_over_sum_H_panel": 0.9858
+ },
+ "perday_day_before": {
+  "rows_either_ge_1": 690,
+  "spearman": 0.9784,
+  "same_tier": 0.9087,
+  "month_below_panel_tier": 0.087,
+  "month_above_panel_tier": 0.0043,
+  "mean_abs_log_ratio": 0.0481,
+  "mean_log_ratio": -0.0426,
+  "sum_H_month_over_sum_H_panel": 0.9827
+ },
+ "perday_day_before_while_rising": {
+  "rows_either_ge_1": 690,
+  "spearman": 0.9784,
+  "same_tier": 0.9087,
+  "month_below_panel_tier": 0.087,
+  "month_above_panel_tier": 0.0043,
+  "mean_abs_log_ratio": 0.0481,
+  "mean_log_ratio": -0.0426,
+  "sum_H_month_over_sum_H_panel": 0.9827
+ }
+}

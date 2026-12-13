@@ -1,0 +1,42 @@
+{
+ "frozen": "2026-11-18, before any new NBM field was read and before any number of this folder was computed. Known beforehand from a scratch scan (session scratchpad, logged in Updates/2026-11-18.md): at 48 h over the 907 nights a constant shift k gives an elevated-tier county-night frequency ratio of 0.62 (k=0), 0.96 (k=1.0), 1.89 (k=3.0); held-out frequency-parity k 1.0 and 1.2. The rules below were fixed with that knowledge and are not changed afterwards.",
+ "question": "What size should the correction of the NOAA NBM minimum temperature in the freeze forecast path have (Agents/Hazard_Layers._nbm_tmin_debias, deployed 3.0 degC at leads <= 132 h and 3.6 degC beyond, fading to zero between 10 and 15 degC)?",
+ "purpose_of_the_correction": "The forecast freeze index should reach each tier as often as the analysed index does. The deployed 3.0/3.6 degC came from cells selected by their OBSERVED minimum (within about 1 degC of the design temperature), a selection on the outcome that inflates the apparent warm bias.",
+ "data": {
+  "nights": "all 907 Nov-Mar nights from 2020-11-01 to 2026-03-31; night d = the morning low valid 12Z of d+1",
+  "leads_h": [12, 24, 48, 72, 120, 168],
+  "forecast_tmin": "raw NOAA NBM core 12-h TMIN valid 12Z of d+1 from the 12Z cycle L h earlier (00Z of d+1 for L = 12), stepping back 6 h up to four times if a cycle is missing; deployed read path (_NbmExtra._read), bilinear onto the PRISM grid (_reproject_to); values at the 4,666 Florida farmland PRISM cells (positive agricultural weight in County_Daily_Freeze._cellmap). File tmin_pairs.npz (build_tmin_pairs.py; identical to the scratch build of the same script).",
+  "observed_tmin": "PRISM 4 km daily tmin of d+1 (product cache AO_freeze/prism_tmin, read only)",
+  "forecast_cloud": "NEW build (build_cloud_mult.py): NBM TCDC mean at 12Z d, 18Z d, 00Z d+1, 06Z d+1 from the newest cycle at or before the tmin issue with all four leads >= 1 h and on the NBM lead grid (the rule of AZ_freeze_forecast_test/build_forecast_fz.py cloud_field), bilinear to the PRISM template, county mean over the county-domain labels (>= 10 cells), multiplier exp(c (tcc - mu)/sd) with the deployed fit_freeze_layer.json values; for ALL nights and ALL six leads. A night-lead without cloud gets multiplier 1 and is counted.",
+  "analysis": "AO_freeze/daily_freeze_2004_2026.npz, the table the product serves: F (PRISM farmland-weighted mean exceedance of the cell design temperature), tcc_mult (ERA5 night cloud); Fz_C = F sqrt(tcc_mult)",
+  "tiers": "Agents/Fz_Tiers.py: elevated 1.3, likely 4.8, severe 6.2 on Fz_C",
+  "missing": "a night-lead without an NBM tmin field is left out of every statistic of that lead"
+ },
+ "form": "constant k per lead band with the deployed fade: v - k clip((15 - v)/5, 0, 1), v the raw forecast value; bands <= 132 h and > 132 h as deployed. No other form is fitted.",
+ "order_check": {
+  "what": "the product applies the correction on the NBM grid before the bilinear reprojection, this calibration applies it after (on the PRISM grid)",
+  "sample": "every third freeze night in chronological order (freeze night = analysis state-max Fz_C >= 1.3), leads 48 and 168 h, k = 1.0 and the deployed value of the band (3.0 at 48 h, 3.6 at 168 h)",
+  "statistic": "county F both ways: maximum and mean absolute difference (degC), number of county-nights whose tier of Fz_C differs",
+  "rule": "material if the maximum absolute difference of county F exceeds 0.05 degC or any tier differs; if material the calibration is redone with the correction applied the product's way"
+ },
+ "criterion_primary": {
+  "name": "tier-frequency parity",
+  "definition": "for a lead, k*(lead) = the k on the grid 0.0, 0.1, ..., 3.6 at which the frequency ratio = (county-nights with forecast Fz_C >= 1.3) / (county-nights with analysis Fz_C >= 1.3) is closest to 1 on the calibration winters; ties go to the smaller k",
+  "band_value": "the k on the same grid at which the ratio pooled over the leads of the band (sum of forecast counts over leads / sum of analysis counts over leads) is closest to 1 on the six winters; it is on the 0.1 grid, so already rounded to 0.1. Bands: {12, 24, 48, 72, 120} and {168}.",
+  "spread_check": "if the per-lead k* inside the <= 132 h band differ by more than 0.5 degC (max - min), this is stated and the per-lead values are reported beside the band value; the form is not changed"
+ },
+ "criterion_secondary_reported_beside": {
+  "name": "night-level loss parity",
+  "definition": "k at which the loss ratio is closest to 1, loss ratio = sum over nights, counties and crop groups of liability x S(forecast Fz_C) divided by the same sum with the analysis Fz_C, S = 1 - exp(-theta_g phi^gamma Fz_C^2) with the deployed AO_freeze/fit_freeze_layer.json parameters, phi and liability from the row of the county, crop group and month of the night in AO_freeze/panel_prism_winter.csv.gz; nights of months 2020-11 to 2024-12 (the panel ends 2024-12)",
+  "role": "reported per lead and per band; it does not set the adopted value"
+ },
+ "for_the_record": "per-cell bias (NBM - PRISM, degC) by FORECAST bin (<=0, 0-3, 3-6, 6-10, 10-15, >15 degC) and lead, over all farmland cells, and the outcome-selected bias (cells whose OBSERVED tmin is within 1 degC of their design temperature), each with a 95% night-bootstrap interval (1000 draws)",
+ "held_out": {
+  "splits": {"A": "calibrate the band values on winters 2020/21-2023/24, test on 2024/25-2025/26", "B": "calibrate on 2024/25-2025/26, test on 2020/21-2023/24"},
+  "report_on_test_winters": "per lead, at the calibrated band k, at k = 0 and at the deployed 3.0/3.6: elevated-tier county-night frequency ratio; state-night hits, misses and false alarms for elevated, likely and severe (tier reached anywhere in the state); county-night POD, FAR, CSI for elevated; night-level loss ratio (test nights to 2024-12 only; split A has only Nov-Dec 2024 of its test winters in the panel, stated with its row count)"
+ },
+ "intervals": "95% bootstrap over nights (1000 draws, six winters) of the elevated frequency ratio and of the night-level loss ratio at the adopted band values, per lead",
+ "adopted": "the two band values of criterion_primary on the six winters. The product code is not changed by this folder; the parent session decides.",
+ "outputs": ["policy.json", "build_tmin_pairs.py", "build_cloud_mult.py", "check_order.py", "calibrate.py", "calibration.json", "README.md"],
+ "not_committed_intermediates": ["tmin_pairs.npz", "cloud_mult.npz", "order_check_fields.npz"]
+}

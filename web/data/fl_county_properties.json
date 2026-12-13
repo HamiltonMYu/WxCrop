@@ -1,0 +1,541 @@
+{
+  "_source": "Manually classified. Coastal = touches Gulf or Atlantic Ocean (NOAA list, 35 counties). Region groups by latitude / position.",
+  "counties": {
+    "Alachua": {
+      "coastal": false,
+      "region": "North FL",
+      "area_km2": 2512.4,
+      "coastline_km": 0.0,
+      "centroid_lat": 29.6749,
+      "centroid_lon": -82.358
+    },
+    "Baker": {
+      "coastal": false,
+      "region": "North FL",
+      "area_km2": 1526.6,
+      "coastline_km": 0.0,
+      "centroid_lat": 30.3311,
+      "centroid_lon": -82.2847
+    },
+    "Bay": {
+      "coastal": true,
+      "region": "Panhandle",
+      "area_km2": 2295.5,
+      "coastline_km": 71.9,
+      "centroid_lat": 30.2652,
+      "centroid_lon": -85.6202
+    },
+    "Bradford": {
+      "coastal": false,
+      "region": "North FL",
+      "area_km2": 779.3,
+      "coastline_km": 0.0,
+      "centroid_lat": 29.9498,
+      "centroid_lon": -82.1684
+    },
+    "Brevard": {
+      "coastal": true,
+      "region": "Central FL",
+      "area_km2": 3351.1,
+      "coastline_km": 115.2,
+      "centroid_lat": 28.2926,
+      "centroid_lon": -80.7319
+    },
+    "Broward": {
+      "coastal": true,
+      "region": "South FL",
+      "area_km2": 3170.8,
+      "coastline_km": 38.7,
+      "centroid_lat": 26.1523,
+      "centroid_lon": -80.4873
+    },
+    "Calhoun": {
+      "coastal": false,
+      "region": "Panhandle",
+      "area_km2": 1496.9,
+      "coastline_km": 0.0,
+      "centroid_lat": 30.406,
+      "centroid_lon": -85.1967
+    },
+    "Charlotte": {
+      "coastal": true,
+      "region": "South FL",
+      "area_km2": 1930.8,
+      "coastline_km": 82.8,
+      "centroid_lat": 26.9061,
+      "centroid_lon": -81.9118
+    },
+    "Citrus": {
+      "coastal": true,
+      "region": "Central FL",
+      "area_km2": 1694.4,
+      "coastline_km": 41.1,
+      "centroid_lat": 28.8487,
+      "centroid_lon": -82.4782
+    },
+    "Clay": {
+      "coastal": false,
+      "region": "North FL",
+      "area_km2": 1668.5,
+      "coastline_km": 0.0,
+      "centroid_lat": 29.983,
+      "centroid_lon": -81.8579
+    },
+    "Collier": {
+      "coastal": true,
+      "region": "South FL",
+      "area_km2": 5316.8,
+      "coastline_km": 101.8,
+      "centroid_lat": 26.117,
+      "centroid_lon": -81.3445
+    },
+    "Columbia": {
+      "coastal": false,
+      "region": "North FL",
+      "area_km2": 2070.8,
+      "coastline_km": 0.0,
+      "centroid_lat": 30.2241,
+      "centroid_lon": -82.6219
+    },
+    "DeSoto": {
+      "coastal": false,
+      "region": "Central FL",
+      "area_km2": 1652.4,
+      "coastline_km": 0.0,
+      "centroid_lat": 27.1866,
+      "centroid_lon": -81.8094
+    },
+    "Dixie": {
+      "coastal": true,
+      "region": "North FL",
+      "area_km2": 1867.3,
+      "coastline_km": 56.3,
+      "centroid_lat": 29.608,
+      "centroid_lon": -83.1587
+    },
+    "Duval": {
+      "coastal": true,
+      "region": "North FL",
+      "area_km2": 2203.0,
+      "coastline_km": 31.0,
+      "centroid_lat": 30.3321,
+      "centroid_lon": -81.6707
+    },
+    "Escambia": {
+      "coastal": true,
+      "region": "Panhandle",
+      "area_km2": 1952.6,
+      "coastline_km": 222.2,
+      "centroid_lat": 30.6675,
+      "centroid_lon": -87.364
+    },
+    "Flagler": {
+      "coastal": true,
+      "region": "North FL",
+      "area_km2": 1312.3,
+      "coastline_km": 29.1,
+      "centroid_lat": 29.4616,
+      "centroid_lon": -81.3135
+    },
+    "Franklin": {
+      "coastal": true,
+      "region": "Panhandle",
+      "area_km2": 1467.5,
+      "coastline_km": 241.0,
+      "centroid_lat": 29.8753,
+      "centroid_lon": -84.808
+    },
+    "Gadsden": {
+      "coastal": false,
+      "region": "Panhandle",
+      "area_km2": 1370.7,
+      "coastline_km": 0.0,
+      "centroid_lat": 30.5797,
+      "centroid_lon": -84.614
+    },
+    "Gilchrist": {
+      "coastal": false,
+      "region": "North FL",
+      "area_km2": 915.5,
+      "coastline_km": 0.0,
+      "centroid_lat": 29.7255,
+      "centroid_lon": -82.8007
+    },
+    "Glades": {
+      "coastal": false,
+      "region": "South FL",
+      "area_km2": 2551.2,
+      "coastline_km": 0.0,
+      "centroid_lat": 26.9567,
+      "centroid_lon": -81.1891
+    },
+    "Gulf": {
+      "coastal": true,
+      "region": "Panhandle",
+      "area_km2": 1514.2,
+      "coastline_km": 96.7,
+      "centroid_lat": 29.9539,
+      "centroid_lon": -85.2235
+    },
+    "Hamilton": {
+      "coastal": false,
+      "region": "North FL",
+      "area_km2": 1344.8,
+      "coastline_km": 0.0,
+      "centroid_lat": 30.4963,
+      "centroid_lon": -82.948
+    },
+    "Hardee": {
+      "coastal": false,
+      "region": "Central FL",
+      "area_km2": 1652.7,
+      "coastline_km": 0.0,
+      "centroid_lat": 27.4929,
+      "centroid_lon": -81.8099
+    },
+    "Hendry": {
+      "coastal": false,
+      "region": "South FL",
+      "area_km2": 3083.4,
+      "coastline_km": 0.0,
+      "centroid_lat": 26.5536,
+      "centroid_lon": -81.1652
+    },
+    "Hernando": {
+      "coastal": true,
+      "region": "Central FL",
+      "area_km2": 1294.7,
+      "coastline_km": 30.8,
+      "centroid_lat": 28.5542,
+      "centroid_lon": -82.4257
+    },
+    "Highlands": {
+      "coastal": false,
+      "region": "Central FL",
+      "area_km2": 2859.2,
+      "coastline_km": 0.0,
+      "centroid_lat": 27.3428,
+      "centroid_lon": -81.341
+    },
+    "Hillsborough": {
+      "coastal": true,
+      "region": "Central FL",
+      "area_km2": 2809.0,
+      "coastline_km": 92.5,
+      "centroid_lat": 27.9297,
+      "centroid_lon": -82.3092
+    },
+    "Holmes": {
+      "coastal": false,
+      "region": "Panhandle",
+      "area_km2": 1271.6,
+      "coastline_km": 0.0,
+      "centroid_lat": 30.8679,
+      "centroid_lon": -85.8141
+    },
+    "Indian River": {
+      "coastal": true,
+      "region": "Central FL",
+      "area_km2": 1396.4,
+      "coastline_km": 36.1,
+      "centroid_lat": 27.6942,
+      "centroid_lon": -80.6062
+    },
+    "Jackson": {
+      "coastal": false,
+      "region": "Panhandle",
+      "area_km2": 2479.6,
+      "coastline_km": 0.0,
+      "centroid_lat": 30.7954,
+      "centroid_lon": -85.2155
+    },
+    "Jefferson": {
+      "coastal": true,
+      "region": "Panhandle",
+      "area_km2": 1592.4,
+      "coastline_km": 47.2,
+      "centroid_lat": 30.4373,
+      "centroid_lon": -83.8952
+    },
+    "Lafayette": {
+      "coastal": false,
+      "region": "North FL",
+      "area_km2": 1415.1,
+      "coastline_km": 0.0,
+      "centroid_lat": 29.9857,
+      "centroid_lon": -83.1817
+    },
+    "Lake": {
+      "coastal": false,
+      "region": "Central FL",
+      "area_km2": 2998.4,
+      "coastline_km": 0.0,
+      "centroid_lat": 28.7609,
+      "centroid_lon": -81.7119
+    },
+    "Lee": {
+      "coastal": true,
+      "region": "South FL",
+      "area_km2": 2317.3,
+      "coastline_km": 196.9,
+      "centroid_lat": 26.5775,
+      "centroid_lon": -81.8349
+    },
+    "Leon": {
+      "coastal": false,
+      "region": "Panhandle",
+      "area_km2": 1821.6,
+      "coastline_km": 0.0,
+      "centroid_lat": 30.4581,
+      "centroid_lon": -84.2782
+    },
+    "Levy": {
+      "coastal": true,
+      "region": "North FL",
+      "area_km2": 2982.6,
+      "coastline_km": 77.8,
+      "centroid_lat": 29.3192,
+      "centroid_lon": -82.7424
+    },
+    "Liberty": {
+      "coastal": false,
+      "region": "Panhandle",
+      "area_km2": 2182.4,
+      "coastline_km": 0.0,
+      "centroid_lat": 30.2411,
+      "centroid_lon": -84.8828
+    },
+    "Madison": {
+      "coastal": false,
+      "region": "Panhandle",
+      "area_km2": 1851.2,
+      "coastline_km": 0.0,
+      "centroid_lat": 30.4444,
+      "centroid_lon": -83.4698
+    },
+    "Manatee": {
+      "coastal": true,
+      "region": "Central FL",
+      "area_km2": 2062.1,
+      "coastline_km": 52.0,
+      "centroid_lat": 27.4719,
+      "centroid_lon": -82.3154
+    },
+    "Marion": {
+      "coastal": false,
+      "region": "North FL",
+      "area_km2": 4307.1,
+      "coastline_km": 0.0,
+      "centroid_lat": 29.2102,
+      "centroid_lon": -82.0568
+    },
+    "Martin": {
+      "coastal": true,
+      "region": "South FL",
+      "area_km2": 1753.2,
+      "coastline_km": 35.1,
+      "centroid_lat": 27.0778,
+      "centroid_lon": -80.4312
+    },
+    "Miami-Dade": {
+      "coastal": true,
+      "region": "South FL",
+      "area_km2": 5248.6,
+      "coastline_km": 162.3,
+      "centroid_lat": 25.614,
+      "centroid_lon": -80.5616
+    },
+    "Monroe": {
+      "coastal": true,
+      "region": "South FL",
+      "area_km2": 3192.2,
+      "coastline_km": 613.5,
+      "centroid_lat": 25.3654,
+      "centroid_lon": -81.0682
+    },
+    "Nassau": {
+      "coastal": true,
+      "region": "North FL",
+      "area_km2": 1727.1,
+      "coastline_km": 147.2,
+      "centroid_lat": 30.6106,
+      "centroid_lon": -81.8021
+    },
+    "Okaloosa": {
+      "coastal": true,
+      "region": "Panhandle",
+      "area_km2": 2597.7,
+      "coastline_km": 77.1,
+      "centroid_lat": 30.6906,
+      "centroid_lon": -86.5917
+    },
+    "Okeechobee": {
+      "coastal": false,
+      "region": "Central FL",
+      "area_km2": 2307.8,
+      "coastline_km": 0.0,
+      "centroid_lat": 27.3866,
+      "centroid_lon": -80.8887
+    },
+    "Orange": {
+      "coastal": false,
+      "region": "Central FL",
+      "area_km2": 2598.3,
+      "coastline_km": 0.0,
+      "centroid_lat": 28.5143,
+      "centroid_lon": -81.3228
+    },
+    "Osceola": {
+      "coastal": false,
+      "region": "Central FL",
+      "area_km2": 3894.4,
+      "coastline_km": 0.0,
+      "centroid_lat": 28.0625,
+      "centroid_lon": -81.1493
+    },
+    "Palm Beach": {
+      "coastal": true,
+      "region": "South FL",
+      "area_km2": 5763.7,
+      "coastline_km": 73.3,
+      "centroid_lat": 26.6477,
+      "centroid_lon": -80.4652
+    },
+    "Pasco": {
+      "coastal": true,
+      "region": "Central FL",
+      "area_km2": 1986.3,
+      "coastline_km": 33.4,
+      "centroid_lat": 28.3097,
+      "centroid_lon": -82.3927
+    },
+    "Pinellas": {
+      "coastal": true,
+      "region": "Central FL",
+      "area_km2": 852.7,
+      "coastline_km": 188.4,
+      "centroid_lat": 27.92,
+      "centroid_lon": -82.7216
+    },
+    "Polk": {
+      "coastal": false,
+      "region": "Central FL",
+      "area_km2": 5205.5,
+      "coastline_km": 0.0,
+      "centroid_lat": 27.9487,
+      "centroid_lon": -81.6971
+    },
+    "Putnam": {
+      "coastal": false,
+      "region": "North FL",
+      "area_km2": 2137.6,
+      "coastline_km": 0.0,
+      "centroid_lat": 29.6086,
+      "centroid_lon": -81.7442
+    },
+    "Santa Rosa": {
+      "coastal": true,
+      "region": "Panhandle",
+      "area_km2": 2997.9,
+      "coastline_km": 47.8,
+      "centroid_lat": 30.7002,
+      "centroid_lon": -87.0209
+    },
+    "Sarasota": {
+      "coastal": true,
+      "region": "Central FL",
+      "area_km2": 1569.1,
+      "coastline_km": 56.7,
+      "centroid_lat": 27.1843,
+      "centroid_lon": -82.3313
+    },
+    "Seminole": {
+      "coastal": false,
+      "region": "Central FL",
+      "area_km2": 898.8,
+      "coastline_km": 0.0,
+      "centroid_lat": 28.7174,
+      "centroid_lon": -81.2355
+    },
+    "St. Johns": {
+      "coastal": true,
+      "region": "North FL",
+      "area_km2": 1742.7,
+      "coastline_km": 66.9,
+      "centroid_lat": 29.9015,
+      "centroid_lon": -81.4404
+    },
+    "St. Lucie": {
+      "coastal": true,
+      "region": "Central FL",
+      "area_km2": 1591.2,
+      "coastline_km": 35.4,
+      "centroid_lat": 27.3776,
+      "centroid_lon": -80.4709
+    },
+    "Sumter": {
+      "coastal": false,
+      "region": "Central FL",
+      "area_km2": 1499.7,
+      "coastline_km": 0.0,
+      "centroid_lat": 28.7053,
+      "centroid_lon": -82.0815
+    },
+    "Suwannee": {
+      "coastal": false,
+      "region": "North FL",
+      "area_km2": 1798.3,
+      "coastline_km": 0.0,
+      "centroid_lat": 30.1946,
+      "centroid_lon": -82.991
+    },
+    "Taylor": {
+      "coastal": true,
+      "region": "North FL",
+      "area_km2": 2725.5,
+      "coastline_km": 77.9,
+      "centroid_lat": 30.047,
+      "centroid_lon": -83.6028
+    },
+    "Union": {
+      "coastal": false,
+      "region": "North FL",
+      "area_km2": 647.0,
+      "coastline_km": 0.0,
+      "centroid_lat": 30.0441,
+      "centroid_lon": -82.372
+    },
+    "Volusia": {
+      "coastal": true,
+      "region": "Central FL",
+      "area_km2": 3271.9,
+      "coastline_km": 79.3,
+      "centroid_lat": 29.0587,
+      "centroid_lon": -81.1816
+    },
+    "Wakulla": {
+      "coastal": true,
+      "region": "Panhandle",
+      "area_km2": 1632.1,
+      "coastline_km": 47.2,
+      "centroid_lat": 30.1674,
+      "centroid_lon": -84.4006
+    },
+    "Walton": {
+      "coastal": true,
+      "region": "Panhandle",
+      "area_km2": 2988.4,
+      "coastline_km": 74.6,
+      "centroid_lat": 30.6432,
+      "centroid_lon": -86.1697
+    },
+    "Washington": {
+      "coastal": false,
+      "region": "Panhandle",
+      "area_km2": 1603.1,
+      "coastline_km": 0.0,
+      "centroid_lat": 30.6107,
+      "centroid_lon": -85.6655
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+ "hurricane": {
+  "units": "county-months with H at or above the elevated tier",
+  "n_units": 1188,
+  "n_obs_gt_100k": 215,
+  "within_10x": [
+   201,
+   0.9348837209302325
+  ],
+  "within_5x": [
+   174,
+   0.8093023255813954
+  ],
+  "within_2x": [
+   87,
+   0.4046511627906977
+  ],
+  "median_ratio": 0.7873915701018809,
+  "n_elevated_or_above": 1188,
+  "n_elevated_with_recorded_payout": 337,
+  "share_elevated_with_recorded_payout": 0.2836700336700337,
+  "sum_pred_elevated_usd": 673930909.7186242,
+  "sum_obs_elevated_usd": 707708749.3699999,
+  "ratio_of_totals_elevated": 0.9522715528366089,
+  "pred_gt_100k_and_elevated": {
+   "n": 420,
+   "no_recorded_payout": 164,
+   "within_10x": [
+    207,
+    0.4928571428571429
+   ]
+  }
+ },
+ "freeze": {
+  "units": "all county-months of November to March",
+  "n_units": 7035,
+  "n_obs_gt_100k": 159,
+  "within_10x": [
+   150,
+   0.9433962264150944
+  ],
+  "within_5x": [
+   125,
+   0.7861635220125787
+  ],
+  "within_2x": [
+   63,
+   0.39622641509433965
+  ],
+  "median_ratio": 0.9322192400167698,
+  "n_elevated_or_above": 1834,
+  "n_elevated_with_recorded_payout": 246,
+  "share_elevated_with_recorded_payout": 0.1341330425299891,
+  "sum_pred_elevated_usd": 305168302.48469543,
+  "sum_obs_elevated_usd": 184401331.73999998,
+  "ratio_of_totals_elevated": 1.6549137666477,
+  "pred_gt_100k_and_elevated": {
+   "n": 544,
+   "no_recorded_payout": 349,
+   "within_10x": [
+    136,
+    0.25
+   ]
+  }
+ },
+ "dry_heat": {
+  "units": "all county-seasons of April to September",
+  "n_units": 1407,
+  "n_obs_gt_100k": 201,
+  "within_10x": [
+   197,
+   0.9800995024875622
+  ],
+  "within_5x": [
+   175,
+   0.8706467661691543
+  ],
+  "within_2x": [
+   97,
+   0.48258706467661694
+  ],
+  "median_ratio": 1.150395414399525,
+  "n_elevated_or_above": 819,
+  "n_elevated_with_recorded_payout": 196,
+  "share_elevated_with_recorded_payout": 0.23931623931623933,
+  "sum_pred_elevated_usd": 221226717.59754536,
+  "sum_obs_elevated_usd": 133551918.4,
+  "ratio_of_totals_elevated": 1.6564847607426458,
+  "pred_gt_100k_and_elevated": {
+   "n": 364,
+   "no_recorded_payout": 188,
+   "within_10x": [
+    151,
+    0.41483516483516486
+   ]
+  }
+ }
+}

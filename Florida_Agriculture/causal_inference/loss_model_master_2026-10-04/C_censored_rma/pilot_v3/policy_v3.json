@@ -1,0 +1,9 @@
+{"frozen_utc":"2026-10-04","status":"frozen before any v3 fit. Motivation seen in v2: at the same ~50 m/s county p90 dose, citrus insurance loss cost was 0.16-0.19 in 2004 but 0.44-0.51 in 2017/2022/2024; and non-TC excess-moisture months (e.g. 2024-03) are invisible to thresholded TC features.",
+ "base":"v2_dose_only (HURDAT county p90 dose, gamma=1, lambda=1, Tobit censored d, union weather causes, same universe/folds).",
+ "variant_A_reference_ratio":"Citrus only: pre-event insurance reference ratio R = county citrus liability (commodity year cy) / (previous-season county all-citrus boxes x statewide gross value per box of that previous season, Quick Stats). Enters as a multiplier on the citrus hazard loading: theta_citrus,k * exp(beta * log R), beta learned (1 param). R uses only information available before the storm season. Other groups R=1.",
+ "variant_B_shrinkage":"lambda 1.0 -> 0.1.",
+ "variant_C_moisture":"Add two hazards: monthly rain total r_sum and previous-month rain total r_sum_lag1 (soil saturation), thresholded at their p50 like other hazards; not gated by TC presence.",
+ "variant_D_dose_agw":"Replace county p90 dose with FSAID-2023-agricultural-area-weighted mean dose (static mask; sensitivity).",
+ "runs":["base","A","B","C","D","ABC"],
+ "metrics_and_pass_rule":"identical to policy_v2 (pooled ratio, 2022 & 2024 ratios >= 0.67, wRMSE years vs zero/Tweedie, top decile); applied to run ABC and reported for all.",
+ "cost":"local CPU only"}

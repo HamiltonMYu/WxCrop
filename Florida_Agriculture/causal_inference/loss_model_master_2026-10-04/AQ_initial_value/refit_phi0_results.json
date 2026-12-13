@@ -1,0 +1,183 @@
+{
+ "v5": {
+  "loyo": {
+   "storm_spearman": 0.405,
+   "ratio": 1.016,
+   "bins": {
+    "[18, 25)": 0.98,
+    "[25, 33)": 1.23,
+    "[33, 42)": 0.83,
+    "[42, 100)": 1.03
+   },
+   "vegetable": [
+    0.201,
+    0.86
+   ],
+   "cotton": [
+    0.468,
+    1.04
+   ],
+   "peanut": [
+    0.476,
+    0.85
+   ],
+   "grain_oilseed": [
+    0.388,
+    0.77
+   ],
+   "citrus": [
+    0.675,
+    1.09
+   ],
+   "veg_Aug_Sep_storm_ratio_n": [
+    0.74,
+    162
+   ],
+   "veg_2017-09_ratio": 2.26,
+   "fieldcrops_May_Jul_storm_ratio_n": [
+    0.82,
+    249
+   ]
+  },
+  "gamma": 0.43,
+  "theta": {
+   "citrus": 0.0632,
+   "cotton": 0.1141,
+   "grain_oilseed": 0.0119,
+   "other_fruit": 0.0216,
+   "peanut": 0.0501,
+   "sugarcane": 0.001,
+   "tobacco": 0.0827,
+   "vegetable": 0.0656
+  },
+  "phi_Sep1_veg_cotton_peanut_grain": [
+   0.08,
+   0.853,
+   1.0,
+   0.962
+  ]
+ },
+ "A": {
+  "loyo": {
+   "storm_spearman": 0.399,
+   "ratio": 1.027,
+   "bins": {
+    "[18, 25)": 1.01,
+    "[25, 33)": 1.26,
+    "[33, 42)": 0.82,
+    "[42, 100)": 1.03
+   },
+   "vegetable": [
+    0.195,
+    0.9
+   ],
+   "cotton": [
+    0.422,
+    1.03
+   ],
+   "peanut": [
+    0.473,
+    0.87
+   ],
+   "grain_oilseed": [
+    0.354,
+    0.86
+   ],
+   "citrus": [
+    0.675,
+    1.09
+   ],
+   "veg_Aug_Sep_storm_ratio_n": [
+    0.76,
+    162
+   ],
+   "veg_2017-09_ratio": 2.16,
+   "fieldcrops_May_Jul_storm_ratio_n": [
+    1.02,
+    249
+   ]
+  },
+  "gamma": 2.463,
+  "theta": {
+   "citrus": 0.0632,
+   "cotton": 0.103,
+   "grain_oilseed": 0.0117,
+   "other_fruit": 0.0217,
+   "peanut": 0.0491,
+   "sugarcane": 0.001,
+   "tobacco": 0.028,
+   "vegetable": 0.0692
+  },
+  "phi_Sep1_veg_cotton_peanut_grain": [
+   0.672,
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "B": {
+  "loyo": {
+   "storm_spearman": 0.405,
+   "ratio": 1.021,
+   "bins": {
+    "[18, 25)": 0.99,
+    "[25, 33)": 1.24,
+    "[33, 42)": 0.83,
+    "[42, 100)": 1.03
+   },
+   "vegetable": [
+    0.198,
+    0.89
+   ],
+   "cotton": [
+    0.48,
+    1.04
+   ],
+   "peanut": [
+    0.47,
+    0.84
+   ],
+   "grain_oilseed": [
+    0.392,
+    0.76
+   ],
+   "citrus": [
+    0.675,
+    1.09
+   ],
+   "veg_Aug_Sep_storm_ratio_n": [
+    0.76,
+    162
+   ],
+   "veg_2017-09_ratio": 2.17,
+   "fieldcrops_May_Jul_storm_ratio_n": [
+    0.75,
+    249
+   ]
+  },
+  "gamma": 0.869,
+  "theta": {
+   "citrus": 0.0632,
+   "cotton": 0.1182,
+   "grain_oilseed": 0.012,
+   "other_fruit": 0.0216,
+   "peanut": 0.0504,
+   "sugarcane": 0.001,
+   "tobacco": 0.0701,
+   "vegetable": 0.0732
+  },
+  "phi_Sep1_veg_cotton_peanut_grain": [
+   0.287,
+   0.885,
+   1.0,
+   0.969
+  ]
+ },
+ "perm_B": {
+  "obs": 0.405,
+  "v5": 0.405,
+  "null_p95": 0.406,
+  "null_median": 0.405,
+  "p_obs_vs_null": 0.6
+ }
+}

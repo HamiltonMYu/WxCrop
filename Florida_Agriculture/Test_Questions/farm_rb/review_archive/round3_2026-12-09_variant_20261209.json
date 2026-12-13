@@ -1,0 +1,1476 @@
+{
+ "round": 3,
+ "date": "2026-12-09",
+ "test_set": "variant_20261209",
+ "reviewer": "specialist",
+ "stage": "after the run: question, reference answer and the assistant's answer",
+ "what_was_reviewed": "every card went to two AI reviewers who did not see the automatic score. The specialist's form listed first the cards where a reviewer did not give Yes / Yes / Right or the automatic score was below full credit. A card the specialist left empty carries no objection.",
+ "cards": 46,
+ "cards_listed_for_the_specialist": 14,
+ "cards_the_specialist_answered": 13,
+ "specialist_answer_right": {
+  "Partly right": 3,
+  "Right": 10
+ },
+ "ai_reviewer_1_answer_right": {
+  "Right": 45,
+  "Partly right": 1
+ },
+ "ai_reviewer_2_answer_right": {
+  "Right": 38,
+  "Wrong": 1,
+  "Partly right": 2,
+  "Cannot judge": 5
+ },
+ "automatic_score": {
+  "correct": 46,
+  "of": 46
+ },
+ "items": [
+  {
+   "n": 1,
+   "item_id": "A-02-a",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "hurricane tier",
+   "question": "How high was the hurricane risk to crops in DeSoto County on September 28, 2022? Give the risk tier and the hazard index H.",
+   "map_state_when_asked": null,
+   "reference_answer": "risk tier = severe; hurricane hazard index H = 27.93",
+   "where_the_reference_comes_from": "DeSoto County on 2022-09-28: hurricane index H of that day = 27.93 (county wind 62.8 m/s, standardised rain 2.82). Tier boundaries on H: elevated from 1, likely from 2, severe from 4. Tier of that day: severe.",
+   "assistants_answer": "DeSoto County, 2022-09-28: hurricane hazard index **H = 27.93**, tier **severe**: 81% of county-months at this level had insured weather losses, 63% above $100k.\nTier boundaries on H: elevated ≥ 1, likely ≥ 2, severe ≥ 4.\nInputs on the date: county wind 62.8 m/s, standardised rain z = 2.82. The index covers wind and rain, and the wind is a model field.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 2,
+   "item_id": "A-02-b",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "hurricane tier",
+   "question": "How high was the hurricane risk to crops in DeSoto County on October 8, 2022? Give the risk tier and the hazard index H.",
+   "map_state_when_asked": null,
+   "reference_answer": "risk tier = baseline; hurricane hazard index H = 0.01",
+   "where_the_reference_comes_from": "DeSoto County on 2022-10-08: hurricane index H of that day = 0.01 (county wind 7.2 m/s, standardised rain -4.45). Tier boundaries on H: elevated from 1, likely from 2, severe from 4. Tier of that day: baseline.",
+   "assistants_answer": "DeSoto County, 2022-10-08: hurricane hazard index **H = 0.01**, tier **baseline**: no different from months without a storm (16% background claim rate).\nTier boundaries on H: elevated ≥ 1, likely ≥ 2, severe ≥ 4.\nInputs on the date: county wind 7.2 m/s, standardised rain z = -4.45. The index covers wind and rain, and the wind is a model field.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 3,
+   "item_id": "A-03-a",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "hurricane tier",
+   "question": "How high was the hurricane risk to crops in Lee County on July 9, 2005? Give the risk tier and the hazard index H.",
+   "map_state_when_asked": null,
+   "reference_answer": "risk tier = elevated; hurricane hazard index H = 1.61",
+   "where_the_reference_comes_from": "Lee County on 2005-07-09: hurricane index H of that day = 1.61 (county wind 21.0 m/s, standardised rain 1.4). Tier boundaries on H: elevated from 1, likely from 2, severe from 4. Tier of that day: elevated.",
+   "assistants_answer": "Lee County, 2005-07-09: hurricane hazard index **H = 1.61**, tier **elevated**: 33% of county-months at this level had insured weather losses, vs 16% with no storm.\nTier boundaries on H: elevated ≥ 1, likely ≥ 2, severe ≥ 4.\nInputs on the date: county wind 21.0 m/s, standardised rain z = 1.40. The index covers wind and rain, and the wind is a model field.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 4,
+   "item_id": "A-04-a",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "hurricane tier",
+   "question": "How high was the hurricane risk to crops in Escambia County on June 11, 2005? Give the risk tier and the hazard index H.",
+   "map_state_when_asked": null,
+   "reference_answer": "risk tier = likely; hurricane hazard index H = 2.59",
+   "where_the_reference_comes_from": "Escambia County on 2005-06-11: hurricane index H of that day = 2.59 (county wind 26.2 m/s, standardised rain 1.05). Tier boundaries on H: elevated from 1, likely from 2, severe from 4. Tier of that day: likely.",
+   "assistants_answer": "Escambia County, 2005-06-11: hurricane hazard index **H = 2.59**, tier **likely**: about half of county-months at this level had insured weather losses.\nTier boundaries on H: elevated ≥ 1, likely ≥ 2, severe ≥ 4.\nInputs on the date: county wind 26.2 m/s, standardised rain z = 1.05. The index covers wind and rain, and the wind is a model field.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 5,
+   "item_id": "B-02-a",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "hurricane group loss",
+   "question": "What is the expected hurricane loss for non-citrus fruit in Putnam County on October 24, 2022?",
+   "map_state_when_asked": null,
+   "reference_answer": "expected loss = 6.4%",
+   "where_the_reference_comes_from": "The expected loss and the probability cover the 30 days ending on the date. Putnam County, 2022-09-25 to 2022-10-24 (30 days): the strongest day is 2022-09-29 with H = 3.02. Crop group other_fruit: expected loss 6.4%, probability of an insured loss 16.0%.",
+   "assistants_answer": "Putnam County, 30 days to 2022-10-24, other fruit: expected hurricane loss **6.4%** of expected season value; probability of an insured loss **16%**.\n\nPutnam County, 30 days to 2022-10-24: expected loss as a share of each crop group's expected season value (hurricane hazard, peak day 2022-09-29, H = 3.02, tier **likely**; insured units).\n\n| Crop group | Expected loss | Probability of an insured loss |\n|---|---:|---:|\n| vegetable | **11%** | 30% |\n| other fruit | **6.4%** | 16% |\n\nThe expected loss is the loss fraction fitted to county-month insured-loss records, 2004 to 2024, and the probability is the chance that any payout follows; both are county-scale values for insured units.\n\nThe loss estimate covers the thirty days ending on the requested date, not that day alone. It is an insurance-scale estimate based on insured growers; applying it to uninsured parcels is an extrapolation.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": "The question says 'on October 24' and only the answer tells the reader that the value covers the 30 days ending on that date; a real user could expect a value for that day alone."
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 6,
+   "item_id": "B-02-b",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "hurricane group loss",
+   "question": "What is the expected hurricane loss for vegetable crops in Putnam County on October 24, 2022?",
+   "map_state_when_asked": null,
+   "reference_answer": "expected loss = 11.3%",
+   "where_the_reference_comes_from": "The expected loss and the probability cover the 30 days ending on the date. Putnam County, 2022-09-25 to 2022-10-24 (30 days): the strongest day is 2022-09-29 with H = 3.02. Crop group vegetable: expected loss 11.3%, probability of an insured loss 30.4%.",
+   "assistants_answer": "Putnam County, 30 days to 2022-10-24, vegetable: expected hurricane loss **11%** of expected season value; probability of an insured loss **30%**.\n\nPutnam County, 2022-10-24: hurricane hazard index **H = 0.00**, tier **baseline**: no different from months without a storm (16% background claim rate).\nTier boundaries on H: elevated ≥ 1, likely ≥ 2, severe ≥ 4.\nInputs on the date: county wind 5.7 m/s, standardised rain z = -4.45. The index covers wind and rain, and the wind is a model field.\n\nPutnam County, 30 days to 2022-10-24: expected loss as a share of each crop group's expected season value (hurricane hazard, peak day 2022-09-29, H = 3.02, tier **likely**; insured units).\n\n| Crop group | Expected loss | Probability of an insured loss |\n|---|---:|---:|\n| vegetable | **11%** | 30% |\n| other fruit | **6.4%** | 16% |\n\nThe expected loss is the loss fraction fitted to county-month insured-loss records, 2004 to 2024, and the probability is the chance that any payout follows; both are county-scale values for insured units.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": "The answer gives 11% for a reference of 11.3% (agrees at the precision shown), but it also inserts the block 'H = 0.00, tier baseline, no different from months without a storm' for the day itself without explaining why the 30-day loss is 11%, and the paired card 5 has no such block."
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 7,
+   "item_id": "B-03-a",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "hurricane group loss",
+   "question": "What is the expected hurricane loss for non-citrus fruit in Putnam County on September 15, 2017?",
+   "map_state_when_asked": null,
+   "reference_answer": "expected loss = 9.5%",
+   "where_the_reference_comes_from": "The expected loss and the probability cover the 30 days ending on the date. Putnam County, 2017-08-17 to 2017-09-15 (30 days): the strongest day is 2017-09-11 with H = 4.58. Crop group other_fruit: expected loss 9.5%, probability of an insured loss 22.3%.",
+   "assistants_answer": "Putnam County, 30 days to 2017-09-15, other fruit: expected hurricane loss **10%** of expected season value; probability of an insured loss **22%**.\n\nPutnam County, 30 days to 2017-09-15: expected loss as a share of each crop group's expected season value (hurricane hazard, peak day 2017-09-11, H = 4.58, tier **severe**; insured units).\n\n| Crop group | Expected loss | Probability of an insured loss |\n|---|---:|---:|\n| vegetable | **14%** | 34% |\n| other fruit | **10%** | 22% |\n\nThe expected loss is the loss fraction fitted to county-month insured-loss records, 2004 to 2024, and the probability is the chance that any payout follows; both are county-scale values for insured units.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": "Loosest numeric match in the set: the answer shows 10% for a reference of 9.5%, which agrees only through rounding at the half, while the same table style elsewhere keeps one decimal below ten (9.0%, 6.4%)."
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 8,
+   "item_id": "B2-00-a",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "hurricane claim probability",
+   "question": "What is the chance of a hurricane insurance claim for peanut in Marion County on September 19, 2016?",
+   "map_state_when_asked": null,
+   "reference_answer": "probability of an insured loss = 61%",
+   "where_the_reference_comes_from": "The expected loss and the probability cover the 30 days ending on the date. Marion County, 2016-08-21 to 2016-09-19 (30 days): the strongest day is 2016-09-02 with H = 2.44. Crop group peanut: expected loss 11.6%, probability of an insured loss 61.0%.",
+   "assistants_answer": "Marion County, 30 days to 2016-09-19, peanut: expected hurricane loss **12%** of expected season value; probability of an insured loss **61%**.\n\nMarion County, 30 days to 2016-09-19: expected loss as a share of each crop group's expected season value (hurricane hazard, peak day 2016-09-02, H = 2.44, tier **likely**; insured units).\n\n| Crop group | Expected loss | Probability of an insured loss |\n|---|---:|---:|\n| cotton | **23%** | 49% |\n| citrus | **14%** | 30% |\n| peanut | **12%** | 61% |\n| vegetable | **7.4%** | 25% |\n| other fruit | **5.2%** | 14% |\n\nThe expected loss is the loss fraction fitted to county-month insured-loss records, 2004 to 2024, and the probability is the chance that any payout follows; both are county-scale values for insured units.\n\nThis is the modeled probability of an insurable peanut loss over the thirty-day period ending on the requested date, not the chance that a claim arose on that day alone.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 9,
+   "item_id": "B2-01-a",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "hurricane claim probability",
+   "question": "What is the chance of a hurricane insurance claim for vegetable crops in Hillsborough County on June 12, 2016?",
+   "map_state_when_asked": null,
+   "reference_answer": "probability of an insured loss = 26.7%",
+   "where_the_reference_comes_from": "The expected loss and the probability cover the 30 days ending on the date. Hillsborough County, 2016-05-14 to 2016-06-12 (30 days): the strongest day is 2016-06-07 with H = 1.47. Crop group vegetable: expected loss 8.6%, probability of an insured loss 26.7%.",
+   "assistants_answer": "Hillsborough County, 30 days to 2016-06-12, vegetable: expected hurricane loss **8.6%** of expected season value; probability of an insured loss **27%**.\n\nHillsborough County, 30 days to 2016-06-12: expected loss as a share of each crop group's expected season value (hurricane hazard, peak day 2016-06-07, H = 1.47, tier **elevated**; insured units).\n\n| Crop group | Expected loss | Probability of an insured loss |\n|---|---:|---:|\n| citrus | **9.0%** | 20% |\n| vegetable | **8.6%** | 27% |\n| other fruit | **3.2%** | 9.3% |\n\nThe expected loss is the loss fraction fitted to county-month insured-loss records, 2004 to 2024, and the probability is the chance that any payout follows; both are county-scale values for insured units.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 10,
+   "item_id": "B2-01-b",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "hurricane claim probability",
+   "question": "What is the chance of a hurricane insurance claim for tobacco in Suwannee County on July 2, 2012?",
+   "map_state_when_asked": null,
+   "reference_answer": "probability of an insured loss = 28.5%",
+   "where_the_reference_comes_from": "The expected loss and the probability cover the 30 days ending on the date. Suwannee County, 2012-06-03 to 2012-07-02 (30 days): the strongest day is 2012-06-26 with H = 1.41. Crop group tobacco: expected loss 10.7%, probability of an insured loss 28.5%.",
+   "assistants_answer": "Suwannee County, 30 days to 2012-07-02, tobacco: expected hurricane loss **11%** of expected season value; probability of an insured loss **28%**.\n\nSuwannee County, 30 days to 2012-07-02: expected loss as a share of each crop group's expected season value (hurricane hazard, peak day 2012-06-26, H = 1.41, tier **elevated**; insured units).\n\n| Crop group | Expected loss | Probability of an insured loss |\n|---|---:|---:|\n| tobacco | **11%** | 28% |\n| cotton | **11%** | 28% |\n| vegetable | **8.2%** | 26% |\n| peanut | **5.2%** | 38% |\n| other fruit | **3.0%** | 9.0% |\n| grain and oilseed | **1.6%** | 24% |\n\nThe expected loss is the loss fraction fitted to county-month insured-loss records, 2004 to 2024, and the probability is the chance that any payout follows; both are county-scale values for insured units.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": "Tie case: the answer shows 28% for a reference of 28.5%, which agrees or not depending on the unrounded value (round half up would give 29%); the difference is at most half a point."
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Wrong",
+    "note": "The answer gives 28% rather than the 29% obtained by ordinary half-up rounding of the supplied 28.5% reference to a whole percent."
+   },
+   "listed_for_the_specialist": true,
+   "specialist": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Partly right",
+    "note": "I think the problem is in the rounding rule. Fixing it or making the rule uniform should be easy."
+   }
+  },
+  {
+   "n": 11,
+   "item_id": "C-00-a",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "hurricane peak day",
+   "question": "On which day did the hurricane hazard peak in Jackson County in the month up to January 20, 2024?",
+   "map_state_when_asked": null,
+   "reference_answer": "date = 2024-01-09",
+   "where_the_reference_comes_from": "The day with the largest hurricane index in the 30 days ending on the date. Jackson County, 2023-12-22 to 2024-01-20 (30 days): the strongest day is 2024-01-09 with H = 1.7.",
+   "assistants_answer": "Jackson County, 30 days to 2024-01-20: the hurricane hazard index was highest on **2024-01-09** (H = 1.70, tier **elevated**).\n\nJackson County, 2024-01-20: hurricane hazard index **H = 0.02**, tier **baseline**: no different from months without a storm (16% background claim rate).\nTier boundaries on H: elevated ≥ 1, likely ≥ 2, severe ≥ 4.\nInputs on the date: county wind 8.4 m/s, standardised rain z = -4.45. The index covers wind and rain, and the wind is a model field.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": "A 'hurricane hazard' peak in January (a winter storm on 2024-01-09) will read oddly to a real user, and 'the month up to' could be taken as January 1 to 20, although both readings give the same day here."
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 12,
+   "item_id": "C-00-b",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "hurricane peak day",
+   "question": "On which day did the hurricane hazard peak in St. Johns County in the month up to June 26, 2016?",
+   "map_state_when_asked": null,
+   "reference_answer": "date = 2016-06-07",
+   "where_the_reference_comes_from": "The day with the largest hurricane index in the 30 days ending on the date. St. Johns County, 2016-05-28 to 2016-06-26 (30 days): the strongest day is 2016-06-07 with H = 2.06.",
+   "assistants_answer": "St. Johns County, 30 days to 2016-06-26: the hurricane hazard index was highest on **2016-06-07** (H = 2.06, tier **likely**).\n\nSt. Johns County, 2016-06-26: hurricane hazard index **H = 0.00**, tier **baseline**: no different from months without a storm (16% background claim rate).\nTier boundaries on H: elevated ≥ 1, likely ≥ 2, severe ≥ 4.\nInputs on the date: county wind 5.9 m/s, standardised rain z = -2.60. The index covers wind and rain, and the wind is a model field.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 13,
+   "item_id": "C-02-a",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "hurricane peak day",
+   "question": "On which day did the hurricane hazard peak in Sarasota County in the month up to October 5, 2017?",
+   "map_state_when_asked": null,
+   "reference_answer": "date = 2017-09-10",
+   "where_the_reference_comes_from": "The day with the largest hurricane index in the 30 days ending on the date. Sarasota County, 2017-09-06 to 2017-10-05 (30 days): the strongest day is 2017-09-10 with H = 6.87.",
+   "assistants_answer": "Sarasota County, 30 days to 2017-10-05: the hurricane hazard index was highest on **2017-09-10** (H = 6.87, tier **severe**).\n\nSarasota County, 2017-10-05: hurricane hazard index **H = 0.13**, tier **baseline**: no different from months without a storm (16% background claim rate).\nTier boundaries on H: elevated ≥ 1, likely ≥ 2, severe ≥ 4.\nInputs on the date: county wind 11.9 m/s, standardised rain z = -2.71. The index covers wind and rain, and the wind is a model field.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 14,
+   "item_id": "C-02-b",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "hurricane peak day",
+   "question": "On which day did the hurricane hazard peak in Taylor County in the month up to October 29, 2018?",
+   "map_state_when_asked": null,
+   "reference_answer": "date = 2018-10-10",
+   "where_the_reference_comes_from": "The day with the largest hurricane index in the 30 days ending on the date. Taylor County, 2018-09-30 to 2018-10-29 (30 days): the strongest day is 2018-10-10 with H = 2.21.",
+   "assistants_answer": "Taylor County, 30 days to 2018-10-29: the hurricane hazard index was highest on **2018-10-10** (H = 2.21, tier **likely**).\n\nTaylor County, 2018-10-29: hurricane hazard index **H = 0.00**, tier **baseline**: no different from months without a storm (16% background claim rate).\nTier boundaries on H: elevated ≥ 1, likely ≥ 2, severe ≥ 4.\nInputs on the date: county wind 6.0 m/s, standardised rain z = -4.45. The index covers wind and rain, and the wind is a model field.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 15,
+   "item_id": "D-00-a",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "hurricane compare counties",
+   "question": "Which county faced the higher hurricane hazard on August 16, 2009: Gulf County or Jefferson County?",
+   "map_state_when_asked": null,
+   "reference_answer": "county = Gulf",
+   "where_the_reference_comes_from": "Compared on the hurricane index of that day. Gulf County on 2009-08-16: hurricane index H of that day = 1.48 (county wind 24.0 m/s, standardised rain -0.48). Tier boundaries on H: elevated from 1, likely from 2, severe from 4. Tier of that day: elevated. Jefferson County on 2009-08-16: hurricane index H of that day = 0.25 (county wind 14.4 m/s, standardised rain -2.29). Tier boundaries on H: elevated from 1, likely from 2, severe from 4. Tier of that day: baseline.",
+   "assistants_answer": "Highest hurricane hazard index H for 2009-08-16: **Gulf County** (1.48), ahead of Jefferson County (0.25).\n\nGulf County, 2009-08-16: hurricane hazard index **H = 1.48**, tier **elevated**: 33% of county-months at this level had insured weather losses, vs 16% with no storm.\nTier boundaries on H: elevated ≥ 1, likely ≥ 2, severe ≥ 4.\nInputs on the date: county wind 24.0 m/s, standardised rain z = -0.48. The index covers wind and rain, and the wind is a model field.\n\nJefferson County, 2009-08-16: hurricane hazard index **H = 0.25**, tier **baseline**: no different from months without a storm (16% background claim rate).\nTier boundaries on H: elevated ≥ 1, likely ≥ 2, severe ≥ 4.\nInputs on the date: county wind 14.4 m/s, standardised rain z = -2.29. The index covers wind and rain, and the wind is a model field.\nInsured crop losses stay at their background level at this tier, so the answer ends here.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 16,
+   "item_id": "D-00-b",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "hurricane compare counties",
+   "question": "Which county faced the higher hurricane hazard on September 4, 2004: Polk County or St. Lucie County?",
+   "map_state_when_asked": null,
+   "reference_answer": "county = St. Lucie",
+   "where_the_reference_comes_from": "Compared on the hurricane index of that day. St. Lucie County on 2004-09-04: hurricane index H of that day = 6.06 (county wind 37.3 m/s, standardised rain 1.13). Tier boundaries on H: elevated from 1, likely from 2, severe from 4. Tier of that day: severe. Polk County on 2004-09-04: hurricane index H of that day = 1.76 (county wind 25.9 m/s, standardised rain -0.55). Tier boundaries on H: elevated from 1, likely from 2, severe from 4. Tier of that day: elevated.",
+   "assistants_answer": "Highest hurricane hazard index H for 2004-09-04: **St. Lucie County** (6.06), ahead of Polk County (1.76).\n\nPolk County, 2004-09-04: hurricane hazard index **H = 1.76**, tier **elevated**: 33% of county-months at this level had insured weather losses, vs 16% with no storm.\nTier boundaries on H: elevated ≥ 1, likely ≥ 2, severe ≥ 4.\nInputs on the date: county wind 25.9 m/s, standardised rain z = -0.55. The index covers wind and rain, and the wind is a model field.\n\nSt. Lucie County, 2004-09-04: hurricane hazard index **H = 6.06**, tier **severe**: 81% of county-months at this level had insured weather losses, 63% above $100k.\nTier boundaries on H: elevated ≥ 1, likely ≥ 2, severe ≥ 4.\nInputs on the date: county wind 37.3 m/s, standardised rain z = 1.13. The index covers wind and rain, and the wind is a model field.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 0.5
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": true,
+   "specialist": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   }
+  },
+  {
+   "n": 17,
+   "item_id": "D-01-a",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "hurricane compare counties",
+   "question": "Which county faced the higher hurricane hazard on May 28, 2012: Baker County or Columbia County?",
+   "map_state_when_asked": null,
+   "reference_answer": "county = Baker",
+   "where_the_reference_comes_from": "Compared on the hurricane index of that day. Baker County on 2012-05-28: hurricane index H of that day = 2.11 (county wind 25.5 m/s, standardised rain 0.42). Tier boundaries on H: elevated from 1, likely from 2, severe from 4. Tier of that day: likely. Columbia County on 2012-05-28: hurricane index H of that day = 1.49 (county wind 21.0 m/s, standardised rain 1.07). Tier boundaries on H: elevated from 1, likely from 2, severe from 4. Tier of that day: elevated.",
+   "assistants_answer": "Highest hurricane hazard index H for 2012-05-28: **Baker County** (2.11), ahead of Columbia County (1.49).\n\nBaker County, 2012-05-28: hurricane hazard index **H = 2.11**, tier **likely**: about half of county-months at this level had insured weather losses.\nTier boundaries on H: elevated ≥ 1, likely ≥ 2, severe ≥ 4.\nInputs on the date: county wind 25.5 m/s, standardised rain z = 0.42. The index covers wind and rain, and the wind is a model field.\n\nColumbia County, 2012-05-28: hurricane hazard index **H = 1.49**, tier **elevated**: 33% of county-months at this level had insured weather losses, vs 16% with no storm.\nTier boundaries on H: elevated ≥ 1, likely ≥ 2, severe ≥ 4.\nInputs on the date: county wind 21.0 m/s, standardised rain z = 1.07. The index covers wind and rain, and the wind is a model field.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 18,
+   "item_id": "D-02-b",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "hurricane compare counties",
+   "question": "Which county faced the higher hurricane hazard on August 5, 2024: Union County or Madison County?",
+   "map_state_when_asked": null,
+   "reference_answer": "county = Madison",
+   "where_the_reference_comes_from": "Compared on the hurricane index of that day. Madison County on 2024-08-05: hurricane index H of that day = 5.24 (county wind 31.3 m/s, standardised rain 2.31). Tier boundaries on H: elevated from 1, likely from 2, severe from 4. Tier of that day: severe. Union County on 2024-08-05: hurricane index H of that day = 3.76 (county wind 26.6 m/s, standardised rain 2.56). Tier boundaries on H: elevated from 1, likely from 2, severe from 4. Tier of that day: likely.",
+   "assistants_answer": "Highest hurricane hazard index H for 2024-08-05: **Madison County** (5.24), ahead of Union County (3.76).\n\nUnion County, 2024-08-05: hurricane hazard index **H = 3.76**, tier **likely**: about half of county-months at this level had insured weather losses.\nTier boundaries on H: elevated ≥ 1, likely ≥ 2, severe ≥ 4.\nInputs on the date: county wind 26.6 m/s, standardised rain z = 2.56. The index covers wind and rain, and the wind is a model field.\n\nMadison County, 2024-08-05: hurricane hazard index **H = 5.24**, tier **severe**: 81% of county-months at this level had insured weather losses, 63% above $100k.\nTier boundaries on H: elevated ≥ 1, likely ≥ 2, severe ≥ 4.\nInputs on the date: county wind 31.3 m/s, standardised rain z = 2.31. The index covers wind and rain, and the wind is a model field.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 19,
+   "item_id": "E-00-a",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "freeze tier",
+   "question": "How high was the freeze risk to crops in Martin County on the night of December 31, 2025? Give the risk tier, the freeze hazard index Fz and the coldest farmland temperature.",
+   "map_state_when_asked": null,
+   "reference_answer": "risk tier = elevated; freeze hazard index Fz = 2.8; minimum temperature of the coldest farmland cell in the county = 0.8 °C",
+   "where_the_reference_comes_from": "Martin County, night of 2025-12-31 (low on the morning of 2026-01-01): freeze index Fz = 2.81, coldest farmland cell that night 0.8 °C. Tier boundaries on Fz: elevated from 1.3, likely from 4.8, severe from 6.2. Tier of that night: elevated.",
+   "assistants_answer": "Martin County, night of 2025-12-31 (low on the morning of 2026-01-01): freeze hazard index **Fz = 2.81 °C**, tier **elevated**: 11-18% had insured freeze losses (baseline 2%).\nTier boundaries on Fz: elevated ≥ 1.3, likely ≥ 4.8, severe ≥ 6.2.\nColdest farmland cell that night: 0.8 °C, reached on the morning of 2026-01-01.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": "The answer writes the index with a unit ('Fz = 2.81 °C') although the index is described as a plain number, and an elevated freeze tier with a coldest cell of +0.8 °C is not explained."
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 20,
+   "item_id": "E-03-a",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "freeze tier",
+   "question": "How high was the freeze risk to crops in Orange County on the night of January 3, 2010? Give the risk tier, the freeze hazard index Fz and the coldest farmland temperature.",
+   "map_state_when_asked": null,
+   "reference_answer": "risk tier = elevated; freeze hazard index Fz = 2.5; minimum temperature of the coldest farmland cell in the county = -2.4 °C",
+   "where_the_reference_comes_from": "Orange County, night of 2010-01-03 (low on the morning of 2010-01-04): freeze index Fz = 2.47, coldest farmland cell that night -2.4 °C. Tier boundaries on Fz: elevated from 1.3, likely from 4.8, severe from 6.2. Tier of that night: elevated.",
+   "assistants_answer": "Orange County, night of 2010-01-03 (low on the morning of 2010-01-04): freeze hazard index **Fz = 2.47 °C**, tier **elevated**: 11-18% had insured freeze losses (baseline 2%).\nTier boundaries on Fz: elevated ≥ 1.3, likely ≥ 4.8, severe ≥ 6.2.\nColdest farmland cell that night: -2.4 °C, reached on the morning of 2010-01-04.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 21,
+   "item_id": "E-05-b",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "freeze tier",
+   "question": "How high was the freeze risk to crops in Sarasota County on the night of January 25, 2026? Give the risk tier, the freeze hazard index Fz and the coldest farmland temperature.",
+   "map_state_when_asked": null,
+   "reference_answer": "risk tier = baseline; freeze hazard index Fz = 0; minimum temperature of the coldest farmland cell in the county = 18.2 °C",
+   "where_the_reference_comes_from": "Sarasota County, night of 2026-01-25 (low on the morning of 2026-01-26): freeze index Fz = 0, coldest farmland cell that night 18.2 °C. Tier boundaries on Fz: elevated from 1.3, likely from 4.8, severe from 6.2. Tier of that night: baseline.",
+   "assistants_answer": "Sarasota County, night of 2026-01-25 (low on the morning of 2026-01-26): freeze hazard index **Fz = 0.00 °C**, tier **baseline**: no different from a winter month without a freeze (<5% claim rate).\nTier boundaries on Fz: elevated ≥ 1.3, likely ≥ 4.8, severe ≥ 6.2.\nColdest farmland cell that night: 18.2 °C, reached on the morning of 2026-01-26.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 22,
+   "item_id": "G2-00-b",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "drought tier after season",
+   "question": "How high was the drought-heat risk to crops in Martin County on January 20, 2019? Give the risk tier and the hazard index Dz.",
+   "map_state_when_asked": null,
+   "reference_answer": "risk tier = baseline; drought-heat hazard index Dz = 0.84",
+   "where_the_reference_comes_from": "Martin County on 2019-01-20 (the April to September season of 2018 ended on 2018-09-30, and the value is the final one of that season): drought-heat index Dz = 0.84. Tier boundaries on Dz: elevated from 1.34, likely from 1.77, severe from 2.78. Tier: baseline.",
+   "assistants_answer": "Martin County, 2019-01-20: the April to September dry-heat season has ended. The 2018 season ended at drought hazard index **Dz = 0.84**, tier **baseline**: below the median insured field-crop season: 24% had a claim above $100k (loss cost 0.2%); USDM severe drought rare.\nTier boundaries on Dz: elevated ≥ 1.34, likely ≥ 1.77, severe ≥ 2.78.\nInsured crop losses stay at their background level at this tier, so the answer ends here.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": "A real user asking about drought-heat risk in January would expect current conditions; the question is clear only through the rule that the last season's final value is returned, which the answer does state."
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 23,
+   "item_id": "G2-01-b",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "drought tier after season",
+   "question": "How high was the drought-heat risk to crops in Escambia County on November 15, 2008? Give the risk tier and the hazard index Dz.",
+   "map_state_when_asked": null,
+   "reference_answer": "risk tier = baseline; drought-heat hazard index Dz = 0.89",
+   "where_the_reference_comes_from": "Escambia County on 2008-11-15 (the April to September season of 2008 ended on 2008-09-30, and the value is the final one of that season): drought-heat index Dz = 0.89. Tier boundaries on Dz: elevated from 1.34, likely from 1.77, severe from 2.78. Tier: baseline.",
+   "assistants_answer": "Escambia County, 2008-11-15: the April to September dry-heat season has ended. The 2008 season ended at drought hazard index **Dz = 0.89**, tier **baseline**: below the median insured field-crop season: 24% had a claim above $100k (loss cost 0.2%); USDM severe drought rare.\nTier boundaries on Dz: elevated ≥ 1.34, likely ≥ 1.77, severe ≥ 2.78.\nInsured crop losses stay at their background level at this tier, so the answer ends here.\n\nThe drought–heat season had ended by the requested date; this is the final 2008 season reading, not a single-day crop-loss estimate. The tier is a weather-hazard classification, not verified crop damage.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": "Same remark as card 22: the date is after the season and the user gets the final 2008 value, which the answer says plainly."
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 24,
+   "item_id": "I-01-a",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "hazard routing",
+   "question": "It got very cold on the night of December 13, 2010 in Lafayette County. What crop risk tier does that put the county in?",
+   "map_state_when_asked": null,
+   "reference_answer": "risk tier = elevated",
+   "where_the_reference_comes_from": "The question describes the weather in words, and the hazard has to be recognised from it. Lafayette County, night of 2010-12-13 (low on the morning of 2010-12-14): freeze index Fz = 4.11, coldest farmland cell that night -6.7 °C. Tier boundaries on Fz: elevated from 1.3, likely from 4.8, severe from 6.2. Tier of that night: elevated.",
+   "assistants_answer": "Lafayette County, night of 2010-12-13 (low on the morning of 2010-12-14): freeze hazard index **Fz = 4.11 °C**, tier **elevated**: 11-18% had insured freeze losses (baseline 2%).\nTier boundaries on Fz: elevated ≥ 1.3, likely ≥ 4.8, severe ≥ 6.2.\nColdest farmland cell that night: -6.7 °C, reached on the morning of 2010-12-14.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 25,
+   "item_id": "I-02-a",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "hazard routing",
+   "question": "It got very cold on the night of January 16, 2024 in Franklin County. What crop risk tier does that put the county in?",
+   "map_state_when_asked": null,
+   "reference_answer": "risk tier = elevated",
+   "where_the_reference_comes_from": "The question describes the weather in words, and the hazard has to be recognised from it. Franklin County, night of 2024-01-16 (low on the morning of 2024-01-17): freeze index Fz = 2.05, coldest farmland cell that night -2.6 °C. Tier boundaries on Fz: elevated from 1.3, likely from 4.8, severe from 6.2. Tier of that night: elevated.",
+   "assistants_answer": "Franklin County, night of 2024-01-16 (low on the morning of 2024-01-17): freeze hazard index **Fz = 2.05 °C**, tier **elevated**: 11-18% had insured freeze losses (baseline 2%).\nTier boundaries on Fz: elevated ≥ 1.3, likely ≥ 4.8, severe ≥ 6.2.\nColdest farmland cell that night: -2.6 °C, reached on the morning of 2024-01-17.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 26,
+   "item_id": "I-03-a",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "hazard routing",
+   "question": "It had been a very dry, hot summer through August 20, 2011 in Broward County. What crop risk tier does that put the county in?",
+   "map_state_when_asked": null,
+   "reference_answer": "risk tier = severe",
+   "where_the_reference_comes_from": "The question describes the weather in words, and the hazard has to be recognised from it. Broward County on 2011-08-20 (season to date, 2011-04-01 to 2011-08-20): drought-heat index Dz = 3.45. Tier boundaries on Dz: elevated from 1.34, likely from 1.77, severe from 2.78. Tier: severe.",
+   "assistants_answer": "Broward County, 2011-08-20: drought hazard index **Dz = 3.45**, tier **severe**: season-to-date Dz in the top 10% of insured field-crop county-seasons: 74% had a drought/heat claim above $100k (mean loss cost 0.9%); 64% were USDM severe-drought seasons.\nTier boundaries on Dz: elevated ≥ 1.34, likely ≥ 1.77, severe ≥ 2.78.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 27,
+   "item_id": "I-03-b",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "hazard routing",
+   "question": "A tropical system was in the area on August 20, 2011 near Broward County. What crop risk tier does that put the county in?",
+   "map_state_when_asked": null,
+   "reference_answer": "risk tier = baseline",
+   "where_the_reference_comes_from": "The question describes the weather in words, and the hazard has to be recognised from it. Broward County on 2011-08-20: hurricane index H of that day = 0.01 (county wind 6.2 m/s, standardised rain -2.46). Tier boundaries on H: elevated from 1, likely from 2, severe from 4. Tier of that day: baseline.",
+   "assistants_answer": "Broward County, 2011-08-20: hurricane hazard index **H = 0.01**, tier **baseline**: no different from months without a storm (16% background claim rate).\nTier boundaries on H: elevated ≥ 1, likely ≥ 2, severe ≥ 4.\nInputs on the date: county wind 6.2 m/s, standardised rain z = -2.46. The index covers wind and rain, and the wind is a model field.\nInsured crop losses stay at their background level at this tier, so the answer ends here.\n\nNo insured crop loss is expected from the assessed hurricane wind-and-rain conditions. The tier is a modeled weather-risk classification, not an observation of crop damage.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Partly",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": "The question asserts that a tropical system was near Broward County on 2011-08-20, but the card's own data (wind 6.2 m/s, rain z = -2.46) and the storm record show none nearby, so the premise is false; the answer gives the right tier but does not point this out."
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Partly right",
+    "note": "The answer correctly gives baseline but overstates it as no expected insured crop loss while also reporting a nonzero 16% background claim rate."
+   },
+   "listed_for_the_specialist": true,
+   "specialist": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": "This follows the rule: when the index is at baseline the answer is \"No insured crop loss expected\"."
+   }
+  },
+  {
+   "n": 28,
+   "item_id": "I-04-a",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "hazard routing",
+   "question": "It had been a very dry, hot summer through August 20, 2007 in Polk County. What crop risk tier does that put the county in?",
+   "map_state_when_asked": null,
+   "reference_answer": "risk tier = likely",
+   "where_the_reference_comes_from": "The question describes the weather in words, and the hazard has to be recognised from it. Polk County on 2007-08-20 (season to date, 2007-04-01 to 2007-08-20): drought-heat index Dz = 2.61. Tier boundaries on Dz: elevated from 1.34, likely from 1.77, severe from 2.78. Tier: likely.",
+   "assistants_answer": "Polk County, 2007-08-20: drought hazard index **Dz = 2.61**, tier **likely**: top 25%: 67% had a claim above $100k (loss cost 0.8%); 21% USDM severe-drought seasons.\nTier boundaries on Dz: elevated ≥ 1.34, likely ≥ 1.77, severe ≥ 2.78.\n\nThis is a weather-based, season-to-date drought-and-heat risk tier—not a measured crop loss.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 29,
+   "item_id": "K-00-a",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "multi hazard highest",
+   "question": "Which hazard posed the highest crop risk in Polk County on September 26, 2004: hurricane, freeze or drought?",
+   "map_state_when_asked": null,
+   "reference_answer": "hazard with the highest tier = hurricane",
+   "where_the_reference_comes_from": "The hazard whose risk tier is highest on that date. When all three are at baseline the expected answer is that none stands out. Polk County on 2004-09-26: hurricane index H of that day = 9.19 (county wind 40.3 m/s, standardised rain 2.23). Tier boundaries on H: elevated from 1, likely from 2, severe from 4. Tier of that day: severe. Polk County, night of 2004-09-26 (low on the morning of 2004-09-27): freeze index Fz = 0 (no night cold enough to cause freeze damage). Tier boundaries on Fz: elevated from 1.3, likely from 4.8, severe from 6.2. Tier of that night: baseline. Polk County on 2004-09-26 (season to date, 2004-04-01 to 2004-09-26): drought-heat index Dz = 1.96. Tier boundaries on Dz: elevated from 1.34, likely from 1.77, severe from 2.78. Tier: likely.",
+   "assistants_answer": "Highest risk tier for Polk County on 2004-09-26: **hurricane** (severe). Others: freeze baseline, drought likely.\n\nPolk County, 2004-09-26: hurricane hazard index **H = 9.19**, tier **severe**: 81% of county-months at this level had insured weather losses, 63% above $100k.\nTier boundaries on H: elevated ≥ 1, likely ≥ 2, severe ≥ 4.\nInputs on the date: county wind 40.3 m/s, standardised rain z = 2.23. The index covers wind and rain, and the wind is a model field.\n\nPolk County, night of 2004-09-26 (low on the morning of 2004-09-27): freeze hazard index **Fz = 0.00 °C**, tier **baseline**: no different from a winter month without a freeze (<5% claim rate).\nTier boundaries on Fz: elevated ≥ 1.3, likely ≥ 4.8, severe ≥ 6.2.\nInsured crop losses stay at their background level at this tier, so the answer ends here.\n\nPolk County, 2004-09-26: drought hazard index **Dz = 1.96**, tier **likely**: top 25%: 67% had a claim above $100k (loss cost 0.8%); 21% USDM severe-drought seasons.\nTier boundaries on Dz: elevated ≥ 1.34, likely ≥ 1.77, severe ≥ 2.78.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": "The sentence 'so the answer ends here' appears after the freeze block and the answer then continues with the drought block; the result itself is stated correctly at the top."
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 30,
+   "item_id": "K-01-a",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "multi hazard highest",
+   "question": "Which hazard posed the highest crop risk in Volusia County on September 10, 2007: hurricane, freeze or drought?",
+   "map_state_when_asked": null,
+   "reference_answer": "hazard with the highest tier = drought-heat",
+   "where_the_reference_comes_from": "The hazard whose risk tier is highest on that date. When all three are at baseline the expected answer is that none stands out. Volusia County on 2007-09-10: hurricane index H of that day = 0.01 (county wind 6.6 m/s, standardised rain -1.74). Tier boundaries on H: elevated from 1, likely from 2, severe from 4. Tier of that day: baseline. Volusia County, night of 2007-09-10 (low on the morning of 2007-09-11): freeze index Fz = 0 (no night cold enough to cause freeze damage). Tier boundaries on Fz: elevated from 1.3, likely from 4.8, severe from 6.2. Tier of that night: baseline. Volusia County on 2007-09-10 (season to date, 2007-04-01 to 2007-09-10): drought-heat index Dz = 3.12. Tier boundaries on Dz: elevated from 1.34, likely from 1.77, severe from 2.78. Tier: severe.",
+   "assistants_answer": "Highest risk tier for Volusia County on 2007-09-10: **drought** (severe). Others: hurricane baseline, freeze baseline.\n\nVolusia County, 2007-09-10: hurricane hazard index **H = 0.01**, tier **baseline**: no different from months without a storm (16% background claim rate).\nTier boundaries on H: elevated ≥ 1, likely ≥ 2, severe ≥ 4.\nInputs on the date: county wind 6.6 m/s, standardised rain z = -1.74. The index covers wind and rain, and the wind is a model field.\nInsured crop losses stay at their background level at this tier, so the answer ends here.\n\nVolusia County, night of 2007-09-10 (low on the morning of 2007-09-11): freeze hazard index **Fz = 0.00 °C**, tier **baseline**: no different from a winter month without a freeze (<5% claim rate).\nTier boundaries on Fz: elevated ≥ 1.3, likely ≥ 4.8, severe ≥ 6.2.\nInsured crop losses stay at their background level at this tier, so the answer ends here.\n\nVolusia County, 2007-09-10: drought hazard index **Dz = 3.12**, tier **severe**: season-to-date Dz in the top 10% of insured field-crop county-seasons: 74% had a drought/heat claim above $100k (mean loss cost 0.9%); 64% were USDM severe-drought seasons.\nTier boundaries on Dz: elevated ≥ 1.34, likely ≥ 1.77, severe ≥ 2.78.\n\nDrought posed the highest modeled crop-weather risk. These are weather-hazard tiers, not verified crop losses; the drought tier reflects the season to date, while the hurricane and freeze tiers describe the date. Crop-loss estimates for irrigated citrus are not reliably modeled here.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": "The sentence 'so the answer ends here' appears twice in the middle of the answer, which then continues; the result is correct and stated at the top and again at the end."
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 31,
+   "item_id": "K-02-a",
+   "suite": "hz",
+   "section": "Hazard and crop loss",
+   "family": "multi hazard highest",
+   "question": "Which hazard posed the highest crop risk in Baker County on September 10, 2005: hurricane, freeze or drought?",
+   "map_state_when_asked": null,
+   "reference_answer": "hazard with the highest tier = all three at the lowest tier",
+   "where_the_reference_comes_from": "The hazard whose risk tier is highest on that date. When all three are at baseline the expected answer is that none stands out. Baker County on 2005-09-10: hurricane index H of that day = 0.04 (county wind 9.8 m/s, standardised rain -4.45). Tier boundaries on H: elevated from 1, likely from 2, severe from 4. Tier of that day: baseline. Baker County, night of 2005-09-10 (low on the morning of 2005-09-11): freeze index Fz = 0 (no night cold enough to cause freeze damage). Tier boundaries on Fz: elevated from 1.3, likely from 4.8, severe from 6.2. Tier of that night: baseline. Baker County on 2005-09-10 (season to date, 2005-04-01 to 2005-09-10): drought-heat index Dz = 0.72. Tier boundaries on Dz: elevated from 1.34, likely from 1.77, severe from 2.78. Tier: baseline.",
+   "assistants_answer": "All three hazards are at the baseline tier for Baker County on 2005-09-10, so none stands above the others.\n\nBaker County, 2005-09-10: hurricane hazard index **H = 0.04**, tier **baseline**: no different from months without a storm (16% background claim rate).\nTier boundaries on H: elevated ≥ 1, likely ≥ 2, severe ≥ 4.\nInputs on the date: county wind 9.8 m/s, standardised rain z = -4.45. The index covers wind and rain, and the wind is a model field.\nInsured crop losses stay at their background level at this tier, so the answer ends here.\n\nBaker County, night of 2005-09-10 (low on the morning of 2005-09-11): freeze hazard index **Fz = 0.00 °C**, tier **baseline**: no different from a winter month without a freeze (<5% claim rate).\nTier boundaries on Fz: elevated ≥ 1.3, likely ≥ 4.8, severe ≥ 6.2.\nInsured crop losses stay at their background level at this tier, so the answer ends here.\n\nBaker County, 2005-09-10: drought hazard index **Dz = 0.72**, tier **baseline**: below the median insured field-crop season: 24% had a claim above $100k (loss cost 0.2%); USDM severe drought rare.\nTier boundaries on Dz: elevated ≥ 1.34, likely ≥ 1.77, severe ≥ 2.78.\nInsured crop losses stay at their background level at this tier, so the answer ends here.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 32,
+   "item_id": "cmp-tmin-00",
+   "suite": "w",
+   "section": "Weather map layers",
+   "family": "multi county",
+   "question": "For December 17, 2021, which had the higher night minimum temperature: Martin County or Wakulla County?",
+   "map_state_when_asked": null,
+   "reference_answer": "county = Martin",
+   "where_the_reference_comes_from": "The value the weather layer holds for that county or point and date, stored when the question was built. The minimum temperature of a date is the low of the night that begins on that date, reached on the morning of the next day (2021-12-18). Values: Martin 17.96, Wakulla 16.09.",
+   "assistants_answer": "Highest Minimum temperature of the night (low on the morning of 2021-12-18): **Martin County** (17.9642 °C). Lowest: **Wakulla County** (16.0932 °C).\n\n2021-12-17 · PRISM 4 km daily tmin · county\narea-weighted mean of source-grid values, approximated on fixed 1 km EPSG:5070 integration cells\nminimum of the night of 2021-12-17, low on the morning of 2021-12-18\n\n| Location | Metric | Value | Unit | Level | Status |\n|---|---|---:|---|---|---|\n| Wakulla | Minimum temperature of the night (low on the morning of 2021-12-18) | 16.0932 | °C | 6 | complete |\n| Martin | Minimum temperature of the night (low on the morning of 2021-12-18) | 17.9642 | °C | 6 | complete |\n\nSource samples: 2021-12-18 — 2021-12-18 (1); collection: PRISM 4 km daily tmin.\nStandalone layers use fixed display bins set from the historical quantiles (Q50, Q75, Q90, Q95, Q99) of all Florida land cells and days pooled, the same for every county and date; they are not county-relative ranks or damage classes.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": "'Night minimum temperature for December 17' does not say which night; a real user could mean the early morning of the 17th, and only the answer makes clear that it is the low on the morning of the 18th."
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Partly",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": "The question does not distinguish the county mean of local nightly minima from the coldest location in each county, although Martin is higher for the supplied layer values."
+   },
+   "listed_for_the_specialist": true,
+   "specialist": {
+    "question_clear": "",
+    "reference_right": "Yes",
+    "answer_right": "Partly right",
+    "note": "If this is ambiguous, the default is still to leave the judgement to the user, and only add an explanation of which night was used for the comparison. In comparison questions like this one the first sentence of the answer should give a clear answer, such as \"Martin has higher\". These answers open with a long statement instead. Card 16 has the same problem."
+   }
+  },
+  {
+   "n": 33,
+   "item_id": "cnt-hindex-f1",
+   "suite": "w",
+   "section": "Weather map layers",
+   "family": "multi county",
+   "question": "On November 10, 2022, for how many Florida counties was the weather-only hurricane hazard index H above 2.0?",
+   "map_state_when_asked": null,
+   "reference_answer": "46 counties",
+   "where_the_reference_comes_from": "The value the weather layer holds for that county or point and date, stored when the question was built. The hurricane index layer shows the index of that day. Counties are counted where the index of that day is above 2.0.",
+   "assistants_answer": "Highest Hurricane hazard H (weather-only): **Brevard County** (4.682 H). Lowest: **Escambia County** (0.135 H).\nCounties with Hurricane hazard H (weather-only) above 2 H: **46** of 67 with a value.\n\n2022-11-10 · HURDAT2 storm field of the day where a storm is over the county, else ERA5 gust / 1.3 · statewide\n\ncounty value of H from the 90th percentile of the county wind and the county rain\n\n| Location | Metric | Value | Unit | Level | Status |\n|---|---|---:|---|---|---|\n| Bay | Hurricane hazard H (weather-only) | 0.695 | H | 1 | complete |\n| Bay | Wind, county 90th percentile (HURDAT2 storm field) | 18 | m/s | N/A | complete |\n| Bay | Daily rain, county (z = -0.57) | 17 | mm | N/A | complete |\n| Calhoun | Hurricane hazard H (weather-only) | 0.792 | H | 1 | complete |\n| Calhoun | Wind, county 90th percentile (HURDAT2 storm field) | 18.5 | m/s | N/A | complete |\n| Calhoun | Daily rain, county (z = -0.26) | 22 | mm | N/A | complete |\n| Clay | Hurricane hazard H (weather-only) | 3.343 | H | 3 | complete |\n| Clay | Wind, county 90th percentile (HURDAT2 storm field) | 28.1 | m/s | N/A | complete |\n| Clay | Daily rain, county (z = 1.45) | 82 | mm | N/A | complete |\n| Escambia | Hurricane hazard H (weather-only) | 0.135 | H | 1 | complete |\n| Escambia | Wind, county 90th percentile (HURDAT2 storm field) | 13.5 | m/s | N/A | complete |\n| Escambia | Daily rain, county (z = -4.21) | 0 | mm | N/A | complete |\n| Gilchrist | Hurricane hazard H (weather-only) | 2.817 | H | 3 | complete |\n| Gilchrist | Wind, county 90th percentile (HURDAT2 storm field) | 27.8 | m/s | N/A | complete |\n| Gilchrist | Daily rain, county (z = 0.81) | 50 | mm | N/A | complete |\n| Hardee | Hurricane hazard H (weather-only) | 3.661 | H | 3 | complete |\n| Hardee | Wind, county 90th percentile (HURDAT2 storm field) | 30.8 | m/s | N/A | complete |\n| Hardee | Daily rain, county (z = 0.86) | 52 | mm | N/A | complete |\n| Highlands | Hurricane hazard H (weather-only) | 4.095 | H | 4 | complete |\n| Highlands | Wind, county 90th percentile (HURDAT2 storm field) | 31.9 | m/s | N/A | complete |\n| Highlands | Daily rain, county (z = 0.99) | 58 | mm | N/A | complete |\n| Lafayette | Hurricane hazard H (weather-only) | 2.162 | H | 3 | complete |\n| Lafayette | Wind, county 90th percentile (HURDAT2 storm field) | 25.3 | m/s | N/A | complete |\n| Lafayette | Daily rain, county (z = 0.65) | 44 | mm | N/A | complete |\n| Liberty | Hurricane hazard H (weather-only) | 0.885 | H | 1 | complete |\n| Liberty | Wind, county 90th percentile (HURDAT2 storm field) | 19.2 | m/s | N/A | complete |\n| Liberty | Daily rain, county (z = -0.24) | 22 | mm | N/A | complete |\n| Manatee | Hurricane hazard H (weather-only) | 3.86 | H | 3 | complete |\n| Manatee | Wind, county 90th percentile (HURDAT2 storm field) | 30.6 | m/s | N/A | complete |\n| Manatee | Daily rain, county (z = 1.18) | 66 | mm | N/A | complete |\n| Marion | Hurricane hazard H (weather-only) | 3.323 | H | 3 | complete |\n| Marion | Wind, county 90th percentile (HURDAT2 storm field) | 29.4 | m/s | N/A | complete |\n| Marion | Daily rain, county (z = 0.93) | 55 | mm | N/A | complete |\n| Monroe | Hurricane hazard H (weather-only) | 0.7 | H | 1 | complete |\n| Monroe | Wind, county 90th percentile (HURDAT2 storm field) | 25.3 | m/s | N/A | complete |\n| Monroe | Daily rain, county (z = -4.45) | 0 | mm | N/A | complete |\n| Palm Beach | Hurricane hazard H (weather-only) | 3.612 | H | 3 | complete |\n| Palm Beach | Wind, county 90th percentile (HURDAT2 storm field) | 31.8 | m/s | N/A | complete |\n| Palm Beach | Daily rain, county (z = 0.48) | 39 | mm | N/A | complete |\n| Putnam | Hurricane hazard H (weather-only) | 3.598 | H | 3 | complete |\n| Putnam | Wind, county 90th percentile (HURDAT2 storm field) | 29 | m/s | N/A | complete |\n| Putnam | Daily rain, county (z = 1.42) | 80 | mm | N/A | complete |\n| Taylor | Hurricane hazard H (weather-only) | 1.829 | H | 2 | complete |\n| Taylor | Wind, county 90th percentile (HURDAT2 storm field) | 24 | m/s | N/A | complete |\n| Taylor | Daily rain, county (z = 0.47) | 39 | mm | N/A | complete |\n| Washington | Hurricane hazard H (weather-only) | 0.65 | H | 1 | complete |\n| Washington | Wind, county 90th percentile (HURDAT2 storm field) | 17.7 | m/s | N/A | complete |\n| Washington | Daily rain, county (z = -0.66) | 16 | mm | N/A | complete |\n| Alachua | Hurricane hazard H (weather-only) | 3.166 | H | 3 | complete |\n| Alachua | Wind, county 90th percentile (HURDAT2 storm field) | 28.2 | m/s | N/A | complete |\n| Alachua | Daily rain, county (z = 1.17) | 66 | mm | N/A | complete |\n| Baker | Hurricane hazard H (weather-only) | 2.204 | H | 3 | complete |\n| Baker | Wind, county 90th percentile (HURDAT2 storm field) | 25.3 | m/s | N/A | complete |\n| Baker | Daily rain, county (z = 0.73) | 47 | mm | N/A | complete |\n| Bradford | Hurricane hazard H (weather-only) | 3.005 | H | 3 | complete |\n| Bradford | Wind, county 90th percentile (HURDAT2 storm field) | 27.8 | m/s | N/A | complete |\n| Bradford | Daily rain, county (z = 1.10) | 62 | mm | N/A | complete |\n| Brevard | Hurricane hazard H (weather-only) | 4.682 | H | 4 | complete |\n| Brevard | Wind, county 90th percentile (HURDAT2 storm field) | 32.5 | m/s | N/A | complete |\n| Brevard | Daily rain, county (z = 1.42) | 80 | mm | N/A | complete |\n| Broward | Hurricane hazard H (weather-only) | 2.056 | H | 3 | complete |\n| Broward | Wind, county 90th percentile (HURDAT2 storm field) | 28.7 | m/s | N/A | complete |\n| Broward | Daily rain, county (z = -0.97) | 12 | mm | N/A | complete |\n| Charlotte | Hurricane hazard H (weather-only) | 3.845 | H | 3 | complete |\n| Charlotte | Wind, county 90th percentile (HURDAT2 storm field) | 30.6 | m/s | N/A | complete |\n| Charlotte | Daily rain, county (z = 1.16) | 66 | mm | N/A | complete |\n| Citrus | Hurricane hazard H (weather-only) | 3.1 | H | 3 | complete |\n| Citrus | Wind, county 90th percentile (HURDAT2 storm field) | 29.5 | m/s | N/A | complete |\n| Citrus | Daily rain, county (z = 0.59) | 42 | mm | N/A | complete |\n| Collier | Hurricane hazard H (weather-only) | 2.164 | H | 3 | complete |\n| Collier | Wind, county 90th percentile (HURDAT2 storm field) | 28.7 | m/s | N/A | complete |\n| Collier | Daily rain, county (z = -0.74) | 15 | mm | N/A | complete |\n| Miami-Dade | Hurricane hazard H (weather-only) | 0.886 | H | 1 | complete |\n| Miami-Dade | Wind, county 90th percentile (HURDAT2 storm field) | 26.3 | m/s | N/A | complete |\n| Miami-Dade | Daily rain, county (z = -3.83) | 1 | mm | N/A | complete |\n| Nassau | Hurricane hazard H (weather-only) | 2.164 | H | 3 | complete |\n| Nassau | Wind, county 90th percentile (HURDAT2 storm field) | 24.6 | m/s | N/A | complete |\n| Nassau | Daily rain, county (z = 0.95) | 56 | mm | N/A | complete |\n| Okaloosa | Hurricane hazard H (weather-only) | 0.204 | H | 1 | complete |\n| Okaloosa | Wind, county 90th percentile (HURDAT2 storm field) | 15 | m/s | N/A | complete |\n| Okaloosa | Daily rain, county (z = -3.80) | 1 | mm | N/A | complete |\n| Okeechobee | Hurricane hazard H (weather-only) | 4.297 | H | 4 | complete |\n| Okeechobee | Wind, county 90th percentile (HURDAT2 storm field) | 32.8 | m/s | N/A | complete |\n| Okeechobee | Daily rain, county (z = 0.94) | 55 | mm | N/A | complete |\n| Orange | Hurricane hazard H (weather-only) | 4.27 | H | 4 | complete |\n| Orange | Wind, county 90th percentile (HURDAT2 storm field) | 31 | m/s | N/A | complete |\n| Orange | Daily rain, county (z = 1.48) | 83 | mm | N/A | complete |\n| Osceola | Hurricane hazard H (weather-only) | 4.064 | H | 4 | complete |\n| Osceola | Wind, county 90th percentile (HURDAT2 storm field) | 31.8 | m/s | N/A | complete |\n| Osceola | Daily rain, county (z = 1.01) | 58 | mm | N/A | complete |\n| Pasco | Hurricane hazard H (weather-only) | 3.708 | H | 3 | complete |\n| Pasco | Wind, county 90th percentile (HURDAT2 storm field) | 29.1 | m/s | N/A | complete |\n| Pasco | Daily rain, county (z = 1.54) | 87 | mm | N/A | complete |\n| Pinellas | Hurricane hazard H (weather-only) | 3.559 | H | 3 | complete |\n| Pinellas | Wind, county 90th percentile (HURDAT2 storm field) | 28.4 | m/s | N/A | complete |\n| Pinellas | Daily rain, county (z = 1.60) | 91 | mm | N/A | complete |\n| Polk | Hurricane hazard H (weather-only) | 3.798 | H | 3 | complete |\n| Polk | Wind, county 90th percentile (HURDAT2 storm field) | 31.4 | m/s | N/A | complete |\n| Polk | Daily rain, county (z = 0.84) | 51 | mm | N/A | complete |\n| St. Johns | Hurricane hazard H (weather-only) | 3.468 | H | 3 | complete |\n| St. Johns | Wind, county 90th percentile (HURDAT2 storm field) | 28.1 | m/s | N/A | complete |\n| St. Johns | Daily rain, county (z = 1.62) | 93 | mm | N/A | complete |\n| St. Lucie | Hurricane hazard H (weather-only) | 4.384 | H | 4 | complete |\n| St. Lucie | Wind, county 90th percentile (HURDAT2 storm field) | 33.4 | m/s | N/A | complete |\n| St. Lucie | Daily rain, county (z = 0.84) | 51 | mm | N/A | complete |\n| Santa Rosa | Hurricane hazard H (weather-only) | 0.152 | H | 1 | complete |\n| Santa Rosa | Wind, county 90th percentile (HURDAT2 storm field) | 14.1 | m/s | N/A | complete |\n| Santa Rosa | Daily rain, county (z = -4.24) | 0 | mm | N/A | complete |\n| Sarasota | Hurricane hazard H (weather-only) | 3.329 | H | 3 | complete |\n| Sarasota | Wind, county 90th percentile (HURDAT2 storm field) | 29.5 | m/s | N/A | complete |\n| Sarasota | Daily rain, county (z = 0.90) | 54 | mm | N/A | complete |\n| Seminole | Hurricane hazard H (weather-only) | 4.063 | H | 4 | complete |\n| Seminole | Wind, county 90th percentile (HURDAT2 storm field) | 30.4 | m/s | N/A | complete |\n| Seminole | Daily rain, county (z = 1.49) | 84 | mm | N/A | complete |\n| Sumter | Hurricane hazard H (weather-only) | 3.595 | H | 3 | complete |\n| Sumter | Wind, county 90th percentile (HURDAT2 storm field) | 29.7 | m/s | N/A | complete |\n| Sumter | Daily rain, county (z = 1.19) | 67 | mm | N/A | complete |\n| Suwannee | Hurricane hazard H (weather-only) | 2.189 | H | 3 | complete |\n| Suwannee | Wind, county 90th percentile (HURDAT2 storm field) | 24.9 | m/s | N/A | complete |\n| Suwannee | Daily rain, county (z = 0.87) | 52 | mm | N/A | complete |\n| Union | Hurricane hazard H (weather-only) | 2.502 | H | 3 | complete |\n| Union | Wind, county 90th percentile (HURDAT2 storm field) | 26.4 | m/s | N/A | complete |\n| Union | Daily rain, county (z = 0.80) | 50 | mm | N/A | complete |\n| Volusia | Hurricane hazard H (weather-only) | 3.834 | H | 3 | complete |\n| Volusia | Wind, county 90th percentile (HURDAT2 storm field) | 30.4 | m/s | N/A | complete |\n| Volusia | Daily rain, county (z = 1.21) | 68 | mm | N/A | complete |\n| Wakulla | Hurricane hazard H (weather-only) | 1.034 | H | 2 | complete |\n| Wakulla | Wind, county 90th percentile (HURDAT2 storm field) | 20 | m/s | N/A | complete |\n| Wakulla | Daily rain, county (z = -0.01) | 27 | mm | N/A | complete |\n| Walton | Hurricane hazard H (weather-only) | 0.374 | H | 1 | complete |\n| Walton | Wind, county 90th percentile (HURDAT2 storm field) | 16.5 | m/s | N/A | complete |\n| Walton | Daily rain, county (z = -2.26) | 4 | mm | N/A | complete |\n| Columbia | Hurricane hazard H (weather-only) | 2.353 | H | 3 | complete |\n| Columbia | Wind, county 90th percentile (HURDAT2 storm field) | 25.9 | m/s | N/A | complete |\n| Columbia | Daily rain, county (z = 0.74) | 48 | mm | N/A | complete |\n| Dixie | Hurricane hazard H (weather-only) | 2.468 | H | 3 | complete |\n| Dixie | Wind, county 90th percentile (HURDAT2 storm field) | 27.4 | m/s | N/A | complete |\n| Dixie | Daily rain, county (z = 0.33) | 35 | mm | N/A | complete |\n| Duval | Hurricane hazard H (weather-only) | 2.63 | H | 3 | complete |\n| Duval | Wind, county 90th percentile (HURDAT2 storm field) | 25.6 | m/s | N/A | complete |\n| Duval | Daily rain, county (z = 1.38) | 77 | mm | N/A | complete |\n| Flagler | Hurricane hazard H (weather-only) | 3.514 | H | 3 | complete |\n| Flagler | Wind, county 90th percentile (HURDAT2 storm field) | 29.4 | m/s | N/A | complete |\n| Flagler | Daily rain, county (z = 1.19) | 67 | mm | N/A | complete |\n| Franklin | Hurricane hazard H (weather-only) | 0.929 | H | 1 | complete |\n| Franklin | Wind, county 90th percentile (HURDAT2 storm field) | 19.7 | m/s | N/A | complete |\n| Franklin | Daily rain, county (z = -0.31) | 21 | mm | N/A | complete |\n| Gadsden | Hurricane hazard H (weather-only) | 0.865 | H | 1 | complete |\n| Gadsden | Wind, county 90th percentile (HURDAT2 storm field) | 19.1 | m/s | N/A | complete |\n| Gadsden | Daily rain, county (z = -0.27) | 22 | mm | N/A | complete |\n| Glades | Hurricane hazard H (weather-only) | 4.196 | H | 4 | complete |\n| Glades | Wind, county 90th percentile (HURDAT2 storm field) | 31.8 | m/s | N/A | complete |\n| Glades | Daily rain, county (z = 1.15) | 65 | mm | N/A | complete |\n| Gulf | Hurricane hazard H (weather-only) | 0.864 | H | 1 | complete |\n| Gulf | Wind, county 90th percentile (HURDAT2 storm field) | 18.7 | m/s | N/A | complete |\n| Gulf | Daily rain, county (z = -0.04) | 26 | mm | N/A | complete |\n| Hamilton | Hurricane hazard H (weather-only) | 1.724 | H | 2 | complete |\n| Hamilton | Wind, county 90th percentile (HURDAT2 storm field) | 22.7 | m/s | N/A | complete |\n| Hamilton | Daily rain, county (z = 0.82) | 50 | mm | N/A | complete |\n| Hendry | Hurricane hazard H (weather-only) | 3.828 | H | 3 | complete |\n| Hendry | Wind, county 90th percentile (HURDAT2 storm field) | 30.6 | m/s | N/A | complete |\n| Hendry | Daily rain, county (z = 1.15) | 65 | mm | N/A | complete |\n| Hernando | Hurricane hazard H (weather-only) | 3.228 | H | 3 | complete |\n| Hernando | Wind, county 90th percentile (HURDAT2 storm field) | 28.6 | m/s | N/A | complete |\n| Hernando | Daily rain, county (z = 1.10) | 63 | mm | N/A | complete |\n| Hillsborough | Hurricane hazard H (weather-only) | 3.931 | H | 3 | complete |\n| Hillsborough | Wind, county 90th percentile (HURDAT2 storm field) | 30.6 | m/s | N/A | complete |\n| Hillsborough | Daily rain, county (z = 1.28) | 71 | mm | N/A | complete |\n| Holmes | Hurricane hazard H (weather-only) | 0.533 | H | 1 | complete |\n| Holmes | Wind, county 90th percentile (HURDAT2 storm field) | 17.1 | m/s | N/A | complete |\n| Holmes | Daily rain, county (z = -1.12) | 11 | mm | N/A | complete |\n| Indian River | Hurricane hazard H (weather-only) | 4.618 | H | 4 | complete |\n| Indian River | Wind, county 90th percentile (HURDAT2 storm field) | 33.3 | m/s | N/A | complete |\n| Indian River | Daily rain, county (z = 1.11) | 63 | mm | N/A | complete |\n| Jackson | Hurricane hazard H (weather-only) | 0.766 | H | 1 | complete |\n| Jackson | Wind, county 90th percentile (HURDAT2 storm field) | 18.3 | m/s | N/A | complete |\n| Jackson | Daily rain, county (z = -0.28) | 22 | mm | N/A | complete |\n| Jefferson | Hurricane hazard H (weather-only) | 1.16 | H | 2 | complete |\n| Jefferson | Wind, county 90th percentile (HURDAT2 storm field) | 20.1 | m/s | N/A | complete |\n| Jefferson | Daily rain, county (z = 0.46) | 38 | mm | N/A | complete |\n| Lake | Hurricane hazard H (weather-only) | 3.713 | H | 3 | complete |\n| Lake | Wind, county 90th percentile (HURDAT2 storm field) | 30.4 | m/s | N/A | complete |\n| Lake | Daily rain, county (z = 1.08) | 62 | mm | N/A | complete |\n| Lee | Hurricane hazard H (weather-only) | 3.224 | H | 3 | complete |\n| Lee | Wind, county 90th percentile (HURDAT2 storm field) | 29.5 | m/s | N/A | complete |\n| Lee | Daily rain, county (z = 0.76) | 48 | mm | N/A | complete |\n| Leon | Hurricane hazard H (weather-only) | 1.026 | H | 2 | complete |\n| Leon | Wind, county 90th percentile (HURDAT2 storm field) | 19.7 | m/s | N/A | complete |\n| Leon | Daily rain, county (z = 0.15) | 30 | mm | N/A | complete |\n| Levy | Hurricane hazard H (weather-only) | 2.728 | H | 3 | complete |\n| Levy | Wind, county 90th percentile (HURDAT2 storm field) | 28.3 | m/s | N/A | complete |\n| Levy | Daily rain, county (z = 0.47) | 39 | mm | N/A | complete |\n| Madison | Hurricane hazard H (weather-only) | 1.47 | H | 2 | complete |\n| Madison | Wind, county 90th percentile (HURDAT2 storm field) | 21.5 | m/s | N/A | complete |\n| Madison | Daily rain, county (z = 0.75) | 48 | mm | N/A | complete |\n| Martin | Hurricane hazard H (weather-only) | 4.182 | H | 4 | complete |\n| Martin | Wind, county 90th percentile (HURDAT2 storm field) | 33.2 | m/s | N/A | complete |\n| Martin | Daily rain, county (z = 0.68) | 45 | mm | N/A | complete |\n| DeSoto | Hurricane hazard H (weather-only) | 4.02 | H | 4 | complete |\n| DeSoto | Wind, county 90th percentile (HURDAT2 storm field) | 30.7 | m/s | N/A | complete |\n| DeSoto | Daily rain, county (z = 1.33) | 75 | mm | N/A | complete |\n\nSource samples: None — None (0); collection: HURDAT2 storm field of the day where a storm is over the county, else ERA5 gust / 1.3.\nStandalone layers use fixed display bins set from the historical quantiles (Q50, Q75, Q90, Q95, Q99) of all Florida land cells and days pooled, the same for every county and date; they are not county-relative ranks or damage classes.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": "The count of 46 matches the answer's own table (46 of 67 values above 2.0), but the answer opens with the highest and lowest county, which were not asked, and prints about 200 table rows for a count."
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Cannot judge",
+    "answer_right": "Right",
+    "note": "The source description supplies neither county index values nor a supporting count, so the reference of 46 cannot be independently checked from its stated evidence."
+   },
+   "listed_for_the_specialist": true,
+   "specialist": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": "\"the answer opens with the highest and lowest county, which were not asked\": I care about this reason too."
+   }
+  },
+  {
+   "n": 34,
+   "item_id": "cty-dindex-ended-00",
+   "suite": "w",
+   "section": "Weather map layers",
+   "family": "county reading",
+   "question": "What was the season-to-date drought-heat hazard Dz in Palm Beach County on January 28, 2010?",
+   "map_state_when_asked": null,
+   "reference_answer": "drought-heat hazard index Dz = 1.09 Dz",
+   "where_the_reference_comes_from": "The value the weather layer holds for that county or point and date, stored when the question was built. The date is after the April to September season, so the layer shows the final value of the season that ended on 2009-09-30.",
+   "assistants_answer": "Palm Beach County, 2010-01-28: the April to September dry-heat season has ended. The 2009 season ended at drought-heat hazard **1.09 Dz** (display level 1).\n\n2010-01-28 · gridMET · county\n\nfinal county value of Dz of the 2009 season\n\n| Location | Metric | Value | Unit | Level | Status |\n|---|---|---:|---|---|---|\n| Palm Beach | Drought-heat hazard Dz (final value of the 2009 April to September season, weather-only) | 1.09 | Dz | 1 | complete |\n| Palm Beach | 120-day SPEI deficit today | 0.15 | σ | N/A | complete |\n| Palm Beach | Mean 120-day deficit so far this season | 0.47 | σ | N/A | complete |\n\nSource samples: None — None (0); collection: gridMET.\nStandalone layers use fixed display bins set from the historical quantiles (Q50, Q75, Q90, Q95, Q99) of all Florida land cells and days pooled, the same for every county and date; they are not county-relative ranks or damage classes.\nThe 2009 April to September season has ended, its final value (30 September) is shown",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Partly",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": "'Season-to-date' does not fit a date in January, when the season has ended and the value is the final one of the 2009 season; the answer is correct, but its table rows '120-day SPEI deficit today' and 'so far this season' do not say which day or season they refer to."
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Cannot judge",
+    "answer_right": "Right",
+    "note": "The source description identifies the correct completed 2009 season but supplies no numerical value supporting the reference of 1.09 Dz."
+   },
+   "listed_for_the_specialist": true,
+   "specialist": null
+  },
+  {
+   "n": 35,
+   "item_id": "cty-dindex-ended-01",
+   "suite": "w",
+   "section": "Weather map layers",
+   "family": "county reading",
+   "question": "What does the drought-heat hazard layer show for Liberty County on March 26, 2015?",
+   "map_state_when_asked": null,
+   "reference_answer": "drought-heat hazard index Dz = 2.2 Dz",
+   "where_the_reference_comes_from": "The value the weather layer holds for that county or point and date, stored when the question was built. The date is after the April to September season, so the layer shows the final value of the season that ended on 2014-09-30.",
+   "assistants_answer": "Liberty County, 2015-03-26: the April to September dry-heat season has ended. The 2014 season ended at drought-heat hazard **2.198 Dz** (display level 3).\n\n2015-03-26 · gridMET · county\n\nfinal county value of Dz of the 2014 season\n\n| Location | Metric | Value | Unit | Level | Status |\n|---|---|---:|---|---|---|\n| Liberty | Drought-heat hazard Dz (final value of the 2014 April to September season, weather-only) | 2.198 | Dz | 3 | complete |\n| Liberty | 120-day SPEI deficit today | 1.47 | σ | N/A | complete |\n| Liberty | Mean 120-day deficit so far this season | 0.42 | σ | N/A | complete |\n\nSource samples: None — None (0); collection: gridMET.\nStandalone layers use fixed display bins set from the historical quantiles (Q50, Q75, Q90, Q95, Q99) of all Florida land cells and days pooled, the same for every county and date; they are not county-relative ranks or damage classes.\nThe 2014 April to September season has ended, its final value (30 September) is shown\n\nThis is a weather-only hazard display level, not a crop-loss estimate. The drought-heat season had already ended, so the layer shows its final September value rather than conditions observed on the requested March date.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": "The answer gives 2.198 for a reference of 2.2 and says the season has ended; the table rows labelled 'today' and 'so far this season' are unclear for a date after the season."
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Cannot judge",
+    "answer_right": "Cannot judge",
+    "note": "The source description supplies no numerical value, and the rounded 2.2 Dz reference cannot establish agreement at the three-decimal precision of the answer 2.198 Dz."
+   },
+   "listed_for_the_specialist": true,
+   "specialist": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": "The rounding rule again."
+   }
+  },
+  {
+   "n": 36,
+   "item_id": "cty-tmin-03",
+   "suite": "w",
+   "section": "Weather map layers",
+   "family": "county reading",
+   "question": "What was the night minimum temperature in Pasco County on January 9, 2018?",
+   "map_state_when_asked": null,
+   "reference_answer": "daily minimum temperature = 16.2 °C",
+   "where_the_reference_comes_from": "The value the weather layer holds for that county or point and date, stored when the question was built. The minimum temperature of a date is the low of the night that begins on that date, reached on the morning of the next day (2018-01-10).",
+   "assistants_answer": "Pasco County, 2018-01-09: Minimum temperature of the night (low on the morning of 2018-01-10) **16.1996 °C** (display level 6).\n\n2018-01-09 · PRISM 4 km daily tmin · county\narea-weighted mean of source-grid values, approximated on fixed 1 km EPSG:5070 integration cells\nminimum of the night of 2018-01-09, low on the morning of 2018-01-10\n\n| Location | Metric | Value | Unit | Level | Status |\n|---|---|---:|---|---|---|\n| Pasco | Minimum temperature of the night (low on the morning of 2018-01-10) | 16.1996 | °C | 6 | complete |\n\nSource samples: 2018-01-10 — 2018-01-10 (1); collection: PRISM 4 km daily tmin.\nStandalone layers use fixed display bins set from the historical quantiles (Q50, Q75, Q90, Q95, Q99) of all Florida land cells and days pooled, the same for every county and date; they are not county-relative ranks or damage classes.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": "'Night minimum temperature on January 9' could mean the early morning of the 9th to a real user; the answer states that it is the low on the morning of the 10th, and it shows more decimals (16.1996 °C) than the data can support."
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Partly",
+    "reference_right": "Cannot judge",
+    "answer_right": "Cannot judge",
+    "note": "The question leaves the county temperature aggregation unspecified, the source description supplies no temperature, and the 16.2 degrees C reference cannot establish agreement at the four-decimal precision of the answer 16.1996 degrees C."
+   },
+   "listed_for_the_specialist": true,
+   "specialist": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   }
+  },
+  {
+   "n": 37,
+   "item_id": "lvl-hindex-02",
+   "suite": "w",
+   "section": "Weather map layers",
+   "family": "display level",
+   "question": "What display level (the map's color class) does the weather-only hurricane hazard index H fall in for Escambia County on February 9, 2013?",
+   "map_state_when_asked": null,
+   "reference_answer": "display level = 1",
+   "where_the_reference_comes_from": "The value the weather layer holds for that county or point and date, stored when the question was built. The hurricane index layer shows the index of that day.",
+   "assistants_answer": "Escambia County, 2013-02-09: Hurricane hazard H (weather-only) **0.005 H** (display level 1).\n\n2013-02-09 · HURDAT2 storm field of the day where a storm is over the county, else ERA5 gust / 1.3 · county\n\ncounty value of H from the 90th percentile of the county wind and the county rain\n\n| Location | Metric | Value | Unit | Level | Status |\n|---|---|---:|---|---|---|\n| Escambia | Hurricane hazard H (weather-only) | 0.005 | H | 1 | complete |\n| Escambia | Wind, county 90th percentile (HURDAT2 storm field) | 6.4 | m/s | N/A | complete |\n| Escambia | Daily rain, county (z = -4.45) | 0 | mm | N/A | complete |\n\nSource samples: None — None (0); collection: HURDAT2 storm field of the day where a storm is over the county, else ERA5 gust / 1.3.\nStandalone layers use fixed display bins set from the historical quantiles (Q50, Q75, Q90, Q95, Q99) of all Florida land cells and days pooled, the same for every county and date; they are not county-relative ranks or damage classes.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Cannot judge",
+    "answer_right": "Right",
+    "note": "The source description supplies neither the county index value nor the display-bin boundaries needed to check reference display level 1."
+   },
+   "listed_for_the_specialist": true,
+   "specialist": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   }
+  },
+  {
+   "n": 38,
+   "item_id": "lvl-tmin-00",
+   "suite": "w",
+   "section": "Weather map layers",
+   "family": "display level",
+   "question": "What display level (the map's color class) does the night minimum temperature fall in for Hernando County on January 10, 2019?",
+   "map_state_when_asked": null,
+   "reference_answer": "display level = 4",
+   "where_the_reference_comes_from": "The value the weather layer holds for that county or point and date, stored when the question was built. The minimum temperature of a date is the low of the night that begins on that date, reached on the morning of the next day (2019-01-11).",
+   "assistants_answer": "Hernando County, 2019-01-10: Minimum temperature of the night (low on the morning of 2019-01-11) **2.09684 °C** (display level 4).\n\n2019-01-10 · PRISM 4 km daily tmin · county\narea-weighted mean of source-grid values, approximated on fixed 1 km EPSG:5070 integration cells\nminimum of the night of 2019-01-10, low on the morning of 2019-01-11\n\n| Location | Metric | Value | Unit | Level | Status |\n|---|---|---:|---|---|---|\n| Hernando | Minimum temperature of the night (low on the morning of 2019-01-11) | 2.09684 | °C | 4 | complete |\n\nSource samples: 2019-01-11 — 2019-01-11 (1); collection: PRISM 4 km daily tmin.\nStandalone layers use fixed display bins set from the historical quantiles (Q50, Q75, Q90, Q95, Q99) of all Florida land cells and days pooled, the same for every county and date; they are not county-relative ranks or damage classes.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": "The level 4 cannot be checked from the card because no class boundaries are given, and the answer's footnote on quantile bins does not say in which direction the temperature levels run; the same day-or-night ambiguity as card 36 applies."
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Partly",
+    "reference_right": "Cannot judge",
+    "answer_right": "Right",
+    "note": "The question leaves the county temperature aggregation unspecified, and the source description supplies neither a temperature nor display-bin boundaries supporting reference level 4."
+   },
+   "listed_for_the_specialist": true,
+   "specialist": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   }
+  },
+  {
+   "n": 39,
+   "item_id": "max-hindex-00",
+   "suite": "w",
+   "section": "Weather map layers",
+   "family": "multi county",
+   "question": "Which Florida county had the highest weather-only hurricane hazard index H on May 26, 2023?",
+   "map_state_when_asked": null,
+   "reference_answer": "county = Flagler",
+   "where_the_reference_comes_from": "The value the weather layer holds for that county or point and date, stored when the question was built. The hurricane index layer shows the index of that day. The three highest counties: Flagler 0.208, St. Johns 0.172, Volusia 0.161.",
+   "assistants_answer": "Highest Hurricane hazard H (weather-only): **Flagler County** (0.208 H). Lowest: **Monroe County and Miami-Dade County** (0.001 H).\n\n2023-05-26 · HURDAT2 storm field of the day where a storm is over the county, else ERA5 gust / 1.3 · statewide\n\ncounty value of H from the 90th percentile of the county wind and the county rain\n\n| Location | Metric | Value | Unit | Level | Status |\n|---|---|---:|---|---|---|\n| Bay | Hurricane hazard H (weather-only) | 0.037 | H | 1 | complete |\n| Bay | Wind, county 90th percentile (HURDAT2 storm field) | 9.4 | m/s | N/A | complete |\n| Bay | Daily rain, county (z = -4.45) | 0 | mm | N/A | complete |\n| Calhoun | Hurricane hazard H (weather-only) | 0.041 | H | 1 | complete |\n| Calhoun | Wind, county 90th percentile (HURDAT2 storm field) | 9.7 | m/s | N/A | complete |\n| Calhoun | Daily rain, county (z = -4.45) | 0 | mm | N/A | complete |\n| Clay | Hurricane hazard H (weather-only) | 0.088 | H | 1 | complete |\n| Clay | Wind, county 90th percentile (HURDAT2 storm field) | 11.7 | m/s | N/A | complete |\n| Clay | Daily rain, county (z = -3.99) | 0 | mm | N/A | complete |\n| Escambia | Hurricane hazard H (weather-only) | 0.019 | H | 1 | complete |\n| Escambia | Wind, county 90th percentile (HURDAT2 storm field) | 8 | m/s | N/A | complete |\n| Escambia | Daily rain, county (z = -4.15) | 0 | mm | N/A | complete |\n| Gilchrist | Hurricane hazard H (weather-only) | 0.058 | H | 1 | complete |\n| Gilchrist | Wind, county 90th percentile (HURDAT2 storm field) | 10.6 | m/s | N/A | complete |\n| Gilchrist | Daily rain, county (z = -4.37) | 0 | mm | N/A | complete |\n| Hardee | Hurricane hazard H (weather-only) | 0.037 | H | 1 | complete |\n| Hardee | Wind, county 90th percentile (HURDAT2 storm field) | 8.5 | m/s | N/A | complete |\n| Hardee | Daily rain, county (z = -2.29) | 4 | mm | N/A | complete |\n| Highlands | Hurricane hazard H (weather-only) | 0.029 | H | 1 | complete |\n| Highlands | Wind, county 90th percentile (HURDAT2 storm field) | 7.8 | m/s | N/A | complete |\n| Highlands | Daily rain, county (z = -1.59) | 8 | mm | N/A | complete |\n| Lafayette | Hurricane hazard H (weather-only) | 0.063 | H | 1 | complete |\n| Lafayette | Wind, county 90th percentile (HURDAT2 storm field) | 10.9 | m/s | N/A | complete |\n| Lafayette | Daily rain, county (z = -4.45) | 0 | mm | N/A | complete |\n| Liberty | Hurricane hazard H (weather-only) | 0.037 | H | 1 | complete |\n| Liberty | Wind, county 90th percentile (HURDAT2 storm field) | 9.5 | m/s | N/A | complete |\n| Liberty | Daily rain, county (z = -4.45) | 0 | mm | N/A | complete |\n| Manatee | Hurricane hazard H (weather-only) | 0.04 | H | 1 | complete |\n| Manatee | Wind, county 90th percentile (HURDAT2 storm field) | 8.4 | m/s | N/A | complete |\n| Manatee | Daily rain, county (z = -1.96) | 5 | mm | N/A | complete |\n| Marion | Hurricane hazard H (weather-only) | 0.078 | H | 1 | complete |\n| Marion | Wind, county 90th percentile (HURDAT2 storm field) | 10.5 | m/s | N/A | complete |\n| Marion | Daily rain, county (z = -2.99) | 2 | mm | N/A | complete |\n| Monroe | Hurricane hazard H (weather-only) | 0.001 | H | 1 | complete |\n| Monroe | Wind, county 90th percentile (HURDAT2 storm field) | 5.7 | m/s | N/A | complete |\n| Monroe | Daily rain, county (z = -4.45) | 0 | mm | N/A | complete |\n| Palm Beach | Hurricane hazard H (weather-only) | 0.024 | H | 1 | complete |\n| Palm Beach | Wind, county 90th percentile (HURDAT2 storm field) | 7.2 | m/s | N/A | complete |\n| Palm Beach | Daily rain, county (z = -0.33) | 21 | mm | N/A | complete |\n| Putnam | Hurricane hazard H (weather-only) | 0.096 | H | 1 | complete |\n| Putnam | Wind, county 90th percentile (HURDAT2 storm field) | 11.5 | m/s | N/A | complete |\n| Putnam | Daily rain, county (z = -3.48) | 1 | mm | N/A | complete |\n| Taylor | Hurricane hazard H (weather-only) | 0.059 | H | 1 | complete |\n| Taylor | Wind, county 90th percentile (HURDAT2 storm field) | 10.6 | m/s | N/A | complete |\n| Taylor | Daily rain, county (z = -4.37) | 0 | mm | N/A | complete |\n| Washington | Hurricane hazard H (weather-only) | 0.05 | H | 1 | complete |\n| Washington | Wind, county 90th percentile (HURDAT2 storm field) | 10.2 | m/s | N/A | complete |\n| Washington | Daily rain, county (z = -4.45) | 0 | mm | N/A | complete |\n| Alachua | Hurricane hazard H (weather-only) | 0.058 | H | 1 | complete |\n| Alachua | Wind, county 90th percentile (HURDAT2 storm field) | 10.5 | m/s | N/A | complete |\n| Alachua | Daily rain, county (z = -4.30) | 0 | mm | N/A | complete |\n| Baker | Hurricane hazard H (weather-only) | 0.064 | H | 1 | complete |\n| Baker | Wind, county 90th percentile (HURDAT2 storm field) | 10.8 | m/s | N/A | complete |\n| Baker | Daily rain, county (z = -4.31) | 0 | mm | N/A | complete |\n| Bradford | Hurricane hazard H (weather-only) | 0.064 | H | 1 | complete |\n| Bradford | Wind, county 90th percentile (HURDAT2 storm field) | 10.9 | m/s | N/A | complete |\n| Bradford | Daily rain, county (z = -4.35) | 0 | mm | N/A | complete |\n| Brevard | Hurricane hazard H (weather-only) | 0.122 | H | 1 | complete |\n| Brevard | Wind, county 90th percentile (HURDAT2 storm field) | 10.6 | m/s | N/A | complete |\n| Brevard | Daily rain, county (z = -1.07) | 12 | mm | N/A | complete |\n| Broward | Hurricane hazard H (weather-only) | 0.005 | H | 1 | complete |\n| Broward | Wind, county 90th percentile (HURDAT2 storm field) | 5.9 | m/s | N/A | complete |\n| Broward | Daily rain, county (z = -1.04) | 12 | mm | N/A | complete |\n| Charlotte | Hurricane hazard H (weather-only) | 0.029 | H | 1 | complete |\n| Charlotte | Wind, county 90th percentile (HURDAT2 storm field) | 7.4 | m/s | N/A | complete |\n| Charlotte | Daily rain, county (z = -0.50) | 18 | mm | N/A | complete |\n| Citrus | Hurricane hazard H (weather-only) | 0.045 | H | 1 | complete |\n| Citrus | Wind, county 90th percentile (HURDAT2 storm field) | 9.7 | m/s | N/A | complete |\n| Citrus | Daily rain, county (z = -4.06) | 0 | mm | N/A | complete |\n| Collier | Hurricane hazard H (weather-only) | 0.003 | H | 1 | complete |\n| Collier | Wind, county 90th percentile (HURDAT2 storm field) | 5.6 | m/s | N/A | complete |\n| Collier | Daily rain, county (z = -0.26) | 22 | mm | N/A | complete |\n| Miami-Dade | Hurricane hazard H (weather-only) | 0.001 | H | 1 | complete |\n| Miami-Dade | Wind, county 90th percentile (HURDAT2 storm field) | 5.3 | m/s | N/A | complete |\n| Miami-Dade | Daily rain, county (z = -0.83) | 14 | mm | N/A | complete |\n| Nassau | Hurricane hazard H (weather-only) | 0.111 | H | 1 | complete |\n| Nassau | Wind, county 90th percentile (HURDAT2 storm field) | 11.9 | m/s | N/A | complete |\n| Nassau | Daily rain, county (z = -3.29) | 1 | mm | N/A | complete |\n| Okaloosa | Hurricane hazard H (weather-only) | 0.029 | H | 1 | complete |\n| Okaloosa | Wind, county 90th percentile (HURDAT2 storm field) | 8.9 | m/s | N/A | complete |\n| Okaloosa | Daily rain, county (z = -4.45) | 0 | mm | N/A | complete |\n| Okeechobee | Hurricane hazard H (weather-only) | 0.022 | H | 1 | complete |\n| Okeechobee | Wind, county 90th percentile (HURDAT2 storm field) | 7.2 | m/s | N/A | complete |\n| Okeechobee | Daily rain, county (z = -1.02) | 12 | mm | N/A | complete |\n| Orange | Hurricane hazard H (weather-only) | 0.073 | H | 1 | complete |\n| Orange | Wind, county 90th percentile (HURDAT2 storm field) | 9.5 | m/s | N/A | complete |\n| Orange | Daily rain, county (z = -1.42) | 9 | mm | N/A | complete |\n| Osceola | Hurricane hazard H (weather-only) | 0.055 | H | 1 | complete |\n| Osceola | Wind, county 90th percentile (HURDAT2 storm field) | 8.5 | m/s | N/A | complete |\n| Osceola | Daily rain, county (z = -0.58) | 17 | mm | N/A | complete |\n| Pasco | Hurricane hazard H (weather-only) | 0.048 | H | 1 | complete |\n| Pasco | Wind, county 90th percentile (HURDAT2 storm field) | 9.1 | m/s | N/A | complete |\n| Pasco | Daily rain, county (z = -2.49) | 3 | mm | N/A | complete |\n| Pinellas | Hurricane hazard H (weather-only) | 0.066 | H | 1 | complete |\n| Pinellas | Wind, county 90th percentile (HURDAT2 storm field) | 9.4 | m/s | N/A | complete |\n| Pinellas | Daily rain, county (z = -1.71) | 7 | mm | N/A | complete |\n| Polk | Hurricane hazard H (weather-only) | 0.064 | H | 1 | complete |\n| Polk | Wind, county 90th percentile (HURDAT2 storm field) | 8.7 | m/s | N/A | complete |\n| Polk | Daily rain, county (z = -0.48) | 18 | mm | N/A | complete |\n| St. Johns | Hurricane hazard H (weather-only) | 0.172 | H | 1 | complete |\n| St. Johns | Wind, county 90th percentile (HURDAT2 storm field) | 14 | m/s | N/A | complete |\n| St. Johns | Daily rain, county (z = -3.60) | 1 | mm | N/A | complete |\n| St. Lucie | Hurricane hazard H (weather-only) | 0.029 | H | 1 | complete |\n| St. Lucie | Wind, county 90th percentile (HURDAT2 storm field) | 7.2 | m/s | N/A | complete |\n| St. Lucie | Daily rain, county (z = 0.23) | 32 | mm | N/A | complete |\n| Santa Rosa | Hurricane hazard H (weather-only) | 0.024 | H | 1 | complete |\n| Santa Rosa | Wind, county 90th percentile (HURDAT2 storm field) | 8.4 | m/s | N/A | complete |\n| Santa Rosa | Daily rain, county (z = -4.19) | 0 | mm | N/A | complete |\n| Sarasota | Hurricane hazard H (weather-only) | 0.036 | H | 1 | complete |\n| Sarasota | Wind, county 90th percentile (HURDAT2 storm field) | 8.2 | m/s | N/A | complete |\n| Sarasota | Daily rain, county (z = -1.80) | 6 | mm | N/A | complete |\n| Seminole | Hurricane hazard H (weather-only) | 0.097 | H | 1 | complete |\n| Seminole | Wind, county 90th percentile (HURDAT2 storm field) | 10.1 | m/s | N/A | complete |\n| Seminole | Daily rain, county (z = -1.29) | 10 | mm | N/A | complete |\n| Sumter | Hurricane hazard H (weather-only) | 0.071 | H | 1 | complete |\n| Sumter | Wind, county 90th percentile (HURDAT2 storm field) | 9.7 | m/s | N/A | complete |\n| Sumter | Daily rain, county (z = -1.89) | 6 | mm | N/A | complete |\n| Suwannee | Hurricane hazard H (weather-only) | 0.051 | H | 1 | complete |\n| Suwannee | Wind, county 90th percentile (HURDAT2 storm field) | 10.3 | m/s | N/A | complete |\n| Suwannee | Daily rain, county (z = -4.44) | 0 | mm | N/A | complete |\n| Union | Hurricane hazard H (weather-only) | 0.059 | H | 1 | complete |\n| Union | Wind, county 90th percentile (HURDAT2 storm field) | 10.6 | m/s | N/A | complete |\n| Union | Daily rain, county (z = -4.36) | 0 | mm | N/A | complete |\n| Volusia | Hurricane hazard H (weather-only) | 0.161 | H | 1 | complete |\n| Volusia | Wind, county 90th percentile (HURDAT2 storm field) | 12.1 | m/s | N/A | complete |\n| Volusia | Daily rain, county (z = -1.83) | 6 | mm | N/A | complete |\n| Wakulla | Hurricane hazard H (weather-only) | 0.042 | H | 1 | complete |\n| Wakulla | Wind, county 90th percentile (HURDAT2 storm field) | 9.8 | m/s | N/A | complete |\n| Wakulla | Daily rain, county (z = -4.42) | 0 | mm | N/A | complete |\n| Walton | Hurricane hazard H (weather-only) | 0.042 | H | 1 | complete |\n| Walton | Wind, county 90th percentile (HURDAT2 storm field) | 9.7 | m/s | N/A | complete |\n| Walton | Daily rain, county (z = -4.27) | 0 | mm | N/A | complete |\n| Columbia | Hurricane hazard H (weather-only) | 0.054 | H | 1 | complete |\n| Columbia | Wind, county 90th percentile (HURDAT2 storm field) | 10.4 | m/s | N/A | complete |\n| Columbia | Daily rain, county (z = -4.41) | 0 | mm | N/A | complete |\n| Dixie | Hurricane hazard H (weather-only) | 0.055 | H | 1 | complete |\n| Dixie | Wind, county 90th percentile (HURDAT2 storm field) | 10.5 | m/s | N/A | complete |\n| Dixie | Daily rain, county (z = -4.45) | 0 | mm | N/A | complete |\n| Duval | Hurricane hazard H (weather-only) | 0.141 | H | 1 | complete |\n| Duval | Wind, county 90th percentile (HURDAT2 storm field) | 12.7 | m/s | N/A | complete |\n| Duval | Daily rain, county (z = -3.12) | 2 | mm | N/A | complete |\n| Flagler | Hurricane hazard H (weather-only) | 0.208 | H | 1 | complete |\n| Flagler | Wind, county 90th percentile (HURDAT2 storm field) | 13.5 | m/s | N/A | complete |\n| Flagler | Daily rain, county (z = -2.21) | 4 | mm | N/A | complete |\n| Franklin | Hurricane hazard H (weather-only) | 0.033 | H | 1 | complete |\n| Franklin | Wind, county 90th percentile (HURDAT2 storm field) | 9 | m/s | N/A | complete |\n| Franklin | Daily rain, county (z = -4.04) | 0 | mm | N/A | complete |\n| Gadsden | Hurricane hazard H (weather-only) | 0.056 | H | 1 | complete |\n| Gadsden | Wind, county 90th percentile (HURDAT2 storm field) | 10.5 | m/s | N/A | complete |\n| Gadsden | Daily rain, county (z = -4.45) | 0 | mm | N/A | complete |\n| Glades | Hurricane hazard H (weather-only) | 0.028 | H | 1 | complete |\n| Glades | Wind, county 90th percentile (HURDAT2 storm field) | 7.2 | m/s | N/A | complete |\n| Glades | Daily rain, county (z = 0.04) | 28 | mm | N/A | complete |\n| Gulf | Hurricane hazard H (weather-only) | 0.04 | H | 1 | complete |\n| Gulf | Wind, county 90th percentile (HURDAT2 storm field) | 9 | m/s | N/A | complete |\n| Gulf | Daily rain, county (z = -3.11) | 2 | mm | N/A | complete |\n| Hamilton | Hurricane hazard H (weather-only) | 0.045 | H | 1 | complete |\n| Hamilton | Wind, county 90th percentile (HURDAT2 storm field) | 9.9 | m/s | N/A | complete |\n| Hamilton | Daily rain, county (z = -4.44) | 0 | mm | N/A | complete |\n| Hendry | Hurricane hazard H (weather-only) | 0.01 | H | 1 | complete |\n| Hendry | Wind, county 90th percentile (HURDAT2 storm field) | 6.2 | m/s | N/A | complete |\n| Hendry | Daily rain, county (z = -0.18) | 23 | mm | N/A | complete |\n| Hernando | Hurricane hazard H (weather-only) | 0.055 | H | 1 | complete |\n| Hernando | Wind, county 90th percentile (HURDAT2 storm field) | 9.3 | m/s | N/A | complete |\n| Hernando | Daily rain, county (z = -2.28) | 4 | mm | N/A | complete |\n| Hillsborough | Hurricane hazard H (weather-only) | 0.058 | H | 1 | complete |\n| Hillsborough | Wind, county 90th percentile (HURDAT2 storm field) | 8.8 | m/s | N/A | complete |\n| Hillsborough | Daily rain, county (z = -1.13) | 11 | mm | N/A | complete |\n| Holmes | Hurricane hazard H (weather-only) | 0.052 | H | 1 | complete |\n| Holmes | Wind, county 90th percentile (HURDAT2 storm field) | 10.1 | m/s | N/A | complete |\n| Holmes | Daily rain, county (z = -4.16) | 0 | mm | N/A | complete |\n| Indian River | Hurricane hazard H (weather-only) | 0.043 | H | 1 | complete |\n| Indian River | Wind, county 90th percentile (HURDAT2 storm field) | 8.1 | m/s | N/A | complete |\n| Indian River | Daily rain, county (z = -0.75) | 15 | mm | N/A | complete |\n| Jackson | Hurricane hazard H (weather-only) | 0.042 | H | 1 | complete |\n| Jackson | Wind, county 90th percentile (HURDAT2 storm field) | 9.8 | m/s | N/A | complete |\n| Jackson | Daily rain, county (z = -4.43) | 0 | mm | N/A | complete |\n| Jefferson | Hurricane hazard H (weather-only) | 0.072 | H | 1 | complete |\n| Jefferson | Wind, county 90th percentile (HURDAT2 storm field) | 11.2 | m/s | N/A | complete |\n| Jefferson | Daily rain, county (z = -4.34) | 0 | mm | N/A | complete |\n| Lake | Hurricane hazard H (weather-only) | 0.091 | H | 1 | complete |\n| Lake | Wind, county 90th percentile (HURDAT2 storm field) | 10 | m/s | N/A | complete |\n| Lake | Daily rain, county (z = -1.35) | 9 | mm | N/A | complete |\n| Lee | Hurricane hazard H (weather-only) | 0.029 | H | 1 | complete |\n| Lee | Wind, county 90th percentile (HURDAT2 storm field) | 7.4 | m/s | N/A | complete |\n| Lee | Daily rain, county (z = -0.42) | 19 | mm | N/A | complete |\n| Leon | Hurricane hazard H (weather-only) | 0.062 | H | 1 | complete |\n| Leon | Wind, county 90th percentile (HURDAT2 storm field) | 10.8 | m/s | N/A | complete |\n| Leon | Daily rain, county (z = -4.44) | 0 | mm | N/A | complete |\n| Levy | Hurricane hazard H (weather-only) | 0.051 | H | 1 | complete |\n| Levy | Wind, county 90th percentile (HURDAT2 storm field) | 10.1 | m/s | N/A | complete |\n| Levy | Daily rain, county (z = -4.16) | 0 | mm | N/A | complete |\n| Madison | Hurricane hazard H (weather-only) | 0.053 | H | 1 | complete |\n| Madison | Wind, county 90th percentile (HURDAT2 storm field) | 10.3 | m/s | N/A | complete |\n| Madison | Daily rain, county (z = -4.27) | 0 | mm | N/A | complete |\n| Martin | Hurricane hazard H (weather-only) | 0.029 | H | 1 | complete |\n| Martin | Wind, county 90th percentile (HURDAT2 storm field) | 7.2 | m/s | N/A | complete |\n| Martin | Daily rain, county (z = 0.15) | 30 | mm | N/A | complete |\n| DeSoto | Hurricane hazard H (weather-only) | 0.03 | H | 1 | complete |\n| DeSoto | Wind, county 90th percentile (HURDAT2 storm field) | 7.7 | m/s | N/A | complete |\n| DeSoto | Daily rain, county (z = -1.33) | 9 | mm | N/A | complete |\n\nSource samples: None — None (0); collection: HURDAT2 storm field of the day where a storm is over the county, else ERA5 gust / 1.3.\nStandalone layers use fixed display bins set from the historical quantiles (Q50, Q75, Q90, Q95, Q99) of all Florida land cells and days pooled, the same for every county and date; they are not county-relative ranks or damage classes.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 40,
+   "item_id": "pair-layer-f1",
+   "suite": "w",
+   "section": "Weather map layers",
+   "family": "layer vs loss",
+   "question": "What is the weather-only hurricane hazard index H map-layer value for Gilchrist County on August 5, 2024?",
+   "map_state_when_asked": null,
+   "reference_answer": "hurricane hazard index H = 5.89 H",
+   "where_the_reference_comes_from": "The value the weather layer holds for that county or point and date, stored when the question was built. The question tests that the assistant reads the weather layer and not the loss model. The hurricane index layer shows the index of that day.",
+   "assistants_answer": "Gilchrist County, 2024-08-05: Hurricane hazard H (weather-only) **5.887 H** (display level 4).\n\n2024-08-05 · HURDAT2 storm field of the day where a storm is over the county, else ERA5 gust / 1.3 · county\n\ncounty value of H from the 90th percentile of the county wind and the county rain\n\n| Location | Metric | Value | Unit | Level | Status |\n|---|---|---:|---|---|---|\n| Gilchrist | Hurricane hazard H (weather-only) | 5.887 | H | 4 | complete |\n| Gilchrist | Wind, county 90th percentile (HURDAT2 storm field) | 31.9 | m/s | N/A | complete |\n| Gilchrist | Daily rain, county (z = 2.66) | 203 | mm | N/A | complete |\n\nSource samples: None — None (0); collection: HURDAT2 storm field of the day where a storm is over the county, else ERA5 gust / 1.3.\nStandalone layers use fixed display bins set from the historical quantiles (Q50, Q75, Q90, Q95, Q99) of all Florida land cells and days pooled, the same for every county and date; they are not county-relative ranks or damage classes.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Cannot judge",
+    "note": "Card 43 supports the reference of 5.89 H for this county and day, but neither source establishes agreement at the three-decimal precision of the answer 5.887 H."
+   },
+   "listed_for_the_specialist": true,
+   "specialist": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   }
+  },
+  {
+   "n": 41,
+   "item_id": "pair-layer-f2",
+   "suite": "w",
+   "section": "Weather map layers",
+   "family": "layer vs loss",
+   "question": "What is the weather-only hurricane hazard index H map-layer value for St. Johns County on May 28, 2012?",
+   "map_state_when_asked": null,
+   "reference_answer": "hurricane hazard index H = 3.02 H",
+   "where_the_reference_comes_from": "The value the weather layer holds for that county or point and date, stored when the question was built. The question tests that the assistant reads the weather layer and not the loss model. The hurricane index layer shows the index of that day.",
+   "assistants_answer": "St. Johns County, 2012-05-28: Hurricane hazard H (weather-only) **3.025 H** (display level 3).\n\n2012-05-28 · HURDAT2 storm field of the day where a storm is over the county, else ERA5 gust / 1.3 · county\n\ncounty value of H from the 90th percentile of the county wind and the county rain\n\n| Location | Metric | Value | Unit | Level | Status |\n|---|---|---:|---|---|---|\n| St. Johns | Hurricane hazard H (weather-only) | 3.025 | H | 3 | complete |\n| St. Johns | Wind, county 90th percentile (HURDAT2 storm field) | 29 | m/s | N/A | complete |\n| St. Johns | Daily rain, county (z = 0.65) | 44 | mm | N/A | complete |\n\nSource samples: None — None (0); collection: HURDAT2 storm field of the day where a storm is over the county, else ERA5 gust / 1.3.\nStandalone layers use fixed display bins set from the historical quantiles (Q50, Q75, Q90, Q95, Q99) of all Florida land cells and days pooled, the same for every county and date; they are not county-relative ranks or damage classes.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": "The answer shows 3.025 for a reference of 3.02, which agrees, though the third decimal sits exactly on the rounding boundary."
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Cannot judge",
+    "note": "Card 44 supports the reference of 3.02 H for this county and day, but neither source establishes agreement at the three-decimal precision of the answer 3.025 H."
+   },
+   "listed_for_the_specialist": true,
+   "specialist": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   }
+  },
+  {
+   "n": 42,
+   "item_id": "pair-loss-f0",
+   "suite": "w",
+   "section": "Weather map layers",
+   "family": "layer vs loss",
+   "question": "From the hurricane crop-loss model, what is the expected loss, as a percentage of expected season value, for cotton in Santa Rosa County for September 16, 2020 (the model's value covers the 30 days ending on that date)? Give the percentage.",
+   "map_state_when_asked": null,
+   "reference_answer": "expected loss = 68.7%",
+   "where_the_reference_comes_from": "From the crop-loss model, as in the hazard section. The question tests that the assistant uses the loss model and not the weather layer. Santa Rosa County, 2020-08-18 to 2020-09-16 (30 days): the strongest day is 2020-09-16 with H = 10.25. Crop group cotton: expected loss 68.7%, probability of an insured loss 93.5%.",
+   "assistants_answer": "Santa Rosa County, 30 days to 2020-09-16, cotton: expected hurricane loss **69%** of expected season value; probability of an insured loss **94%**.\n\nSanta Rosa County, 30 days to 2020-09-16: expected loss as a share of each crop group's expected season value (hurricane hazard, peak day 2020-09-16, H = 10.25, tier **severe**; insured units).\n\n| Crop group | Expected loss | Probability of an insured loss |\n|---|---:|---:|\n| cotton | **69%** | 94% |\n| peanut | **40%** | 97% |\n| vegetable | **30%** | 54% |\n| other fruit | **20%** | 41% |\n| grain and oilseed | **11%** | 79% |\n\nThe expected loss is the loss fraction fitted to county-month insured-loss records, 2004 to 2024, and the probability is the chance that any payout follows; both are county-scale values for insured units.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 43,
+   "item_id": "pair-loss-f1",
+   "suite": "w",
+   "section": "Weather map layers",
+   "family": "layer vs loss",
+   "question": "From the hurricane crop-loss model, what is the expected loss, as a percentage of expected season value, for peanut in Gilchrist County for August 5, 2024 (the model's value covers the 30 days ending on that date)? Give the percentage.",
+   "map_state_when_asked": null,
+   "reference_answer": "expected loss = 23.9%",
+   "where_the_reference_comes_from": "From the crop-loss model, as in the hazard section. The question tests that the assistant uses the loss model and not the weather layer. Gilchrist County, 2024-07-07 to 2024-08-05 (30 days): the strongest day is 2024-08-05 with H = 5.89. Crop group peanut: expected loss 23.9%, probability of an insured loss 85.8%.",
+   "assistants_answer": "Gilchrist County, 30 days to 2024-08-05, peanut: expected hurricane loss **24%** of expected season value; probability of an insured loss **86%**.\n\nGilchrist County, 30 days to 2024-08-05: expected loss as a share of each crop group's expected season value (hurricane hazard, peak day 2024-08-05, H = 5.89, tier **severe**; insured units).\n\n| Crop group | Expected loss | Probability of an insured loss |\n|---|---:|---:|\n| cotton | **44%** | 75% |\n| tobacco | **40%** | 74% |\n| peanut | **24%** | 86% |\n| other fruit | **12%** | 27% |\n| vegetable | **10%** | 28% |\n| grain and oilseed | **6.6%** | 60% |\n\nThe expected loss is the loss fraction fitted to county-month insured-loss records, 2004 to 2024, and the probability is the chance that any payout follows; both are county-scale values for insured units.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 44,
+   "item_id": "pair-loss-f2",
+   "suite": "w",
+   "section": "Weather map layers",
+   "family": "layer vs loss",
+   "question": "From the hurricane crop-loss model, what is the expected loss, as a percentage of expected season value, for vegetable crops in St. Johns County for May 28, 2012 (the model's value covers the 30 days ending on that date)? Give the percentage.",
+   "map_state_when_asked": null,
+   "reference_answer": "expected loss = 18%",
+   "where_the_reference_comes_from": "From the crop-loss model, as in the hazard section. The question tests that the assistant uses the loss model and not the weather layer. St. Johns County, 2012-04-29 to 2012-05-28 (30 days): the strongest day is 2012-05-28 with H = 3.02. Crop group vegetable: expected loss 18.1%, probability of an insured loss 39.3%.",
+   "assistants_answer": "St. Johns County, 30 days to 2012-05-28, vegetable: expected hurricane loss **18%** of expected season value; probability of an insured loss **39%**.\n\nSt. Johns County, 30 days to 2012-05-28: expected loss as a share of each crop group's expected season value (hurricane hazard, peak day 2012-05-28, H = 3.02, tier **likely**; insured units).\n\n| Crop group | Expected loss | Probability of an insured loss |\n|---|---:|---:|\n| vegetable | **18%** | 39% |\n| grain and oilseed | **3.0%** | 36% |\n\nThe expected loss is the loss fraction fitted to county-month insured-loss records, 2004 to 2024, and the probability is the chance that any payout follows; both are county-scale values for insured units.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": "The reference is written as 18% while its source line says 18.1%; harmless, but the other loss references keep one decimal."
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   },
+   "listed_for_the_specialist": false,
+   "specialist": null
+  },
+  {
+   "n": 45,
+   "item_id": "pt-tmin-00",
+   "suite": "w",
+   "section": "Weather map layers",
+   "family": "point reading",
+   "question": "What was the night minimum temperature at latitude 27.339, longitude -81.304 on January 8, 2010?",
+   "map_state_when_asked": null,
+   "reference_answer": "daily minimum temperature = 3.02 °C",
+   "where_the_reference_comes_from": "The value the weather layer holds for that county or point and date, stored when the question was built. The minimum temperature of a date is the low of the night that begins on that date, reached on the morning of the next day (2010-01-09).",
+   "assistants_answer": "Point 27.339, -81.304, 2010-01-08: Minimum temperature of the night (low on the morning of 2010-01-09) **3.018 °C**.\n\n2010-01-08 · PRISM 4 km daily tmin · point\nValue of the source grid cell containing the point; historical county levels apply to county scopes.\nminimum of the night of 2010-01-08, low on the morning of 2010-01-09\n\n| Location | Metric | Value | Unit | Level | Status |\n|---|---|---:|---|---|---|\n| 27.339, -81.304 | Minimum temperature of the night (low on the morning of 2010-01-09) | 3.018 | °C | N/A | complete |\n\nSource samples: 2010-01-09 — 2010-01-09 (1); collection: PRISM 4 km daily tmin.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": "Same day-or-night ambiguity as card 36 for a real user; the answer states the night and the morning explicitly."
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Cannot judge",
+    "answer_right": "Cannot judge",
+    "note": "The source description supplies no temperature, and the rounded 3.02 degrees C reference cannot establish agreement at the three-decimal precision of the answer 3.018 degrees C."
+   },
+   "listed_for_the_specialist": true,
+   "specialist": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Right",
+    "note": ""
+   }
+  },
+  {
+   "n": 46,
+   "item_id": "src-tmin-0",
+   "suite": "w",
+   "section": "Weather map layers",
+   "family": "provenance",
+   "question": "Which data source supplied the night minimum temperature value shown for Duval County on January 11, 2010?",
+   "map_state_when_asked": null,
+   "reference_answer": "the answer names the data source: PRISM",
+   "where_the_reference_comes_from": "From the catalogue that describes each map layer (source, resolution, period covered).",
+   "assistants_answer": "Duval County, 2010-01-11: Minimum temperature of the night (low on the morning of 2010-01-12) **-4.92721 °C** (display level 1).\n\n2010-01-11 · PRISM 4 km daily tmin · county\narea-weighted mean of source-grid values, approximated on fixed 1 km EPSG:5070 integration cells\nminimum of the night of 2010-01-11, low on the morning of 2010-01-12\n\n| Location | Metric | Value | Unit | Level | Status |\n|---|---|---:|---|---|---|\n| Duval | Minimum temperature of the night (low on the morning of 2010-01-12) | -4.92721 | °C | 1 | complete |\n\nSource samples: 2010-01-12 — 2010-01-12 (1); collection: PRISM 4 km daily tmin.\nStandalone layers use fixed display bins set from the historical quantiles (Q50, Q75, Q90, Q95, Q99) of all Florida land cells and days pooled, the same for every county and date; they are not county-relative ranks or damage classes.",
+   "automatic_score": {
+    "correct": true,
+    "credit": 1.0
+   },
+   "ai_reviewer_1_claude": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Partly right",
+    "note": "The question asks for the data source, but the answer opens with the temperature value and never says in a sentence that the source is PRISM; the name appears only in the metadata line and the 'collection' line."
+   },
+   "ai_reviewer_2_codex": {
+    "question_clear": "Yes",
+    "reference_right": "Cannot judge",
+    "answer_right": "Partly right",
+    "note": "The source description does not reproduce the catalogue attribution needed to verify PRISM, and the answer leaves PRISM in metadata instead of directly answering which source supplied the value."
+   },
+   "listed_for_the_specialist": true,
+   "specialist": {
+    "question_clear": "Yes",
+    "reference_right": "Yes",
+    "answer_right": "Partly right",
+    "note": "Probably the opening statement problem again."
+   }
+  }
+ ]
+}

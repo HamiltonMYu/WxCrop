@@ -1,0 +1,32 @@
+{
+ "n_county_days": 513957,
+ "tc_positives": 1760,
+ "storm_affected_days": 284,
+ "tc_positives_on_storm_affected_days": 1488,
+ "pm3_days": 814,
+ "tc_positives_pm3": 1719,
+ "deployed (HURDAT on storm days, gust/1.3 otherwise)": {
+  "auc_H_all_days": 0.975,
+  "auc_wind_all_days": 0.974,
+  "auc_H_within_storm_affected_days": 0.928,
+  "auc_H_within_pm3_days": 0.955
+ },
+ "single source: gust/1.3 on all days": {
+  "auc_H_all_days": 0.955,
+  "auc_wind_all_days": 0.946,
+  "auc_H_within_storm_affected_days": 0.915,
+  "auc_H_within_pm3_days": 0.943
+ },
+ "single source: raw gust on all days": {
+  "auc_H_all_days": 0.956,
+  "auc_wind_all_days": 0.946,
+  "auc_H_within_storm_affected_days": 0.916,
+  "auc_H_within_pm3_days": 0.943
+ },
+ "HURDAT only, zero elsewhere": {
+  "auc_H_all_days": 0.917,
+  "auc_wind_all_days": 0.916,
+  "auc_H_within_storm_affected_days": 0.92,
+  "auc_H_within_pm3_days": 0.892
+ }
+}

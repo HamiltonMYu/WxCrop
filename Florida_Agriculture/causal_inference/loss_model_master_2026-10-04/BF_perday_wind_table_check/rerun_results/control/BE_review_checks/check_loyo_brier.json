@@ -1,0 +1,165 @@
+{
+ "n_storm_rows": 1837,
+ "pooled_ratio": 1.018,
+ "storm_spearman": 0.397,
+ "pooled_ratio_ci95_year_bootstrap": [
+  0.86,
+  1.24
+ ],
+ "storm_spearman_ci95_year_bootstrap": [
+  0.27,
+  0.48
+ ],
+ "per_left_out_year": [
+  {
+   "year": 2004,
+   "n": 121,
+   "recorded_d_times_liability_musd": 329.6,
+   "predicted_d_times_liability_musd": 322.8,
+   "ratio": 0.98
+  },
+  {
+   "year": 2005,
+   "n": 160,
+   "recorded_d_times_liability_musd": 225.7,
+   "predicted_d_times_liability_musd": 237.0,
+   "ratio": 1.05
+  },
+  {
+   "year": 2006,
+   "n": 65,
+   "recorded_d_times_liability_musd": 34.8,
+   "predicted_d_times_liability_musd": 21.1,
+   "ratio": 0.61
+  },
+  {
+   "year": 2007,
+   "n": 18,
+   "recorded_d_times_liability_musd": 10.7,
+   "predicted_d_times_liability_musd": 13.6,
+   "ratio": 1.27
+  },
+  {
+   "year": 2008,
+   "n": 86,
+   "recorded_d_times_liability_musd": 13.6,
+   "predicted_d_times_liability_musd": 96.4,
+   "ratio": 7.09
+  },
+  {
+   "year": 2009,
+   "n": 34,
+   "recorded_d_times_liability_musd": 6.9,
+   "predicted_d_times_liability_musd": 5.0,
+   "ratio": 0.72
+  },
+  {
+   "year": 2011,
+   "n": 29,
+   "recorded_d_times_liability_musd": 0.0,
+   "predicted_d_times_liability_musd": 8.5,
+   "ratio": null
+  },
+  {
+   "year": 2012,
+   "n": 122,
+   "recorded_d_times_liability_musd": 62.4,
+   "predicted_d_times_liability_musd": 95.1,
+   "ratio": 1.52
+  },
+  {
+   "year": 2013,
+   "n": 45,
+   "recorded_d_times_liability_musd": 4.8,
+   "predicted_d_times_liability_musd": 16.9,
+   "ratio": 3.52
+  },
+  {
+   "year": 2016,
+   "n": 159,
+   "recorded_d_times_liability_musd": 62.2,
+   "predicted_d_times_liability_musd": 74.1,
+   "ratio": 1.19
+  },
+  {
+   "year": 2017,
+   "n": 116,
+   "recorded_d_times_liability_musd": 252.6,
+   "predicted_d_times_liability_musd": 202.0,
+   "ratio": 0.8
+  },
+  {
+   "year": 2018,
+   "n": 90,
+   "recorded_d_times_liability_musd": 57.9,
+   "predicted_d_times_liability_musd": 52.5,
+   "ratio": 0.91
+  },
+  {
+   "year": 2019,
+   "n": 89,
+   "recorded_d_times_liability_musd": 21.0,
+   "predicted_d_times_liability_musd": 16.7,
+   "ratio": 0.8
+  },
+  {
+   "year": 2020,
+   "n": 129,
+   "recorded_d_times_liability_musd": 82.8,
+   "predicted_d_times_liability_musd": 105.5,
+   "ratio": 1.27
+  },
+  {
+   "year": 2021,
+   "n": 96,
+   "recorded_d_times_liability_musd": 47.1,
+   "predicted_d_times_liability_musd": 30.8,
+   "ratio": 0.65
+  },
+  {
+   "year": 2022,
+   "n": 196,
+   "recorded_d_times_liability_musd": 363.1,
+   "predicted_d_times_liability_musd": 430.3,
+   "ratio": 1.19
+  },
+  {
+   "year": 2023,
+   "n": 57,
+   "recorded_d_times_liability_musd": 33.6,
+   "predicted_d_times_liability_musd": 28.8,
+   "ratio": 0.86
+  },
+  {
+   "year": 2024,
+   "n": 225,
+   "recorded_d_times_liability_musd": 360.1,
+   "predicted_d_times_liability_musd": 247.0,
+   "ratio": 0.69
+  }
+ ],
+ "years_with_at_least_2pct_of_recorded_total": {
+  "n": 10,
+  "share_of_recorded": 0.936,
+  "ratios": {
+   "2004": 0.98,
+   "2005": 1.05,
+   "2012": 1.52,
+   "2016": 1.19,
+   "2017": 0.8,
+   "2018": 0.91,
+   "2020": 1.27,
+   "2021": 0.65,
+   "2022": 1.19,
+   "2024": 0.69
+  }
+ },
+ "payout_probability": {
+  "n_rows_scored": 1660,
+  "share_with_payout": 0.337,
+  "brier_upstream_full_sample": 0.1735,
+  "brier_fully_held_out": 0.1749,
+  "brier_frequency_of_scored_rows": 0.2235,
+  "brier_frequency_from_other_years": 0.2268
+ }
+}

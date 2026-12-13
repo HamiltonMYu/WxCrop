@@ -1,0 +1,565 @@
+{
+  "H1": {
+    "pooled_ratio": 1.2255700253191144,
+    "nonstorm_ratio": 1.3812823161282153,
+    "wRMSE": 0.02796980572852093,
+    "years_beat_zero": 16,
+    "storm_spearman": 0.4610473595466254,
+    "big_within_2x": 0.42748091603053434,
+    "big_under_3x": 54,
+    "band20_25_ratio": 0.7744800577927633,
+    "ev_Charley": 0.6857868714008406,
+    "ev_Irma": 0.6156135490564599,
+    "ev_Michael": 0.5017190941317398,
+    "ev_Ian": 1.0407517595583018,
+    "ev_Milton": 1.0242155349138669
+  },
+  "P1_group_tau": {
+    "pooled_ratio": 1.2203133611873,
+    "nonstorm_ratio": 1.3815742319483566,
+    "wRMSE": 0.028009466554767156,
+    "years_beat_zero": 16,
+    "storm_spearman": 0.4630127328727467,
+    "big_within_2x": 0.4198473282442748,
+    "big_under_3x": 53,
+    "band20_25_ratio": 0.7960926548195718,
+    "ev_Charley": 0.682202607926523,
+    "ev_Irma": 0.6113827931641089,
+    "ev_Michael": 0.5003145368630774,
+    "ev_Ian": 1.0021059629596267,
+    "ev_Milton": 1.0256002525742378
+  },
+  "P2_duration": {
+    "pooled_ratio": 1.229764150697591,
+    "nonstorm_ratio": 1.3835049677387685,
+    "wRMSE": 0.027979144589383075,
+    "years_beat_zero": 16,
+    "storm_spearman": 0.46166992238064986,
+    "big_within_2x": 0.42748091603053434,
+    "big_under_3x": 55,
+    "band20_25_ratio": 0.7620504523618559,
+    "ev_Charley": 0.6737594884872297,
+    "ev_Irma": 0.6359302074938884,
+    "ev_Michael": 0.5028642967230305,
+    "ev_Ian": 1.0422564075062448,
+    "ev_Milton": 1.0238840778474556
+  },
+  "P3_rain_spatial": {
+    "pooled_ratio": 1.234587374569228,
+    "nonstorm_ratio": 1.3976643075670934,
+    "wRMSE": 0.02803591791058013,
+    "years_beat_zero": 16,
+    "storm_spearman": 0.4642089845474526,
+    "big_within_2x": 0.4198473282442748,
+    "big_under_3x": 54,
+    "band20_25_ratio": 0.771562769942026,
+    "ev_Charley": 0.6827579640618349,
+    "ev_Irma": 0.5949791129740555,
+    "ev_Michael": 0.5072668496913803,
+    "ev_Ian": 1.0460383074050108,
+    "ev_Milton": 1.0273391995754615
+  },
+  "P2_duration_perm1": {
+    "pooled_ratio": 1.2239184447442746,
+    "nonstorm_ratio": 1.3898949418555444,
+    "wRMSE": 0.02790468101312953,
+    "years_beat_zero": 16,
+    "storm_spearman": 0.4638811215576343,
+    "big_within_2x": 0.42748091603053434,
+    "big_under_3x": 54,
+    "band20_25_ratio": 0.7590898856191315,
+    "ev_Charley": 0.6743744456573947,
+    "ev_Irma": 0.6122706803472201,
+    "ev_Michael": 0.4968968763711367,
+    "ev_Ian": 1.0427268176236628,
+    "ev_Milton": 1.0255278984984553
+  },
+  "P2_duration_perm2": {
+    "pooled_ratio": 1.2226702387038277,
+    "nonstorm_ratio": 1.3935375220616568,
+    "wRMSE": 0.027980663594770767,
+    "years_beat_zero": 16,
+    "storm_spearman": 0.4632715332621875,
+    "big_within_2x": 0.4198473282442748,
+    "big_under_3x": 55,
+    "band20_25_ratio": 0.7565748133136437,
+    "ev_Charley": 0.6754480263334781,
+    "ev_Irma": 0.5904195524234965,
+    "ev_Michael": 0.502856331946926,
+    "ev_Ian": 1.0395089357132354,
+    "ev_Milton": 1.0248245694009754
+  },
+  "P3_rain_spatial_perm1": {
+    "pooled_ratio": 1.22246915450604,
+    "nonstorm_ratio": 1.4358407714779804,
+    "wRMSE": 0.027858101783639816,
+    "years_beat_zero": 16,
+    "storm_spearman": 0.47051261906915043,
+    "big_within_2x": 0.3969465648854962,
+    "big_under_3x": 53,
+    "band20_25_ratio": 0.7458932989450342,
+    "ev_Charley": 0.6495322614024778,
+    "ev_Irma": 0.5859075633177666,
+    "ev_Michael": 0.4897284219463392,
+    "ev_Ian": 1.0189704209745656,
+    "ev_Milton": 1.020045885772553
+  },
+  "P3_rain_spatial_perm2": {
+    "pooled_ratio": 1.2277712913396155,
+    "nonstorm_ratio": 1.4467595437590075,
+    "wRMSE": 0.02783043281325372,
+    "years_beat_zero": 16,
+    "storm_spearman": 0.47319816780767393,
+    "big_within_2x": 0.4122137404580153,
+    "big_under_3x": 54,
+    "band20_25_ratio": 0.7457693035566462,
+    "ev_Charley": 0.6528355919746638,
+    "ev_Irma": 0.6046498527986652,
+    "ev_Michael": 0.5007944110609732,
+    "ev_Ian": 1.0389479342736456,
+    "ev_Milton": 1.022147606060093
+  },
+  "full_fit": {
+    "H1": {
+      "theta_by_group": {
+        "citrus": {
+          "w_h_p90": 0.2628,
+          "w_era_nontc": 0.1306,
+          "r_max": 0.0459,
+          "r_sum": 0.0098,
+          "r_sum_lag1": 0.0261,
+          "frac_cells_ge_33ms": 0.534,
+          "w_h_max": 0.8374
+        },
+        "sugarcane": {
+          "w_h_p90": 0.019,
+          "w_era_nontc": 0.0349,
+          "r_max": 0.0382,
+          "r_sum": 0.0204,
+          "r_sum_lag1": 0.0984,
+          "frac_cells_ge_33ms": 0.0427,
+          "w_h_max": 0.0669
+        },
+        "peanut": {
+          "w_h_p90": 0.0273,
+          "w_era_nontc": 0.0316,
+          "r_max": 0.0909,
+          "r_sum": 0.1416,
+          "r_sum_lag1": 0.1584,
+          "frac_cells_ge_33ms": 0.0161,
+          "w_h_max": 0.1779
+        },
+        "cotton": {
+          "w_h_p90": 0.0092,
+          "w_era_nontc": 0.0612,
+          "r_max": 0.112,
+          "r_sum": 0.1138,
+          "r_sum_lag1": 0.1584,
+          "frac_cells_ge_33ms": 0.0199,
+          "w_h_max": 0.7637
+        },
+        "grain_oilseed": {
+          "w_h_p90": 0.0054,
+          "w_era_nontc": 0.0077,
+          "r_max": 0.0838,
+          "r_sum": 0.0614,
+          "r_sum_lag1": 0.0409,
+          "frac_cells_ge_33ms": 0.0259,
+          "w_h_max": 0.2529
+        },
+        "tobacco": {
+          "w_h_p90": 0.0212,
+          "w_era_nontc": 0.0101,
+          "r_max": 0.0686,
+          "r_sum": 0.3432,
+          "r_sum_lag1": 0.0308,
+          "frac_cells_ge_33ms": 0.12,
+          "w_h_max": 0.4364
+        },
+        "vegetable": {
+          "w_h_p90": 0.4129,
+          "w_era_nontc": 0.1233,
+          "r_max": 0.2663,
+          "r_sum": 0.0162,
+          "r_sum_lag1": 0.086,
+          "frac_cells_ge_33ms": 0.2111,
+          "w_h_max": 0.0666
+        },
+        "other_fruit": {
+          "w_h_p90": 0.0082,
+          "w_era_nontc": 0.1125,
+          "r_max": 0.0356,
+          "r_sum": 0.0106,
+          "r_sum_lag1": 0.0044,
+          "frac_cells_ge_33ms": 0.2719,
+          "w_h_max": 0.0296
+        }
+      },
+      "tau": {
+        "w_h_p90": 13.601,
+        "w_era_nontc": 15.965,
+        "r_max": 27.014,
+        "r_sum": 99.084,
+        "r_sum_lag1": 99.521,
+        "frac_cells_ge_33ms": 0.0,
+        "w_h_max": 19.633
+      }
+    },
+    "P1_group_tau": {
+      "theta_by_group": {
+        "citrus": {
+          "w_h_p90": 0.0026,
+          "w_era_nontc": 0.1342,
+          "r_max": 0.0471,
+          "r_sum": 0.0103,
+          "r_sum_lag1": 0.0294,
+          "frac_cells_ge_33ms": 0.5818,
+          "w_h_max": 1.0208
+        },
+        "sugarcane": {
+          "w_h_p90": 0.0028,
+          "w_era_nontc": 0.0355,
+          "r_max": 0.0396,
+          "r_sum": 0.0211,
+          "r_sum_lag1": 0.0979,
+          "frac_cells_ge_33ms": 0.0439,
+          "w_h_max": 0.0818
+        },
+        "peanut": {
+          "w_h_p90": 0.0028,
+          "w_era_nontc": 0.0329,
+          "r_max": 0.0923,
+          "r_sum": 0.144,
+          "r_sum_lag1": 0.1585,
+          "frac_cells_ge_33ms": 0.0159,
+          "w_h_max": 0.2056
+        },
+        "cotton": {
+          "w_h_p90": 0.0027,
+          "w_era_nontc": 0.0577,
+          "r_max": 0.1138,
+          "r_sum": 0.1202,
+          "r_sum_lag1": 0.1589,
+          "frac_cells_ge_33ms": 0.0202,
+          "w_h_max": 0.7917
+        },
+        "grain_oilseed": {
+          "w_h_p90": 0.0027,
+          "w_era_nontc": 0.0073,
+          "r_max": 0.0835,
+          "r_sum": 0.0612,
+          "r_sum_lag1": 0.0395,
+          "frac_cells_ge_33ms": 0.0222,
+          "w_h_max": 0.2766
+        },
+        "tobacco": {
+          "w_h_p90": 0.0029,
+          "w_era_nontc": 0.0113,
+          "r_max": 0.0657,
+          "r_sum": 0.3499,
+          "r_sum_lag1": 0.0302,
+          "frac_cells_ge_33ms": 0.0942,
+          "w_h_max": 0.5267
+        },
+        "vegetable": {
+          "w_h_p90": 0.0027,
+          "w_era_nontc": 0.1217,
+          "r_max": 0.269,
+          "r_sum": 0.0152,
+          "r_sum_lag1": 0.0865,
+          "frac_cells_ge_33ms": 0.2285,
+          "w_h_max": 0.5056
+        },
+        "other_fruit": {
+          "w_h_p90": 0.0025,
+          "w_era_nontc": 0.1065,
+          "r_max": 0.0334,
+          "r_sum": 0.0103,
+          "r_sum_lag1": 0.0041,
+          "frac_cells_ge_33ms": 0.2748,
+          "w_h_max": 0.0374
+        }
+      },
+      "tau": {
+        "w_h_p90": 21.551,
+        "w_era_nontc": 15.966,
+        "r_max": 27.02,
+        "r_sum": 100.683,
+        "r_sum_lag1": 99.53,
+        "frac_cells_ge_33ms": 0.009,
+        "w_h_max": 18.183
+      },
+      "tau_by_group": {
+        "citrus": {
+          "w_h_p90": 21.931158274579122,
+          "w_era_nontc": 15.965913013470225,
+          "r_max": 27.020264286151725,
+          "r_sum": 100.08386015985309,
+          "r_sum_lag1": 99.52959698032258,
+          "frac_cells_ge_33ms": 0.006442886308066918,
+          "w_h_max": 17.235381357907652
+        },
+        "sugarcane": {
+          "w_h_p90": 21.582140921100713,
+          "w_era_nontc": 15.965970961706388,
+          "r_max": 27.02006217885568,
+          "r_sum": 100.66437292173815,
+          "r_sum_lag1": 99.52969137820342,
+          "frac_cells_ge_33ms": 0.009496492600581108,
+          "w_h_max": 18.879858887550494
+        },
+        "peanut": {
+          "w_h_p90": 21.74213048991551,
+          "w_era_nontc": 15.965893825128251,
+          "r_max": 27.01973647625835,
+          "r_sum": 99.90755219347845,
+          "r_sum_lag1": 99.52813209598769,
+          "frac_cells_ge_33ms": 0.009672522037498625,
+          "w_h_max": 19.08234206262867
+        },
+        "cotton": {
+          "w_h_p90": 21.249721494525325,
+          "w_era_nontc": 15.965981171422904,
+          "r_max": 27.02008243619939,
+          "r_sum": 104.92660650887211,
+          "r_sum_lag1": 99.52974339608674,
+          "frac_cells_ge_33ms": 0.009618504842500356,
+          "w_h_max": 19.97035954993282
+        },
+        "grain_oilseed": {
+          "w_h_p90": 21.86797836154865,
+          "w_era_nontc": 15.965991214733602,
+          "r_max": 27.01984576523856,
+          "r_sum": 100.52094752992315,
+          "r_sum_lag1": 99.5288009087051,
+          "frac_cells_ge_33ms": 0.009600473082804293,
+          "w_h_max": 20.331585721118806
+        },
+        "tobacco": {
+          "w_h_p90": 21.598521259817723,
+          "w_era_nontc": 15.96597347804009,
+          "r_max": 27.020150727423122,
+          "r_sum": 100.79401880717133,
+          "r_sum_lag1": 99.52992904920326,
+          "frac_cells_ge_33ms": 0.009419580417427298,
+          "w_h_max": 20.464956033501544
+        },
+        "vegetable": {
+          "w_h_p90": 21.79879867043056,
+          "w_era_nontc": 15.966041242603966,
+          "r_max": 27.020995108603884,
+          "r_sum": 101.6577916900971,
+          "r_sum_lag1": 99.53113370881196,
+          "frac_cells_ge_33ms": 0.009447963112975032,
+          "w_h_max": 14.64574420145207
+        },
+        "other_fruit": {
+          "w_h_p90": 22.134935471502317,
+          "w_era_nontc": 15.966006325308912,
+          "r_max": 27.020009835592223,
+          "r_sum": 100.56194445333219,
+          "r_sum_lag1": 99.53039810769398,
+          "frac_cells_ge_33ms": 0.009791711985429774,
+          "w_h_max": 19.2251971671464
+        }
+      }
+    },
+    "P2_duration": {
+      "theta_by_group": {
+        "citrus": {
+          "w_h_p90": 0.2287,
+          "w_era_nontc": 0.1358,
+          "r_max": 0.0458,
+          "r_sum": 0.0128,
+          "r_sum_lag1": 0.0287,
+          "frac_cells_ge_33ms": 0.563,
+          "w_h_max": 0.8128,
+          "h18_p90": 0.0
+        },
+        "sugarcane": {
+          "w_h_p90": 0.0547,
+          "w_era_nontc": 0.0339,
+          "r_max": 0.0375,
+          "r_sum": 0.0207,
+          "r_sum_lag1": 0.0925,
+          "frac_cells_ge_33ms": 0.0398,
+          "w_h_max": 0.0349,
+          "h18_p90": 0.0
+        },
+        "peanut": {
+          "w_h_p90": 0.1103,
+          "w_era_nontc": 0.0322,
+          "r_max": 0.0933,
+          "r_sum": 0.1415,
+          "r_sum_lag1": 0.1586,
+          "frac_cells_ge_33ms": 0.0164,
+          "w_h_max": 0.0859,
+          "h18_p90": 0.0
+        },
+        "cotton": {
+          "w_h_p90": 0.7339,
+          "w_era_nontc": 0.0623,
+          "r_max": 0.1165,
+          "r_sum": 0.1142,
+          "r_sum_lag1": 0.1608,
+          "frac_cells_ge_33ms": 0.0194,
+          "w_h_max": 0.0353,
+          "h18_p90": 0.0
+        },
+        "grain_oilseed": {
+          "w_h_p90": 0.2509,
+          "w_era_nontc": 0.0077,
+          "r_max": 0.0847,
+          "r_sum": 0.061,
+          "r_sum_lag1": 0.0403,
+          "frac_cells_ge_33ms": 0.0224,
+          "w_h_max": 0.0123,
+          "h18_p90": 0.0
+        },
+        "tobacco": {
+          "w_h_p90": 0.4168,
+          "w_era_nontc": 0.01,
+          "r_max": 0.0686,
+          "r_sum": 0.3424,
+          "r_sum_lag1": 0.0311,
+          "frac_cells_ge_33ms": 0.0951,
+          "w_h_max": 0.0648,
+          "h18_p90": 0.0
+        },
+        "vegetable": {
+          "w_h_p90": 0.0388,
+          "w_era_nontc": 0.1214,
+          "r_max": 0.2726,
+          "r_sum": 0.0186,
+          "r_sum_lag1": 0.0893,
+          "frac_cells_ge_33ms": 0.1736,
+          "w_h_max": 0.5367,
+          "h18_p90": 0.0
+        },
+        "other_fruit": {
+          "w_h_p90": 0.0244,
+          "w_era_nontc": 0.1121,
+          "r_max": 0.036,
+          "r_sum": 0.0106,
+          "r_sum_lag1": 0.0043,
+          "frac_cells_ge_33ms": 0.2704,
+          "w_h_max": 0.0167,
+          "h18_p90": 0.0
+        }
+      },
+      "tau": {
+        "w_h_p90": 19.846,
+        "w_era_nontc": 15.965,
+        "r_max": 27.231,
+        "r_sum": 99.084,
+        "r_sum_lag1": 99.522,
+        "frac_cells_ge_33ms": 0.0,
+        "w_h_max": 16.601,
+        "h18_p90": 3.795
+      }
+    },
+    "P3_rain_spatial": {
+      "theta_by_group": {
+        "citrus": {
+          "w_h_p90": 0.3857,
+          "w_era_nontc": 0.1348,
+          "r_max": 0.02,
+          "r_sum": 0.0055,
+          "r_sum_lag1": 0.0299,
+          "frac_cells_ge_33ms": 0.5476,
+          "w_h_max": 0.6793,
+          "r50_max": 0.0219,
+          "r_bmax": 0.0287
+        },
+        "sugarcane": {
+          "w_h_p90": 0.066,
+          "w_era_nontc": 0.0349,
+          "r_max": 0.0263,
+          "r_sum": 0.0193,
+          "r_sum_lag1": 0.1097,
+          "frac_cells_ge_33ms": 0.0426,
+          "w_h_max": 0.0307,
+          "r50_max": 0.018,
+          "r_bmax": 0.0204
+        },
+        "peanut": {
+          "w_h_p90": 0.1331,
+          "w_era_nontc": 0.0328,
+          "r_max": 0.0703,
+          "r_sum": 0.1357,
+          "r_sum_lag1": 0.1578,
+          "frac_cells_ge_33ms": 0.0171,
+          "w_h_max": 0.0531,
+          "r50_max": 0.0304,
+          "r_bmax": 0.0255
+        },
+        "cotton": {
+          "w_h_p90": 0.7649,
+          "w_era_nontc": 0.0638,
+          "r_max": 0.1035,
+          "r_sum": 0.108,
+          "r_sum_lag1": 0.1625,
+          "frac_cells_ge_33ms": 0.0192,
+          "w_h_max": 0.0239,
+          "r50_max": 0.0209,
+          "r_bmax": 0.0168
+        },
+        "grain_oilseed": {
+          "w_h_p90": 0.2507,
+          "w_era_nontc": 0.005,
+          "r_max": 0.0327,
+          "r_sum": 0.0482,
+          "r_sum_lag1": 0.029,
+          "frac_cells_ge_33ms": 0.0203,
+          "w_h_max": 0.0076,
+          "r50_max": 0.1474,
+          "r_bmax": 0.0053
+        },
+        "tobacco": {
+          "w_h_p90": 0.4498,
+          "w_era_nontc": 0.0088,
+          "r_max": 0.0369,
+          "r_sum": 0.3406,
+          "r_sum_lag1": 0.0282,
+          "frac_cells_ge_33ms": 0.1138,
+          "w_h_max": 0.0466,
+          "r50_max": 0.0179,
+          "r_bmax": 0.0266
+        },
+        "vegetable": {
+          "w_h_p90": 0.0436,
+          "w_era_nontc": 0.1221,
+          "r_max": 0.1794,
+          "r_sum": 0.0148,
+          "r_sum_lag1": 0.0878,
+          "frac_cells_ge_33ms": 0.1964,
+          "w_h_max": 0.5196,
+          "r50_max": 0.0099,
+          "r_bmax": 0.0979
+        },
+        "other_fruit": {
+          "w_h_p90": 0.0259,
+          "w_era_nontc": 0.102,
+          "r_max": 0.0143,
+          "r_sum": 0.0086,
+          "r_sum_lag1": 0.004,
+          "frac_cells_ge_33ms": 0.2666,
+          "w_h_max": 0.0132,
+          "r50_max": 0.0155,
+          "r_bmax": 0.0204
+        }
+      },
+      "tau": {
+        "w_h_p90": 20.437,
+        "w_era_nontc": 15.965,
+        "r_max": 27.015,
+        "r_sum": 99.092,
+        "r_sum_lag1": 99.521,
+        "frac_cells_ge_33ms": 0.001,
+        "w_h_max": 15.927,
+        "r50_max": 64.578,
+        "r_bmax": 41.487
+      }
+    }
+  }
+}

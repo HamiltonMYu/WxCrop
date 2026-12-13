@@ -1,0 +1,8 @@
+{"written_before_run": "2026-10-09",
+ "question": "Does the design-based wind treatment effect (T = p90 dose >= 25 m/s) vary with antecedent/concurrent moisture? (heterogeneous-effect DiD; the design-based counterpart of the parametric interaction test in U_zero_inflated/ablate_interactions.py)",
+ "sample": "FL only (moderators exist only for FL): county x crop group x loss month panel from ../panel_county_group_month.csv.gz, 2004-2024",
+ "moderators": {"r_max": "county-mean max daily rain in month (AORC)", "r_sum_lag1": "previous-month total rain (AORC)", "sm1_p90_max": "NWM 1 km layer-1 soil moisture county p90, month max", "sat_days_l1": "days with saturated layer-1 soil in previous month", "r_sum": "month total rain"},
+ "specs": ["continuous: y ~ T + Z + T*Z with Z standardized on the FL panel (mean 0, sd 1); report beta_TZ with cluster CI (state x year)", "stratified: ATT within terciles of Z among treated months (Z terciles computed over all FL county-months); report ATT per tercile with CI"],
+ "outcome": "d_w (liability-weighted), fixed effects county x group and month (state x loss_ym), weights liability, clusters state x year",
+ "acceptance": "an interaction exists if beta_TZ CI excludes 0 AND tercile ATTs are ordered monotonically with non-overlapping CIs between bottom and top tercile; otherwise: wind effect is additive in moisture at this resolution, consistent with U",
+ "no_tuning": "moderators fixed to the five listed; no threshold or transform search"}

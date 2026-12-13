@@ -1,0 +1,122 @@
+{
+ "wind_rule": "best-track field by UTC day (county p90) where above zero, ERA5 gust / 1.3 elsewhere",
+ "tier_table_bins": {
+  "[0.0, 0.1)": {
+   "n": 2723,
+   "p_claim": 0.171,
+   "p_claim_gt100k": 0.063
+  },
+  "[0.1, 0.25)": {
+   "n": 3471,
+   "p_claim": 0.156,
+   "p_claim_gt100k": 0.066
+  },
+  "[0.25, 0.5)": {
+   "n": 2313,
+   "p_claim": 0.174,
+   "p_claim_gt100k": 0.073
+  },
+  "[0.5, 1.0)": {
+   "n": 1016,
+   "p_claim": 0.19,
+   "p_claim_gt100k": 0.076
+  },
+  "[1.0, 2.0)": {
+   "n": 366,
+   "p_claim": 0.333,
+   "p_claim_gt100k": 0.172
+  },
+  "[2.0, 4.0)": {
+   "n": 169,
+   "p_claim": 0.538,
+   "p_claim_gt100k": 0.331
+  },
+  "[4.0, 100.0)": {
+   "n": 150,
+   "p_claim": 0.807,
+   "p_claim_gt100k": 0.633
+  }
+ },
+ "tier_table": {
+  "baseline": {
+   "n": 9523,
+   "p_claim": 0.168,
+   "p_claim_gt100k": 0.068
+  },
+  "elevated": {
+   "n": 366,
+   "p_claim": 0.333,
+   "p_claim_gt100k": 0.172
+  },
+  "likely": {
+   "n": 169,
+   "p_claim": 0.538,
+   "p_claim_gt100k": 0.331
+  },
+  "severe": {
+   "n": 150,
+   "p_claim": 0.807,
+   "p_claim_gt100k": 0.633
+  },
+  "months_with_H_below_0.1": {
+   "n": 2723,
+   "p_claim": 0.171,
+   "p_claim_gt100k": 0.063
+  }
+ },
+ "H_month_max_quantiles_wind_ge_17.5": {
+  "n_county_months": 1911,
+  "p50": 1.16,
+  "p75": 2.19,
+  "p90": 4.35
+ },
+ "case_day_2022-09-28": {
+  "DeSoto": {
+   "H_day": 27.933,
+   "H_window_max": 27.933,
+   "peak_day": "2022-09-28",
+   "tier": {
+    "level": "severe",
+    "basis": "81% of county-months at this level had insured weather losses, 66% above $100k",
+    "thresholds": {
+     "elevated": 1.0,
+     "likely": 2.0,
+     "severe": 4.0
+    }
+   },
+   "tier_on_date": {
+    "level": "severe",
+    "basis": "81% of county-months at this level had insured weather losses, 66% above $100k"
+   },
+   "wind_ms_day": 62.8,
+   "citrus": {
+    "expected_loss_fraction_insurance_scale": 0.8317,
+    "S_production_scale": 0.5041,
+    "claim_probability": 0.983,
+    "insured_share": 2.484,
+    "loss_cost_of_S": 0.682,
+    "expected_production_loss_usd": 14554444.465109983
+   }
+  },
+  "Jackson": {
+   "H_day": 0.167,
+   "H_window_max": 0.167,
+   "peak_day": "2022-09-28",
+   "tier": {
+    "level": "baseline",
+    "basis": "no different from months without a storm (16% background claim rate)",
+    "thresholds": {
+     "elevated": 1.0,
+     "likely": 2.0,
+     "severe": 4.0
+    }
+   },
+   "tier_on_date": {
+    "level": "baseline",
+    "basis": "no different from months without a storm (16% background claim rate)"
+   },
+   "wind_ms_day": 14.8,
+   "citrus": null
+  }
+ }
+}

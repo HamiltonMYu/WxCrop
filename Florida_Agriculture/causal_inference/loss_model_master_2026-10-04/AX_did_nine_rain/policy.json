@@ -1,0 +1,9 @@
+{
+ "written_before_run": "2026-10-22",
+ "question": "Does the hurricane wind effect on insured losses grow with rain in the nine-state panel of AB_did_causal, as it does in Florida (AB section 6: wind x continuous rain +0.066, within-county permutation p<0.005)? Does the Florida-fitted index H, applied to the nine states, give treatment effects consistent with the wind-only treatment?",
+ "rain": "gridMET daily precipitation (4 km, THREDDS), county mean over all grid cells whose centre lies in the county (Census cb_2023 5m), county-month maximum of the daily mean, 2004-2024. The Florida analyses used AORC with an agricultural mask; gridMET is used here because it is daily, CONUS-wide and already used for the dry-heat index. Rain is standardised as z(log1p) over the panel rows of each sample.",
+ "panel": "AB_did_causal/panel_county_group_month.csv.gz (nine states, 344,992 rows), fixed effects county x group and state x month, clustered by state x year, weights liability, outcome d_w.",
+ "tests": ["T + zr + T*zr (T = county wind dose >= 25 m/s)", "T + zr + zw + T*zr + T*zw, with zw = z(log1p wind)", "samples: nine states, five states FL GA NC SC AL, Florida", "within-county permutation of zr, 200 draws, p two-sided on |coefficient|", "H = ((w - 4.73)+/15)^2 exp(0.221 zr) with the Florida parameters, T_H = 1[H >= 2], ATT and tier dose response, same fixed effects"],
+ "acceptance": "T*zr coefficient positive with permutation p < 0.05 in the nine- and five-state samples, and H-based ATT within the interval of the wind-only ATT; if either fails, the nine-state wind check is not added to the Discussion.",
+ "no_tuning": "thresholds, samples and specification are fixed here."
+}

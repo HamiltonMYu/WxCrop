@@ -1,0 +1,35 @@
+{
+  "status": "research_candidate",
+  "formula": "((1+w)*(1+r)*(1+h)*(1+d)-1)/15",
+  "terms": [
+    "w",
+    "r",
+    "h",
+    "d",
+    "wr",
+    "wh",
+    "wd",
+    "rh",
+    "rd",
+    "hd",
+    "wrh",
+    "wrd",
+    "whd",
+    "rhd",
+    "wrhd"
+  ],
+  "normalization": "factor divided by common reference Q95, no clipping",
+  "reference_years": [
+    2004,
+    2021
+  ],
+  "q95": {
+    "w": 14.845597722547497,
+    "r": 19.006534842237127,
+    "h": 1.3348144671819284,
+    "d": 11.683059081795705
+  },
+  "support": "county day, same-day terms before temporal sum; NOT parcel joint exposure",
+  "loss_validation": "4 later report events positive; weak monthly payouts; development only",
+  "deployed": false
+}

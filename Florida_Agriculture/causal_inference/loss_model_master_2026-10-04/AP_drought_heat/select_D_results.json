@@ -1,0 +1,254 @@
+{
+ "zdef30": {
+  "usdm_D2_auc": 0.688,
+  "spearman_dsci": 0.357,
+  "rma_claim_by_quintile": [
+   0.071,
+   0.106,
+   0.106,
+   0.125,
+   0.15
+  ],
+  "rma_claim_auc": 0.574
+ },
+ "spei30": {
+  "usdm_D2_auc": 0.708,
+  "spearman_dsci": 0.404,
+  "rma_claim_by_quintile": [
+   0.063,
+   0.093,
+   0.119,
+   0.109,
+   0.176
+  ],
+  "rma_claim_auc": 0.605
+ },
+ "spi30": {
+  "usdm_D2_auc": 0.682,
+  "spearman_dsci": 0.372,
+  "rma_claim_by_quintile": [
+   0.066,
+   0.085,
+   0.107,
+   0.132,
+   0.168
+  ],
+  "rma_claim_auc": 0.607
+ },
+ "zdef30_x_heat": {
+  "usdm_D2_auc": 0.702,
+  "spearman_dsci": 0.367,
+  "rma_claim_by_quintile": [
+   0.073,
+   0.099,
+   0.105,
+   0.109,
+   0.173
+  ],
+  "rma_claim_auc": 0.591
+ },
+ "zdef30_x_vpd": {
+  "usdm_D2_auc": 0.705,
+  "spearman_dsci": 0.377,
+  "rma_claim_by_quintile": [
+   0.071,
+   0.106,
+   0.103,
+   0.128,
+   0.151
+  ],
+  "rma_claim_auc": 0.578
+ },
+ "zdef30_plus_heat": {
+  "usdm_D2_auc": 0.708,
+  "spearman_dsci": 0.364,
+  "rma_claim_by_quintile": [
+   0.075,
+   0.096,
+   0.106,
+   0.118,
+   0.166
+  ],
+  "rma_claim_auc": 0.591
+ },
+ "heat30_only": {
+  "usdm_D2_auc": 0.619,
+  "spearman_dsci": 0.18,
+  "rma_claim_by_quintile": [
+   0.052,
+   0.065,
+   0.09,
+   0.183,
+   0.169
+  ],
+  "rma_claim_auc": 0.646
+ },
+ "zdef60": {
+  "usdm_D2_auc": 0.76,
+  "spearman_dsci": 0.471,
+  "rma_claim_by_quintile": [
+   0.085,
+   0.105,
+   0.114,
+   0.118,
+   0.138
+  ],
+  "rma_claim_auc": 0.547
+ },
+ "spei60": {
+  "usdm_D2_auc": 0.807,
+  "spearman_dsci": 0.576,
+  "rma_claim_by_quintile": [
+   0.06,
+   0.102,
+   0.125,
+   0.124,
+   0.149
+  ],
+  "rma_claim_auc": 0.584
+ },
+ "spi60": {
+  "usdm_D2_auc": 0.781,
+  "spearman_dsci": 0.544,
+  "rma_claim_by_quintile": [
+   0.063,
+   0.098,
+   0.122,
+   0.126,
+   0.15
+  ],
+  "rma_claim_auc": 0.585
+ },
+ "zdef60_x_heat": {
+  "usdm_D2_auc": 0.769,
+  "spearman_dsci": 0.478,
+  "rma_claim_by_quintile": [
+   0.085,
+   0.101,
+   0.101,
+   0.107,
+   0.165
+  ],
+  "rma_claim_auc": 0.564
+ },
+ "zdef60_x_vpd": {
+  "usdm_D2_auc": 0.774,
+  "spearman_dsci": 0.486,
+  "rma_claim_by_quintile": [
+   0.085,
+   0.103,
+   0.113,
+   0.121,
+   0.137
+  ],
+  "rma_claim_auc": 0.551
+ },
+ "zdef60_plus_heat": {
+  "usdm_D2_auc": 0.764,
+  "spearman_dsci": 0.454,
+  "rma_claim_by_quintile": [
+   0.095,
+   0.103,
+   0.096,
+   0.114,
+   0.152
+  ],
+  "rma_claim_auc": 0.558
+ },
+ "heat60_only": {
+  "usdm_D2_auc": 0.629,
+  "spearman_dsci": 0.205,
+  "rma_claim_by_quintile": [
+   0.066,
+   0.053,
+   0.122,
+   0.173,
+   0.145
+  ],
+  "rma_claim_auc": 0.616
+ },
+ "zdef90": {
+  "usdm_D2_auc": 0.795,
+  "spearman_dsci": 0.513,
+  "rma_claim_by_quintile": [
+   0.083,
+   0.108,
+   0.118,
+   0.124,
+   0.126
+  ],
+  "rma_claim_auc": 0.542
+ },
+ "spei90": {
+  "usdm_D2_auc": 0.847,
+  "spearman_dsci": 0.65,
+  "rma_claim_by_quintile": [
+   0.077,
+   0.086,
+   0.129,
+   0.114,
+   0.153
+  ],
+  "rma_claim_auc": 0.575
+ },
+ "spi90": {
+  "usdm_D2_auc": 0.826,
+  "spearman_dsci": 0.62,
+  "rma_claim_by_quintile": [
+   0.071,
+   0.101,
+   0.12,
+   0.123,
+   0.143
+  ],
+  "rma_claim_auc": 0.568
+ },
+ "zdef90_x_heat": {
+  "usdm_D2_auc": 0.801,
+  "spearman_dsci": 0.518,
+  "rma_claim_by_quintile": [
+   0.083,
+   0.109,
+   0.106,
+   0.115,
+   0.146
+  ],
+  "rma_claim_auc": 0.556
+ },
+ "zdef90_x_vpd": {
+  "usdm_D2_auc": 0.806,
+  "spearman_dsci": 0.525,
+  "rma_claim_by_quintile": [
+   0.083,
+   0.108,
+   0.122,
+   0.111,
+   0.136
+  ],
+  "rma_claim_auc": 0.547
+ },
+ "zdef90_plus_heat": {
+  "usdm_D2_auc": 0.791,
+  "spearman_dsci": 0.48,
+  "rma_claim_by_quintile": [
+   0.098,
+   0.109,
+   0.098,
+   0.116,
+   0.138
+  ],
+  "rma_claim_auc": 0.542
+ },
+ "heat90_only": {
+  "usdm_D2_auc": 0.638,
+  "spearman_dsci": 0.21,
+  "rma_claim_by_quintile": [
+   0.094,
+   0.033,
+   0.143,
+   0.165,
+   0.124
+  ],
+  "rma_claim_auc": 0.586
+ }
+}

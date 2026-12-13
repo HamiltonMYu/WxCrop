@@ -1,0 +1,125 @@
+{
+  "source": "FSAID12_2023_June2025_Final.gdb",
+  "layer": "FSAID12_2023_ALG_Final",
+  "base_year": 2023,
+  "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "groups": [
+    [
+      "Polk",
+      "Citrus",
+      [
+        72,
+        212
+      ]
+    ],
+    [
+      "Polk",
+      "Fallow_Citrus",
+      [
+        61
+      ]
+    ],
+    [
+      "PalmBeach",
+      "Sugarcane",
+      [
+        45
+      ]
+    ],
+    [
+      "Jackson",
+      "Peanuts",
+      [
+        10
+      ]
+    ],
+    [
+      "Jackson",
+      "Cotton",
+      [
+        2
+      ]
+    ]
+  ],
+  "selection": "3 deterministic acreage rank quartiles per county/crop, 10-500 official acres, chosen before inspecting CDL/CSB",
+  "ids": [
+    "ALG_134983",
+    "ALG_120721",
+    "ALG_134828",
+    "ALG_82281",
+    "ALG_134170",
+    "ALG_133852",
+    "ALG_119906",
+    "ALG_119188",
+    "ALG_118979",
+    "ALG_157814",
+    "ALG_145785",
+    "ALG_158871",
+    "ALG_156066",
+    "ALG_1567032019",
+    "ALG_148042"
+  ],
+  "expected_codes": {
+    "ALG_134983": [
+      72,
+      212
+    ],
+    "ALG_120721": [
+      72,
+      212
+    ],
+    "ALG_134828": [
+      72,
+      212
+    ],
+    "ALG_82281": [
+      61
+    ],
+    "ALG_134170": [
+      61
+    ],
+    "ALG_133852": [
+      61
+    ],
+    "ALG_119906": [
+      45
+    ],
+    "ALG_119188": [
+      45
+    ],
+    "ALG_118979": [
+      45
+    ],
+    "ALG_157814": [
+      10
+    ],
+    "ALG_145785": [
+      10
+    ],
+    "ALG_158871": [
+      10
+    ],
+    "ALG_156066": [
+      2
+    ],
+    "ALG_1567032019": [
+      2
+    ],
+    "ALG_148042": [
+      2
+    ]
+  },
+  "grid": "EPSG:5070 30m aligned nearest-neighbor, service resolution not native 2024+ 10m",
+  "meaning": "2023 cross-source agreement; other years describe same footprint history, not FSAID label truth for those years",
+  "cost": "Public unauthenticated reads and local compute only; no paid APIs/cloud/model calls",
+  "bounds": "15 parcels x 8 years, small raster patches; CSB extraction separately"
+}

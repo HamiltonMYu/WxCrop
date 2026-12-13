@@ -1,0 +1,6 @@
+county_date_dz.csv
+filled_days.csv.gz
+season_end_fills.csv.gz
+season_end_dz.csv
+*.log
+__pycache__/

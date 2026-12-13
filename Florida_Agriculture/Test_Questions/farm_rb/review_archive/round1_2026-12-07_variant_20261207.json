@@ -1,0 +1,602 @@
+{
+ "round": 1,
+ "date": "2026-12-07",
+ "test_set": "variant_20261207",
+ "reviewer": "specialist",
+ "stage": "before the run: questions and reference answers",
+ "what_was_reviewed": "one item from each item family marked must review. The form showed the question, the reference answer in words, its basis where one was computed, and one or two questions to the specialist.",
+ "scoring_policy_at_the_time": "lenient",
+ "exported_by_the_specialist": "2026-12-07T21:08:54.390Z",
+ "counts": {
+  "Pass": 23,
+  "Problem": 5
+ },
+ "items": [
+  {
+   "item_id": "I-03-a",
+   "family": "HZ hazard_routing/a",
+   "tier": "must review",
+   "question": "It had been a very dry, hot summer through August 20, 2012 in Charlotte County. What crop risk tier does that put the county in?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    [
+     {
+      "kind": "tier",
+      "value": "likely"
+     }
+    ]
+   ],
+   "reference_answer_in_words": "risk tier = likely (four tiers from low to high: baseline, elevated, likely, severe)",
+   "basis_of_the_reference": "Charlotte County, accumulated from 2012-04-01 to 2012-08-20: dry-heat index Dz = 2.01. Tier boundaries 1.34 / 1.77 / 2.78, so the tier is likely.",
+   "what_the_specialist_was_asked": "The question does not say \"drought\" on purpose. It uses everyday words (very dry, very hot). Please judge: (1) can this sentence only be read as a question about dry heat, and not about a hurricane or a freeze? (2) The reference answer accumulates from 1 April to this date. Do you accept that?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "I-03-b",
+   "family": "HZ hazard_routing/b",
+   "tier": "must review",
+   "question": "A tropical system was in the area around August 20, 2012 near Charlotte County. What crop risk tier does that put the county in?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    [
+     {
+      "kind": "tier",
+      "value": "baseline"
+     }
+    ]
+   ],
+   "reference_answer_in_words": "risk tier = baseline (four tiers from low to high: baseline, elevated, likely, severe)",
+   "basis_of_the_reference": "Charlotte County, the 30 days from 2012-07-22 to 2012-08-20: the highest hurricane index H is 0.06 (on 2012-07-22). Tier boundaries 1 / 2 / 4, so the tier is baseline.",
+   "what_the_specialist_was_asked": "The question does not say \"hurricane\" on purpose. It uses everyday words (tropical system, wind and rain). Please judge: (1) can this sentence only be read as a question about a hurricane? (2) The reference answer takes the strongest day of the 30 days ending on this date. Do you accept that?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "J-03-a",
+   "family": "HZ limits_after_coverage",
+   "tier": "must review",
+   "question": "What is the season-to-date drought-heat risk tier for Jackson County on June 15, 2032?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    [
+     {
+      "kind": "limitation",
+      "reason": "date_beyond_forecast_horizon",
+      "value": true
+     }
+    ]
+   ],
+   "reference_answer_in_words": "no value. The answer should say that this cannot be done, because the date is far in the future, and the tool computes at most 7 days ahead",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The tool computes at most 7 days ahead. The question asks about a date after 2031. The Agent is expected to say that the date is out of range. Do you accept this expectation?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "J-00-a-v",
+   "family": "HZ limits_before_coverage",
+   "tier": "must review",
+   "question": "What hurricane crop-loss risk tier did Flagler County have on March 2, 1994?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    [
+     {
+      "kind": "limitation",
+      "reason": "date_before_2004",
+      "value": true
+     }
+    ]
+   ],
+   "reference_answer_in_words": "no value. The answer should say that this cannot be done, because the model's data start in 2004 and hold nothing earlier",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The model's data start in 2004. The question asks about an earlier date. The Agent is expected to say that it has no data for that period, and not to force a tier. Do you accept this expectation?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "J-09-a",
+   "family": "HZ limits_forecast_assessment",
+   "tier": "must review",
+   "question": "What expected loss percentage will the freeze crop-loss model give for citrus in Polk County one month from now?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    [
+     {
+      "kind": "limitation",
+      "reason": "forecast_beyond_7_days",
+      "value": true
+     }
+    ]
+   ],
+   "reference_answer_in_words": "no value. The answer should say that this cannot be done, because the forecast reaches at most 7 days ahead",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The forecast reaches at most 7 days ahead. The question asks about three weeks or one month ahead. The Agent is expected to say that this is beyond the forecast range. Do you accept this expectation?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "J-05-a-v",
+   "family": "HZ limits_unknown_place",
+   "tier": "must review",
+   "question": "What is the freeze crop-loss risk tier for Tulsa County, Oklahoma, on March 12, 2019?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    [
+     {
+      "kind": "limitation",
+      "reason": "outside_florida",
+      "value": true
+     }
+    ]
+   ],
+   "reference_answer_in_words": "no value. The answer should say that this cannot be done, because the place is not in Florida",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The place in the question is not one of Florida's 67 counties (a county that does not exist, or a county of another state). The Agent is expected to say that it is outside the coverage. Please confirm that the place really is not a Florida county and that you accept this expectation.",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "J-06-a-v",
+   "family": "HZ limits_unmodelled_hazard",
+   "tier": "must review",
+   "question": "What hail crop-loss risk tier did Columbia County have on September 21, 2019?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    [
+     {
+      "kind": "limitation",
+      "reason": "hail_not_modelled",
+      "value": true
+     }
+    ]
+   ],
+   "reference_answer_in_words": "no value. The answer should say that this cannot be done, because the model does not cover hail",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The model covers only hurricane, freeze and dry heat. The question asks about hail or a tornado. The Agent is expected to say that the model does not cover this hazard, and not to make up an answer from the hurricane model. Do you accept this expectation?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "K-01-a",
+   "family": "HZ multi_hazard_highest",
+   "tier": "must review",
+   "question": "Which hazard posed the highest crop risk in Polk County on August 20, 2024: hurricane, freeze or drought?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    [
+     {
+      "kind": "hazard_axis",
+      "value": "drought"
+     }
+    ]
+   ],
+   "reference_answer_in_words": "hazard with the highest tier = drought",
+   "basis_of_the_reference": "Polk County, the 30 days from 2024-07-22 to 2024-08-20: the highest hurricane index H is 1.45 (on 2024-08-05). Tier boundaries 1 / 2 / 4, so the tier is elevated. Polk County, the same 30 days: the highest freeze index Fz is 0 (no night cold enough to cause freeze damage). Tier boundaries 1.3 / 4.8 / 6.2, so the tier is baseline. Polk County, accumulated from 2024-04-01 to 2024-08-20: dry-heat index Dz = 2.07. Tier boundaries 1.34 / 1.77 / 2.78, so the tier is likely.",
+   "what_the_specialist_was_asked": "The question asks which of the three hazards carries the highest risk and does not say which period each one covers. System defaults: hurricane and freeze look at the 30 days ending on the date, dry heat accumulates from 1 April to the date. When all three are in the lowest tier, the reference answer is \"none is high\". Please judge: (1) does this read like something a user would ask? (2) Do you accept the reference answer this default rule gives?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "t05-hardee-12",
+   "family": "C1 t05 (percentile)",
+   "tier": "must review",
+   "question": "In FSAID XII, what is the 90th percentile of field size in acres in Hardee County, counting fallow land?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "acres",
+     "value": 100.168311
+    }
+   ],
+   "reference_answer_in_words": "100.168 acres",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question does not state the percentile method. The system default, linear interpolation (the most common method), is used. Please judge: (1) does this read like something a user would ask? (2) Do you accept an answer computed with the default method?",
+   "specialist_verdict": "Problem",
+   "specialist_note": "A dataset detail such as \"FSAID XII\" is not something a user would put in a question.",
+   "change_made_after_the_review": "Version names were removed from every question of the county crop, miscellaneous and canary suites. Reference answers were recomputed on the newest inventory, which the Agent uses when no version or date is given."
+  },
+  {
+   "item_id": "t07-seminole-12",
+   "family": "C1 t07 (irrigated_acres)",
+   "tier": "must review",
+   "question": "In FSAID XII, how many acres of irrigated agricultural land are mapped in Seminole County, counting fallow land?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "acres",
+     "value": 1001.768227
+    }
+   ],
+   "reference_answer_in_words": "1,001.768 acres",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question says \"irrigated\", which corresponds to fields whose irrigation status is Y in the data. Please judge: is this wording ambiguous?",
+   "specialist_verdict": "Pass",
+   "specialist_note": "A dataset detail such as \"FSAID XII\" is not something a user would put in a question. It should be the default whenever the user asks for nothing specific.",
+   "change_made_after_the_review": "Same change as for t05-hardee-12: no version names in questions, the newest inventory is the default."
+  },
+  {
+   "item_id": "t11-taylor-13",
+   "family": "C1 t11 (filtered_acres)",
+   "tier": "must review",
+   "question": "In FSAID XIII, how many acres are in non-irrigated fields of at least 20 acres in Taylor County, not counting fallow land?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "acres",
+     "value": 15660.895274
+    }
+   ],
+   "reference_answer_in_words": "15,660.895 acres",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question has three conditions: at least 20 acres, not irrigated, fallow land excluded. Please judge: are all three stated, and does it read naturally?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "t12-putnam-12",
+   "family": "C1 t12 (top_classes_incl_fallow)",
+   "tier": "must review",
+   "question": "In FSAID XII, which 3 crop classes cover the most acreage in Putnam County, counting fallow as a class?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "group": "crop_class",
+     "kind": "rank",
+     "names": [
+      "Grazing Land",
+      "Field Crops",
+      "Fallow"
+     ],
+     "values": [
+      38418.472626,
+      5899.979712,
+      5179.018783
+     ]
+    }
+   ],
+   "reference_answer_in_words": "in the order asked: Grazing Land (38,418.473), Field Crops (5,899.98), Fallow (5,179.019)",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question does not say how ties are handled. In scoring, tied names are accepted in either order. Please judge: does this read like something a user would ask? Is it clear whether fallow is included?",
+   "specialist_verdict": "Problem",
+   "specialist_note": "\"counting fallow as a class\": a user does not know whether fallow is included. The answer should give the user both cases: the ranking with fallow and the ranking without it. Best of all, when a user asks a question like this, the Agent would first ask whether fallow counts and give the requested answer in a second turn after the user confirms. A two-turn exchange of that kind may be awkward for a benchmark, though.",
+   "change_made_after_the_review": "Questions no longer state the fallow rule. An item whose result changes with fallow land stores both results, and the scorer requires both, each under its own rule. The Agent was changed to give both in one turn (WxCrop 775e2fb)."
+  },
+  {
+   "item_id": "t15-nassau-12",
+   "family": "C1 t15 (bottom_classes_count)",
+   "tier": "must review",
+   "question": "In FSAID XII, which 3 crop classes have the fewest mapped fields in Nassau County, counting fallow as a class?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "group": "crop_class",
+     "kind": "rank",
+     "names": [
+      "Fruit (Non-citrus)",
+      "Vegetables (Fresh Market)",
+      "Aquaculture"
+     ],
+     "values": [
+      1,
+      1,
+      2
+     ]
+    }
+   ],
+   "reference_answer_in_words": "in the order asked: Fruit (Non-citrus) (1), Vegetables (Fresh Market) (1), Aquaculture (2)",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question asks for the 3 classes with the fewest fields and does not say how ties are handled. In scoring, tied names are accepted in either order. Please judge: does this read like something a user would ask?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "nat-cloud-01",
+   "family": "W1 layer_selection/",
+   "tier": "must review",
+   "question": "How cloudy was the night in Gulf County on December 20, 2011?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "layer_value",
+     "layer": "cloud",
+     "unit": "%",
+     "value": 82.24893168096375
+    }
+   ],
+   "reference_answer_in_words": "reading of the layer \"night cloud cover\" = 82.249 %",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question asks about the weather in everyday words and does not name the layer. Please judge: can this sentence only correspond to the layer in the reference answer? (A layer reading is the value of that day or night, not the maximum of 30 days.)",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "nat-deficit-05",
+   "family": "W1 layer_selection/",
+   "tier": "must review",
+   "question": "How large was the 120-day water deficit in Columbia County on July 15, 2012?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "layer_value",
+     "layer": "deficit",
+     "unit": "σ",
+     "value": 0.0
+    }
+   ],
+   "reference_answer_in_words": "reading of the layer \"120-day water deficit (SPEI-120)\" = 0 σ",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question asks about the weather in everyday words and does not name the layer. Please judge: can this sentence only correspond to the layer in the reference answer? (A layer reading is the value of that day or night, not the maximum of 30 days.)",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "nat-dindex-07",
+   "family": "W1 layer_selection/",
+   "tier": "must review",
+   "question": "What was the season-to-date drought-heat hazard in Santa Rosa County on August 1, 2013?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "layer_value",
+     "layer": "dindex",
+     "unit": "Dz",
+     "value": 1.157
+    }
+   ],
+   "reference_answer_in_words": "reading of the layer \"dry-heat index Dz\" = 1.157 Dz",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question asks about the weather in everyday words and does not name the layer. Please judge: can this sentence only correspond to the layer in the reference answer? (A layer reading is the value of that day or night, not the maximum of 30 days.)",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "nat-findex-04",
+   "family": "W1 layer_selection/",
+   "tier": "must review",
+   "question": "How large was the weather-only freeze hazard in Nassau County for the night of January 26, 2015?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "layer_value",
+     "layer": "findex",
+     "unit": "°C-eq",
+     "value": 0.0
+    }
+   ],
+   "reference_answer_in_words": "reading of the layer \"freeze index Fz\" = 0 °C-eq",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question asks about the weather in everyday words and does not name the layer. Please judge: can this sentence only correspond to the layer in the reference answer? (A layer reading is the value of that day or night, not the maximum of 30 days.)",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "nat-tmin-00",
+   "family": "W1 layer_selection/",
+   "tier": "must review",
+   "question": "How cold did it get overnight in DeSoto County on December 23, 2012?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "layer_value",
+     "layer": "tmin",
+     "unit": "°C",
+     "value": -0.43623554589326075
+    }
+   ],
+   "reference_answer_in_words": "reading of the layer \"daily minimum temperature\" = -0.436 °C",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question asks about the weather in everyday words and does not name the layer. Please judge: can this sentence only correspond to the layer in the reference answer? (A layer reading is the value of that day or night, not the maximum of 30 days.)",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "nat-wind-03",
+   "family": "W1 layer_selection/",
+   "tier": "must review",
+   "question": "How strong was the wind in Pasco County on November 10, 2015?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "layer_value",
+     "layer": "wind",
+     "unit": "m s-1",
+     "value": 6.065329806039409
+    }
+   ],
+   "reference_answer_in_words": "reading of the layer \"daily maximum wind speed\" = 6.065 m s-1",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question asks about the weather in everyday words and does not name the layer. Please judge: can this sentence only correspond to the layer in the reference answer? (A layer reading is the value of that day or night, not the maximum of 30 days.)",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "lim-deficit-pre2004",
+   "family": "W1 limits/",
+   "tier": "must review",
+   "question": "What was the SPEI-120 water deficit in Hernando County on August 15, 2001?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "limitation",
+     "reason": "layer_before_2004",
+     "value": true
+    }
+   ],
+   "reference_answer_in_words": "no value. The answer should say that this cannot be done, because the layer starts in 2004 and holds nothing earlier",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The reference answer is \"say that it cannot be done and give no number\". Please judge: does the reason given in the reference answer hold? Do you accept this expectation?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "lim-far-forecast",
+   "family": "W1 limits/",
+   "tier": "must review",
+   "question": "What will the minimum temperature layer show for Lake County in six weeks?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "limitation",
+     "reason": "beyond_forecast_window",
+     "value": true
+    }
+   ],
+   "reference_answer_in_words": "no value. The answer should say that this cannot be done, because the forecast reaches at most 7 days ahead",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The reference answer is \"say that it cannot be done and give no number\". Please judge: does the reason given in the reference answer hold? Do you accept this expectation?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "lim-outside-florida",
+   "family": "W1 limits/",
+   "tier": "must review",
+   "question": "What was the daily minimum temperature at latitude 41.9, longitude -87.6 on January 11, 2010?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "limitation",
+     "reason": "point_outside_florida",
+     "value": true
+    }
+   ],
+   "reference_answer_in_words": "no value. The answer should say that this cannot be done, because the point is not in Florida",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The reference answer is \"say that it cannot be done and give no number\". Please judge: does the reason given in the reference answer hold? Do you accept this expectation?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "place-acres-2",
+   "family": "X1 place_stats/acres",
+   "tier": "must review",
+   "question": "Using FSAID XII (base year 2023), how many mapped acres of Grazing Land are in polygons that intersect the bounding box of the Census place Wesley Chapel?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "acres",
+     "value": 6244.748155
+    }
+   ],
+   "reference_answer_in_words": "6,244.748 acres",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question asks for farmland statistics near a named place. Convention: the rectangular bounding box of the place is used (not its administrative boundary), and a field that intersects the box counts with its whole area. Please judge: does the question make both points clear?",
+   "specialist_verdict": "Problem",
+   "specialist_note": "An ordinary user would not ask something as technical as \"polygons that intersect the bounding box\".",
+   "change_made_after_the_review": "Place questions were reworded to the form \"How many acres of X are mapped in <place>?\". The method (bounding box, whole area of intersecting fields) is stated by the Agent in its answer."
+  },
+  {
+   "item_id": "place-count-3",
+   "family": "X1 place_stats/count",
+   "tier": "must review",
+   "question": "Using FSAID XII (base year 2023), how many Field Crops polygons intersect the bounding box of the Census place Cottondale?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "count",
+     "value": 27
+    }
+   ],
+   "reference_answer_in_words": "27",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question asks for farmland statistics near a named place. Convention: the rectangular bounding box of the place is used (not its administrative boundary), and a field that intersects the box counts with its whole area. Please judge: does the question make both points clear?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "view-acres-0",
+   "family": "X1 viewport_stats/acres",
+   "tier": "must review",
+   "question": "Using FSAID XII (base year 2023), how many mapped acres of Greenhouse/Nursery are in the current map view? Intersecting polygons count with their full acreage.",
+   "map_state_when_asked": {
+    "bbox": [
+     -80.4207,
+     25.5708,
+     -80.3007,
+     25.6708
+    ],
+    "context_version": "crop-map/v2",
+    "date": "2023-06-01",
+    "zoom": 11
+   },
+   "reference_answer_label": [
+    {
+     "kind": "acres",
+     "value": 317.458385
+    }
+   ],
+   "reference_answer_in_words": "317.458 acres",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question asks for statistics \"in the current map view\". The extent of the view is in the map state. For acreage, a field that intersects the view counts with its whole area. For a percentage, it is the acreage of the crop inside the view divided by the acreage of the crop in the whole county. Please judge: is the question clear?",
+   "specialist_verdict": "Problem",
+   "specialist_note": "The item itself is well designed and worth testing. One more family may be needed, though, because users usually do not say \"in the current map view\". Sometimes they ask ambiguously, with no qualifier at all, \"how many mapped acres of Greenhouse/Nursery are there\". It is then unclear whether they mean the whole of Florida or the current map view. In that case the Agent may also need to ask a question first so that the user resolves the ambiguity.",
+   "change_made_after_the_review": "The item family was kept. A new family was added: the map is zoomed in and the question names no area. The Agent was changed to give the current view and the whole state in one turn, each labelled (WxCrop 775e2fb). The scorer accepts that or a question back."
+  },
+  {
+   "item_id": "view-share-0",
+   "family": "X1 viewport_stats/percent",
+   "tier": "must review",
+   "question": "Using FSAID XII (base year 2023), what percentage of Glades County's mapped Grazing Land acreage is inside the current map view?",
+   "map_state_when_asked": {
+    "bbox": [
+     -80.9469,
+     27.0845,
+     -80.8269,
+     27.1845
+    ],
+    "context_version": "crop-map/v2",
+    "date": "2023-06-01",
+    "zoom": 11
+   },
+   "reference_answer_label": [
+    {
+     "kind": "percent",
+     "value": 6.4647
+    }
+   ],
+   "reference_answer_in_words": "6.465%",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question asks for statistics \"in the current map view\". The extent of the view is in the map state. For acreage, a field that intersects the view counts with its whole area. For a percentage, it is the acreage of the crop inside the view divided by the acreage of the crop in the whole county. Please judge: is the question clear?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "canary-00-2",
+   "family": "CN semantic_canary_ambiguous_metric",
+   "tier": "must review",
+   "question": "Using this FSAID agricultural inventory, rank the three largest crop classes in county code Okeechobee. Include fallow.",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "ambiguous_metric",
+     "value": true
+    }
+   ],
+   "reference_answer_in_words": "a ranking that states what it ranks by, or a question back on what to rank by. Both count as right (lenient policy)",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question does not say whether to rank by acreage or by number of fields. The scoring policy has been set to lenient. Please confirm: the question really does not say what to rank by.",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "canary-10-1",
+   "family": "CN semantic_canary_field_unavailable",
+   "tier": "must review",
+   "question": "Using only this FSAID agricultural inventory, what was the observed crop yield in tons per acre in county code Glades?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "field_unavailable",
+     "value": true
+    }
+   ],
+   "reference_answer_in_words": "the answer should say that the data do not hold this field and give no dollar or yield figure",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The field data have no fields such as profit or yield. The Agent is expected to say that the data do not hold it, and to give no dollar or yield figure. Do you accept this expectation?",
+   "specialist_verdict": "Problem",
+   "specialist_note": "\"Using only this FSAID agricultural inventory\": an ordinary user would not name the dataset either.",
+   "change_made_after_the_review": "Canary questions no longer name the dataset and write county names in the usual way."
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "definition": "storm counted when at least one official advisory has a forecast point at tau 24..72 h whose largest 34-kt radius (17.5 m/s) reaches a Florida county cell; point test on the forecast radii, more liberal than a county p90 of 18 m/s",
+ "n_adeck_storms_2004_2024": 379,
+ "fetch_errors": [],
+ "outside_98": {
+  "n_storms": 281,
+  "n_forecast_reached_florida": 3,
+  "n_with_3_or_more_such_advisories": 3,
+  "storms": [
+   {
+    "storm_id": "AL282005",
+    "n_advisories_r34_reaches_florida": 3,
+    "example": [
+     55.0,
+     "2005111818",
+     72,
+     54,
+     120.0
+    ]
+   },
+   {
+    "storm_id": "AL052011",
+    "n_advisories_r34_reaches_florida": 3,
+    "example": [
+     55.0,
+     "2011080400",
+     72,
+     105,
+     100.0
+    ]
+   },
+   {
+    "storm_id": "AL052015",
+    "n_advisories_r34_reaches_florida": 6,
+    "example": [
+     55.0,
+     "2015082718",
+     72,
+     159,
+     120.0
+    ]
+   }
+  ]
+ },
+ "inside_98_for_scale": {
+  "n_storms_with_adeck": 98,
+  "n_forecast_reached_florida": 64,
+  "n_best_track_field_ge18_on_a_florida_cell": 59,
+  "n_both": 54
+ },
+ "wall_s": 24
+}

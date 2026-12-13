@@ -1,0 +1,142 @@
+{
+ "power": {
+  "rma_loyo": {
+   "storm_spearman": 0.361,
+   "ratio": 1.023,
+   "bins": {
+    "[18, 25)": 0.97,
+    "[25, 33)": 1.28,
+    "[33, 42)": 0.82,
+    "[42, 100)": 1.04
+   }
+  },
+  "params": {
+   "w0": 10.12,
+   "rho": 1.788,
+   "gamma": 0.403
+  },
+  "stormevents_TC_auc_H": 0.961,
+  "ufifas_concord_H": 0.689,
+  "ufifas_by_event_H": {
+   "Debby": 0.64,
+   "Helene": 0.45,
+   "Ian": 0.72,
+   "Idalia": 0.46,
+   "Milton": 0.8
+  },
+  "nass_citrus_S": 0.643,
+  "R_at_w": {
+   "10": 0.0,
+   "18": 0.316,
+   "25": 0.986,
+   "33": 2.127,
+   "42": 3.85,
+   "50": 5.745
+  }
+ },
+ "piecewise_U1": {
+  "rma_loyo": {
+   "storm_spearman": 0.382,
+   "ratio": 0.949,
+   "bins": {
+    "[18, 25)": 0.65,
+    "[25, 33)": 1.32,
+    "[33, 42)": 0.87,
+    "[42, 100)": 1.04
+   }
+  },
+  "params": {
+   "s2": 0.0,
+   "s3": 0.413,
+   "gamma": 0.489
+  },
+  "stormevents_TC_auc_H": 0.822,
+  "ufifas_concord_H": 0.689,
+  "ufifas_by_event_H": {
+   "Debby": 0.64,
+   "Helene": 0.45,
+   "Ian": 0.72,
+   "Idalia": 0.45,
+   "Milton": 0.8
+  },
+  "nass_citrus_S": 0.637,
+  "R_at_w": {
+   "10": 0.0,
+   "18": 0.0,
+   "25": 0.467,
+   "33": 1.0,
+   "42": 1.848,
+   "50": 2.601
+  }
+ },
+ "logistic": {
+  "rma_loyo": {
+   "storm_spearman": 0.365,
+   "ratio": 1.012,
+   "bins": {
+    "[18, 25)": 0.87,
+    "[25, 33)": 1.3,
+    "[33, 42)": 0.94,
+    "[42, 100)": 1.02
+   }
+  },
+  "params": {
+   "m": 36.32,
+   "k": 0.1602,
+   "gamma": 0.381
+  },
+  "stormevents_TC_auc_H": 0.974,
+  "ufifas_concord_H": 0.689,
+  "ufifas_by_event_H": {
+   "Debby": 0.64,
+   "Helene": 0.45,
+   "Ian": 0.72,
+   "Idalia": 0.46,
+   "Milton": 0.8
+  },
+  "nass_citrus_S": 0.643,
+  "R_at_w": {
+   "10": 0.012,
+   "18": 0.047,
+   "25": 0.137,
+   "33": 0.367,
+   "42": 0.71,
+   "50": 0.897
+  }
+ },
+ "exp_threshold": {
+  "rma_loyo": {
+   "storm_spearman": 0.364,
+   "ratio": 1.025,
+   "bins": {
+    "[18, 25)": 0.98,
+    "[25, 33)": 1.32,
+    "[33, 42)": 0.83,
+    "[42, 100)": 1.02
+   }
+  },
+  "params": {
+   "w0": 15.27,
+   "k": 0.027,
+   "gamma": 0.428
+  },
+  "stormevents_TC_auc_H": 0.885,
+  "ufifas_concord_H": 0.689,
+  "ufifas_by_event_H": {
+   "Debby": 0.64,
+   "Helene": 0.45,
+   "Ian": 0.72,
+   "Idalia": 0.46,
+   "Milton": 0.8
+  },
+  "nass_citrus_S": 0.646,
+  "R_at_w": {
+   "10": 0.0,
+   "18": 0.076,
+   "25": 0.3,
+   "33": 0.613,
+   "42": 1.057,
+   "50": 1.552
+  }
+ }
+}

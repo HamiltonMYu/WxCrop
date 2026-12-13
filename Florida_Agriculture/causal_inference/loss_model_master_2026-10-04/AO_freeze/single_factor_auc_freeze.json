@@ -1,0 +1,51 @@
+{
+ "n_county_days": 513957,
+ "freeze_positives": 434,
+ "label": "Storm Events Frost/Freeze, Cold/Wind Chill, Extreme Cold/Wind Chill county-days 2004-2024; night d-1 or d",
+ "auc": {
+  "prism_depth_below_design_p05_agmean": {
+   "auc": 0.987,
+   "prior": "deployed main input"
+  },
+  "prism_coldness_minus_tmin": {
+   "auc": 0.958,
+   "prior": "raw night minimum, colder = larger"
+  },
+  "era5_coldness_minus_tmin": {
+   "auc": 0.975,
+   "prior": "raw night minimum, coldest cell"
+  },
+  "era5_degree_hours_below_0": {
+   "auc": 0.871,
+   "prior": "duration x depth"
+  },
+  "era5_hours_below_0": {
+   "auc": 0.871,
+   "prior": "duration"
+  },
+  "era5_prev_day_max_cold": {
+   "auc": 0.953,
+   "prior": "cold day before (advective)"
+  },
+  "era5_clear_sky_minus_tcc": {
+   "auc": 0.846,
+   "prior": "clear night (radiative)"
+  },
+  "era5_night_wind_w10": {
+   "auc": 0.681,
+   "prior": "windy night (advective)"
+  },
+  "era5_warm14_anomaly": {
+   "auc": 0.067,
+   "prior": "warm fortnight before (de-hardening)"
+  },
+  "era5_chill30_hours": {
+   "auc": 0.839,
+   "prior": "cold month before"
+  },
+  "era5_soil_dry_minus_swvl1_anomaly": {
+   "auc": 0.535,
+   "prior": "dry soil"
+  }
+ }
+}

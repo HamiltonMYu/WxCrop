@@ -1,0 +1,10 @@
+adeck/
+daily_wind.csv
+daily_wind_nbm.csv
+storm_county_wind_ofcl*.csv
+*.log
+__pycache__/
+daily_rain_nbm.csv
+daily_wind_dayahead.csv
+daily_rain_nbm_dayahead.csv
+daily_wind_nbm_dayahead.csv

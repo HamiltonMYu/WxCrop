@@ -1,0 +1,29 @@
+{
+  "counties_with_both": 10,
+  "counties_positive_rma": 10,
+  "spearman_eo_vs_d_rma_all_both": 0.05454545454545454,
+  "spearman_eo_vs_d_rma_positive": 0.05454545454545454,
+  "spearman_eo_vs_indemnity_usd": 0.9151515151515152,
+  "scale_k_eo_to_d_rma_liability_weighted": 2.904110042826053,
+  "state_citrus_liability_2025_usd": 272896439.0,
+  "state_citrus_oct2024_indemnity_usd": 112298349.18,
+  "state_loss_cost": 0.41150536662004594,
+  "eo_counties_without_rma_2025_citrus_cells": [
+    "Brevard",
+    "Charlotte",
+    "Citrus",
+    "Glades",
+    "Hernando",
+    "Hillsborough",
+    "Lee",
+    "Manatee",
+    "Marion",
+    "Okeechobee",
+    "Osceola",
+    "Pasco",
+    "Sarasota",
+    "Seminole",
+    "Volusia"
+  ],
+  "note": "d_rma_implied assumes a county-uniform damage fraction across insured units and relates to the insurance reference value (B finding: liability > realized value), so it is an upper-side proxy for production-value loss fraction. EO fraction keeps only its relative information; its old absolute level (NASS 20%) is not used."
+}

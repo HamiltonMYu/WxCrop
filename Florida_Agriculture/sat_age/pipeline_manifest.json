@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-08-02",
+  "status": "final outputs preserved; clean rebuild blocked by missing intermediate evidence artifacts",
+  "primary_input": {
+    "path": "perennials.geojson",
+    "records": 7921,
+    "sha256": "2da683bf86a1c13c141794451a04df0a900c33a01c5289d40f43f34e4bf3595a"
+  },
+  "stages": [
+    {"name": "landsat_epoch", "script": "_bucket8k.py", "required_output": "epoch8k.json", "preserved": false},
+    {"name": "seasonal_amplitude", "script": "_amp_driver.py", "required_output": "amp_lowconf.json", "preserved": false},
+    {"name": "annual_trajectory", "script": "_traj_driver.py", "required_output": "traj_bracket.json", "preserved": false},
+    {"name": "cdl_share_series", "script": "_cdl_driver.py", "required_output": "cdl_lowconf.json", "preserved": false},
+    {"name": "naip_visible_texture", "script": "_naiptex_driver.py", "required_output": "naiptex_lowconf.json", "preserved": false},
+    {"name": "naip_nir_texture", "script": "_nir_driver.py", "required_output": "nir_lowconf.json", "preserved": false},
+    {"name": "recent_structure_crosscheck", "script": "_maturechk_driver.py", "required_output": "maturechk_out.json", "preserved": false},
+    {"name": "canonical_schema", "script": "migrate_age_schema.py", "required_output": "ages.csv", "preserved": true}
+  ],
+  "validation_artifacts": [
+    {"path": "labels_pilot.csv", "preserved": false, "meaning": "historical pilot labels cited by METHODOLOGY.md"},
+    {"path": "final_holdout_labels.csv", "preserved": false, "meaning": "required independent final holdout; never created"},
+    {"path": "final_confusion_matrix.json", "preserved": false, "meaning": "cannot be reported without holdout labels"}
+  ],
+  "confidence_policy": "low/medium are heuristic evidence-strength labels, not calibrated accuracy",
+  "rebuild_policy": "validate_age_pipeline.py --strict must pass before claiming a clean reproducible rebuild; absent artifacts must be regenerated and checksummed"
+}

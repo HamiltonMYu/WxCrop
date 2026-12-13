@@ -1,0 +1,104 @@
+{
+ "A_Fmax_sq (current)": {
+  "n_exposed": 3941,
+  "spearman_exposed": 0.369,
+  "ratio": 0.987,
+  "citrus": [
+   0.484,
+   1.08
+  ],
+  "vegetable": [
+   0.298,
+   0.84
+  ],
+  "other_fruit": [
+   0.2,
+   0.61
+  ]
+ },
+ "B_sum_F2 (multi-night)": {
+  "n_exposed": 3941,
+  "spearman_exposed": 0.394,
+  "ratio": 0.9,
+  "citrus": [
+   0.511,
+   0.98
+  ],
+  "vegetable": [
+   0.313,
+   0.8
+  ],
+  "other_fruit": [
+   0.19,
+   0.49
+  ]
+ },
+ "C_Fag_max_sq (ag-weighted)": {
+  "n_exposed": 4752,
+  "spearman_exposed": 0.338,
+  "ratio": 0.905,
+  "citrus": [
+   0.472,
+   1.03
+  ],
+  "vegetable": [
+   0.268,
+   0.75
+  ],
+  "other_fruit": [
+   0.248,
+   0.56
+  ]
+ },
+ "D_sum_Fag2": {
+  "n_exposed": 4752,
+  "spearman_exposed": 0.362,
+  "ratio": 0.84,
+  "citrus": [
+   0.49,
+   0.94
+  ],
+  "vegetable": [
+   0.278,
+   0.72
+  ],
+  "other_fruit": [
+   0.243,
+   0.46
+  ]
+ },
+ "E_Fmax_sq_x_frac": {
+  "n_exposed": 3941,
+  "spearman_exposed": 0.369,
+  "ratio": 0.983,
+  "citrus": [
+   0.485,
+   1.08
+  ],
+  "vegetable": [
+   0.296,
+   0.84
+  ],
+  "other_fruit": [
+   0.2,
+   0.61
+  ]
+ },
+ "F_Fcellcold_sq": {
+  "n_exposed": 4752,
+  "spearman_exposed": 0.345,
+  "ratio": 1.014,
+  "citrus": [
+   0.47,
+   1.12
+  ],
+  "vegetable": [
+   0.29,
+   0.88
+  ],
+  "other_fruit": [
+   0.238,
+   0.65
+  ]
+ }
+}

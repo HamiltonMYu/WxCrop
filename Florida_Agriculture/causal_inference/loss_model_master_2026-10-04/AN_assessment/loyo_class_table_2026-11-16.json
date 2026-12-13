@@ -1,0 +1,70 @@
+{
+ "n_storm_rows": 1837,
+ "spearman": 0.397,
+ "ratio": 1.018,
+ "top20_within_2x": 0.9,
+ "by_wind": {
+  "18-25": {
+   "n": 1173,
+   "share_recorded_loss": 0.282,
+   "ratio": 0.987
+  },
+  "25-33": {
+   "n": 422,
+   "share_recorded_loss": 0.17,
+   "ratio": 1.235
+  },
+  "33-42": {
+   "n": 94,
+   "share_recorded_loss": 0.174,
+   "ratio": 0.82
+  },
+  "42-999": {
+   "n": 148,
+   "share_recorded_loss": 0.374,
+   "ratio": 1.034
+  }
+ },
+ "by_group": {
+  "citrus": {
+   "n": 293,
+   "share_recorded_loss": 0.602,
+   "ratio": 1.096
+  },
+  "cotton": {
+   "n": 252,
+   "share_recorded_loss": 0.061,
+   "ratio": 1.048
+  },
+  "grain_oilseed": {
+   "n": 358,
+   "share_recorded_loss": 0.008,
+   "ratio": 0.764
+  },
+  "other_fruit": {
+   "n": 142,
+   "share_recorded_loss": 0.009,
+   "ratio": 1.267
+  },
+  "peanut": {
+   "n": 336,
+   "share_recorded_loss": 0.098,
+   "ratio": 0.848
+  },
+  "sugarcane": {
+   "n": 65,
+   "share_recorded_loss": 0.0,
+   "ratio": null
+  },
+  "tobacco": {
+   "n": 63,
+   "share_recorded_loss": 0.003,
+   "ratio": 1.171
+  },
+  "vegetable": {
+   "n": 328,
+   "share_recorded_loss": 0.219,
+   "ratio": 0.848
+  }
+ }
+}

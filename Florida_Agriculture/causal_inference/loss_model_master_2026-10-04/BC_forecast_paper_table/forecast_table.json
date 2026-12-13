@@ -1,0 +1,296 @@
+{
+ "table": [
+  {
+   "hazard": "hurricane",
+   "source": "NHC forecast wind",
+   "lead": "1 day",
+   "n_storms": 69,
+   "county_order": 0.95,
+   "elevated_ratio": 1.0359342915811087,
+   "elevated_counts": [
+    1009,
+    974
+   ],
+   "severe_events": 18,
+   "severe_reached": 15,
+   "false_alarms": 2,
+   "loss_ratio": 0.8957299351665549,
+   "loss_ci95": [
+    0.804,
+    1.012
+   ],
+   "from": "AT_nhc_forecast_test/eval_dayahead.json sources.primary_day_1"
+  },
+  {
+   "hazard": "hurricane",
+   "source": "NHC forecast wind",
+   "lead": "2 days",
+   "n_storms": 55,
+   "county_order": 0.893,
+   "elevated_ratio": 1.0241379310344827,
+   "elevated_counts": [
+    891,
+    870
+   ],
+   "severe_events": 17,
+   "severe_reached": 16,
+   "false_alarms": 2,
+   "loss_ratio": 0.9062514460228588,
+   "loss_ci95": [
+    0.762,
+    1.072
+   ],
+   "from": "AT_nhc_forecast_test/eval_dayahead.json sources.primary_day_2"
+  },
+  {
+   "hazard": "hurricane",
+   "source": "NHC forecast wind",
+   "lead": "3 days",
+   "n_storms": 40,
+   "county_order": 0.875,
+   "elevated_ratio": 0.936608557844691,
+   "elevated_counts": [
+    591,
+    631
+   ],
+   "severe_events": 14,
+   "severe_reached": 10,
+   "false_alarms": 1,
+   "loss_ratio": 0.8075681187333598,
+   "loss_ci95": [
+    0.576,
+    1.071
+   ],
+   "from": "AT_nhc_forecast_test/eval_dayahead.json sources.primary_day_3"
+  },
+  {
+   "hazard": "hurricane",
+   "source": "reanalysis gusts alone",
+   "lead": "none",
+   "n_storms": 98,
+   "county_order": 0.851,
+   "elevated_ratio": 0.4593128390596745,
+   "elevated_counts": [
+    508,
+    1106
+   ],
+   "severe_events": 19,
+   "severe_reached": 8,
+   "false_alarms": 0,
+   "loss_ratio": 0.4541138603902635,
+   "loss_ci95": [
+    0.389,
+    0.531
+   ],
+   "from": "AT_nhc_forecast_test/eval_daily_v2.json sources.era5_only"
+  },
+  {
+   "hazard": "freeze",
+   "source": "NBM forecast",
+   "lead": "1 day",
+   "n_nights": 907,
+   "county_order": 0.749,
+   "elevated_ratio": 1.0753504672897196,
+   "elevated_counts": [
+    1841,
+    1712
+   ],
+   "severe_events": 6,
+   "severe_reached": 6,
+   "false_alarms": 4,
+   "loss_ratio": 1.229,
+   "loss_ci95": [
+    0.7,
+    1.9
+   ],
+   "from": "AZ_freeze_forecast_test/eval_freeze_forecast_v2.json by_lead.24.adopted"
+  },
+  {
+   "hazard": "freeze",
+   "source": "NBM forecast",
+   "lead": "2 days",
+   "n_nights": 907,
+   "county_order": 0.724,
+   "elevated_ratio": 1.0519859813084111,
+   "elevated_counts": [
+    1801,
+    1712
+   ],
+   "severe_events": 6,
+   "severe_reached": 6,
+   "false_alarms": 2,
+   "loss_ratio": 1.084,
+   "loss_ci95": [
+    0.63,
+    1.76
+   ],
+   "from": "AZ_freeze_forecast_test/eval_freeze_forecast_v2.json by_lead.48.adopted"
+  },
+  {
+   "hazard": "freeze",
+   "source": "NBM forecast",
+   "lead": "3 days",
+   "n_nights": 907,
+   "county_order": 0.691,
+   "elevated_ratio": 0.9684579439252337,
+   "elevated_counts": [
+    1658,
+    1712
+   ],
+   "severe_events": 6,
+   "severe_reached": 5,
+   "false_alarms": 3,
+   "loss_ratio": 0.988,
+   "loss_ci95": [
+    0.53,
+    1.51
+   ],
+   "from": "AZ_freeze_forecast_test/eval_freeze_forecast_v2.json by_lead.72.adopted"
+  },
+  {
+   "hazard": "freeze",
+   "source": "NBM forecast",
+   "lead": "5 days",
+   "n_nights": 907,
+   "county_order": 0.587,
+   "elevated_ratio": 0.8820093457943925,
+   "elevated_counts": [
+    1510,
+    1712
+   ],
+   "severe_events": 6,
+   "severe_reached": 2,
+   "false_alarms": 1,
+   "loss_ratio": 0.631,
+   "loss_ci95": [
+    0.23,
+    1.01
+   ],
+   "from": "AZ_freeze_forecast_test/eval_freeze_forecast_v2.json by_lead.120.adopted"
+  },
+  {
+   "hazard": "freeze",
+   "source": "last observed night",
+   "lead": "1 day",
+   "n_nights": 907,
+   "county_order": 0.802,
+   "elevated_ratio": 1.0,
+   "elevated_counts": [
+    1712,
+    1712
+   ],
+   "severe_events": 6,
+   "severe_reached": 3,
+   "false_alarms": 3,
+   "loss_ratio": 1.004,
+   "loss_ci95": [
+    0.5,
+    1.87
+   ],
+   "from": "AZ_freeze_forecast_test/eval_freeze_forecast_v2.json by_lead.24.persistence"
+  },
+  {
+   "hazard": "freeze",
+   "source": "last observed night",
+   "lead": "2 days",
+   "n_nights": 907,
+   "county_order": 0.042,
+   "elevated_ratio": 1.0,
+   "elevated_counts": [
+    1712,
+    1712
+   ],
+   "severe_events": 6,
+   "severe_reached": 1,
+   "false_alarms": 5,
+   "loss_ratio": 1.013,
+   "loss_ci95": [
+    0.38,
+    2.64
+   ],
+   "from": "AZ_freeze_forecast_test/eval_freeze_forecast_v2.json by_lead.48.persistence"
+  },
+  {
+   "hazard": "dry heat",
+   "source": "NBM fill",
+   "lead": "7 days",
+   "n_dates": 155,
+   "county_order": 0.997,
+   "elevated_ratio": 1.0107361963190185,
+   "elevated_counts": [
+    1977,
+    1956
+   ],
+   "severe_events": 8,
+   "severe_reached": 8,
+   "false_alarms": 0,
+   "loss_ratio": 1.0111,
+   "loss_ci95": [
+    1.006,
+    1.0159
+   ],
+   "from": "BA_dryheat_forecast_test/eval_dryheat_forecast_v2.json by_lead.7.nbm_fill"
+  },
+  {
+   "hazard": "dry heat",
+   "source": "series ended at the last observation",
+   "lead": "7 days",
+   "n_dates": 155,
+   "county_order": 0.989,
+   "elevated_ratio": 0.8921267893660532,
+   "elevated_counts": [
+    1745,
+    1956
+   ],
+   "severe_events": 8,
+   "severe_reached": 6,
+   "false_alarms": 0,
+   "loss_ratio": 0.9189,
+   "loss_ci95": [
+    0.8866,
+    0.9434
+   ],
+   "from": "BA_dryheat_forecast_test/eval_dryheat_forecast_v2.json by_lead.7.persistence"
+  }
+ ],
+ "text_numbers": {
+  "storms_with_official_forecast": {
+   "day_1": 69,
+   "day_2": 55,
+   "day_3": 40
+  },
+  "county_wind_MAE_2021_2024_ofcl_vs_nbm": {
+   "day_1": {
+    "n_storms": 12,
+    "ofcl": 3.7,
+    "nbm": 10.7
+   },
+   "day_2": {
+    "n_storms": 8,
+    "ofcl": 4.75,
+    "nbm": 12.23
+   },
+   "day_3": {
+    "n_storms": 5,
+    "ofcl": 5.9,
+    "nbm": 13.17
+   }
+  },
+  "tmin_shift_degC": {
+   "<=132h": 1.2,
+   ">132h": 2.7
+  },
+  "freeze_nights": 907,
+  "dryheat_dates": 155,
+  "forecast_rain_2021_2024_one_day_ahead": {
+   "n_storms": 12,
+   "loss_ratio_besttrack_wind_forecast_rain": 1.068,
+   "loss_ratio_forecast_wind_forecast_rain": 0.837,
+   "loss_ci95_forecast_wind_forecast_rain": [
+    0.716,
+    1.076
+   ],
+   "loss_ratio_forecast_wind_observed_rain": 0.753
+  }
+ }
+}

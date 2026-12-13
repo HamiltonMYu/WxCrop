@@ -1,0 +1,59 @@
+{
+ "n_county_weeks": 77787,
+ "d2_positives": 6441,
+ "label": "USDM county-week, >=50% area in D2 or worse",
+ "auc": {
+  "spei120_deficit": {
+   "usdm_D2_auc": 0.876,
+   "spearman_dsci": 0.658
+  },
+  "spei90_deficit": {
+   "usdm_D2_auc": 0.847,
+   "spearman_dsci": 0.65
+  },
+  "spei30_deficit": {
+   "usdm_D2_auc": 0.708,
+   "spearman_dsci": 0.404
+  },
+  "spi90_precip_only": {
+   "usdm_D2_auc": 0.826,
+   "spearman_dsci": 0.62
+  },
+  "spi30_precip_only": {
+   "usdm_D2_auc": 0.682,
+   "spearman_dsci": 0.372
+  },
+  "zdef90_raw_pet_minus_p": {
+   "usdm_D2_auc": 0.795,
+   "spearman_dsci": 0.513
+  },
+  "zdef30_raw_pet_minus_p": {
+   "usdm_D2_auc": 0.688,
+   "spearman_dsci": 0.357
+  },
+  "heat_dd32_z120": {
+   "usdm_D2_auc": 0.69,
+   "spearman_dsci": 0.255
+  },
+  "heat_dd32_z90": {
+   "usdm_D2_auc": 0.687,
+   "spearman_dsci": 0.268
+  },
+  "heat_dd32_z30": {
+   "usdm_D2_auc": 0.7,
+   "spearman_dsci": 0.28
+  },
+  "vpd_z120": {
+   "usdm_D2_auc": 0.816,
+   "spearman_dsci": 0.489
+  },
+  "vpd_z90": {
+   "usdm_D2_auc": 0.811,
+   "spearman_dsci": 0.506
+  },
+  "vpd_z30": {
+   "usdm_D2_auc": 0.771,
+   "spearman_dsci": 0.465
+  }
+ }
+}

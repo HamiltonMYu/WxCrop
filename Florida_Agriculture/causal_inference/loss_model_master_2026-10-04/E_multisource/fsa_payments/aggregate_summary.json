@@ -1,0 +1,124 @@
+{
+  "files": {
+    "fy2017_al-id.xlsx": {
+      "bytes": 25580108,
+      "sha256": "44625c8c1e693b10138b0077babf113025a52383f8c327de358b239c1e942fa3",
+      "rows_total": 297258,
+      "rows_florida": 9412,
+      "rows_florida_disaster_programs": 451
+    },
+    "fy2018_al-id.xlsx": {
+      "bytes": 25653623,
+      "sha256": "a6217ddd8b1c46ed3523c6c8c0c435d33ce7f331ff26ba5625f1506a3a00ff65",
+      "rows_total": 295730,
+      "rows_florida": 10728,
+      "rows_florida_disaster_programs": 2404
+    },
+    "fy2019_al-id.xlsx": {
+      "bytes": 34596241,
+      "sha256": "c890e148c7d2a88d27c751f76fee13183a89ca5a6509e1aa0e354c7979a352b9",
+      "rows_total": 401706,
+      "rows_florida": 13418,
+      "rows_florida_disaster_programs": 2901
+    },
+    "fy2020_ct-id.xlsx": {
+      "bytes": 18300847,
+      "sha256": "7095c9aff93c590f58dcd31f2f8af699f760b770a55e255f2969ae492488fded",
+      "rows_total": 210574,
+      "rows_florida": 32332,
+      "rows_florida_disaster_programs": 805
+    },
+    "fy2021_al-id.xlsx": {
+      "bytes": 33730686,
+      "sha256": "123b2eed6f24616070aff291100f718d47445e8a61c426db81174a08eb8aefac",
+      "rows_total": 381812,
+      "rows_florida": 14878,
+      "rows_florida_disaster_programs": 895
+    },
+    "fy2022_al-in.xlsx": {
+      "bytes": 33587429,
+      "sha256": "de38d18d64b5b951e41410574f578c55294073c2079c6b285f4e1148349ffe64",
+      "rows_total": 369310,
+      "rows_florida": 7977,
+      "rows_florida_disaster_programs": 2304
+    },
+    "fy2023_al-in.xlsx": {
+      "bytes": 34512364,
+      "sha256": "bd507b56ac947b6fdd5c9a9d9cab32b75e51b87a22647a27ed02b2935042e33d",
+      "rows_total": 372992,
+      "rows_florida": 5579,
+      "rows_florida_disaster_programs": 1441
+    },
+    "fy2024_al-in.xlsx": {
+      "bytes": 29692146,
+      "sha256": "e493b2e0b4c7fec7623f8afca31daa92416e0ddd3d820b176da27c0464927ea6",
+      "rows_total": 314786,
+      "rows_florida": 7100,
+      "rows_florida_disaster_programs": 4272
+    },
+    "fy2025_al-id.xlsx": {
+      "bytes": 28446679,
+      "sha256": "e70dc133ad82b9c88243ab34e60399ffb3a8af6465f8a6d39e45fbeb09bb011b",
+      "rows_total": 332159,
+      "rows_florida": 17953,
+      "rows_florida_disaster_programs": 608
+    }
+  },
+  "programs_usd_by_program_year": {
+    "ELAP": {
+      "2016": 2493367.0,
+      "2017": 8070678.0,
+      "2018": 6123982.0,
+      "2019": 13833974.0,
+      "2020": 8612918.0,
+      "2021": 1731743.0,
+      "2022": 44434100.0,
+      "2023": 37629775.0,
+      "2024": 61412705.0,
+      "2025": 1109834.0
+    },
+    "ERP": {
+      "2020": 40144317.0,
+      "2021": 68295400.0,
+      "2022": 47452274.0
+    },
+    "NAP": {
+      "2013": 46248.0,
+      "2014": 41061.0,
+      "2015": 98103.0,
+      "2016": 3705832.0,
+      "2017": 14028857.0,
+      "2018": 7709131.0,
+      "2019": 8741327.0,
+      "2020": 2928666.0,
+      "2021": 2897687.0,
+      "2022": 5046593.0,
+      "2023": 6854469.0,
+      "2024": 3724664.0,
+      "2025": 3277041.0
+    },
+    "TAP": {
+      "2010": 1121.0,
+      "2012": 11855.0,
+      "2013": 12386.0,
+      "2014": 1019970.0,
+      "2015": 806020.0,
+      "2016": 4743634.0,
+      "2017": 19289850.0,
+      "2018": 1424032.0,
+      "2019": 1037778.0,
+      "2020": 1480078.0,
+      "2021": 713725.0,
+      "2022": 6566183.0,
+      "2023": 5817010.0,
+      "2024": 1632154.0,
+      "2025": 54420.0
+    },
+    "WHIP": {
+      "2017": 172332776.0,
+      "2018": 6433513.0,
+      "2019": 5431898.0,
+      "2020": 129581.0
+    }
+  }
+}

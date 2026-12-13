@@ -1,0 +1,5158 @@
+{
+ "meta": {
+  "policy": "policy_rain.json",
+  "parameters": {
+   "theta": {
+    "citrus": 0.0638,
+    "cotton": 0.1158,
+    "grain_oilseed": 0.012,
+    "other_fruit": 0.0219,
+    "peanut": 0.0506,
+    "sugarcane": 0.001,
+    "tobacco": 0.0854,
+    "vegetable": 0.0658
+   },
+   "gamma": 0.453,
+   "a_rain": 0.221,
+   "w0_ms": 4.73,
+   "rho": 2.0,
+   "r_standardization": {
+    "mean_log1p_rmax": 3.3283956712581846,
+    "sd_log1p_rmax": 0.7472443311320328
+   },
+   "form": "S_g = 1-exp(-theta_g phi_g^gamma H), H = ((w-w0)+/15)^2 exp(a r~)  [v2.1, pressure law]"
+  },
+  "phenology": "C_censored_rma/pilot_v5/phenology_daily.csv",
+  "H_tiers": {
+   "elevated": 1.0,
+   "likely": 2.0,
+   "severe": 4.0
+  },
+  "rain_standardization": {
+   "mu": 3.3283956712581846,
+   "sd": 0.7472443311320328
+  },
+  "n_counties": 67,
+  "monroe": "county 087 has no observed rain in the research table; it keeps the harness value (0 mm) in the main results and takes NBM rain in monroe_nbm_sensitivity",
+  "wall_s": 2
+ },
+ "reproduction_check_b": {
+  "lead_0": {
+   "n_storms": 13,
+   "n_point_estimates_compared": 87,
+   "n_different": 0,
+   "different": {},
+   "ci95_here": {
+    "rank_median_tiered": [
+     0.842,
+     0.976
+    ],
+    "freq_ratio_H>=1": [
+     0.714,
+     0.916
+    ],
+    "freq_ratio_H>=2": [
+     0.532,
+     0.877
+    ],
+    "loss_ratio": [
+     0.57,
+     0.88
+    ]
+   },
+   "ci95_stored": {
+    "rank_median_tiered": [
+     0.842,
+     0.976
+    ],
+    "freq_ratio_H>=1": [
+     0.732,
+     0.917
+    ],
+    "freq_ratio_H>=2": [
+     0.547,
+     0.875
+    ],
+    "loss_ratio": [
+     0.57,
+     0.881
+    ]
+   }
+  },
+  "lead_24": {
+   "n_storms": 12,
+   "n_point_estimates_compared": 87,
+   "n_different": 0,
+   "different": {},
+   "ci95_here": {
+    "rank_median_tiered": [
+     0.853,
+     0.978
+    ],
+    "freq_ratio_H>=1": [
+     0.701,
+     0.984
+    ],
+    "freq_ratio_H>=2": [
+     0.589,
+     0.965
+    ],
+    "loss_ratio": [
+     0.467,
+     0.839
+    ]
+   },
+   "ci95_stored": {
+    "rank_median_tiered": [
+     0.853,
+     0.978
+    ],
+    "freq_ratio_H>=1": [
+     0.693,
+     0.992
+    ],
+    "freq_ratio_H>=2": [
+     0.599,
+     0.981
+    ],
+    "loss_ratio": [
+     0.468,
+     0.845
+    ]
+   }
+  },
+  "lead_48": {
+   "n_storms": 7,
+   "n_point_estimates_compared": 87,
+   "n_different": 0,
+   "different": {},
+   "ci95_here": {
+    "rank_median_tiered": [
+     0.66,
+     0.904
+    ],
+    "freq_ratio_H>=1": [
+     0.691,
+     0.989
+    ],
+    "freq_ratio_H>=2": [
+     0.437,
+     1.214
+    ],
+    "loss_ratio": [
+     0.309,
+     1.102
+    ]
+   },
+   "ci95_stored": {
+    "rank_median_tiered": [
+     0.66,
+     0.904
+    ],
+    "freq_ratio_H>=1": [
+     0.677,
+     0.99
+    ],
+    "freq_ratio_H>=2": [
+     0.423,
+     1.244
+    ],
+    "loss_ratio": [
+     0.319,
+     1.108
+    ]
+   }
+  },
+  "lead_72": {
+   "n_storms": 6,
+   "n_point_estimates_compared": 87,
+   "n_different": 0,
+   "different": {},
+   "ci95_here": {
+    "rank_median_tiered": [
+     0.75,
+     0.98
+    ],
+    "freq_ratio_H>=1": [
+     0.795,
+     1.032
+    ],
+    "freq_ratio_H>=2": [
+     0.634,
+     1.191
+    ],
+    "loss_ratio": [
+     0.401,
+     1.45
+    ]
+   },
+   "ci95_stored": {
+    "rank_median_tiered": [
+     0.679,
+     0.98
+    ],
+    "freq_ratio_H>=1": [
+     0.795,
+     1.032
+    ],
+    "freq_ratio_H>=2": [
+     0.624,
+     1.194
+    ],
+    "loss_ratio": [
+     0.404,
+     1.463
+    ]
+   }
+  },
+  "lead_96": {
+   "n_storms": 4,
+   "n_point_estimates_compared": 87,
+   "n_different": 0,
+   "different": {},
+   "ci95_here": {
+    "rank_median_tiered": [
+     0.639,
+     0.987
+    ],
+    "freq_ratio_H>=1": [
+     0.806,
+     1.0
+    ],
+    "freq_ratio_H>=2": [
+     0.492,
+     0.955
+    ],
+    "loss_ratio": [
+     0.72,
+     1.241
+    ]
+   },
+   "ci95_stored": {
+    "rank_median_tiered": [
+     0.639,
+     0.987
+    ],
+    "freq_ratio_H>=1": [
+     0.806,
+     1.0
+    ],
+    "freq_ratio_H>=2": [
+     0.478,
+     0.955
+    ],
+    "loss_ratio": [
+     0.707,
+     1.241
+    ]
+   }
+  }
+ },
+ "leads": {
+  "lead_0": {
+   "storms": [
+    "ALEX 2022",
+    "CLAUDETTE 2021",
+    "DEBBY 2024",
+    "ELSA 2021",
+    "FRED 2021",
+    "FRANCINE 2024",
+    "IDA 2021",
+    "IAN 2022",
+    "HELENE 2024",
+    "IDALIA 2023",
+    "MINDY 2021",
+    "MILTON 2024",
+    "NICOLE 2022"
+   ],
+   "advisory_time": {
+    "ALEX 2022": "2022-06-04 00:00:00",
+    "CLAUDETTE 2021": "2021-06-19 06:00:00",
+    "DEBBY 2024": "2024-08-03 18:00:00",
+    "ELSA 2021": "2021-07-06 06:00:00",
+    "FRED 2021": "2021-08-16 06:00:00",
+    "FRANCINE 2024": "2024-09-11 18:00:00",
+    "IDA 2021": "2021-08-27 12:00:00",
+    "IAN 2022": "2022-09-27 12:00:00",
+    "HELENE 2024": "2024-09-25 18:00:00",
+    "IDALIA 2023": "2023-08-30 00:00:00",
+    "MINDY 2021": "2021-09-08 18:00:00",
+    "MILTON 2024": "2024-10-09 12:00:00",
+    "NICOLE 2022": "2022-11-09 00:00:00"
+   },
+   "days": {
+    "window_days": 51,
+    "forecast_rain_days": 42,
+    "observed_rain_days": 9,
+    "days_claimed_by_two_storms": [],
+    "max_lead_h_read": 150,
+    "fallback_days": 0
+   },
+   "sources": {
+    "b_nhc_wind_obs_rain": {
+     "n_storms": 13,
+     "n_county_storms": 871,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.944,
+       "q25": 0.842,
+       "q75": 0.976,
+       "n_storms_defined": 13
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.944,
+       "q25": 0.881,
+       "q75": 0.976,
+       "n_storms": 11
+      },
+      "pooled_spearman_H": 0.963,
+      "pooled_spearman_wind_either15": 0.86
+     },
+     "wind": {
+      "MAE_all": 3.49,
+      "bias_all": -2.26,
+      "n_either15": 555,
+      "MAE_either15": 4.1,
+      "bias_either15": -2.97,
+      "n_ref15": 547,
+      "MAE_ref15_v1def": 4.14
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 339,
+        "src_yes": 287,
+        "hits": 280,
+        "misses": 59,
+        "false_alarms": 7,
+        "freq_ratio": 0.847,
+        "POD": 0.826,
+        "FAR": 0.024,
+        "CSI": 0.809
+       },
+       "H>=2": {
+        "ref_yes": 205,
+        "src_yes": 142,
+        "hits": 131,
+        "misses": 74,
+        "false_alarms": 11,
+        "freq_ratio": 0.693,
+        "POD": 0.639,
+        "FAR": 0.077,
+        "CSI": 0.606
+       },
+       "H>=4": {
+        "ref_yes": 75,
+        "src_yes": 49,
+        "hits": 39,
+        "misses": 36,
+        "false_alarms": 10,
+        "freq_ratio": 0.653,
+        "POD": 0.52,
+        "FAR": 0.204,
+        "CSI": 0.459
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 11,
+        "src_yes": 10,
+        "hits": 10,
+        "misses": 1,
+        "false_alarms": 0,
+        "freq_ratio": 0.909,
+        "POD": 0.909,
+        "FAR": 0.0,
+        "CSI": 0.909
+       },
+       "H>=2": {
+        "ref_yes": 8,
+        "src_yes": 8,
+        "hits": 8,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=4": {
+        "ref_yes": 6,
+        "src_yes": 5,
+        "hits": 5,
+        "misses": 1,
+        "false_alarms": 0,
+        "freq_ratio": 0.833,
+        "POD": 0.833,
+        "FAR": 0.0,
+        "CSI": 0.833
+       }
+      },
+      "union": {
+       "n": 346,
+       "same_tier": 0.468,
+       "within_one_tier": 0.962,
+       "under": 0.454,
+       "over": 0.078
+      },
+      "top_tier_reached": 0.818,
+      "n_storms_ref_tiered": 11
+     },
+     "loss": {
+      "n_rows_with_liability": 1332,
+      "loss_ratio": 0.685,
+      "sum_S_ref_x_liability_musd": 732.3,
+      "sum_S_src_x_liability_musd": 501.3,
+      "spearman_S_rows": 0.953,
+      "mean_S_ref_rows": 0.0583,
+      "mean_S_src_rows": 0.0419
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.842,
+       0.976
+      ],
+      "freq_ratio_H>=1": [
+       0.714,
+       0.916
+      ],
+      "freq_ratio_H>=2": [
+       0.532,
+       0.877
+      ],
+      "loss_ratio": [
+       0.57,
+       0.88
+      ]
+     }
+    },
+    "c_nhc_wind_nbm_rain": {
+     "n_storms": 13,
+     "n_county_storms": 871,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.889,
+       "q25": 0.831,
+       "q75": 0.963,
+       "n_storms_defined": 13
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.889,
+       "q25": 0.844,
+       "q75": 0.959,
+       "n_storms": 11
+      },
+      "pooled_spearman_H": 0.938,
+      "pooled_spearman_wind_either15": 0.86
+     },
+     "wind": {
+      "MAE_all": 3.49,
+      "bias_all": -2.26,
+      "n_either15": 555,
+      "MAE_either15": 4.1,
+      "bias_either15": -2.97,
+      "n_ref15": 547,
+      "MAE_ref15_v1def": 4.14
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 339,
+        "src_yes": 312,
+        "hits": 286,
+        "misses": 53,
+        "false_alarms": 26,
+        "freq_ratio": 0.92,
+        "POD": 0.844,
+        "FAR": 0.083,
+        "CSI": 0.784
+       },
+       "H>=2": {
+        "ref_yes": 205,
+        "src_yes": 150,
+        "hits": 128,
+        "misses": 77,
+        "false_alarms": 22,
+        "freq_ratio": 0.732,
+        "POD": 0.624,
+        "FAR": 0.147,
+        "CSI": 0.564
+       },
+       "H>=4": {
+        "ref_yes": 75,
+        "src_yes": 54,
+        "hits": 36,
+        "misses": 39,
+        "false_alarms": 18,
+        "freq_ratio": 0.72,
+        "POD": 0.48,
+        "FAR": 0.333,
+        "CSI": 0.387
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 11,
+        "src_yes": 10,
+        "hits": 10,
+        "misses": 1,
+        "false_alarms": 0,
+        "freq_ratio": 0.909,
+        "POD": 0.909,
+        "FAR": 0.0,
+        "CSI": 0.909
+       },
+       "H>=2": {
+        "ref_yes": 8,
+        "src_yes": 8,
+        "hits": 8,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=4": {
+        "ref_yes": 6,
+        "src_yes": 5,
+        "hits": 5,
+        "misses": 1,
+        "false_alarms": 0,
+        "freq_ratio": 0.833,
+        "POD": 0.833,
+        "FAR": 0.0,
+        "CSI": 0.833
+       }
+      },
+      "union": {
+       "n": 365,
+       "same_tier": 0.427,
+       "within_one_tier": 0.929,
+       "under": 0.411,
+       "over": 0.162
+      },
+      "top_tier_reached": 0.818,
+      "n_storms_ref_tiered": 11
+     },
+     "loss": {
+      "n_rows_with_liability": 1332,
+      "loss_ratio": 0.744,
+      "sum_S_ref_x_liability_musd": 732.3,
+      "sum_S_src_x_liability_musd": 545.0,
+      "spearman_S_rows": 0.929,
+      "mean_S_ref_rows": 0.0583,
+      "mean_S_src_rows": 0.045
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.819,
+       0.963
+      ],
+      "freq_ratio_H>=1": [
+       0.789,
+       1.034
+      ],
+      "freq_ratio_H>=2": [
+       0.498,
+       1.0
+      ],
+      "loss_ratio": [
+       0.603,
+       1.001
+      ]
+     }
+    },
+    "d_besttrack_wind_nbm_rain": {
+     "n_storms": 13,
+     "n_county_storms": 871,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.988,
+       "q25": 0.982,
+       "q75": 0.99,
+       "n_storms_defined": 13
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.988,
+       "q25": 0.974,
+       "q75": 0.99,
+       "n_storms": 11
+      },
+      "pooled_spearman_H": 0.985,
+      "pooled_spearman_wind_either15": 1.0
+     },
+     "wind": {
+      "MAE_all": 0.0,
+      "bias_all": 0.0,
+      "n_either15": 547,
+      "MAE_either15": 0.0,
+      "bias_either15": 0.0,
+      "n_ref15": 547,
+      "MAE_ref15_v1def": 0.0
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 339,
+        "src_yes": 354,
+        "hits": 330,
+        "misses": 9,
+        "false_alarms": 24,
+        "freq_ratio": 1.044,
+        "POD": 0.973,
+        "FAR": 0.068,
+        "CSI": 0.909
+       },
+       "H>=2": {
+        "ref_yes": 205,
+        "src_yes": 209,
+        "hits": 196,
+        "misses": 9,
+        "false_alarms": 13,
+        "freq_ratio": 1.02,
+        "POD": 0.956,
+        "FAR": 0.062,
+        "CSI": 0.899
+       },
+       "H>=4": {
+        "ref_yes": 75,
+        "src_yes": 79,
+        "hits": 69,
+        "misses": 6,
+        "false_alarms": 10,
+        "freq_ratio": 1.053,
+        "POD": 0.92,
+        "FAR": 0.127,
+        "CSI": 0.812
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 11,
+        "src_yes": 11,
+        "hits": 11,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=2": {
+        "ref_yes": 8,
+        "src_yes": 8,
+        "hits": 8,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=4": {
+        "ref_yes": 6,
+        "src_yes": 6,
+        "hits": 6,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       }
+      },
+      "union": {
+       "n": 363,
+       "same_tier": 0.81,
+       "within_one_tier": 0.994,
+       "under": 0.066,
+       "over": 0.124
+      },
+      "top_tier_reached": 1.0,
+      "n_storms_ref_tiered": 11
+     },
+     "loss": {
+      "n_rows_with_liability": 1332,
+      "loss_ratio": 1.045,
+      "sum_S_ref_x_liability_musd": 732.3,
+      "sum_S_src_x_liability_musd": 765.2,
+      "spearman_S_rows": 0.986,
+      "mean_S_ref_rows": 0.0583,
+      "mean_S_src_rows": 0.0597
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.967,
+       0.99
+      ],
+      "freq_ratio_H>=1": [
+       0.98,
+       1.126
+      ],
+      "freq_ratio_H>=2": [
+       0.92,
+       1.123
+      ],
+      "loss_ratio": [
+       0.977,
+       1.143
+      ]
+     }
+    }
+   },
+   "monroe_nbm_sensitivity": {
+    "c_nhc_wind_nbm_rain": {
+     "n_storms": 13,
+     "n_county_storms": 871,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.893,
+       "q25": 0.824,
+       "q75": 0.963,
+       "n_storms_defined": 13
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.893,
+       "q25": 0.836,
+       "q75": 0.953,
+       "n_storms": 11
+      },
+      "pooled_spearman_H": 0.935,
+      "pooled_spearman_wind_either15": 0.86
+     },
+     "wind": {
+      "MAE_all": 3.49,
+      "bias_all": -2.26,
+      "n_either15": 555,
+      "MAE_either15": 4.1,
+      "bias_either15": -2.97,
+      "n_ref15": 547,
+      "MAE_ref15_v1def": 4.14
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 339,
+        "src_yes": 314,
+        "hits": 286,
+        "misses": 53,
+        "false_alarms": 28,
+        "freq_ratio": 0.926,
+        "POD": 0.844,
+        "FAR": 0.089,
+        "CSI": 0.779
+       },
+       "H>=2": {
+        "ref_yes": 205,
+        "src_yes": 150,
+        "hits": 128,
+        "misses": 77,
+        "false_alarms": 22,
+        "freq_ratio": 0.732,
+        "POD": 0.624,
+        "FAR": 0.147,
+        "CSI": 0.564
+       },
+       "H>=4": {
+        "ref_yes": 75,
+        "src_yes": 54,
+        "hits": 36,
+        "misses": 39,
+        "false_alarms": 18,
+        "freq_ratio": 0.72,
+        "POD": 0.48,
+        "FAR": 0.333,
+        "CSI": 0.387
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 11,
+        "src_yes": 10,
+        "hits": 10,
+        "misses": 1,
+        "false_alarms": 0,
+        "freq_ratio": 0.909,
+        "POD": 0.909,
+        "FAR": 0.0,
+        "CSI": 0.909
+       },
+       "H>=2": {
+        "ref_yes": 8,
+        "src_yes": 8,
+        "hits": 8,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=4": {
+        "ref_yes": 6,
+        "src_yes": 5,
+        "hits": 5,
+        "misses": 1,
+        "false_alarms": 0,
+        "freq_ratio": 0.833,
+        "POD": 0.833,
+        "FAR": 0.0,
+        "CSI": 0.833
+       }
+      },
+      "union": {
+       "n": 367,
+       "same_tier": 0.425,
+       "within_one_tier": 0.929,
+       "under": 0.409,
+       "over": 0.166
+      },
+      "top_tier_reached": 0.818,
+      "n_storms_ref_tiered": 11
+     },
+     "loss": {
+      "n_rows_with_liability": 1332,
+      "loss_ratio": 0.744,
+      "sum_S_ref_x_liability_musd": 732.3,
+      "sum_S_src_x_liability_musd": 545.0,
+      "spearman_S_rows": 0.929,
+      "mean_S_ref_rows": 0.0583,
+      "mean_S_src_rows": 0.045
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.818,
+       0.963
+      ],
+      "freq_ratio_H>=1": [
+       0.795,
+       1.044
+      ],
+      "freq_ratio_H>=2": [
+       0.498,
+       1.0
+      ],
+      "loss_ratio": [
+       0.603,
+       1.001
+      ]
+     }
+    },
+    "d_besttrack_wind_nbm_rain": {
+     "n_storms": 13,
+     "n_county_storms": 871,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.988,
+       "q25": 0.974,
+       "q75": 0.989,
+       "n_storms_defined": 13
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.988,
+       "q25": 0.97,
+       "q75": 0.989,
+       "n_storms": 11
+      },
+      "pooled_spearman_H": 0.983,
+      "pooled_spearman_wind_either15": 1.0
+     },
+     "wind": {
+      "MAE_all": 0.0,
+      "bias_all": 0.0,
+      "n_either15": 547,
+      "MAE_either15": 0.0,
+      "bias_either15": 0.0,
+      "n_ref15": 547,
+      "MAE_ref15_v1def": 0.0
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 339,
+        "src_yes": 358,
+        "hits": 330,
+        "misses": 9,
+        "false_alarms": 28,
+        "freq_ratio": 1.056,
+        "POD": 0.973,
+        "FAR": 0.078,
+        "CSI": 0.899
+       },
+       "H>=2": {
+        "ref_yes": 205,
+        "src_yes": 210,
+        "hits": 196,
+        "misses": 9,
+        "false_alarms": 14,
+        "freq_ratio": 1.024,
+        "POD": 0.956,
+        "FAR": 0.067,
+        "CSI": 0.895
+       },
+       "H>=4": {
+        "ref_yes": 75,
+        "src_yes": 79,
+        "hits": 69,
+        "misses": 6,
+        "false_alarms": 10,
+        "freq_ratio": 1.053,
+        "POD": 0.92,
+        "FAR": 0.127,
+        "CSI": 0.812
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 11,
+        "src_yes": 11,
+        "hits": 11,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=2": {
+        "ref_yes": 8,
+        "src_yes": 8,
+        "hits": 8,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=4": {
+        "ref_yes": 6,
+        "src_yes": 6,
+        "hits": 6,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       }
+      },
+      "union": {
+       "n": 367,
+       "same_tier": 0.801,
+       "within_one_tier": 0.992,
+       "under": 0.065,
+       "over": 0.134
+      },
+      "top_tier_reached": 1.0,
+      "n_storms_ref_tiered": 11
+     },
+     "loss": {
+      "n_rows_with_liability": 1332,
+      "loss_ratio": 1.045,
+      "sum_S_ref_x_liability_musd": 732.3,
+      "sum_S_src_x_liability_musd": 765.2,
+      "spearman_S_rows": 0.986,
+      "mean_S_ref_rows": 0.0583,
+      "mean_S_src_rows": 0.0597
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.965,
+       0.989
+      ],
+      "freq_ratio_H>=1": [
+       0.985,
+       1.145
+      ],
+      "freq_ratio_H>=2": [
+       0.92,
+       1.137
+      ],
+      "loss_ratio": [
+       0.977,
+       1.143
+      ]
+     }
+    }
+   },
+   "rain": {
+    "county_day_all_forecast_days": {
+     "n": 2772,
+     "mean_obs_mm": 16.42,
+     "mean_nbm_mm": 19.83,
+     "ratio_of_means": 1.208,
+     "bias_mm": 3.41,
+     "MAE_mm": 12.13,
+     "spearman": 0.6
+    },
+    "by_observed_class": {
+     "obs_lt_10mm": {
+      "n": 1779,
+      "mean_obs_mm": 2.86,
+      "mean_nbm_mm": 9.97
+     },
+     "obs_10_50mm": {
+      "n": 736,
+      "mean_obs_mm": 21.25,
+      "mean_nbm_mm": 23.61
+     },
+     "obs_ge_50mm": {
+      "n": 257,
+      "mean_obs_mm": 96.46,
+      "mean_nbm_mm": 77.29
+     }
+    },
+    "by_forecast_class": {
+     "nbm_lt_10mm": {
+      "n": 1470,
+      "mean_obs_mm": 4.75,
+      "mean_nbm_mm": 3.39
+     },
+     "nbm_10_50mm": {
+      "n": 977,
+      "mean_obs_mm": 15.93,
+      "mean_nbm_mm": 22.38
+     },
+     "nbm_ge_50mm": {
+      "n": 325,
+      "mean_obs_mm": 70.67,
+      "mean_nbm_mm": 86.54
+     }
+    },
+    "county_storm_window_max_daily_rain": {
+     "n": 858,
+     "mean_obs_mm": 38.69,
+     "mean_nbm_mm": 38.9,
+     "ratio_of_means": 1.005,
+     "bias_mm": 0.21,
+     "MAE_mm": 17.54,
+     "spearman": 0.769
+    },
+    "county_storm_total_over_forecast_days": {
+     "n": 858,
+     "mean_obs_mm": 53.04,
+     "mean_nbm_mm": 64.07,
+     "ratio_of_means": 1.208,
+     "bias_mm": 11.03,
+     "MAE_mm": 25.73,
+     "spearman": 0.759
+    }
+   },
+   "multiplier": {
+    "definition": "m = exp(a r~); ratio = m with forecast rain / m with observed rain",
+    "county_day_forecast_days": {
+     "ratio": {
+      "n": 2772,
+      "mean": 1.188,
+      "median": 1.038,
+      "q10": 0.78,
+      "q90": 1.783
+     },
+     "mean_m_observed": 0.71,
+     "mean_m_forecast": 0.781
+    },
+    "county_storm_on_reference_peak_day": {
+     "all": {
+      "n": 858,
+      "mean": 1.04,
+      "median": 1.0,
+      "q10": 0.8,
+      "q90": 1.298
+     },
+     "share_of_peak_days_with_forecast_rain": 0.937,
+     "reference_H_ge_1": {
+      "n": 339,
+      "mean": 1.026,
+      "median": 0.998,
+      "q10": 0.831,
+      "q90": 1.255
+     },
+     "reference_H_ge_1_forecast_days_only": {
+      "n": 339,
+      "mean": 1.026,
+      "median": 0.998,
+      "q10": 0.831,
+      "q90": 1.255
+     },
+     "reference_H_ge_4": {
+      "n": 75,
+      "mean": 0.999,
+      "median": 1.005,
+      "q10": 0.803,
+      "q90": 1.154
+     }
+    }
+   },
+   "per_storm": [
+    {
+     "storm": "ALEX 2022",
+     "advisory": "2022-06-04 00:00:00",
+     "forecast_days": 2,
+     "window_days": 3,
+     "n_H>=1_ref": 15,
+     "maxH_ref": 1.8,
+     "loss_ref_musd": 35.21,
+     "n_H>=1_b": 7,
+     "maxH_b": 1.4,
+     "loss_b_musd": 26.73,
+     "n_H>=1_c": 13,
+     "maxH_c": 1.48,
+     "loss_c_musd": 34.17,
+     "n_H>=1_d": 21,
+     "maxH_d": 1.8,
+     "loss_d_musd": 44.64
+    },
+    {
+     "storm": "CLAUDETTE 2021",
+     "advisory": "2021-06-19 06:00:00",
+     "forecast_days": 3,
+     "window_days": 4,
+     "n_H>=1_ref": 3,
+     "maxH_ref": 1.27,
+     "loss_ref_musd": 4.72,
+     "n_H>=1_b": 3,
+     "maxH_b": 1.2,
+     "loss_b_musd": 4.68,
+     "n_H>=1_c": 3,
+     "maxH_c": 1.21,
+     "loss_c_musd": 4.79,
+     "n_H>=1_d": 3,
+     "maxH_d": 1.28,
+     "loss_d_musd": 4.66
+    },
+    {
+     "storm": "DEBBY 2024",
+     "advisory": "2024-08-03 18:00:00",
+     "forecast_days": 7,
+     "window_days": 7,
+     "n_H>=1_ref": 38,
+     "maxH_ref": 7.72,
+     "loss_ref_musd": 40.75,
+     "n_H>=1_b": 27,
+     "maxH_b": 5.88,
+     "loss_b_musd": 24.99,
+     "n_H>=1_c": 25,
+     "maxH_c": 5.72,
+     "loss_c_musd": 22.99,
+     "n_H>=1_d": 39,
+     "maxH_d": 6.62,
+     "loss_d_musd": 36.83
+    },
+    {
+     "storm": "ELSA 2021",
+     "advisory": "2021-07-06 06:00:00",
+     "forecast_days": 3,
+     "window_days": 4,
+     "n_H>=1_ref": 32,
+     "maxH_ref": 3.3,
+     "loss_ref_musd": 38.92,
+     "n_H>=1_b": 32,
+     "maxH_b": 3.74,
+     "loss_b_musd": 44.61,
+     "n_H>=1_c": 32,
+     "maxH_c": 3.55,
+     "loss_c_musd": 44.65,
+     "n_H>=1_d": 32,
+     "maxH_d": 2.84,
+     "loss_d_musd": 38.61
+    },
+    {
+     "storm": "FRED 2021",
+     "advisory": "2021-08-16 06:00:00",
+     "forecast_days": 2,
+     "window_days": 4,
+     "n_H>=1_ref": 14,
+     "maxH_ref": 3.76,
+     "loss_ref_musd": 21.03,
+     "n_H>=1_b": 8,
+     "maxH_b": 2.4,
+     "loss_b_musd": 9.22,
+     "n_H>=1_c": 12,
+     "maxH_c": 2.33,
+     "loss_c_musd": 10.72,
+     "n_H>=1_d": 13,
+     "maxH_d": 3.92,
+     "loss_d_musd": 20.94
+    },
+    {
+     "storm": "FRANCINE 2024",
+     "advisory": "2024-09-11 18:00:00",
+     "forecast_days": 2,
+     "window_days": 2,
+     "n_H>=1_ref": 0,
+     "maxH_ref": 0.73,
+     "loss_ref_musd": 3.36,
+     "n_H>=1_b": 0,
+     "maxH_b": 0.59,
+     "loss_b_musd": 2.71,
+     "n_H>=1_c": 0,
+     "maxH_c": 0.64,
+     "loss_c_musd": 2.9,
+     "n_H>=1_d": 0,
+     "maxH_d": 0.8,
+     "loss_d_musd": 3.59
+    },
+    {
+     "storm": "IDA 2021",
+     "advisory": "2021-08-27 12:00:00",
+     "forecast_days": 5,
+     "window_days": 5,
+     "n_H>=1_ref": 0,
+     "maxH_ref": 0.89,
+     "loss_ref_musd": 8.49,
+     "n_H>=1_b": 0,
+     "maxH_b": 0.42,
+     "loss_b_musd": 4.35,
+     "n_H>=1_c": 0,
+     "maxH_c": 0.37,
+     "loss_c_musd": 4.06,
+     "n_H>=1_d": 0,
+     "maxH_d": 0.8,
+     "loss_d_musd": 7.6
+    },
+    {
+     "storm": "IAN 2022",
+     "advisory": "2022-09-27 12:00:00",
+     "forecast_days": 5,
+     "window_days": 6,
+     "n_H>=1_ref": 40,
+     "maxH_ref": 33.43,
+     "loss_ref_musd": 248.21,
+     "n_H>=1_b": 38,
+     "maxH_b": 18.9,
+     "loss_b_musd": 125.54,
+     "n_H>=1_c": 51,
+     "maxH_c": 15.9,
+     "loss_c_musd": 135.16,
+     "n_H>=1_d": 50,
+     "maxH_d": 28.13,
+     "loss_d_musd": 256.38
+    },
+    {
+     "storm": "HELENE 2024",
+     "advisory": "2024-09-25 18:00:00",
+     "forecast_days": 3,
+     "window_days": 3,
+     "n_H>=1_ref": 52,
+     "maxH_ref": 18.95,
+     "loss_ref_musd": 73.91,
+     "n_H>=1_b": 46,
+     "maxH_b": 7.98,
+     "loss_b_musd": 57.28,
+     "n_H>=1_c": 50,
+     "maxH_c": 9.61,
+     "loss_c_musd": 58.99,
+     "n_H>=1_d": 55,
+     "maxH_d": 15.9,
+     "loss_d_musd": 71.93
+    },
+    {
+     "storm": "IDALIA 2023",
+     "advisory": "2023-08-30 00:00:00",
+     "forecast_days": 2,
+     "window_days": 4,
+     "n_H>=1_ref": 40,
+     "maxH_ref": 12.97,
+     "loss_ref_musd": 40.14,
+     "n_H>=1_b": 37,
+     "maxH_b": 16.49,
+     "loss_b_musd": 40.0,
+     "n_H>=1_c": 34,
+     "maxH_c": 16.44,
+     "loss_c_musd": 38.8,
+     "n_H>=1_d": 37,
+     "maxH_d": 13.25,
+     "loss_d_musd": 38.88
+    },
+    {
+     "storm": "MINDY 2021",
+     "advisory": "2021-09-08 18:00:00",
+     "forecast_days": 2,
+     "window_days": 2,
+     "n_H>=1_ref": 9,
+     "maxH_ref": 1.72,
+     "loss_ref_musd": 5.79,
+     "n_H>=1_b": 0,
+     "maxH_b": 0.89,
+     "loss_b_musd": 3.5,
+     "n_H>=1_c": 0,
+     "maxH_c": 0.73,
+     "loss_c_musd": 3.51,
+     "n_H>=1_d": 10,
+     "maxH_d": 1.68,
+     "loss_d_musd": 5.86
+    },
+    {
+     "storm": "MILTON 2024",
+     "advisory": "2024-10-09 12:00:00",
+     "forecast_days": 3,
+     "window_days": 3,
+     "n_H>=1_ref": 44,
+     "maxH_ref": 13.0,
+     "loss_ref_musd": 88.52,
+     "n_H>=1_b": 40,
+     "maxH_b": 9.27,
+     "loss_b_musd": 83.06,
+     "n_H>=1_c": 40,
+     "maxH_c": 11.03,
+     "loss_c_musd": 109.18,
+     "n_H>=1_d": 42,
+     "maxH_d": 15.13,
+     "loss_d_musd": 114.01
+    },
+    {
+     "storm": "NICOLE 2022",
+     "advisory": "2022-11-09 00:00:00",
+     "forecast_days": 3,
+     "window_days": 4,
+     "n_H>=1_ref": 52,
+     "maxH_ref": 4.68,
+     "loss_ref_musd": 123.22,
+     "n_H>=1_b": 49,
+     "maxH_b": 3.32,
+     "loss_b_musd": 74.6,
+     "n_H>=1_c": 52,
+     "maxH_c": 3.69,
+     "loss_c_musd": 75.02,
+     "n_H>=1_d": 52,
+     "maxH_d": 4.98,
+     "loss_d_musd": 121.23
+    }
+   ]
+  },
+  "lead_24": {
+   "storms": [
+    "ALEX 2022",
+    "CLAUDETTE 2021",
+    "DEBBY 2024",
+    "ELSA 2021",
+    "FRED 2021",
+    "FRANCINE 2024",
+    "IDA 2021",
+    "IAN 2022",
+    "HELENE 2024",
+    "IDALIA 2023",
+    "MILTON 2024",
+    "NICOLE 2022"
+   ],
+   "advisory_time": {
+    "ALEX 2022": "2022-06-03 00:00:00",
+    "CLAUDETTE 2021": "2021-06-18 06:00:00",
+    "DEBBY 2024": "2024-08-02 18:00:00",
+    "ELSA 2021": "2021-07-05 06:00:00",
+    "FRED 2021": "2021-08-15 06:00:00",
+    "FRANCINE 2024": "2024-09-10 18:00:00",
+    "IDA 2021": "2021-08-26 12:00:00",
+    "IAN 2022": "2022-09-26 12:00:00",
+    "HELENE 2024": "2024-09-24 18:00:00",
+    "IDALIA 2023": "2023-08-29 00:00:00",
+    "MILTON 2024": "2024-10-08 12:00:00",
+    "NICOLE 2022": "2022-11-08 00:00:00"
+   },
+   "days": {
+    "window_days": 51,
+    "forecast_rain_days": 49,
+    "observed_rain_days": 2,
+    "days_claimed_by_two_storms": [],
+    "max_lead_h_read": 174,
+    "fallback_days": 0
+   },
+   "sources": {
+    "b_nhc_wind_obs_rain": {
+     "n_storms": 12,
+     "n_county_storms": 804,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.959,
+       "q25": 0.893,
+       "q75": 0.977,
+       "n_storms_defined": 12
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.959,
+       "q25": 0.873,
+       "q75": 0.974,
+       "n_storms": 10
+      },
+      "pooled_spearman_H": 0.945,
+      "pooled_spearman_wind_either15": 0.797
+     },
+     "wind": {
+      "MAE_all": 4.02,
+      "bias_all": -2.01,
+      "n_either15": 531,
+      "MAE_either15": 4.86,
+      "bias_either15": -2.99,
+      "n_ref15": 525,
+      "MAE_ref15_v1def": 4.88
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 330,
+        "src_yes": 287,
+        "hits": 275,
+        "misses": 55,
+        "false_alarms": 12,
+        "freq_ratio": 0.87,
+        "POD": 0.833,
+        "FAR": 0.042,
+        "CSI": 0.804
+       },
+       "H>=2": {
+        "ref_yes": 205,
+        "src_yes": 155,
+        "hits": 135,
+        "misses": 70,
+        "false_alarms": 20,
+        "freq_ratio": 0.756,
+        "POD": 0.659,
+        "FAR": 0.129,
+        "CSI": 0.6
+       },
+       "H>=4": {
+        "ref_yes": 75,
+        "src_yes": 51,
+        "hits": 37,
+        "misses": 38,
+        "false_alarms": 14,
+        "freq_ratio": 0.68,
+        "POD": 0.493,
+        "FAR": 0.275,
+        "CSI": 0.416
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 10,
+        "src_yes": 9,
+        "hits": 9,
+        "misses": 1,
+        "false_alarms": 0,
+        "freq_ratio": 0.9,
+        "POD": 0.9,
+        "FAR": 0.0,
+        "CSI": 0.9
+       },
+       "H>=2": {
+        "ref_yes": 8,
+        "src_yes": 7,
+        "hits": 7,
+        "misses": 1,
+        "false_alarms": 0,
+        "freq_ratio": 0.875,
+        "POD": 0.875,
+        "FAR": 0.0,
+        "CSI": 0.875
+       },
+       "H>=4": {
+        "ref_yes": 6,
+        "src_yes": 5,
+        "hits": 5,
+        "misses": 1,
+        "false_alarms": 0,
+        "freq_ratio": 0.833,
+        "POD": 0.833,
+        "FAR": 0.0,
+        "CSI": 0.833
+       }
+      },
+      "union": {
+       "n": 342,
+       "same_tier": 0.45,
+       "within_one_tier": 0.939,
+       "under": 0.418,
+       "over": 0.132
+      },
+      "top_tier_reached": 0.8,
+      "n_storms_ref_tiered": 10
+     },
+     "loss": {
+      "n_rows_with_liability": 1227,
+      "loss_ratio": 0.617,
+      "sum_S_ref_x_liability_musd": 726.5,
+      "sum_S_src_x_liability_musd": 448.4,
+      "spearman_S_rows": 0.948,
+      "mean_S_ref_rows": 0.0619,
+      "mean_S_src_rows": 0.0413
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.853,
+       0.978
+      ],
+      "freq_ratio_H>=1": [
+       0.701,
+       0.984
+      ],
+      "freq_ratio_H>=2": [
+       0.589,
+       0.965
+      ],
+      "loss_ratio": [
+       0.467,
+       0.839
+      ]
+     }
+    },
+    "c_nhc_wind_nbm_rain": {
+     "n_storms": 12,
+     "n_county_storms": 804,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.938,
+       "q25": 0.857,
+       "q75": 0.96,
+       "n_storms_defined": 12
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.938,
+       "q25": 0.858,
+       "q75": 0.955,
+       "n_storms": 10
+      },
+      "pooled_spearman_H": 0.902,
+      "pooled_spearman_wind_either15": 0.797
+     },
+     "wind": {
+      "MAE_all": 4.02,
+      "bias_all": -2.01,
+      "n_either15": 531,
+      "MAE_either15": 4.86,
+      "bias_either15": -2.99,
+      "n_ref15": 525,
+      "MAE_ref15_v1def": 4.88
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 330,
+        "src_yes": 320,
+        "hits": 296,
+        "misses": 34,
+        "false_alarms": 24,
+        "freq_ratio": 0.97,
+        "POD": 0.897,
+        "FAR": 0.075,
+        "CSI": 0.836
+       },
+       "H>=2": {
+        "ref_yes": 205,
+        "src_yes": 157,
+        "hits": 119,
+        "misses": 86,
+        "false_alarms": 38,
+        "freq_ratio": 0.766,
+        "POD": 0.58,
+        "FAR": 0.242,
+        "CSI": 0.49
+       },
+       "H>=4": {
+        "ref_yes": 75,
+        "src_yes": 54,
+        "hits": 32,
+        "misses": 43,
+        "false_alarms": 22,
+        "freq_ratio": 0.72,
+        "POD": 0.427,
+        "FAR": 0.407,
+        "CSI": 0.33
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 10,
+        "src_yes": 10,
+        "hits": 10,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=2": {
+        "ref_yes": 8,
+        "src_yes": 7,
+        "hits": 7,
+        "misses": 1,
+        "false_alarms": 0,
+        "freq_ratio": 0.875,
+        "POD": 0.875,
+        "FAR": 0.0,
+        "CSI": 0.875
+       },
+       "H>=4": {
+        "ref_yes": 6,
+        "src_yes": 4,
+        "hits": 4,
+        "misses": 2,
+        "false_alarms": 0,
+        "freq_ratio": 0.667,
+        "POD": 0.667,
+        "FAR": 0.0,
+        "CSI": 0.667
+       }
+      },
+      "union": {
+       "n": 354,
+       "same_tier": 0.424,
+       "within_one_tier": 0.89,
+       "under": 0.398,
+       "over": 0.178
+      },
+      "top_tier_reached": 0.7,
+      "n_storms_ref_tiered": 10
+     },
+     "loss": {
+      "n_rows_with_liability": 1227,
+      "loss_ratio": 0.657,
+      "sum_S_ref_x_liability_musd": 726.5,
+      "sum_S_src_x_liability_musd": 477.1,
+      "spearman_S_rows": 0.909,
+      "mean_S_ref_rows": 0.0619,
+      "mean_S_src_rows": 0.0442
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.833,
+       0.955
+      ],
+      "freq_ratio_H>=1": [
+       0.839,
+       1.09
+      ],
+      "freq_ratio_H>=2": [
+       0.455,
+       1.079
+      ],
+      "loss_ratio": [
+       0.493,
+       0.932
+      ]
+     }
+    },
+    "d_besttrack_wind_nbm_rain": {
+     "n_storms": 12,
+     "n_county_storms": 804,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.981,
+       "q25": 0.974,
+       "q75": 0.986,
+       "n_storms_defined": 12
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.981,
+       "q25": 0.972,
+       "q75": 0.985,
+       "n_storms": 10
+      },
+      "pooled_spearman_H": 0.972,
+      "pooled_spearman_wind_either15": 1.0
+     },
+     "wind": {
+      "MAE_all": 0.0,
+      "bias_all": 0.0,
+      "n_either15": 525,
+      "MAE_either15": 0.0,
+      "bias_either15": 0.0,
+      "n_ref15": 525,
+      "MAE_ref15_v1def": 0.0
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 330,
+        "src_yes": 351,
+        "hits": 315,
+        "misses": 15,
+        "false_alarms": 36,
+        "freq_ratio": 1.064,
+        "POD": 0.955,
+        "FAR": 0.103,
+        "CSI": 0.861
+       },
+       "H>=2": {
+        "ref_yes": 205,
+        "src_yes": 201,
+        "hits": 181,
+        "misses": 24,
+        "false_alarms": 20,
+        "freq_ratio": 0.98,
+        "POD": 0.883,
+        "FAR": 0.1,
+        "CSI": 0.804
+       },
+       "H>=4": {
+        "ref_yes": 75,
+        "src_yes": 73,
+        "hits": 63,
+        "misses": 12,
+        "false_alarms": 10,
+        "freq_ratio": 0.973,
+        "POD": 0.84,
+        "FAR": 0.137,
+        "CSI": 0.741
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 10,
+        "src_yes": 10,
+        "hits": 10,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=2": {
+        "ref_yes": 8,
+        "src_yes": 8,
+        "hits": 8,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=4": {
+        "ref_yes": 6,
+        "src_yes": 6,
+        "hits": 6,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       }
+      },
+      "union": {
+       "n": 366,
+       "same_tier": 0.686,
+       "within_one_tier": 0.995,
+       "under": 0.139,
+       "over": 0.175
+      },
+      "top_tier_reached": 1.0,
+      "n_storms_ref_tiered": 10
+     },
+     "loss": {
+      "n_rows_with_liability": 1227,
+      "loss_ratio": 1.03,
+      "sum_S_ref_x_liability_musd": 726.5,
+      "sum_S_src_x_liability_musd": 748.2,
+      "spearman_S_rows": 0.978,
+      "mean_S_ref_rows": 0.0619,
+      "mean_S_src_rows": 0.0611
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.971,
+       0.985
+      ],
+      "freq_ratio_H>=1": [
+       0.962,
+       1.181
+      ],
+      "freq_ratio_H>=2": [
+       0.751,
+       1.147
+      ],
+      "loss_ratio": [
+       0.934,
+       1.174
+      ]
+     }
+    }
+   },
+   "monroe_nbm_sensitivity": {
+    "c_nhc_wind_nbm_rain": {
+     "n_storms": 12,
+     "n_county_storms": 804,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.936,
+       "q25": 0.852,
+       "q75": 0.959,
+       "n_storms_defined": 12
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.936,
+       "q25": 0.844,
+       "q75": 0.954,
+       "n_storms": 10
+      },
+      "pooled_spearman_H": 0.9,
+      "pooled_spearman_wind_either15": 0.797
+     },
+     "wind": {
+      "MAE_all": 4.02,
+      "bias_all": -2.01,
+      "n_either15": 531,
+      "MAE_either15": 4.86,
+      "bias_either15": -2.99,
+      "n_ref15": 525,
+      "MAE_ref15_v1def": 4.88
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 330,
+        "src_yes": 323,
+        "hits": 296,
+        "misses": 34,
+        "false_alarms": 27,
+        "freq_ratio": 0.979,
+        "POD": 0.897,
+        "FAR": 0.084,
+        "CSI": 0.829
+       },
+       "H>=2": {
+        "ref_yes": 205,
+        "src_yes": 157,
+        "hits": 119,
+        "misses": 86,
+        "false_alarms": 38,
+        "freq_ratio": 0.766,
+        "POD": 0.58,
+        "FAR": 0.242,
+        "CSI": 0.49
+       },
+       "H>=4": {
+        "ref_yes": 75,
+        "src_yes": 54,
+        "hits": 32,
+        "misses": 43,
+        "false_alarms": 22,
+        "freq_ratio": 0.72,
+        "POD": 0.427,
+        "FAR": 0.407,
+        "CSI": 0.33
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 10,
+        "src_yes": 10,
+        "hits": 10,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=2": {
+        "ref_yes": 8,
+        "src_yes": 7,
+        "hits": 7,
+        "misses": 1,
+        "false_alarms": 0,
+        "freq_ratio": 0.875,
+        "POD": 0.875,
+        "FAR": 0.0,
+        "CSI": 0.875
+       },
+       "H>=4": {
+        "ref_yes": 6,
+        "src_yes": 4,
+        "hits": 4,
+        "misses": 2,
+        "false_alarms": 0,
+        "freq_ratio": 0.667,
+        "POD": 0.667,
+        "FAR": 0.0,
+        "CSI": 0.667
+       }
+      },
+      "union": {
+       "n": 357,
+       "same_tier": 0.42,
+       "within_one_tier": 0.891,
+       "under": 0.395,
+       "over": 0.185
+      },
+      "top_tier_reached": 0.7,
+      "n_storms_ref_tiered": 10
+     },
+     "loss": {
+      "n_rows_with_liability": 1227,
+      "loss_ratio": 0.657,
+      "sum_S_ref_x_liability_musd": 726.5,
+      "sum_S_src_x_liability_musd": 477.1,
+      "spearman_S_rows": 0.909,
+      "mean_S_ref_rows": 0.0619,
+      "mean_S_src_rows": 0.0442
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.818,
+       0.955
+      ],
+      "freq_ratio_H>=1": [
+       0.845,
+       1.106
+      ],
+      "freq_ratio_H>=2": [
+       0.455,
+       1.079
+      ],
+      "loss_ratio": [
+       0.493,
+       0.932
+      ]
+     }
+    },
+    "d_besttrack_wind_nbm_rain": {
+     "n_storms": 12,
+     "n_county_storms": 804,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.977,
+       "q25": 0.969,
+       "q75": 0.984,
+       "n_storms_defined": 12
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.977,
+       "q25": 0.961,
+       "q75": 0.983,
+       "n_storms": 10
+      },
+      "pooled_spearman_H": 0.97,
+      "pooled_spearman_wind_either15": 1.0
+     },
+     "wind": {
+      "MAE_all": 0.0,
+      "bias_all": 0.0,
+      "n_either15": 525,
+      "MAE_either15": 0.0,
+      "bias_either15": 0.0,
+      "n_ref15": 525,
+      "MAE_ref15_v1def": 0.0
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 330,
+        "src_yes": 356,
+        "hits": 315,
+        "misses": 15,
+        "false_alarms": 41,
+        "freq_ratio": 1.079,
+        "POD": 0.955,
+        "FAR": 0.115,
+        "CSI": 0.849
+       },
+       "H>=2": {
+        "ref_yes": 205,
+        "src_yes": 202,
+        "hits": 181,
+        "misses": 24,
+        "false_alarms": 21,
+        "freq_ratio": 0.985,
+        "POD": 0.883,
+        "FAR": 0.104,
+        "CSI": 0.801
+       },
+       "H>=4": {
+        "ref_yes": 75,
+        "src_yes": 73,
+        "hits": 63,
+        "misses": 12,
+        "false_alarms": 10,
+        "freq_ratio": 0.973,
+        "POD": 0.84,
+        "FAR": 0.137,
+        "CSI": 0.741
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 10,
+        "src_yes": 10,
+        "hits": 10,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=2": {
+        "ref_yes": 8,
+        "src_yes": 8,
+        "hits": 8,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=4": {
+        "ref_yes": 6,
+        "src_yes": 6,
+        "hits": 6,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       }
+      },
+      "union": {
+       "n": 371,
+       "same_tier": 0.677,
+       "within_one_tier": 0.992,
+       "under": 0.137,
+       "over": 0.186
+      },
+      "top_tier_reached": 1.0,
+      "n_storms_ref_tiered": 10
+     },
+     "loss": {
+      "n_rows_with_liability": 1227,
+      "loss_ratio": 1.03,
+      "sum_S_ref_x_liability_musd": 726.5,
+      "sum_S_src_x_liability_musd": 748.2,
+      "spearman_S_rows": 0.978,
+      "mean_S_ref_rows": 0.0619,
+      "mean_S_src_rows": 0.0611
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.958,
+       0.983
+      ],
+      "freq_ratio_H>=1": [
+       0.968,
+       1.203
+      ],
+      "freq_ratio_H>=2": [
+       0.751,
+       1.157
+      ],
+      "loss_ratio": [
+       0.934,
+       1.174
+      ]
+     }
+    }
+   },
+   "rain": {
+    "county_day_all_forecast_days": {
+     "n": 3234,
+     "mean_obs_mm": 14.6,
+     "mean_nbm_mm": 15.67,
+     "ratio_of_means": 1.073,
+     "bias_mm": 1.07,
+     "MAE_mm": 11.83,
+     "spearman": 0.601
+    },
+    "by_observed_class": {
+     "obs_lt_10mm": {
+      "n": 2181,
+      "mean_obs_mm": 2.6,
+      "mean_nbm_mm": 8.51
+     },
+     "obs_10_50mm": {
+      "n": 794,
+      "mean_obs_mm": 20.96,
+      "mean_nbm_mm": 21.87
+     },
+     "obs_ge_50mm": {
+      "n": 259,
+      "mean_obs_mm": 96.14,
+      "mean_nbm_mm": 57.06
+     }
+    },
+    "by_forecast_class": {
+     "nbm_lt_10mm": {
+      "n": 1925,
+      "mean_obs_mm": 4.57,
+      "mean_nbm_mm": 3.35
+     },
+     "nbm_10_50mm": {
+      "n": 1031,
+      "mean_obs_mm": 21.53,
+      "mean_nbm_mm": 22.15
+     },
+     "nbm_ge_50mm": {
+      "n": 278,
+      "mean_obs_mm": 58.41,
+      "mean_nbm_mm": 77.0
+     }
+    },
+    "county_storm_window_max_daily_rain": {
+     "n": 792,
+     "mean_obs_mm": 40.39,
+     "mean_nbm_mm": 35.0,
+     "ratio_of_means": 0.867,
+     "bias_mm": -5.39,
+     "MAE_mm": 23.69,
+     "spearman": 0.615
+    },
+    "county_storm_total_over_forecast_days": {
+     "n": 792,
+     "mean_obs_mm": 59.62,
+     "mean_nbm_mm": 64.01,
+     "ratio_of_means": 1.073,
+     "bias_mm": 4.38,
+     "MAE_mm": 33.37,
+     "spearman": 0.656
+    }
+   },
+   "multiplier": {
+    "definition": "m = exp(a r~); ratio = m with forecast rain / m with observed rain",
+    "county_day_forecast_days": {
+     "ratio": {
+      "n": 3234,
+      "mean": 1.164,
+      "median": 1.025,
+      "q10": 0.745,
+      "q90": 1.7
+     },
+     "mean_m_observed": 0.682,
+     "mean_m_forecast": 0.734
+    },
+    "county_storm_on_reference_peak_day": {
+     "all": {
+      "n": 792,
+      "mean": 1.079,
+      "median": 1.0,
+      "q10": 0.671,
+      "q90": 1.48
+     },
+     "share_of_peak_days_with_forecast_rain": 0.979,
+     "reference_H_ge_1": {
+      "n": 330,
+      "mean": 0.994,
+      "median": 0.965,
+      "q10": 0.662,
+      "q90": 1.31
+     },
+     "reference_H_ge_1_forecast_days_only": {
+      "n": 330,
+      "mean": 0.994,
+      "median": 0.965,
+      "q10": 0.662,
+      "q90": 1.31
+     },
+     "reference_H_ge_4": {
+      "n": 75,
+      "mean": 0.944,
+      "median": 0.942,
+      "q10": 0.62,
+      "q90": 1.126
+     }
+    }
+   },
+   "per_storm": [
+    {
+     "storm": "ALEX 2022",
+     "advisory": "2022-06-03 00:00:00",
+     "forecast_days": 3,
+     "window_days": 3,
+     "n_H>=1_ref": 15,
+     "maxH_ref": 1.8,
+     "loss_ref_musd": 35.21,
+     "n_H>=1_b": 3,
+     "maxH_b": 1.23,
+     "loss_b_musd": 24.84,
+     "n_H>=1_c": 17,
+     "maxH_c": 1.2,
+     "loss_c_musd": 34.25,
+     "n_H>=1_d": 27,
+     "maxH_d": 1.7,
+     "loss_d_musd": 48.37
+    },
+    {
+     "storm": "CLAUDETTE 2021",
+     "advisory": "2021-06-18 06:00:00",
+     "forecast_days": 4,
+     "window_days": 4,
+     "n_H>=1_ref": 3,
+     "maxH_ref": 1.27,
+     "loss_ref_musd": 4.72,
+     "n_H>=1_b": 3,
+     "maxH_b": 1.19,
+     "loss_b_musd": 4.48,
+     "n_H>=1_c": 3,
+     "maxH_c": 1.11,
+     "loss_c_musd": 4.43,
+     "n_H>=1_d": 3,
+     "maxH_d": 1.19,
+     "loss_d_musd": 4.43
+    },
+    {
+     "storm": "DEBBY 2024",
+     "advisory": "2024-08-02 18:00:00",
+     "forecast_days": 7,
+     "window_days": 7,
+     "n_H>=1_ref": 38,
+     "maxH_ref": 7.72,
+     "loss_ref_musd": 40.75,
+     "n_H>=1_b": 30,
+     "maxH_b": 4.37,
+     "loss_b_musd": 24.52,
+     "n_H>=1_c": 28,
+     "maxH_c": 2.54,
+     "loss_c_musd": 20.32,
+     "n_H>=1_d": 37,
+     "maxH_d": 4.57,
+     "loss_d_musd": 33.23
+    },
+    {
+     "storm": "ELSA 2021",
+     "advisory": "2021-07-05 06:00:00",
+     "forecast_days": 4,
+     "window_days": 4,
+     "n_H>=1_ref": 32,
+     "maxH_ref": 3.3,
+     "loss_ref_musd": 38.92,
+     "n_H>=1_b": 32,
+     "maxH_b": 2.88,
+     "loss_b_musd": 45.36,
+     "n_H>=1_c": 29,
+     "maxH_c": 2.07,
+     "loss_c_musd": 36.5,
+     "n_H>=1_d": 28,
+     "maxH_d": 2.39,
+     "loss_d_musd": 29.72
+    },
+    {
+     "storm": "FRED 2021",
+     "advisory": "2021-08-15 06:00:00",
+     "forecast_days": 3,
+     "window_days": 4,
+     "n_H>=1_ref": 14,
+     "maxH_ref": 3.76,
+     "loss_ref_musd": 21.03,
+     "n_H>=1_b": 0,
+     "maxH_b": 0.95,
+     "loss_b_musd": 10.07,
+     "n_H>=1_c": 6,
+     "maxH_c": 1.62,
+     "loss_c_musd": 13.13,
+     "n_H>=1_d": 13,
+     "maxH_d": 3.42,
+     "loss_d_musd": 20.08
+    },
+    {
+     "storm": "FRANCINE 2024",
+     "advisory": "2024-09-10 18:00:00",
+     "forecast_days": 2,
+     "window_days": 2,
+     "n_H>=1_ref": 0,
+     "maxH_ref": 0.73,
+     "loss_ref_musd": 3.36,
+     "n_H>=1_b": 0,
+     "maxH_b": 0.56,
+     "loss_b_musd": 2.65,
+     "n_H>=1_c": 0,
+     "maxH_c": 0.67,
+     "loss_c_musd": 2.95,
+     "n_H>=1_d": 0,
+     "maxH_d": 0.87,
+     "loss_d_musd": 3.73
+    },
+    {
+     "storm": "IDA 2021",
+     "advisory": "2021-08-26 12:00:00",
+     "forecast_days": 5,
+     "window_days": 5,
+     "n_H>=1_ref": 0,
+     "maxH_ref": 0.89,
+     "loss_ref_musd": 8.49,
+     "n_H>=1_b": 0,
+     "maxH_b": 0.57,
+     "loss_b_musd": 5.54,
+     "n_H>=1_c": 0,
+     "maxH_c": 0.48,
+     "loss_c_musd": 5.91,
+     "n_H>=1_d": 0,
+     "maxH_d": 0.76,
+     "loss_d_musd": 8.17
+    },
+    {
+     "storm": "IAN 2022",
+     "advisory": "2022-09-26 12:00:00",
+     "forecast_days": 6,
+     "window_days": 6,
+     "n_H>=1_ref": 40,
+     "maxH_ref": 33.43,
+     "loss_ref_musd": 248.21,
+     "n_H>=1_b": 46,
+     "maxH_b": 5.96,
+     "loss_b_musd": 86.56,
+     "n_H>=1_c": 53,
+     "maxH_c": 9.55,
+     "loss_c_musd": 92.59,
+     "n_H>=1_d": 50,
+     "maxH_d": 24.75,
+     "loss_d_musd": 245.35
+    },
+    {
+     "storm": "HELENE 2024",
+     "advisory": "2024-09-24 18:00:00",
+     "forecast_days": 4,
+     "window_days": 4,
+     "n_H>=1_ref": 52,
+     "maxH_ref": 18.95,
+     "loss_ref_musd": 73.91,
+     "n_H>=1_b": 43,
+     "maxH_b": 6.27,
+     "loss_b_musd": 48.4,
+     "n_H>=1_c": 54,
+     "maxH_c": 6.18,
+     "loss_c_musd": 53.45,
+     "n_H>=1_d": 62,
+     "maxH_d": 16.69,
+     "loss_d_musd": 80.04
+    },
+    {
+     "storm": "IDALIA 2023",
+     "advisory": "2023-08-29 00:00:00",
+     "forecast_days": 3,
+     "window_days": 4,
+     "n_H>=1_ref": 40,
+     "maxH_ref": 12.97,
+     "loss_ref_musd": 40.14,
+     "n_H>=1_b": 41,
+     "maxH_b": 8.97,
+     "loss_b_musd": 41.85,
+     "n_H>=1_c": 40,
+     "maxH_c": 11.12,
+     "loss_c_musd": 41.89,
+     "n_H>=1_d": 36,
+     "maxH_d": 14.05,
+     "loss_d_musd": 40.33
+    },
+    {
+     "storm": "MILTON 2024",
+     "advisory": "2024-10-08 12:00:00",
+     "forecast_days": 4,
+     "window_days": 4,
+     "n_H>=1_ref": 44,
+     "maxH_ref": 13.0,
+     "loss_ref_musd": 88.52,
+     "n_H>=1_b": 40,
+     "maxH_b": 11.84,
+     "loss_b_musd": 72.88,
+     "n_H>=1_c": 43,
+     "maxH_c": 11.33,
+     "loss_c_musd": 96.61,
+     "n_H>=1_d": 46,
+     "maxH_d": 13.19,
+     "loss_d_musd": 120.79
+    },
+    {
+     "storm": "NICOLE 2022",
+     "advisory": "2022-11-08 00:00:00",
+     "forecast_days": 4,
+     "window_days": 4,
+     "n_H>=1_ref": 52,
+     "maxH_ref": 4.68,
+     "loss_ref_musd": 123.22,
+     "n_H>=1_b": 49,
+     "maxH_b": 3.19,
+     "loss_b_musd": 81.22,
+     "n_H>=1_c": 47,
+     "maxH_c": 3.3,
+     "loss_c_musd": 75.1,
+     "n_H>=1_d": 49,
+     "maxH_d": 4.62,
+     "loss_d_musd": 113.91
+    }
+   ]
+  },
+  "lead_48": {
+   "storms": [
+    "ELSA 2021",
+    "FRED 2021",
+    "FRANCINE 2024",
+    "IAN 2022",
+    "HELENE 2024",
+    "IDALIA 2023",
+    "MILTON 2024"
+   ],
+   "advisory_time": {
+    "ELSA 2021": "2021-07-04 06:00:00",
+    "FRED 2021": "2021-08-14 06:00:00",
+    "FRANCINE 2024": "2024-09-09 18:00:00",
+    "IAN 2022": "2022-09-25 12:00:00",
+    "HELENE 2024": "2024-09-23 18:00:00",
+    "IDALIA 2023": "2023-08-28 00:00:00",
+    "MILTON 2024": "2024-10-07 12:00:00"
+   },
+   "days": {
+    "window_days": 28,
+    "forecast_rain_days": 28,
+    "observed_rain_days": 0,
+    "days_claimed_by_two_storms": [],
+    "max_lead_h_read": 156,
+    "fallback_days": 0
+   },
+   "sources": {
+    "b_nhc_wind_obs_rain": {
+     "n_storms": 7,
+     "n_county_storms": 469,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.762,
+       "q25": 0.728,
+       "q75": 0.813,
+       "n_storms_defined": 7
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.772,
+       "q25": 0.718,
+       "q75": 0.82,
+       "n_storms": 6
+      },
+      "pooled_spearman_H": 0.842,
+      "pooled_spearman_wind_either15": 0.46
+     },
+     "wind": {
+      "MAE_all": 6.43,
+      "bias_all": -2.35,
+      "n_either15": 346,
+      "MAE_either15": 7.76,
+      "bias_either15": -2.24,
+      "n_ref15": 327,
+      "MAE_ref15_v1def": 7.88
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 222,
+        "src_yes": 195,
+        "hits": 172,
+        "misses": 50,
+        "false_alarms": 23,
+        "freq_ratio": 0.878,
+        "POD": 0.775,
+        "FAR": 0.118,
+        "CSI": 0.702
+       },
+       "H>=2": {
+        "ref_yes": 132,
+        "src_yes": 104,
+        "hits": 68,
+        "misses": 64,
+        "false_alarms": 36,
+        "freq_ratio": 0.788,
+        "POD": 0.515,
+        "FAR": 0.346,
+        "CSI": 0.405
+       },
+       "H>=4": {
+        "ref_yes": 54,
+        "src_yes": 41,
+        "hits": 21,
+        "misses": 33,
+        "false_alarms": 20,
+        "freq_ratio": 0.759,
+        "POD": 0.389,
+        "FAR": 0.488,
+        "CSI": 0.284
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 6,
+        "src_yes": 5,
+        "hits": 5,
+        "misses": 1,
+        "false_alarms": 0,
+        "freq_ratio": 0.833,
+        "POD": 0.833,
+        "FAR": 0.0,
+        "CSI": 0.833
+       },
+       "H>=2": {
+        "ref_yes": 6,
+        "src_yes": 5,
+        "hits": 5,
+        "misses": 1,
+        "false_alarms": 0,
+        "freq_ratio": 0.833,
+        "POD": 0.833,
+        "FAR": 0.0,
+        "CSI": 0.833
+       },
+       "H>=4": {
+        "ref_yes": 4,
+        "src_yes": 3,
+        "hits": 3,
+        "misses": 1,
+        "false_alarms": 0,
+        "freq_ratio": 0.75,
+        "POD": 0.75,
+        "FAR": 0.0,
+        "CSI": 0.75
+       }
+      },
+      "union": {
+       "n": 245,
+       "same_tier": 0.286,
+       "within_one_tier": 0.812,
+       "under": 0.416,
+       "over": 0.298
+      },
+      "top_tier_reached": 0.667,
+      "n_storms_ref_tiered": 6
+     },
+     "loss": {
+      "n_rows_with_liability": 713,
+      "loss_ratio": 0.594,
+      "sum_S_ref_x_liability_musd": 514.1,
+      "sum_S_src_x_liability_musd": 305.2,
+      "spearman_S_rows": 0.879,
+      "mean_S_ref_rows": 0.0751,
+      "mean_S_src_rows": 0.0504
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.66,
+       0.904
+      ],
+      "freq_ratio_H>=1": [
+       0.691,
+       0.989
+      ],
+      "freq_ratio_H>=2": [
+       0.437,
+       1.214
+      ],
+      "loss_ratio": [
+       0.309,
+       1.102
+      ]
+     }
+    },
+    "c_nhc_wind_nbm_rain": {
+     "n_storms": 7,
+     "n_county_storms": 469,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.762,
+       "q25": 0.588,
+       "q75": 0.836,
+       "n_storms_defined": 7
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.764,
+       "q25": 0.524,
+       "q75": 0.849,
+       "n_storms": 6
+      },
+      "pooled_spearman_H": 0.758,
+      "pooled_spearman_wind_either15": 0.46
+     },
+     "wind": {
+      "MAE_all": 6.43,
+      "bias_all": -2.35,
+      "n_either15": 346,
+      "MAE_either15": 7.76,
+      "bias_either15": -2.24,
+      "n_ref15": 327,
+      "MAE_ref15_v1def": 7.88
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 222,
+        "src_yes": 224,
+        "hits": 181,
+        "misses": 41,
+        "false_alarms": 43,
+        "freq_ratio": 1.009,
+        "POD": 0.815,
+        "FAR": 0.192,
+        "CSI": 0.683
+       },
+       "H>=2": {
+        "ref_yes": 132,
+        "src_yes": 116,
+        "hits": 70,
+        "misses": 62,
+        "false_alarms": 46,
+        "freq_ratio": 0.879,
+        "POD": 0.53,
+        "FAR": 0.397,
+        "CSI": 0.393
+       },
+       "H>=4": {
+        "ref_yes": 54,
+        "src_yes": 53,
+        "hits": 25,
+        "misses": 29,
+        "false_alarms": 28,
+        "freq_ratio": 0.981,
+        "POD": 0.463,
+        "FAR": 0.528,
+        "CSI": 0.305
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 6,
+        "src_yes": 6,
+        "hits": 6,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=2": {
+        "ref_yes": 6,
+        "src_yes": 4,
+        "hits": 4,
+        "misses": 2,
+        "false_alarms": 0,
+        "freq_ratio": 0.667,
+        "POD": 0.667,
+        "FAR": 0.0,
+        "CSI": 0.667
+       },
+       "H>=4": {
+        "ref_yes": 4,
+        "src_yes": 4,
+        "hits": 4,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       }
+      },
+      "union": {
+       "n": 265,
+       "same_tier": 0.347,
+       "within_one_tier": 0.747,
+       "under": 0.317,
+       "over": 0.336
+      },
+      "top_tier_reached": 0.667,
+      "n_storms_ref_tiered": 6
+     },
+     "loss": {
+      "n_rows_with_liability": 713,
+      "loss_ratio": 0.618,
+      "sum_S_ref_x_liability_musd": 514.1,
+      "sum_S_src_x_liability_musd": 317.5,
+      "spearman_S_rows": 0.803,
+      "mean_S_ref_rows": 0.0751,
+      "mean_S_src_rows": 0.0581
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.176,
+       0.909
+      ],
+      "freq_ratio_H>=1": [
+       0.814,
+       1.149
+      ],
+      "freq_ratio_H>=2": [
+       0.436,
+       1.197
+      ],
+      "loss_ratio": [
+       0.348,
+       1.066
+      ]
+     }
+    },
+    "d_besttrack_wind_nbm_rain": {
+     "n_storms": 7,
+     "n_county_storms": 469,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.98,
+       "q25": 0.968,
+       "q75": 0.983,
+       "n_storms_defined": 7
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.978,
+       "q25": 0.965,
+       "q75": 0.982,
+       "n_storms": 6
+      },
+      "pooled_spearman_H": 0.95,
+      "pooled_spearman_wind_either15": 1.0
+     },
+     "wind": {
+      "MAE_all": 0.0,
+      "bias_all": 0.0,
+      "n_either15": 327,
+      "MAE_either15": 0.0,
+      "bias_either15": 0.0,
+      "n_ref15": 327,
+      "MAE_ref15_v1def": 0.0
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 222,
+        "src_yes": 228,
+        "hits": 202,
+        "misses": 20,
+        "false_alarms": 26,
+        "freq_ratio": 1.027,
+        "POD": 0.91,
+        "FAR": 0.114,
+        "CSI": 0.815
+       },
+       "H>=2": {
+        "ref_yes": 132,
+        "src_yes": 139,
+        "hits": 116,
+        "misses": 16,
+        "false_alarms": 23,
+        "freq_ratio": 1.053,
+        "POD": 0.879,
+        "FAR": 0.165,
+        "CSI": 0.748
+       },
+       "H>=4": {
+        "ref_yes": 54,
+        "src_yes": 63,
+        "hits": 54,
+        "misses": 0,
+        "false_alarms": 9,
+        "freq_ratio": 1.167,
+        "POD": 1.0,
+        "FAR": 0.143,
+        "CSI": 0.857
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 6,
+        "src_yes": 6,
+        "hits": 6,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=2": {
+        "ref_yes": 6,
+        "src_yes": 5,
+        "hits": 5,
+        "misses": 1,
+        "false_alarms": 0,
+        "freq_ratio": 0.833,
+        "POD": 0.833,
+        "FAR": 0.0,
+        "CSI": 0.833
+       },
+       "H>=4": {
+        "ref_yes": 4,
+        "src_yes": 4,
+        "hits": 4,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       }
+      },
+      "union": {
+       "n": 248,
+       "same_tier": 0.641,
+       "within_one_tier": 0.98,
+       "under": 0.133,
+       "over": 0.226
+      },
+      "top_tier_reached": 0.833,
+      "n_storms_ref_tiered": 6
+     },
+     "loss": {
+      "n_rows_with_liability": 713,
+      "loss_ratio": 1.028,
+      "sum_S_ref_x_liability_musd": 514.1,
+      "sum_S_src_x_liability_musd": 528.6,
+      "spearman_S_rows": 0.962,
+      "mean_S_ref_rows": 0.0751,
+      "mean_S_src_rows": 0.0761
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.938,
+       0.983
+      ],
+      "freq_ratio_H>=1": [
+       0.807,
+       1.186
+      ],
+      "freq_ratio_H>=2": [
+       0.652,
+       1.25
+      ],
+      "loss_ratio": [
+       0.899,
+       1.183
+      ]
+     }
+    }
+   },
+   "monroe_nbm_sensitivity": {
+    "c_nhc_wind_nbm_rain": {
+     "n_storms": 7,
+     "n_county_storms": 469,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.762,
+       "q25": 0.556,
+       "q75": 0.835,
+       "n_storms_defined": 7
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.755,
+       "q25": 0.484,
+       "q75": 0.848,
+       "n_storms": 6
+      },
+      "pooled_spearman_H": 0.754,
+      "pooled_spearman_wind_either15": 0.46
+     },
+     "wind": {
+      "MAE_all": 6.43,
+      "bias_all": -2.35,
+      "n_either15": 346,
+      "MAE_either15": 7.76,
+      "bias_either15": -2.24,
+      "n_ref15": 327,
+      "MAE_ref15_v1def": 7.88
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 222,
+        "src_yes": 225,
+        "hits": 181,
+        "misses": 41,
+        "false_alarms": 44,
+        "freq_ratio": 1.014,
+        "POD": 0.815,
+        "FAR": 0.196,
+        "CSI": 0.68
+       },
+       "H>=2": {
+        "ref_yes": 132,
+        "src_yes": 116,
+        "hits": 70,
+        "misses": 62,
+        "false_alarms": 46,
+        "freq_ratio": 0.879,
+        "POD": 0.53,
+        "FAR": 0.397,
+        "CSI": 0.393
+       },
+       "H>=4": {
+        "ref_yes": 54,
+        "src_yes": 53,
+        "hits": 25,
+        "misses": 29,
+        "false_alarms": 28,
+        "freq_ratio": 0.981,
+        "POD": 0.463,
+        "FAR": 0.528,
+        "CSI": 0.305
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 6,
+        "src_yes": 6,
+        "hits": 6,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=2": {
+        "ref_yes": 6,
+        "src_yes": 4,
+        "hits": 4,
+        "misses": 2,
+        "false_alarms": 0,
+        "freq_ratio": 0.667,
+        "POD": 0.667,
+        "FAR": 0.0,
+        "CSI": 0.667
+       },
+       "H>=4": {
+        "ref_yes": 4,
+        "src_yes": 4,
+        "hits": 4,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       }
+      },
+      "union": {
+       "n": 266,
+       "same_tier": 0.346,
+       "within_one_tier": 0.748,
+       "under": 0.316,
+       "over": 0.338
+      },
+      "top_tier_reached": 0.667,
+      "n_storms_ref_tiered": 6
+     },
+     "loss": {
+      "n_rows_with_liability": 713,
+      "loss_ratio": 0.618,
+      "sum_S_ref_x_liability_musd": 514.1,
+      "sum_S_src_x_liability_musd": 317.5,
+      "spearman_S_rows": 0.803,
+      "mean_S_ref_rows": 0.0751,
+      "mean_S_src_rows": 0.0581
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.152,
+       0.908
+      ],
+      "freq_ratio_H>=1": [
+       0.82,
+       1.152
+      ],
+      "freq_ratio_H>=2": [
+       0.436,
+       1.197
+      ],
+      "loss_ratio": [
+       0.348,
+       1.066
+      ]
+     }
+    },
+    "d_besttrack_wind_nbm_rain": {
+     "n_storms": 7,
+     "n_county_storms": 469,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.979,
+       "q25": 0.959,
+       "q75": 0.984,
+       "n_storms_defined": 7
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.977,
+       "q25": 0.952,
+       "q75": 0.982,
+       "n_storms": 6
+      },
+      "pooled_spearman_H": 0.947,
+      "pooled_spearman_wind_either15": 1.0
+     },
+     "wind": {
+      "MAE_all": 0.0,
+      "bias_all": 0.0,
+      "n_either15": 327,
+      "MAE_either15": 0.0,
+      "bias_either15": 0.0,
+      "n_ref15": 327,
+      "MAE_ref15_v1def": 0.0
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 222,
+        "src_yes": 231,
+        "hits": 202,
+        "misses": 20,
+        "false_alarms": 29,
+        "freq_ratio": 1.041,
+        "POD": 0.91,
+        "FAR": 0.126,
+        "CSI": 0.805
+       },
+       "H>=2": {
+        "ref_yes": 132,
+        "src_yes": 140,
+        "hits": 116,
+        "misses": 16,
+        "false_alarms": 24,
+        "freq_ratio": 1.061,
+        "POD": 0.879,
+        "FAR": 0.171,
+        "CSI": 0.744
+       },
+       "H>=4": {
+        "ref_yes": 54,
+        "src_yes": 63,
+        "hits": 54,
+        "misses": 0,
+        "false_alarms": 9,
+        "freq_ratio": 1.167,
+        "POD": 1.0,
+        "FAR": 0.143,
+        "CSI": 0.857
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 6,
+        "src_yes": 6,
+        "hits": 6,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=2": {
+        "ref_yes": 6,
+        "src_yes": 5,
+        "hits": 5,
+        "misses": 1,
+        "false_alarms": 0,
+        "freq_ratio": 0.833,
+        "POD": 0.833,
+        "FAR": 0.0,
+        "CSI": 0.833
+       },
+       "H>=4": {
+        "ref_yes": 4,
+        "src_yes": 4,
+        "hits": 4,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       }
+      },
+      "union": {
+       "n": 251,
+       "same_tier": 0.633,
+       "within_one_tier": 0.976,
+       "under": 0.131,
+       "over": 0.235
+      },
+      "top_tier_reached": 0.833,
+      "n_storms_ref_tiered": 6
+     },
+     "loss": {
+      "n_rows_with_liability": 713,
+      "loss_ratio": 1.028,
+      "sum_S_ref_x_liability_musd": 514.1,
+      "sum_S_src_x_liability_musd": 528.6,
+      "spearman_S_rows": 0.962,
+      "mean_S_ref_rows": 0.0751,
+      "mean_S_src_rows": 0.0761
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.926,
+       0.984
+      ],
+      "freq_ratio_H>=1": [
+       0.815,
+       1.207
+      ],
+      "freq_ratio_H>=2": [
+       0.652,
+       1.26
+      ],
+      "loss_ratio": [
+       0.899,
+       1.183
+      ]
+     }
+    }
+   },
+   "rain": {
+    "county_day_all_forecast_days": {
+     "n": 1848,
+     "mean_obs_mm": 16.06,
+     "mean_nbm_mm": 20.11,
+     "ratio_of_means": 1.252,
+     "bias_mm": 4.05,
+     "MAE_mm": 15.21,
+     "spearman": 0.517
+    },
+    "by_observed_class": {
+     "obs_lt_10mm": {
+      "n": 1177,
+      "mean_obs_mm": 2.91,
+      "mean_nbm_mm": 12.51
+     },
+     "obs_10_50mm": {
+      "n": 510,
+      "mean_obs_mm": 20.55,
+      "mean_nbm_mm": 26.11
+     },
+     "obs_ge_50mm": {
+      "n": 161,
+      "mean_obs_mm": 97.97,
+      "mean_nbm_mm": 56.66
+     }
+    },
+    "by_forecast_class": {
+     "nbm_lt_10mm": {
+      "n": 893,
+      "mean_obs_mm": 6.55,
+      "mean_nbm_mm": 3.95
+     },
+     "nbm_10_50mm": {
+      "n": 714,
+      "mean_obs_mm": 15.76,
+      "mean_nbm_mm": 21.84
+     },
+     "nbm_ge_50mm": {
+      "n": 241,
+      "mean_obs_mm": 52.2,
+      "mean_nbm_mm": 74.86
+     }
+    },
+    "county_storm_window_max_daily_rain": {
+     "n": 462,
+     "mean_obs_mm": 42.36,
+     "mean_nbm_mm": 43.42,
+     "ratio_of_means": 1.025,
+     "bias_mm": 1.06,
+     "MAE_mm": 29.21,
+     "spearman": 0.445
+    },
+    "county_storm_total_over_forecast_days": {
+     "n": 462,
+     "mean_obs_mm": 64.24,
+     "mean_nbm_mm": 80.44,
+     "ratio_of_means": 1.252,
+     "bias_mm": 16.2,
+     "MAE_mm": 42.76,
+     "spearman": 0.474
+    }
+   },
+   "multiplier": {
+    "definition": "m = exp(a r~); ratio = m with forecast rain / m with observed rain",
+    "county_day_forecast_days": {
+     "ratio": {
+      "n": 1848,
+      "mean": 1.257,
+      "median": 1.089,
+      "q10": 0.774,
+      "q90": 1.969
+     },
+     "mean_m_observed": 0.706,
+     "mean_m_forecast": 0.804
+    },
+    "county_storm_on_reference_peak_day": {
+     "all": {
+      "n": 462,
+      "mean": 1.177,
+      "median": 1.038,
+      "q10": 0.712,
+      "q90": 1.753
+     },
+     "share_of_peak_days_with_forecast_rain": 1.0,
+     "reference_H_ge_1": {
+      "n": 222,
+      "mean": 1.02,
+      "median": 0.991,
+      "q10": 0.541,
+      "q90": 1.424
+     },
+     "reference_H_ge_1_forecast_days_only": {
+      "n": 222,
+      "mean": 1.02,
+      "median": 0.991,
+      "q10": 0.541,
+      "q90": 1.424
+     },
+     "reference_H_ge_4": {
+      "n": 54,
+      "mean": 0.944,
+      "median": 0.894,
+      "q10": 0.75,
+      "q90": 1.12
+     }
+    }
+   },
+   "per_storm": [
+    {
+     "storm": "ELSA 2021",
+     "advisory": "2021-07-04 06:00:00",
+     "forecast_days": 4,
+     "window_days": 4,
+     "n_H>=1_ref": 32,
+     "maxH_ref": 3.3,
+     "loss_ref_musd": 38.92,
+     "n_H>=1_b": 34,
+     "maxH_b": 2.92,
+     "loss_b_musd": 55.26,
+     "n_H>=1_c": 30,
+     "maxH_c": 1.62,
+     "loss_c_musd": 39.94,
+     "n_H>=1_d": 17,
+     "maxH_d": 1.75,
+     "loss_d_musd": 25.26
+    },
+    {
+     "storm": "FRED 2021",
+     "advisory": "2021-08-14 06:00:00",
+     "forecast_days": 4,
+     "window_days": 4,
+     "n_H>=1_ref": 14,
+     "maxH_ref": 3.76,
+     "loss_ref_musd": 21.03,
+     "n_H>=1_b": 0,
+     "maxH_b": 0.92,
+     "loss_b_musd": 6.91,
+     "n_H>=1_c": 3,
+     "maxH_c": 1.68,
+     "loss_c_musd": 9.19,
+     "n_H>=1_d": 14,
+     "maxH_d": 3.14,
+     "loss_d_musd": 21.5
+    },
+    {
+     "storm": "FRANCINE 2024",
+     "advisory": "2024-09-09 18:00:00",
+     "forecast_days": 2,
+     "window_days": 2,
+     "n_H>=1_ref": 0,
+     "maxH_ref": 0.73,
+     "loss_ref_musd": 3.36,
+     "n_H>=1_b": 0,
+     "maxH_b": 0.22,
+     "loss_b_musd": 1.04,
+     "n_H>=1_c": 0,
+     "maxH_c": 0.23,
+     "loss_c_musd": 1.07,
+     "n_H>=1_d": 0,
+     "maxH_d": 0.79,
+     "loss_d_musd": 3.43
+    },
+    {
+     "storm": "IAN 2022",
+     "advisory": "2022-09-25 12:00:00",
+     "forecast_days": 6,
+     "window_days": 6,
+     "n_H>=1_ref": 40,
+     "maxH_ref": 33.43,
+     "loss_ref_musd": 248.21,
+     "n_H>=1_b": 34,
+     "maxH_b": 3.17,
+     "loss_b_musd": 50.79,
+     "n_H>=1_c": 52,
+     "maxH_c": 5.17,
+     "loss_c_musd": 60.4,
+     "n_H>=1_d": 50,
+     "maxH_d": 25.48,
+     "loss_d_musd": 244.63
+    },
+    {
+     "storm": "HELENE 2024",
+     "advisory": "2024-09-23 18:00:00",
+     "forecast_days": 4,
+     "window_days": 4,
+     "n_H>=1_ref": 52,
+     "maxH_ref": 18.95,
+     "loss_ref_musd": 73.91,
+     "n_H>=1_b": 45,
+     "maxH_b": 12.53,
+     "loss_b_musd": 56.47,
+     "n_H>=1_c": 56,
+     "maxH_c": 11.45,
+     "loss_c_musd": 65.97,
+     "n_H>=1_d": 63,
+     "maxH_d": 14.19,
+     "loss_d_musd": 78.03
+    },
+    {
+     "storm": "IDALIA 2023",
+     "advisory": "2023-08-28 00:00:00",
+     "forecast_days": 4,
+     "window_days": 4,
+     "n_H>=1_ref": 40,
+     "maxH_ref": 12.97,
+     "loss_ref_musd": 40.14,
+     "n_H>=1_b": 38,
+     "maxH_b": 7.2,
+     "loss_b_musd": 41.21,
+     "n_H>=1_c": 37,
+     "maxH_c": 8.86,
+     "loss_c_musd": 39.12,
+     "n_H>=1_d": 37,
+     "maxH_d": 13.59,
+     "loss_d_musd": 39.35
+    },
+    {
+     "storm": "MILTON 2024",
+     "advisory": "2024-10-07 12:00:00",
+     "forecast_days": 4,
+     "window_days": 4,
+     "n_H>=1_ref": 44,
+     "maxH_ref": 13.0,
+     "loss_ref_musd": 88.52,
+     "n_H>=1_b": 44,
+     "maxH_b": 17.45,
+     "loss_b_musd": 93.54,
+     "n_H>=1_c": 46,
+     "maxH_c": 15.74,
+     "loss_c_musd": 101.77,
+     "n_H>=1_d": 47,
+     "maxH_d": 11.79,
+     "loss_d_musd": 116.44
+    }
+   ]
+  },
+  "lead_72": {
+   "storms": [
+    "ELSA 2021",
+    "FRED 2021",
+    "FRANCINE 2024",
+    "IAN 2022",
+    "IDALIA 2023",
+    "MILTON 2024"
+   ],
+   "advisory_time": {
+    "ELSA 2021": "2021-07-03 06:00:00",
+    "FRED 2021": "2021-08-13 06:00:00",
+    "FRANCINE 2024": "2024-09-08 18:00:00",
+    "IAN 2022": "2022-09-24 12:00:00",
+    "IDALIA 2023": "2023-08-27 00:00:00",
+    "MILTON 2024": "2024-10-06 12:00:00"
+   },
+   "days": {
+    "window_days": 24,
+    "forecast_rain_days": 24,
+    "observed_rain_days": 0,
+    "days_claimed_by_two_storms": [],
+    "max_lead_h_read": 180,
+    "fallback_days": 0
+   },
+   "sources": {
+    "b_nhc_wind_obs_rain": {
+     "n_storms": 6,
+     "n_county_storms": 402,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.848,
+       "q25": 0.764,
+       "q75": 0.942,
+       "n_storms_defined": 6
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.871,
+       "q25": 0.825,
+       "q75": 0.966,
+       "n_storms": 5
+      },
+      "pooled_spearman_H": 0.922,
+      "pooled_spearman_wind_either15": 0.681
+     },
+     "wind": {
+      "MAE_all": 5.07,
+      "bias_all": -0.64,
+      "n_either15": 285,
+      "MAE_either15": 5.49,
+      "bias_either15": -1.88,
+      "n_ref15": 260,
+      "MAE_ref15_v1def": 5.65
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 170,
+        "src_yes": 154,
+        "hits": 142,
+        "misses": 28,
+        "false_alarms": 12,
+        "freq_ratio": 0.906,
+        "POD": 0.835,
+        "FAR": 0.078,
+        "CSI": 0.78
+       },
+       "H>=2": {
+        "ref_yes": 100,
+        "src_yes": 91,
+        "hits": 71,
+        "misses": 29,
+        "false_alarms": 20,
+        "freq_ratio": 0.91,
+        "POD": 0.71,
+        "FAR": 0.22,
+        "CSI": 0.592
+       },
+       "H>=4": {
+        "ref_yes": 41,
+        "src_yes": 32,
+        "hits": 20,
+        "misses": 21,
+        "false_alarms": 12,
+        "freq_ratio": 0.78,
+        "POD": 0.488,
+        "FAR": 0.375,
+        "CSI": 0.377
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 5,
+        "src_yes": 5,
+        "hits": 5,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=2": {
+        "ref_yes": 5,
+        "src_yes": 5,
+        "hits": 5,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=4": {
+        "ref_yes": 3,
+        "src_yes": 3,
+        "hits": 3,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       }
+      },
+      "union": {
+       "n": 182,
+       "same_tier": 0.39,
+       "within_one_tier": 0.94,
+       "under": 0.385,
+       "over": 0.225
+      },
+      "top_tier_reached": 1.0,
+      "n_storms_ref_tiered": 5
+     },
+     "loss": {
+      "n_rows_with_liability": 614,
+      "loss_ratio": 0.751,
+      "sum_S_ref_x_liability_musd": 440.2,
+      "sum_S_src_x_liability_musd": 330.6,
+      "spearman_S_rows": 0.935,
+      "mean_S_ref_rows": 0.0634,
+      "mean_S_src_rows": 0.0465
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.75,
+       0.98
+      ],
+      "freq_ratio_H>=1": [
+       0.795,
+       1.032
+      ],
+      "freq_ratio_H>=2": [
+       0.634,
+       1.191
+      ],
+      "loss_ratio": [
+       0.401,
+       1.45
+      ]
+     }
+    },
+    "c_nhc_wind_nbm_rain": {
+     "n_storms": 6,
+     "n_county_storms": 402,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.768,
+       "q25": 0.641,
+       "q75": 0.906,
+       "n_storms_defined": 6
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.792,
+       "q25": 0.606,
+       "q75": 0.944,
+       "n_storms": 5
+      },
+      "pooled_spearman_H": 0.859,
+      "pooled_spearman_wind_either15": 0.681
+     },
+     "wind": {
+      "MAE_all": 5.07,
+      "bias_all": -0.64,
+      "n_either15": 285,
+      "MAE_either15": 5.49,
+      "bias_either15": -1.88,
+      "n_ref15": 260,
+      "MAE_ref15_v1def": 5.65
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 170,
+        "src_yes": 164,
+        "hits": 140,
+        "misses": 30,
+        "false_alarms": 24,
+        "freq_ratio": 0.965,
+        "POD": 0.824,
+        "FAR": 0.146,
+        "CSI": 0.722
+       },
+       "H>=2": {
+        "ref_yes": 100,
+        "src_yes": 79,
+        "hits": 61,
+        "misses": 39,
+        "false_alarms": 18,
+        "freq_ratio": 0.79,
+        "POD": 0.61,
+        "FAR": 0.228,
+        "CSI": 0.517
+       },
+       "H>=4": {
+        "ref_yes": 41,
+        "src_yes": 34,
+        "hits": 17,
+        "misses": 24,
+        "false_alarms": 17,
+        "freq_ratio": 0.829,
+        "POD": 0.415,
+        "FAR": 0.5,
+        "CSI": 0.293
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 5,
+        "src_yes": 5,
+        "hits": 5,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=2": {
+        "ref_yes": 5,
+        "src_yes": 3,
+        "hits": 3,
+        "misses": 2,
+        "false_alarms": 0,
+        "freq_ratio": 0.6,
+        "POD": 0.6,
+        "FAR": 0.0,
+        "CSI": 0.6
+       },
+       "H>=4": {
+        "ref_yes": 3,
+        "src_yes": 3,
+        "hits": 3,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       }
+      },
+      "union": {
+       "n": 194,
+       "same_tier": 0.351,
+       "within_one_tier": 0.876,
+       "under": 0.412,
+       "over": 0.237
+      },
+      "top_tier_reached": 0.6,
+      "n_storms_ref_tiered": 5
+     },
+     "loss": {
+      "n_rows_with_liability": 614,
+      "loss_ratio": 0.687,
+      "sum_S_ref_x_liability_musd": 440.2,
+      "sum_S_src_x_liability_musd": 302.5,
+      "spearman_S_rows": 0.868,
+      "mean_S_ref_rows": 0.0634,
+      "mean_S_src_rows": 0.0466
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.559,
+       0.954
+      ],
+      "freq_ratio_H>=1": [
+       0.818,
+       1.182
+      ],
+      "freq_ratio_H>=2": [
+       0.262,
+       1.074
+      ],
+      "loss_ratio": [
+       0.4,
+       1.298
+      ]
+     }
+    },
+    "d_besttrack_wind_nbm_rain": {
+     "n_storms": 6,
+     "n_county_storms": 402,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.978,
+       "q25": 0.965,
+       "q75": 0.987,
+       "n_storms_defined": 6
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.97,
+       "q25": 0.964,
+       "q75": 0.985,
+       "n_storms": 5
+      },
+      "pooled_spearman_H": 0.948,
+      "pooled_spearman_wind_either15": 1.0
+     },
+     "wind": {
+      "MAE_all": 0.0,
+      "bias_all": 0.0,
+      "n_either15": 260,
+      "MAE_either15": 0.0,
+      "bias_either15": 0.0,
+      "n_ref15": 260,
+      "MAE_ref15_v1def": 0.0
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 170,
+        "src_yes": 158,
+        "hits": 144,
+        "misses": 26,
+        "false_alarms": 14,
+        "freq_ratio": 0.929,
+        "POD": 0.847,
+        "FAR": 0.089,
+        "CSI": 0.783
+       },
+       "H>=2": {
+        "ref_yes": 100,
+        "src_yes": 100,
+        "hits": 83,
+        "misses": 17,
+        "false_alarms": 17,
+        "freq_ratio": 1.0,
+        "POD": 0.83,
+        "FAR": 0.17,
+        "CSI": 0.709
+       },
+       "H>=4": {
+        "ref_yes": 41,
+        "src_yes": 45,
+        "hits": 38,
+        "misses": 3,
+        "false_alarms": 7,
+        "freq_ratio": 1.098,
+        "POD": 0.927,
+        "FAR": 0.156,
+        "CSI": 0.792
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 5,
+        "src_yes": 5,
+        "hits": 5,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=2": {
+        "ref_yes": 5,
+        "src_yes": 4,
+        "hits": 4,
+        "misses": 1,
+        "false_alarms": 0,
+        "freq_ratio": 0.8,
+        "POD": 0.8,
+        "FAR": 0.0,
+        "CSI": 0.8
+       },
+       "H>=4": {
+        "ref_yes": 3,
+        "src_yes": 3,
+        "hits": 3,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       }
+      },
+      "union": {
+       "n": 184,
+       "same_tier": 0.598,
+       "within_one_tier": 0.946,
+       "under": 0.207,
+       "over": 0.196
+      },
+      "top_tier_reached": 0.8,
+      "n_storms_ref_tiered": 5
+     },
+     "loss": {
+      "n_rows_with_liability": 614,
+      "loss_ratio": 0.99,
+      "sum_S_ref_x_liability_musd": 440.2,
+      "sum_S_src_x_liability_musd": 435.6,
+      "spearman_S_rows": 0.959,
+      "mean_S_ref_rows": 0.0634,
+      "mean_S_src_rows": 0.0624
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.918,
+       0.988
+      ],
+      "freq_ratio_H>=1": [
+       0.602,
+       1.152
+      ],
+      "freq_ratio_H>=2": [
+       0.5,
+       1.237
+      ],
+      "loss_ratio": [
+       0.767,
+       1.161
+      ]
+     }
+    }
+   },
+   "monroe_nbm_sensitivity": {
+    "c_nhc_wind_nbm_rain": {
+     "n_storms": 6,
+     "n_county_storms": 402,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.757,
+       "q25": 0.646,
+       "q75": 0.9,
+       "n_storms_defined": 6
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.77,
+       "q25": 0.613,
+       "q75": 0.943,
+       "n_storms": 5
+      },
+      "pooled_spearman_H": 0.854,
+      "pooled_spearman_wind_either15": 0.681
+     },
+     "wind": {
+      "MAE_all": 5.07,
+      "bias_all": -0.64,
+      "n_either15": 285,
+      "MAE_either15": 5.49,
+      "bias_either15": -1.88,
+      "n_ref15": 260,
+      "MAE_ref15_v1def": 5.65
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 170,
+        "src_yes": 166,
+        "hits": 140,
+        "misses": 30,
+        "false_alarms": 26,
+        "freq_ratio": 0.976,
+        "POD": 0.824,
+        "FAR": 0.157,
+        "CSI": 0.714
+       },
+       "H>=2": {
+        "ref_yes": 100,
+        "src_yes": 79,
+        "hits": 61,
+        "misses": 39,
+        "false_alarms": 18,
+        "freq_ratio": 0.79,
+        "POD": 0.61,
+        "FAR": 0.228,
+        "CSI": 0.517
+       },
+       "H>=4": {
+        "ref_yes": 41,
+        "src_yes": 34,
+        "hits": 17,
+        "misses": 24,
+        "false_alarms": 17,
+        "freq_ratio": 0.829,
+        "POD": 0.415,
+        "FAR": 0.5,
+        "CSI": 0.293
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 5,
+        "src_yes": 5,
+        "hits": 5,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=2": {
+        "ref_yes": 5,
+        "src_yes": 3,
+        "hits": 3,
+        "misses": 2,
+        "false_alarms": 0,
+        "freq_ratio": 0.6,
+        "POD": 0.6,
+        "FAR": 0.0,
+        "CSI": 0.6
+       },
+       "H>=4": {
+        "ref_yes": 3,
+        "src_yes": 3,
+        "hits": 3,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       }
+      },
+      "union": {
+       "n": 196,
+       "same_tier": 0.347,
+       "within_one_tier": 0.878,
+       "under": 0.408,
+       "over": 0.245
+      },
+      "top_tier_reached": 0.6,
+      "n_storms_ref_tiered": 5
+     },
+     "loss": {
+      "n_rows_with_liability": 614,
+      "loss_ratio": 0.687,
+      "sum_S_ref_x_liability_musd": 440.2,
+      "sum_S_src_x_liability_musd": 302.5,
+      "spearman_S_rows": 0.868,
+      "mean_S_ref_rows": 0.0634,
+      "mean_S_src_rows": 0.0466
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.541,
+       0.951
+      ],
+      "freq_ratio_H>=1": [
+       0.831,
+       1.187
+      ],
+      "freq_ratio_H>=2": [
+       0.262,
+       1.074
+      ],
+      "loss_ratio": [
+       0.4,
+       1.298
+      ]
+     }
+    },
+    "d_besttrack_wind_nbm_rain": {
+     "n_storms": 6,
+     "n_county_storms": 402,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.977,
+       "q25": 0.955,
+       "q75": 0.989,
+       "n_storms_defined": 6
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.97,
+       "q25": 0.95,
+       "q75": 0.984,
+       "n_storms": 5
+      },
+      "pooled_spearman_H": 0.944,
+      "pooled_spearman_wind_either15": 1.0
+     },
+     "wind": {
+      "MAE_all": 0.0,
+      "bias_all": 0.0,
+      "n_either15": 260,
+      "MAE_either15": 0.0,
+      "bias_either15": 0.0,
+      "n_ref15": 260,
+      "MAE_ref15_v1def": 0.0
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 170,
+        "src_yes": 160,
+        "hits": 144,
+        "misses": 26,
+        "false_alarms": 16,
+        "freq_ratio": 0.941,
+        "POD": 0.847,
+        "FAR": 0.1,
+        "CSI": 0.774
+       },
+       "H>=2": {
+        "ref_yes": 100,
+        "src_yes": 101,
+        "hits": 83,
+        "misses": 17,
+        "false_alarms": 18,
+        "freq_ratio": 1.01,
+        "POD": 0.83,
+        "FAR": 0.178,
+        "CSI": 0.703
+       },
+       "H>=4": {
+        "ref_yes": 41,
+        "src_yes": 45,
+        "hits": 38,
+        "misses": 3,
+        "false_alarms": 7,
+        "freq_ratio": 1.098,
+        "POD": 0.927,
+        "FAR": 0.156,
+        "CSI": 0.792
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 5,
+        "src_yes": 5,
+        "hits": 5,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=2": {
+        "ref_yes": 5,
+        "src_yes": 4,
+        "hits": 4,
+        "misses": 1,
+        "false_alarms": 0,
+        "freq_ratio": 0.8,
+        "POD": 0.8,
+        "FAR": 0.0,
+        "CSI": 0.8
+       },
+       "H>=4": {
+        "ref_yes": 3,
+        "src_yes": 3,
+        "hits": 3,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       }
+      },
+      "union": {
+       "n": 186,
+       "same_tier": 0.591,
+       "within_one_tier": 0.941,
+       "under": 0.204,
+       "over": 0.204
+      },
+      "top_tier_reached": 0.8,
+      "n_storms_ref_tiered": 5
+     },
+     "loss": {
+      "n_rows_with_liability": 614,
+      "loss_ratio": 0.99,
+      "sum_S_ref_x_liability_musd": 440.2,
+      "sum_S_src_x_liability_musd": 435.6,
+      "spearman_S_rows": 0.959,
+      "mean_S_ref_rows": 0.0634,
+      "mean_S_src_rows": 0.0624
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.895,
+       0.991
+      ],
+      "freq_ratio_H>=1": [
+       0.602,
+       1.174
+      ],
+      "freq_ratio_H>=2": [
+       0.5,
+       1.252
+      ],
+      "loss_ratio": [
+       0.767,
+       1.161
+      ]
+     }
+    }
+   },
+   "rain": {
+    "county_day_all_forecast_days": {
+     "n": 1584,
+     "mean_obs_mm": 15.95,
+     "mean_nbm_mm": 16.65,
+     "ratio_of_means": 1.043,
+     "bias_mm": 0.69,
+     "MAE_mm": 13.64,
+     "spearman": 0.505
+    },
+    "by_observed_class": {
+     "obs_lt_10mm": {
+      "n": 1032,
+      "mean_obs_mm": 2.81,
+      "mean_nbm_mm": 9.87
+     },
+     "obs_10_50mm": {
+      "n": 412,
+      "mean_obs_mm": 20.89,
+      "mean_nbm_mm": 22.47
+     },
+     "obs_ge_50mm": {
+      "n": 140,
+      "mean_obs_mm": 98.31,
+      "mean_nbm_mm": 49.43
+     }
+    },
+    "by_forecast_class": {
+     "nbm_lt_10mm": {
+      "n": 857,
+      "mean_obs_mm": 7.74,
+      "mean_nbm_mm": 3.57
+     },
+     "nbm_10_50mm": {
+      "n": 580,
+      "mean_obs_mm": 15.31,
+      "mean_nbm_mm": 22.28
+     },
+     "nbm_ge_50mm": {
+      "n": 147,
+      "mean_obs_mm": 66.37,
+      "mean_nbm_mm": 70.66
+     }
+    },
+    "county_storm_window_max_daily_rain": {
+     "n": 396,
+     "mean_obs_mm": 42.41,
+     "mean_nbm_mm": 34.24,
+     "ratio_of_means": 0.807,
+     "bias_mm": -8.17,
+     "MAE_mm": 28.82,
+     "spearman": 0.343
+    },
+    "county_storm_total_over_forecast_days": {
+     "n": 396,
+     "mean_obs_mm": 63.81,
+     "mean_nbm_mm": 66.59,
+     "ratio_of_means": 1.043,
+     "bias_mm": 2.78,
+     "MAE_mm": 41.5,
+     "spearman": 0.403
+    }
+   },
+   "multiplier": {
+    "definition": "m = exp(a r~); ratio = m with forecast rain / m with observed rain",
+    "county_day_forecast_days": {
+     "ratio": {
+      "n": 1584,
+      "mean": 1.204,
+      "median": 1.051,
+      "q10": 0.742,
+      "q90": 1.835
+     },
+     "mean_m_observed": 0.7,
+     "mean_m_forecast": 0.763
+    },
+    "county_storm_on_reference_peak_day": {
+     "all": {
+      "n": 396,
+      "mean": 1.106,
+      "median": 1.019,
+      "q10": 0.627,
+      "q90": 1.641
+     },
+     "share_of_peak_days_with_forecast_rain": 1.0,
+     "reference_H_ge_1": {
+      "n": 170,
+      "mean": 0.959,
+      "median": 0.968,
+      "q10": 0.419,
+      "q90": 1.373
+     },
+     "reference_H_ge_1_forecast_days_only": {
+      "n": 170,
+      "mean": 0.959,
+      "median": 0.968,
+      "q10": 0.419,
+      "q90": 1.373
+     },
+     "reference_H_ge_4": {
+      "n": 41,
+      "mean": 0.922,
+      "median": 0.86,
+      "q10": 0.705,
+      "q90": 1.128
+     }
+    }
+   },
+   "per_storm": [
+    {
+     "storm": "ELSA 2021",
+     "advisory": "2021-07-03 06:00:00",
+     "forecast_days": 4,
+     "window_days": 4,
+     "n_H>=1_ref": 32,
+     "maxH_ref": 3.3,
+     "loss_ref_musd": 38.92,
+     "n_H>=1_b": 36,
+     "maxH_b": 3.47,
+     "loss_b_musd": 63.56,
+     "n_H>=1_c": 24,
+     "maxH_c": 1.53,
+     "loss_c_musd": 40.79,
+     "n_H>=1_d": 9,
+     "maxH_d": 1.45,
+     "loss_d_musd": 20.46
+    },
+    {
+     "storm": "FRED 2021",
+     "advisory": "2021-08-13 06:00:00",
+     "forecast_days": 4,
+     "window_days": 4,
+     "n_H>=1_ref": 14,
+     "maxH_ref": 3.76,
+     "loss_ref_musd": 21.03,
+     "n_H>=1_b": 11,
+     "maxH_b": 2.16,
+     "loss_b_musd": 20.09,
+     "n_H>=1_c": 16,
+     "maxH_c": 1.83,
+     "loss_c_musd": 22.27,
+     "n_H>=1_d": 14,
+     "maxH_d": 2.99,
+     "loss_d_musd": 21.2
+    },
+    {
+     "storm": "FRANCINE 2024",
+     "advisory": "2024-09-08 18:00:00",
+     "forecast_days": 2,
+     "window_days": 2,
+     "n_H>=1_ref": 0,
+     "maxH_ref": 0.73,
+     "loss_ref_musd": 3.36,
+     "n_H>=1_b": 0,
+     "maxH_b": 0.33,
+     "loss_b_musd": 1.83,
+     "n_H>=1_c": 0,
+     "maxH_c": 0.35,
+     "loss_c_musd": 1.93,
+     "n_H>=1_d": 0,
+     "maxH_d": 0.83,
+     "loss_d_musd": 3.57
+    },
+    {
+     "storm": "IAN 2022",
+     "advisory": "2022-09-24 12:00:00",
+     "forecast_days": 6,
+     "window_days": 6,
+     "n_H>=1_ref": 40,
+     "maxH_ref": 33.43,
+     "loss_ref_musd": 248.21,
+     "n_H>=1_b": 40,
+     "maxH_b": 9.07,
+     "loss_b_musd": 86.79,
+     "n_H>=1_c": 51,
+     "maxH_c": 9.84,
+     "loss_c_musd": 85.82,
+     "n_H>=1_d": 49,
+     "maxH_d": 25.87,
+     "loss_d_musd": 242.81
+    },
+    {
+     "storm": "IDALIA 2023",
+     "advisory": "2023-08-27 00:00:00",
+     "forecast_days": 4,
+     "window_days": 4,
+     "n_H>=1_ref": 40,
+     "maxH_ref": 12.97,
+     "loss_ref_musd": 40.14,
+     "n_H>=1_b": 32,
+     "maxH_b": 4.0,
+     "loss_b_musd": 28.49,
+     "n_H>=1_c": 33,
+     "maxH_c": 4.13,
+     "loss_c_musd": 27.95,
+     "n_H>=1_d": 39,
+     "maxH_d": 13.03,
+     "loss_d_musd": 39.2
+    },
+    {
+     "storm": "MILTON 2024",
+     "advisory": "2024-10-06 12:00:00",
+     "forecast_days": 4,
+     "window_days": 4,
+     "n_H>=1_ref": 44,
+     "maxH_ref": 13.0,
+     "loss_ref_musd": 88.52,
+     "n_H>=1_b": 35,
+     "maxH_b": 13.46,
+     "loss_b_musd": 129.8,
+     "n_H>=1_c": 40,
+     "maxH_c": 11.52,
+     "loss_c_musd": 123.69,
+     "n_H>=1_d": 47,
+     "maxH_d": 10.19,
+     "loss_d_musd": 108.37
+    }
+   ]
+  },
+  "lead_96": {
+   "storms": [
+    "ELSA 2021",
+    "FRED 2021",
+    "IAN 2022",
+    "MILTON 2024"
+   ],
+   "advisory_time": {
+    "ELSA 2021": "2021-07-02 06:00:00",
+    "FRED 2021": "2021-08-12 06:00:00",
+    "IAN 2022": "2022-09-23 12:00:00",
+    "MILTON 2024": "2024-10-05 12:00:00"
+   },
+   "days": {
+    "window_days": 20,
+    "forecast_rain_days": 20,
+    "observed_rain_days": 0,
+    "days_claimed_by_two_storms": [],
+    "max_lead_h_read": 204,
+    "fallback_days": 0
+   },
+   "sources": {
+    "b_nhc_wind_obs_rain": {
+     "n_storms": 4,
+     "n_county_storms": 268,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.887,
+       "q25": 0.769,
+       "q75": 0.969,
+       "n_storms_defined": 4
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.887,
+       "q25": 0.769,
+       "q75": 0.969,
+       "n_storms": 4
+      },
+      "pooled_spearman_H": 0.872,
+      "pooled_spearman_wind_either15": 0.652
+     },
+     "wind": {
+      "MAE_all": 5.03,
+      "bias_all": -2.73,
+      "n_either15": 226,
+      "MAE_either15": 5.49,
+      "bias_either15": -3.01,
+      "n_ref15": 201,
+      "MAE_ref15_v1def": 5.62
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 130,
+        "src_yes": 113,
+        "hits": 101,
+        "misses": 29,
+        "false_alarms": 12,
+        "freq_ratio": 0.869,
+        "POD": 0.777,
+        "FAR": 0.106,
+        "CSI": 0.711
+       },
+       "H>=2": {
+        "ref_yes": 85,
+        "src_yes": 65,
+        "hits": 57,
+        "misses": 28,
+        "false_alarms": 8,
+        "freq_ratio": 0.765,
+        "POD": 0.671,
+        "FAR": 0.123,
+        "CSI": 0.613
+       },
+       "H>=4": {
+        "ref_yes": 34,
+        "src_yes": 28,
+        "hits": 25,
+        "misses": 9,
+        "false_alarms": 3,
+        "freq_ratio": 0.824,
+        "POD": 0.735,
+        "FAR": 0.107,
+        "CSI": 0.676
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 4,
+        "src_yes": 4,
+        "hits": 4,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=2": {
+        "ref_yes": 4,
+        "src_yes": 4,
+        "hits": 4,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=4": {
+        "ref_yes": 2,
+        "src_yes": 2,
+        "hits": 2,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       }
+      },
+      "union": {
+       "n": 142,
+       "same_tier": 0.465,
+       "within_one_tier": 0.908,
+       "under": 0.373,
+       "over": 0.162
+      },
+      "top_tier_reached": 1.0,
+      "n_storms_ref_tiered": 4
+     },
+     "loss": {
+      "n_rows_with_liability": 412,
+      "loss_ratio": 0.887,
+      "sum_S_ref_x_liability_musd": 396.7,
+      "sum_S_src_x_liability_musd": 351.8,
+      "spearman_S_rows": 0.906,
+      "mean_S_ref_rows": 0.07,
+      "mean_S_src_rows": 0.0541
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.639,
+       0.987
+      ],
+      "freq_ratio_H>=1": [
+       0.806,
+       1.0
+      ],
+      "freq_ratio_H>=2": [
+       0.492,
+       0.955
+      ],
+      "loss_ratio": [
+       0.72,
+       1.241
+      ]
+     }
+    },
+    "c_nhc_wind_nbm_rain": {
+     "n_storms": 4,
+     "n_county_storms": 268,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.791,
+       "q25": 0.592,
+       "q75": 0.96,
+       "n_storms_defined": 4
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.791,
+       "q25": 0.592,
+       "q75": 0.96,
+       "n_storms": 4
+      },
+      "pooled_spearman_H": 0.808,
+      "pooled_spearman_wind_either15": 0.652
+     },
+     "wind": {
+      "MAE_all": 5.03,
+      "bias_all": -2.73,
+      "n_either15": 226,
+      "MAE_either15": 5.49,
+      "bias_either15": -3.01,
+      "n_ref15": 201,
+      "MAE_ref15_v1def": 5.62
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 130,
+        "src_yes": 112,
+        "hits": 101,
+        "misses": 29,
+        "false_alarms": 11,
+        "freq_ratio": 0.862,
+        "POD": 0.777,
+        "FAR": 0.098,
+        "CSI": 0.716
+       },
+       "H>=2": {
+        "ref_yes": 85,
+        "src_yes": 48,
+        "hits": 46,
+        "misses": 39,
+        "false_alarms": 2,
+        "freq_ratio": 0.565,
+        "POD": 0.541,
+        "FAR": 0.042,
+        "CSI": 0.529
+       },
+       "H>=4": {
+        "ref_yes": 34,
+        "src_yes": 28,
+        "hits": 25,
+        "misses": 9,
+        "false_alarms": 3,
+        "freq_ratio": 0.824,
+        "POD": 0.735,
+        "FAR": 0.107,
+        "CSI": 0.676
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 4,
+        "src_yes": 4,
+        "hits": 4,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=2": {
+        "ref_yes": 4,
+        "src_yes": 2,
+        "hits": 2,
+        "misses": 2,
+        "false_alarms": 0,
+        "freq_ratio": 0.5,
+        "POD": 0.5,
+        "FAR": 0.0,
+        "CSI": 0.5
+       },
+       "H>=4": {
+        "ref_yes": 2,
+        "src_yes": 2,
+        "hits": 2,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       }
+      },
+      "union": {
+       "n": 141,
+       "same_tier": 0.482,
+       "within_one_tier": 0.858,
+       "under": 0.404,
+       "over": 0.113
+      },
+      "top_tier_reached": 0.5,
+      "n_storms_ref_tiered": 4
+     },
+     "loss": {
+      "n_rows_with_liability": 412,
+      "loss_ratio": 0.825,
+      "sum_S_ref_x_liability_musd": 396.7,
+      "sum_S_src_x_liability_musd": 327.2,
+      "spearman_S_rows": 0.86,
+      "mean_S_ref_rows": 0.07,
+      "mean_S_src_rows": 0.048
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.478,
+       0.982
+      ],
+      "freq_ratio_H>=1": [
+       0.676,
+       1.0
+      ],
+      "freq_ratio_H>=2": [
+       0.0,
+       0.919
+      ],
+      "loss_ratio": [
+       0.673,
+       1.192
+      ]
+     }
+    },
+    "d_besttrack_wind_nbm_rain": {
+     "n_storms": 4,
+     "n_county_storms": 268,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.949,
+       "q25": 0.914,
+       "q75": 0.982,
+       "n_storms_defined": 4
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.949,
+       "q25": 0.914,
+       "q75": 0.982,
+       "n_storms": 4
+      },
+      "pooled_spearman_H": 0.908,
+      "pooled_spearman_wind_either15": 1.0
+     },
+     "wind": {
+      "MAE_all": 0.0,
+      "bias_all": 0.0,
+      "n_either15": 201,
+      "MAE_either15": 0.0,
+      "bias_either15": 0.0,
+      "n_ref15": 201,
+      "MAE_ref15_v1def": 0.0
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 130,
+        "src_yes": 124,
+        "hits": 109,
+        "misses": 21,
+        "false_alarms": 15,
+        "freq_ratio": 0.954,
+        "POD": 0.838,
+        "FAR": 0.121,
+        "CSI": 0.752
+       },
+       "H>=2": {
+        "ref_yes": 85,
+        "src_yes": 69,
+        "hits": 62,
+        "misses": 23,
+        "false_alarms": 7,
+        "freq_ratio": 0.812,
+        "POD": 0.729,
+        "FAR": 0.101,
+        "CSI": 0.674
+       },
+       "H>=4": {
+        "ref_yes": 34,
+        "src_yes": 37,
+        "hits": 31,
+        "misses": 3,
+        "false_alarms": 6,
+        "freq_ratio": 1.088,
+        "POD": 0.912,
+        "FAR": 0.162,
+        "CSI": 0.775
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 4,
+        "src_yes": 4,
+        "hits": 4,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=2": {
+        "ref_yes": 4,
+        "src_yes": 3,
+        "hits": 3,
+        "misses": 1,
+        "false_alarms": 0,
+        "freq_ratio": 0.75,
+        "POD": 0.75,
+        "FAR": 0.0,
+        "CSI": 0.75
+       },
+       "H>=4": {
+        "ref_yes": 2,
+        "src_yes": 2,
+        "hits": 2,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       }
+      },
+      "union": {
+       "n": 145,
+       "same_tier": 0.531,
+       "within_one_tier": 0.952,
+       "under": 0.276,
+       "over": 0.193
+      },
+      "top_tier_reached": 0.75,
+      "n_storms_ref_tiered": 4
+     },
+     "loss": {
+      "n_rows_with_liability": 412,
+      "loss_ratio": 0.987,
+      "sum_S_ref_x_liability_musd": 396.7,
+      "sum_S_src_x_liability_musd": 391.5,
+      "spearman_S_rows": 0.933,
+      "mean_S_ref_rows": 0.07,
+      "mean_S_src_rows": 0.0662
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.897,
+       0.987
+      ],
+      "freq_ratio_H>=1": [
+       0.543,
+       1.179
+      ],
+      "freq_ratio_H>=2": [
+       0.115,
+       1.119
+      ],
+      "loss_ratio": [
+       0.673,
+       1.172
+      ]
+     }
+    }
+   },
+   "monroe_nbm_sensitivity": {
+    "c_nhc_wind_nbm_rain": {
+     "n_storms": 4,
+     "n_county_storms": 268,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.772,
+       "q25": 0.569,
+       "q75": 0.946,
+       "n_storms_defined": 4
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.772,
+       "q25": 0.569,
+       "q75": 0.946,
+       "n_storms": 4
+      },
+      "pooled_spearman_H": 0.795,
+      "pooled_spearman_wind_either15": 0.652
+     },
+     "wind": {
+      "MAE_all": 5.03,
+      "bias_all": -2.73,
+      "n_either15": 226,
+      "MAE_either15": 5.49,
+      "bias_either15": -3.01,
+      "n_ref15": 201,
+      "MAE_ref15_v1def": 5.62
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 130,
+        "src_yes": 114,
+        "hits": 101,
+        "misses": 29,
+        "false_alarms": 13,
+        "freq_ratio": 0.877,
+        "POD": 0.777,
+        "FAR": 0.114,
+        "CSI": 0.706
+       },
+       "H>=2": {
+        "ref_yes": 85,
+        "src_yes": 49,
+        "hits": 46,
+        "misses": 39,
+        "false_alarms": 3,
+        "freq_ratio": 0.576,
+        "POD": 0.541,
+        "FAR": 0.061,
+        "CSI": 0.523
+       },
+       "H>=4": {
+        "ref_yes": 34,
+        "src_yes": 28,
+        "hits": 25,
+        "misses": 9,
+        "false_alarms": 3,
+        "freq_ratio": 0.824,
+        "POD": 0.735,
+        "FAR": 0.107,
+        "CSI": 0.676
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 4,
+        "src_yes": 4,
+        "hits": 4,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=2": {
+        "ref_yes": 4,
+        "src_yes": 2,
+        "hits": 2,
+        "misses": 2,
+        "false_alarms": 0,
+        "freq_ratio": 0.5,
+        "POD": 0.5,
+        "FAR": 0.0,
+        "CSI": 0.5
+       },
+       "H>=4": {
+        "ref_yes": 2,
+        "src_yes": 2,
+        "hits": 2,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       }
+      },
+      "union": {
+       "n": 143,
+       "same_tier": 0.476,
+       "within_one_tier": 0.853,
+       "under": 0.399,
+       "over": 0.126
+      },
+      "top_tier_reached": 0.5,
+      "n_storms_ref_tiered": 4
+     },
+     "loss": {
+      "n_rows_with_liability": 412,
+      "loss_ratio": 0.825,
+      "sum_S_ref_x_liability_musd": 396.7,
+      "sum_S_src_x_liability_musd": 327.2,
+      "spearman_S_rows": 0.86,
+      "mean_S_ref_rows": 0.07,
+      "mean_S_src_rows": 0.048
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.45,
+       0.981
+      ],
+      "freq_ratio_H>=1": [
+       0.699,
+       1.017
+      ],
+      "freq_ratio_H>=2": [
+       0.0,
+       0.92
+      ],
+      "loss_ratio": [
+       0.673,
+       1.192
+      ]
+     }
+    },
+    "d_besttrack_wind_nbm_rain": {
+     "n_storms": 4,
+     "n_county_storms": 268,
+     "ranking": {
+      "per_storm_spearman_H_all": {
+       "median": 0.938,
+       "q25": 0.893,
+       "q75": 0.982,
+       "n_storms_defined": 4
+      },
+      "per_storm_spearman_H_tiered": {
+       "median": 0.938,
+       "q25": 0.893,
+       "q75": 0.982,
+       "n_storms": 4
+      },
+      "pooled_spearman_H": 0.902,
+      "pooled_spearman_wind_either15": 1.0
+     },
+     "wind": {
+      "MAE_all": 0.0,
+      "bias_all": 0.0,
+      "n_either15": 201,
+      "MAE_either15": 0.0,
+      "bias_either15": 0.0,
+      "n_ref15": 201,
+      "MAE_ref15_v1def": 0.0
+     },
+     "tiers": {
+      "county_storm": {
+       "H>=1": {
+        "ref_yes": 130,
+        "src_yes": 126,
+        "hits": 109,
+        "misses": 21,
+        "false_alarms": 17,
+        "freq_ratio": 0.969,
+        "POD": 0.838,
+        "FAR": 0.135,
+        "CSI": 0.741
+       },
+       "H>=2": {
+        "ref_yes": 85,
+        "src_yes": 70,
+        "hits": 62,
+        "misses": 23,
+        "false_alarms": 8,
+        "freq_ratio": 0.824,
+        "POD": 0.729,
+        "FAR": 0.114,
+        "CSI": 0.667
+       },
+       "H>=4": {
+        "ref_yes": 34,
+        "src_yes": 37,
+        "hits": 31,
+        "misses": 3,
+        "false_alarms": 6,
+        "freq_ratio": 1.088,
+        "POD": 0.912,
+        "FAR": 0.162,
+        "CSI": 0.775
+       }
+      },
+      "storm_level": {
+       "H>=1": {
+        "ref_yes": 4,
+        "src_yes": 4,
+        "hits": 4,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       },
+       "H>=2": {
+        "ref_yes": 4,
+        "src_yes": 3,
+        "hits": 3,
+        "misses": 1,
+        "false_alarms": 0,
+        "freq_ratio": 0.75,
+        "POD": 0.75,
+        "FAR": 0.0,
+        "CSI": 0.75
+       },
+       "H>=4": {
+        "ref_yes": 2,
+        "src_yes": 2,
+        "hits": 2,
+        "misses": 0,
+        "false_alarms": 0,
+        "freq_ratio": 1.0,
+        "POD": 1.0,
+        "FAR": 0.0,
+        "CSI": 1.0
+       }
+      },
+      "union": {
+       "n": 147,
+       "same_tier": 0.524,
+       "within_one_tier": 0.946,
+       "under": 0.272,
+       "over": 0.204
+      },
+      "top_tier_reached": 0.75,
+      "n_storms_ref_tiered": 4
+     },
+     "loss": {
+      "n_rows_with_liability": 412,
+      "loss_ratio": 0.987,
+      "sum_S_ref_x_liability_musd": 396.7,
+      "sum_S_src_x_liability_musd": 391.5,
+      "spearman_S_rows": 0.933,
+      "mean_S_ref_rows": 0.07,
+      "mean_S_src_rows": 0.0662
+     },
+     "ci95_storm_bootstrap": {
+      "rank_median_tiered": [
+       0.885,
+       0.989
+      ],
+      "freq_ratio_H>=1": [
+       0.543,
+       1.202
+      ],
+      "freq_ratio_H>=2": [
+       0.115,
+       1.136
+      ],
+      "loss_ratio": [
+       0.673,
+       1.172
+      ]
+     }
+    }
+   },
+   "rain": {
+    "county_day_all_forecast_days": {
+     "n": 1320,
+     "mean_obs_mm": 15.14,
+     "mean_nbm_mm": 13.87,
+     "ratio_of_means": 0.916,
+     "bias_mm": -1.28,
+     "MAE_mm": 14.17,
+     "spearman": 0.385
+    },
+    "by_observed_class": {
+     "obs_lt_10mm": {
+      "n": 921,
+      "mean_obs_mm": 2.39,
+      "mean_nbm_mm": 8.69
+     },
+     "obs_10_50mm": {
+      "n": 283,
+      "mean_obs_mm": 20.39,
+      "mean_nbm_mm": 17.89
+     },
+     "obs_ge_50mm": {
+      "n": 116,
+      "mean_obs_mm": 103.6,
+      "mean_nbm_mm": 45.17
+     }
+    },
+    "by_forecast_class": {
+     "nbm_lt_10mm": {
+      "n": 831,
+      "mean_obs_mm": 8.57,
+      "mean_nbm_mm": 2.65
+     },
+     "nbm_10_50mm": {
+      "n": 391,
+      "mean_obs_mm": 14.28,
+      "mean_nbm_mm": 23.61
+     },
+     "nbm_ge_50mm": {
+      "n": 98,
+      "mean_obs_mm": 74.33,
+      "mean_nbm_mm": 70.1
+     }
+    },
+    "county_storm_window_max_daily_rain": {
+     "n": 264,
+     "mean_obs_mm": 48.92,
+     "mean_nbm_mm": 33.3,
+     "ratio_of_means": 0.681,
+     "bias_mm": -15.63,
+     "MAE_mm": 33.35,
+     "spearman": 0.272
+    },
+    "county_storm_total_over_forecast_days": {
+     "n": 264,
+     "mean_obs_mm": 75.71,
+     "mean_nbm_mm": 69.34,
+     "ratio_of_means": 0.916,
+     "bias_mm": -6.38,
+     "MAE_mm": 52.35,
+     "spearman": 0.283
+    }
+   },
+   "multiplier": {
+    "definition": "m = exp(a r~); ratio = m with forecast rain / m with observed rain",
+    "county_day_forecast_days": {
+     "ratio": {
+      "n": 1320,
+      "mean": 1.181,
+      "median": 1.0,
+      "q10": 0.599,
+      "q90": 2.034
+     },
+     "mean_m_observed": 0.669,
+     "mean_m_forecast": 0.7
+    },
+    "county_storm_on_reference_peak_day": {
+     "all": {
+      "n": 264,
+      "mean": 1.049,
+      "median": 0.976,
+      "q10": 0.434,
+      "q90": 1.669
+     },
+     "share_of_peak_days_with_forecast_rain": 1.0,
+     "reference_H_ge_1": {
+      "n": 130,
+      "mean": 0.891,
+      "median": 0.856,
+      "q10": 0.403,
+      "q90": 1.342
+     },
+     "reference_H_ge_1_forecast_days_only": {
+      "n": 130,
+      "mean": 0.891,
+      "median": 0.856,
+      "q10": 0.403,
+      "q90": 1.342
+     },
+     "reference_H_ge_4": {
+      "n": 34,
+      "mean": 0.898,
+      "median": 0.817,
+      "q10": 0.687,
+      "q90": 1.106
+     }
+    }
+   },
+   "per_storm": [
+    {
+     "storm": "ELSA 2021",
+     "advisory": "2021-07-02 06:00:00",
+     "forecast_days": 5,
+     "window_days": 5,
+     "n_H>=1_ref": 32,
+     "maxH_ref": 3.3,
+     "loss_ref_musd": 38.92,
+     "n_H>=1_b": 26,
+     "maxH_b": 3.42,
+     "loss_b_musd": 48.55,
+     "n_H>=1_c": 19,
+     "maxH_c": 1.9,
+     "loss_c_musd": 40.88,
+     "n_H>=1_d": 12,
+     "maxH_d": 1.91,
+     "loss_d_musd": 21.07
+    },
+    {
+     "storm": "FRED 2021",
+     "advisory": "2021-08-12 06:00:00",
+     "forecast_days": 5,
+     "window_days": 5,
+     "n_H>=1_ref": 14,
+     "maxH_ref": 3.76,
+     "loss_ref_musd": 21.03,
+     "n_H>=1_b": 16,
+     "maxH_b": 2.65,
+     "loss_b_musd": 25.85,
+     "n_H>=1_c": 14,
+     "maxH_c": 1.8,
+     "loss_c_musd": 28.21,
+     "n_H>=1_d": 13,
+     "maxH_d": 2.33,
+     "loss_d_musd": 19.26
+    },
+    {
+     "storm": "IAN 2022",
+     "advisory": "2022-09-23 12:00:00",
+     "forecast_days": 6,
+     "window_days": 6,
+     "n_H>=1_ref": 40,
+     "maxH_ref": 33.43,
+     "loss_ref_musd": 248.21,
+     "n_H>=1_b": 32,
+     "maxH_b": 15.91,
+     "loss_b_musd": 171.82,
+     "n_H>=1_c": 35,
+     "maxH_c": 12.51,
+     "loss_c_musd": 162.02,
+     "n_H>=1_d": 48,
+     "maxH_d": 23.49,
+     "loss_d_musd": 242.09
+    },
+    {
+     "storm": "MILTON 2024",
+     "advisory": "2024-10-05 12:00:00",
+     "forecast_days": 4,
+     "window_days": 4,
+     "n_H>=1_ref": 44,
+     "maxH_ref": 13.0,
+     "loss_ref_musd": 88.52,
+     "n_H>=1_b": 39,
+     "maxH_b": 12.05,
+     "loss_b_musd": 105.58,
+     "n_H>=1_c": 44,
+     "maxH_c": 9.15,
+     "loss_c_musd": 96.07,
+     "n_H>=1_d": 51,
+     "maxH_d": 10.69,
+     "loss_d_musd": 109.08
+    }
+   ]
+  }
+ }
+}

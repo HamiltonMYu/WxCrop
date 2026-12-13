@@ -1,0 +1,18 @@
+{
+ "gust_as_is": {
+  "nass": 0.636,
+  "ufifas_concord": 0.701,
+  "TC_auc": 0.979,
+  "nonstorm_days_S_citrus>0.01_share": 0.0485,
+  "nonstorm_days_S_citrus_max": 0.662,
+  "nonstorm_sum_S_citrus_share_of_total": 0.648
+ },
+ "gust_div_1.3_nonstorm": {
+  "nass": 0.636,
+  "ufifas_concord": 0.701,
+  "TC_auc": 0.973,
+  "nonstorm_days_S_citrus>0.01_share": 0.0105,
+  "nonstorm_days_S_citrus_max": 0.469,
+  "nonstorm_sum_S_citrus_share_of_total": 0.269
+ }
+}

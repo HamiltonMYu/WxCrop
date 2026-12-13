@@ -1,0 +1,62 @@
+{
+  "1998-99": {
+    "counties": 27,
+    "sum_counties": 242488.0,
+    "printed_total": null,
+    "gap": null
+  },
+  "1999-00": {
+    "counties": 26,
+    "sum_counties": 297499.0,
+    "printed_total": null,
+    "gap": null
+  },
+  "2000-01": {
+    "counties": 27,
+    "sum_counties": 278290.0,
+    "printed_total": 278290.0,
+    "gap": 0.0
+  },
+  "2001-02": {
+    "counties": 27,
+    "sum_counties": 287030.0,
+    "printed_total": 287030.0,
+    "gap": 0.0
+  },
+  "2002-03": {
+    "counties": 27,
+    "sum_counties": 250850.0,
+    "printed_total": 250850.0,
+    "gap": 0.0
+  },
+  "2003-04": {
+    "counties": 27,
+    "sum_counties": 291800.0,
+    "printed_total": 291800.0,
+    "gap": 0.0
+  },
+  "2004-05": {
+    "counties": 27,
+    "sum_counties": 169050.0,
+    "printed_total": 169050.0,
+    "gap": 0.0
+  },
+  "2005-06": {
+    "counties": 27,
+    "sum_counties": 174800.0,
+    "printed_total": 174800.0,
+    "gap": 0.0
+  },
+  "2006-07": {
+    "counties": 27,
+    "sum_counties": 162050.0,
+    "printed_total": 162050.0,
+    "gap": 0.0
+  },
+  "2007-08": {
+    "counties": 27,
+    "sum_counties": 203800.0,
+    "printed_total": 203800.0,
+    "gap": 0.0
+  }
+}

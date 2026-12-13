@@ -1,0 +1,393 @@
+{
+  "overall": {
+    "v5_full": {
+      "pooled_ratio": NaN,
+      "wRMSE": NaN
+    },
+    "parcel_flood_frac": {
+      "pooled_ratio": NaN,
+      "wRMSE": NaN
+    },
+    "parcel_flood_p90": {
+      "pooled_ratio": NaN,
+      "wRMSE": NaN
+    },
+    "parcel_flood_all": {
+      "pooled_ratio": NaN,
+      "wRMSE": NaN
+    },
+    "no_ponding": {
+      "pooled_ratio": 1.2648432473098277,
+      "wRMSE": 0.02994757271113225
+    }
+  },
+  "nonTC_months": {
+    "v5_full": {
+      "obs_M": 245.14706013999998,
+      "pred_M": NaN,
+      "wRMSE": NaN,
+      "wRMSE_zero": 0.015506355038286262
+    },
+    "parcel_flood_frac": {
+      "obs_M": 245.14706013999998,
+      "pred_M": NaN,
+      "wRMSE": NaN,
+      "wRMSE_zero": 0.015506355038286262
+    },
+    "parcel_flood_p90": {
+      "obs_M": 245.14706013999998,
+      "pred_M": NaN,
+      "wRMSE": NaN,
+      "wRMSE_zero": 0.015506355038286262
+    },
+    "parcel_flood_all": {
+      "obs_M": 245.14706013999998,
+      "pred_M": NaN,
+      "wRMSE": NaN,
+      "wRMSE_zero": 0.015506355038286262
+    },
+    "no_ponding": {
+      "obs_M": 245.14706013999998,
+      "pred_M": 352.9428443502502,
+      "wRMSE": 0.015659160315168442,
+      "wRMSE_zero": 0.015506355038286262
+    }
+  },
+  "TC_months": {
+    "v5_full": {
+      "ratio": NaN,
+      "wRMSE": NaN
+    },
+    "parcel_flood_frac": {
+      "ratio": NaN,
+      "wRMSE": NaN
+    },
+    "parcel_flood_p90": {
+      "ratio": NaN,
+      "wRMSE": NaN
+    },
+    "parcel_flood_all": {
+      "ratio": NaN,
+      "wRMSE": NaN
+    },
+    "no_ponding": {
+      "ratio": 1.1966398979767625,
+      "wRMSE": 0.05431420760435948
+    }
+  },
+  "by_group_nonTC": {
+    "v5_full": {
+      "citrus": NaN,
+      "cotton": NaN,
+      "grain_oilseed": NaN,
+      "other_fruit": NaN,
+      "peanut": NaN,
+      "sugarcane": NaN,
+      "tobacco": NaN,
+      "vegetable": NaN
+    },
+    "parcel_flood_frac": {
+      "citrus": NaN,
+      "cotton": NaN,
+      "grain_oilseed": NaN,
+      "other_fruit": NaN,
+      "peanut": NaN,
+      "sugarcane": NaN,
+      "tobacco": NaN,
+      "vegetable": NaN
+    },
+    "parcel_flood_p90": {
+      "citrus": NaN,
+      "cotton": NaN,
+      "grain_oilseed": NaN,
+      "other_fruit": NaN,
+      "peanut": NaN,
+      "sugarcane": NaN,
+      "tobacco": NaN,
+      "vegetable": NaN
+    },
+    "parcel_flood_all": {
+      "citrus": NaN,
+      "cotton": NaN,
+      "grain_oilseed": NaN,
+      "other_fruit": NaN,
+      "peanut": NaN,
+      "sugarcane": NaN,
+      "tobacco": NaN,
+      "vegetable": NaN
+    },
+    "no_ponding": {
+      "citrus": 17.777012849138767,
+      "cotton": 1.554986106979581,
+      "grain_oilseed": 1.6310291979217515,
+      "other_fruit": 1.7876625466554867,
+      "peanut": 2.246056913861497,
+      "sugarcane": 105.56820079034433,
+      "tobacco": 0.8032201417387702,
+      "vegetable": 0.613058745177644
+    }
+  },
+  "params_full": {
+    "v5_full": {
+      "tau": {
+        "w_h_p90": 21.201,
+        "w_era_nontc": 15.965,
+        "r_max": 27.014,
+        "r_sum": 99.084,
+        "r_sum_lag1": 99.521,
+        "h_max": 6.062,
+        "d_hours": 43.022
+      },
+      "theta_global": {
+        "w_h_p90": 0.5883,
+        "w_era_nontc": 0.0147,
+        "r_max": 0.0409,
+        "r_sum": 0.0487,
+        "r_sum_lag1": 0.0326,
+        "h_max": 0.0,
+        "d_hours": 0.0
+      },
+      "theta_vegetable": {
+        "w_h_p90": 0.5792,
+        "w_era_nontc": 0.3416,
+        "r_max": 0.3209,
+        "r_sum": 0.0903,
+        "r_sum_lag1": 0.2052,
+        "h_max": 0.0,
+        "d_hours": 0.0
+      },
+      "theta_citrus": {
+        "w_h_p90": 1.4438,
+        "w_era_nontc": 0.001,
+        "r_max": 0.0013,
+        "r_sum": 0.0007,
+        "r_sum_lag1": 0.0005,
+        "h_max": 0.0,
+        "d_hours": 0.0
+      },
+      "theta_sugarcane": {
+        "w_h_p90": 0.1477,
+        "w_era_nontc": 0.014,
+        "r_max": 0.0294,
+        "r_sum": 0.0266,
+        "r_sum_lag1": 0.0448,
+        "h_max": 0.0,
+        "d_hours": 0.0
+      }
+    },
+    "parcel_flood_all": {
+      "tau": {
+        "w_h_p90": NaN,
+        "w_era_nontc": NaN,
+        "r_max": NaN,
+        "r_sum": NaN,
+        "r_sum_lag1": NaN,
+        "ag_frac_ge50_max": NaN,
+        "ag_frac_ge100_max": NaN,
+        "ag_p90_mm_max": NaN,
+        "flood_days_ge50": NaN,
+        "wet24_frac_max": NaN
+      },
+      "theta_global": {
+        "w_h_p90": NaN,
+        "w_era_nontc": NaN,
+        "r_max": NaN,
+        "r_sum": NaN,
+        "r_sum_lag1": NaN,
+        "ag_frac_ge50_max": NaN,
+        "ag_frac_ge100_max": NaN,
+        "ag_p90_mm_max": NaN,
+        "flood_days_ge50": NaN,
+        "wet24_frac_max": NaN
+      },
+      "theta_vegetable": {
+        "w_h_p90": NaN,
+        "w_era_nontc": NaN,
+        "r_max": NaN,
+        "r_sum": NaN,
+        "r_sum_lag1": NaN,
+        "ag_frac_ge50_max": NaN,
+        "ag_frac_ge100_max": NaN,
+        "ag_p90_mm_max": NaN,
+        "flood_days_ge50": NaN,
+        "wet24_frac_max": NaN
+      },
+      "theta_citrus": {
+        "w_h_p90": NaN,
+        "w_era_nontc": NaN,
+        "r_max": NaN,
+        "r_sum": NaN,
+        "r_sum_lag1": NaN,
+        "ag_frac_ge50_max": NaN,
+        "ag_frac_ge100_max": NaN,
+        "ag_p90_mm_max": NaN,
+        "flood_days_ge50": NaN,
+        "wet24_frac_max": NaN
+      },
+      "theta_sugarcane": {
+        "w_h_p90": NaN,
+        "w_era_nontc": NaN,
+        "r_max": NaN,
+        "r_sum": NaN,
+        "r_sum_lag1": NaN,
+        "ag_frac_ge50_max": NaN,
+        "ag_frac_ge100_max": NaN,
+        "ag_p90_mm_max": NaN,
+        "flood_days_ge50": NaN,
+        "wet24_frac_max": NaN
+      }
+    }
+  },
+  "top_nonTC_county_months": [
+    {
+      "county_code": "021",
+      "loss_ym": "2011-09",
+      "obs": 5126995.5,
+      "v5": 216221.96,
+      "new": 0.0,
+      "ag_frac": 0.0,
+      "h_max": 1.91,
+      "r_max": 38.35
+    },
+    {
+      "county_code": "081",
+      "loss_ym": "2012-04",
+      "obs": 4990974.4,
+      "v5": 143497.13,
+      "new": 0.0,
+      "ag_frac": 0.0,
+      "h_max": 0.7,
+      "r_max": 19.42
+    },
+    {
+      "county_code": "081",
+      "loss_ym": "2011-09",
+      "obs": 4752316.6,
+      "v5": 301175.82,
+      "new": 0.0,
+      "ag_frac": 0.0,
+      "h_max": 1.01,
+      "r_max": 30.28
+    },
+    {
+      "county_code": "081",
+      "loss_ym": "2009-05",
+      "obs": 4750193.63,
+      "v5": 322330.14,
+      "new": 0.0,
+      "ag_frac": 0.0,
+      "h_max": 1.11,
+      "r_max": 48.72
+    },
+    {
+      "county_code": "063",
+      "loss_ym": "2015-10",
+      "obs": 4430257.79,
+      "v5": 76027.51,
+      "new": 0.0,
+      "ag_frac": 0.0,
+      "h_max": 0.01,
+      "r_max": 15.02
+    },
+    {
+      "county_code": "081",
+      "loss_ym": "2011-10",
+      "obs": 2880813.0,
+      "v5": 534215.79,
+      "new": 0.0,
+      "ag_frac": 0.0,
+      "h_max": 0.39,
+      "r_max": 40.57
+    },
+    {
+      "county_code": "021",
+      "loss_ym": "2021-10",
+      "obs": 2794518.0,
+      "v5": 333466.65,
+      "new": 0.0,
+      "ag_frac": 0.0,
+      "h_max": 0.4,
+      "r_max": 18.91
+    },
+    {
+      "county_code": "021",
+      "loss_ym": "2021-04",
+      "obs": 2257169.0,
+      "v5": 121128.61,
+      "new": 0.0,
+      "ag_frac": 0.0,
+      "h_max": 0.11,
+      "r_max": 17.78
+    },
+    {
+      "county_code": "081",
+      "loss_ym": "2010-05",
+      "obs": 2257134.35,
+      "v5": 79987.53,
+      "new": 0.0,
+      "ag_frac": 0.0,
+      "h_max": 0.43,
+      "r_max": 22.68
+    },
+    {
+      "county_code": "063",
+      "loss_ym": "2012-09",
+      "obs": 2219123.0,
+      "v5": 315761.02,
+      "new": 0.0,
+      "ag_frac": 0.0,
+      "h_max": 0.07,
+      "r_max": 36.91
+    },
+    {
+      "county_code": "021",
+      "loss_ym": "2021-11",
+      "obs": 2203368.71,
+      "v5": 389791.67,
+      "new": 0.0,
+      "ag_frac": 0.0,
+      "h_max": 2.07,
+      "r_max": 68.73
+    },
+    {
+      "county_code": "063",
+      "loss_ym": "2021-10",
+      "obs": 2186400.4,
+      "v5": 207019.32,
+      "new": 0.0,
+      "ag_frac": 0.0,
+      "h_max": 0.77,
+      "r_max": 64.85
+    },
+    {
+      "county_code": "051",
+      "loss_ym": "2011-10",
+      "obs": 2037208.2,
+      "v5": 234333.88,
+      "new": 0.0,
+      "ag_frac": 0.0,
+      "h_max": 1.85,
+      "r_max": 67.25
+    },
+    {
+      "county_code": "081",
+      "loss_ym": "2012-02",
+      "obs": 2026649.0,
+      "v5": 181472.06,
+      "new": 0.0,
+      "ag_frac": 0.0,
+      "h_max": 0.14,
+      "r_max": 14.35
+    },
+    {
+      "county_code": "021",
+      "loss_ym": "2006-11",
+      "obs": 2024943.0,
+      "v5": 0.0,
+      "new": 0.0,
+      "ag_frac": 0.0,
+      "h_max": 0.04,
+      "r_max": 9.06
+    }
+  ]
+}

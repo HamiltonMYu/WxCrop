@@ -1,0 +1,79 @@
+{
+ "n_groups": 8,
+ "n_inside": 7,
+ "by_group": {
+  "T_citrus": {
+   "beta_g": 0.2981,
+   "ci": [
+    0.1856,
+    0.4107
+   ],
+   "model_beta_g": 0.2776,
+   "inside": true
+  },
+  "T_cotton": {
+   "beta_g": 0.3239,
+   "ci": [
+    0.222,
+    0.4257
+   ],
+   "model_beta_g": 0.3856,
+   "inside": true
+  },
+  "T_grain_oilseed": {
+   "beta_g": 0.0419,
+   "ci": [
+    0.0017,
+    0.0822
+   ],
+   "model_beta_g": 0.0195,
+   "inside": true
+  },
+  "T_other_fruit": {
+   "beta_g": 0.0242,
+   "ci": [
+    -0.0088,
+    0.0573
+   ],
+   "model_beta_g": 0.035,
+   "inside": true
+  },
+  "T_peanut": {
+   "beta_g": 0.1558,
+   "ci": [
+    0.1091,
+    0.2025
+   ],
+   "model_beta_g": 0.1766,
+   "inside": true
+  },
+  "T_sugarcane": {
+   "beta_g": -0.0629,
+   "ci": [
+    -0.1376,
+    0.0119
+   ],
+   "model_beta_g": -0.0798,
+   "inside": true
+  },
+  "T_tobacco": {
+   "beta_g": 0.1256,
+   "ci": [
+    0.01,
+    0.2412
+   ],
+   "model_beta_g": 0.1325,
+   "inside": true
+  },
+  "T_vegetable": {
+   "beta_g": 0.0585,
+   "ci": [
+    0.0063,
+    0.1107
+   ],
+   "model_beta_g": 0.1245,
+   "inside": false
+  }
+ },
+ "theta_used": "AW full-sample fit of S_of (same as model_ATT_T_H in did_H_results.json)"
+}

@@ -1,0 +1,52 @@
+{
+ "TC": {
+  "old_S": 0.913,
+  "new_S_core(w,r)": 0.978,
+  "new_S_max_group": 0.98,
+  "w_only": 0.946,
+  "top1pct_precision_old/new_core": [
+   0.119,
+   0.237
+  ]
+ },
+ "WEATHER": {
+  "old_S": 0.849,
+  "new_S_core(w,r)": 0.681,
+  "new_S_max_group": 0.681,
+  "w_only": 0.668,
+  "top1pct_precision_old/new_core": [
+   0.316,
+   0.391
+  ]
+ },
+ "FLOOD": {
+  "old_S": 0.894,
+  "new_S_core(w,r)": 0.636,
+  "new_S_max_group": 0.638,
+  "w_only": 0.613,
+  "top1pct_precision_old/new_core": [
+   0.192,
+   0.11
+  ]
+ },
+ "WIND": {
+  "old_S": 0.803,
+  "new_S_core(w,r)": 0.619,
+  "new_S_max_group": 0.618,
+  "w_only": 0.621,
+  "top1pct_precision_old/new_core": [
+   0.065,
+   0.101
+  ]
+ },
+ "FREEZE": {
+  "old_S": 0.282,
+  "new_S_core(w,r)": 0.495,
+  "new_S_max_group": 0.492,
+  "w_only": 0.482,
+  "top1pct_precision_old/new_core": [
+   0.0,
+   0.0
+  ]
+ }
+}

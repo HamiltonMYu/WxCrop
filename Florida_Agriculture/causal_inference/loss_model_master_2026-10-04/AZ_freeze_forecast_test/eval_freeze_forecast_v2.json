@@ -1,0 +1,3273 @@
+{
+ "policy": "policy_v2.json",
+ "n_nights": 907,
+ "n_freeze_nights": 67,
+ "leads": [
+  12,
+  24,
+  48,
+  72,
+  120,
+  168
+ ],
+ "rules": {
+  "none": {
+   "<=132h": 0.0,
+   ">132h": 0.0
+  },
+  "adopted": {
+   "<=132h": 1.2,
+   ">132h": 2.7
+  },
+  "deployed": {
+   "<=132h": 3.0,
+   ">132h": 3.6
+  }
+ },
+ "persistence_lag_nights": {
+  "12": 1,
+  "24": 1,
+  "48": 2,
+  "72": 3,
+  "120": 5,
+  "168": 7
+ },
+ "missing_tmin_night_leads": 1,
+ "night_leads_without_cloud": 0,
+ "by_lead": {
+  "12": {
+   "n_valid_nights": 906,
+   "n_freeze_nights": 67,
+   "n_loss_nights": 665,
+   "none": {
+    "ranking": {
+     "n_nights": 67,
+     "n_constant_nights": 13,
+     "median_constant_as_0": 0.595,
+     "IQR_constant_as_0": [
+      0.153,
+      0.838
+     ],
+     "median_defined_only": 0.773,
+     "IQR_defined_only": [
+      0.466,
+      0.85
+     ]
+    },
+    "tiers": {
+     "n_nights": 906,
+     "freq_ratio_elevated": 0.626,
+     "county_nights_elevated": {
+      "analysis": 1712,
+      "forecast": 1071
+     },
+     "state_elevated": {
+      "events": 67,
+      "hits": 35,
+      "misses": 32,
+      "false_alarms": 10
+     },
+     "freq_ratio_likely": 0.682,
+     "county_nights_likely": {
+      "analysis": 217,
+      "forecast": 148
+     },
+     "state_likely": {
+      "events": 19,
+      "hits": 9,
+      "misses": 10,
+      "false_alarms": 2
+     },
+     "freq_ratio_severe": 0.603,
+     "county_nights_severe": {
+      "analysis": 68,
+      "forecast": 41
+     },
+     "state_severe": {
+      "events": 6,
+      "hits": 4,
+      "misses": 2,
+      "false_alarms": 0
+     },
+     "county_elevated": {
+      "hits": 901,
+      "misses": 811,
+      "false_alarms": 170,
+      "POD": 0.526,
+      "FAR": 0.159,
+      "CSI": 0.479
+     },
+     "union": {
+      "n": 1882,
+      "same_tier": 0.369,
+      "within_one_tier": 0.977,
+      "under": 0.503,
+      "over": 0.128
+     },
+     "freq_ratio_elevated_ci95": [
+      0.5,
+      0.75
+     ]
+    },
+    "loss_night": {
+     "ratio": 0.605,
+     "ci95": [
+      0.33,
+      0.95
+     ]
+    },
+    "v1_style_freeze_nights": {
+     "tier_agree_all_counties": 0.743,
+     "under": 0.211,
+     "over": 0.046,
+     "state_top_tier_reached": 0.388
+    },
+    "monthly_2020-11_2024-12": {
+     "n_rows": 2212,
+     "n_exposed": 867,
+     "n_exposed_with_loss": 73,
+     "spearman_S_forecast_vs_d": 0.367,
+     "spearman_S_analysis_vs_d": 0.366,
+     "spearman_S_forecast_vs_S_analysis": 0.838,
+     "S_total_forecast_over_analysis": 0.904,
+     "S_total_over_d_total_forecast": 0.361,
+     "S_total_over_d_total_analysis": 0.399
+    },
+    "monthly_2021-01_2024-12_v1_period": {
+     "n_rows": 2010,
+     "n_exposed": 756,
+     "n_exposed_with_loss": 72,
+     "spearman_S_forecast_vs_d": 0.389,
+     "spearman_S_analysis_vs_d": 0.386,
+     "spearman_S_forecast_vs_S_analysis": 0.825,
+     "S_total_forecast_over_analysis": 0.892,
+     "S_total_over_d_total_forecast": 0.348,
+     "S_total_over_d_total_analysis": 0.39
+    }
+   },
+   "adopted": {
+    "ranking": {
+     "n_nights": 67,
+     "n_constant_nights": 6,
+     "median_constant_as_0": 0.735,
+     "IQR_constant_as_0": [
+      0.315,
+      0.854
+     ],
+     "median_defined_only": 0.756,
+     "IQR_defined_only": [
+      0.477,
+      0.864
+     ]
+    },
+    "tiers": {
+     "n_nights": 906,
+     "freq_ratio_elevated": 1.075,
+     "county_nights_elevated": {
+      "analysis": 1712,
+      "forecast": 1841
+     },
+     "state_elevated": {
+      "events": 67,
+      "hits": 45,
+      "misses": 22,
+      "false_alarms": 19
+     },
+     "freq_ratio_likely": 1.452,
+     "county_nights_likely": {
+      "analysis": 217,
+      "forecast": 315
+     },
+     "state_likely": {
+      "events": 19,
+      "hits": 13,
+      "misses": 6,
+      "false_alarms": 5
+     },
+     "freq_ratio_severe": 1.735,
+     "county_nights_severe": {
+      "analysis": 68,
+      "forecast": 118
+     },
+     "state_severe": {
+      "events": 6,
+      "hits": 6,
+      "misses": 0,
+      "false_alarms": 5
+     },
+     "county_elevated": {
+      "hits": 1170,
+      "misses": 542,
+      "false_alarms": 671,
+      "POD": 0.683,
+      "FAR": 0.364,
+      "CSI": 0.491
+     },
+     "union": {
+      "n": 2383,
+      "same_tier": 0.37,
+      "within_one_tier": 0.98,
+      "under": 0.261,
+      "over": 0.368
+     },
+     "freq_ratio_elevated_ci95": [
+      0.87,
+      1.31
+     ]
+    },
+    "loss_night": {
+     "ratio": 1.26,
+     "ci95": [
+      0.78,
+      1.94
+     ]
+    },
+    "v1_style_freeze_nights": {
+     "tier_agree_all_counties": 0.72,
+     "under": 0.139,
+     "over": 0.141,
+     "state_top_tier_reached": 0.612
+    },
+    "monthly_2020-11_2024-12": {
+     "n_rows": 2212,
+     "n_exposed": 867,
+     "n_exposed_with_loss": 73,
+     "spearman_S_forecast_vs_d": 0.373,
+     "spearman_S_analysis_vs_d": 0.366,
+     "spearman_S_forecast_vs_S_analysis": 0.841,
+     "S_total_forecast_over_analysis": 1.701,
+     "S_total_over_d_total_forecast": 0.674,
+     "S_total_over_d_total_analysis": 0.399
+    },
+    "monthly_2021-01_2024-12_v1_period": {
+     "n_rows": 2010,
+     "n_exposed": 756,
+     "n_exposed_with_loss": 72,
+     "spearman_S_forecast_vs_d": 0.395,
+     "spearman_S_analysis_vs_d": 0.386,
+     "spearman_S_forecast_vs_S_analysis": 0.845,
+     "S_total_forecast_over_analysis": 1.625,
+     "S_total_over_d_total_forecast": 0.631,
+     "S_total_over_d_total_analysis": 0.39
+    }
+   },
+   "deployed": {
+    "ranking": {
+     "n_nights": 67,
+     "n_constant_nights": 2,
+     "median_constant_as_0": 0.74,
+     "IQR_constant_as_0": [
+      0.534,
+      0.86
+     ],
+     "median_defined_only": 0.748,
+     "IQR_defined_only": [
+      0.547,
+      0.86
+     ]
+    },
+    "tiers": {
+     "n_nights": 906,
+     "freq_ratio_elevated": 1.928,
+     "county_nights_elevated": {
+      "analysis": 1712,
+      "forecast": 3301
+     },
+     "state_elevated": {
+      "events": 67,
+      "hits": 57,
+      "misses": 10,
+      "false_alarms": 53
+     },
+     "freq_ratio_likely": 3.862,
+     "county_nights_likely": {
+      "analysis": 217,
+      "forecast": 838
+     },
+     "state_likely": {
+      "events": 19,
+      "hits": 16,
+      "misses": 3,
+      "false_alarms": 21
+     },
+     "freq_ratio_severe": 5.765,
+     "county_nights_severe": {
+      "analysis": 68,
+      "forecast": 392
+     },
+     "state_severe": {
+      "events": 6,
+      "hits": 6,
+      "misses": 0,
+      "false_alarms": 15
+     },
+     "county_elevated": {
+      "hits": 1368,
+      "misses": 344,
+      "false_alarms": 1933,
+      "POD": 0.799,
+      "FAR": 0.586,
+      "CSI": 0.375
+     },
+     "union": {
+      "n": 3645,
+      "same_tier": 0.185,
+      "within_one_tier": 0.921,
+      "under": 0.099,
+      "over": 0.716
+     },
+     "freq_ratio_elevated_ci95": [
+      1.6,
+      2.39
+     ]
+    },
+    "loss_night": {
+     "ratio": 3.077,
+     "ci95": [
+      2.15,
+      5.09
+     ]
+    },
+    "v1_style_freeze_nights": {
+     "tier_agree_all_counties": 0.537,
+     "under": 0.08,
+     "over": 0.383,
+     "state_top_tier_reached": 0.806
+    },
+    "monthly_2020-11_2024-12": {
+     "n_rows": 2212,
+     "n_exposed": 867,
+     "n_exposed_with_loss": 73,
+     "spearman_S_forecast_vs_d": 0.365,
+     "spearman_S_analysis_vs_d": 0.366,
+     "spearman_S_forecast_vs_S_analysis": 0.808,
+     "S_total_forecast_over_analysis": 3.648,
+     "S_total_over_d_total_forecast": 1.388,
+     "S_total_over_d_total_analysis": 0.399
+    },
+    "monthly_2021-01_2024-12_v1_period": {
+     "n_rows": 2010,
+     "n_exposed": 756,
+     "n_exposed_with_loss": 72,
+     "spearman_S_forecast_vs_d": 0.387,
+     "spearman_S_analysis_vs_d": 0.386,
+     "spearman_S_forecast_vs_S_analysis": 0.819,
+     "S_total_forecast_over_analysis": 3.37,
+     "S_total_over_d_total_forecast": 1.263,
+     "S_total_over_d_total_analysis": 0.39
+    }
+   },
+   "persistence": {
+    "ranking": {
+     "n_nights": 67,
+     "n_constant_nights": 7,
+     "median_constant_as_0": 0.802,
+     "IQR_constant_as_0": [
+      0.32,
+      0.922
+     ],
+     "median_defined_only": 0.86,
+     "IQR_defined_only": [
+      0.472,
+      0.923
+     ]
+    },
+    "tiers": {
+     "n_nights": 906,
+     "freq_ratio_elevated": 1.0,
+     "county_nights_elevated": {
+      "analysis": 1712,
+      "forecast": 1712
+     },
+     "state_elevated": {
+      "events": 67,
+      "hits": 42,
+      "misses": 25,
+      "false_alarms": 25
+     },
+     "freq_ratio_likely": 1.0,
+     "county_nights_likely": {
+      "analysis": 217,
+      "forecast": 217
+     },
+     "state_likely": {
+      "events": 19,
+      "hits": 10,
+      "misses": 9,
+      "false_alarms": 9
+     },
+     "freq_ratio_severe": 1.0,
+     "county_nights_severe": {
+      "analysis": 68,
+      "forecast": 68
+     },
+     "state_severe": {
+      "events": 6,
+      "hits": 3,
+      "misses": 3,
+      "false_alarms": 3
+     },
+     "county_elevated": {
+      "hits": 994,
+      "misses": 718,
+      "false_alarms": 718,
+      "POD": 0.581,
+      "FAR": 0.419,
+      "CSI": 0.409
+     },
+     "union": {
+      "n": 2430,
+      "same_tier": 0.318,
+      "within_one_tier": 0.956,
+      "under": 0.333,
+      "over": 0.349
+     },
+     "freq_ratio_elevated_ci95": [
+      0.77,
+      1.31
+     ]
+    },
+    "loss_night": {
+     "ratio": 1.004,
+     "ci95": [
+      0.51,
+      1.82
+     ]
+    },
+    "v1_style_freeze_nights": {
+     "tier_agree_all_counties": 0.704,
+     "under": 0.18,
+     "over": 0.116,
+     "state_top_tier_reached": 0.552
+    }
+   }
+  },
+  "24": {
+   "n_valid_nights": 907,
+   "n_freeze_nights": 67,
+   "n_loss_nights": 666,
+   "none": {
+    "ranking": {
+     "n_nights": 67,
+     "n_constant_nights": 15,
+     "median_constant_as_0": 0.649,
+     "IQR_constant_as_0": [
+      0.13,
+      0.858
+     ],
+     "median_defined_only": 0.801,
+     "IQR_defined_only": [
+      0.455,
+      0.877
+     ]
+    },
+    "tiers": {
+     "n_nights": 907,
+     "freq_ratio_elevated": 0.629,
+     "county_nights_elevated": {
+      "analysis": 1712,
+      "forecast": 1076
+     },
+     "state_elevated": {
+      "events": 67,
+      "hits": 35,
+      "misses": 32,
+      "false_alarms": 10
+     },
+     "freq_ratio_likely": 0.636,
+     "county_nights_likely": {
+      "analysis": 217,
+      "forecast": 138
+     },
+     "state_likely": {
+      "events": 19,
+      "hits": 9,
+      "misses": 10,
+      "false_alarms": 2
+     },
+     "freq_ratio_severe": 0.559,
+     "county_nights_severe": {
+      "analysis": 68,
+      "forecast": 38
+     },
+     "state_severe": {
+      "events": 6,
+      "hits": 3,
+      "misses": 3,
+      "false_alarms": 0
+     },
+     "county_elevated": {
+      "hits": 896,
+      "misses": 816,
+      "false_alarms": 180,
+      "POD": 0.523,
+      "FAR": 0.167,
+      "CSI": 0.474
+     },
+     "union": {
+      "n": 1892,
+      "same_tier": 0.371,
+      "within_one_tier": 0.977,
+      "under": 0.502,
+      "over": 0.127
+     },
+     "freq_ratio_elevated_ci95": [
+      0.49,
+      0.77
+     ]
+    },
+    "loss_night": {
+     "ratio": 0.584,
+     "ci95": [
+      0.28,
+      0.98
+     ]
+    },
+    "v1_style_freeze_nights": {
+     "tier_agree_all_counties": 0.742,
+     "under": 0.212,
+     "over": 0.047,
+     "state_top_tier_reached": 0.373
+    },
+    "monthly_2020-11_2024-12": {
+     "n_rows": 2212,
+     "n_exposed": 867,
+     "n_exposed_with_loss": 73,
+     "spearman_S_forecast_vs_d": 0.371,
+     "spearman_S_analysis_vs_d": 0.366,
+     "spearman_S_forecast_vs_S_analysis": 0.839,
+     "S_total_forecast_over_analysis": 0.921,
+     "S_total_over_d_total_forecast": 0.368,
+     "S_total_over_d_total_analysis": 0.399
+    },
+    "monthly_2021-01_2024-12_v1_period": {
+     "n_rows": 2010,
+     "n_exposed": 756,
+     "n_exposed_with_loss": 72,
+     "spearman_S_forecast_vs_d": 0.392,
+     "spearman_S_analysis_vs_d": 0.386,
+     "spearman_S_forecast_vs_S_analysis": 0.824,
+     "S_total_forecast_over_analysis": 0.91,
+     "S_total_over_d_total_forecast": 0.355,
+     "S_total_over_d_total_analysis": 0.39
+    }
+   },
+   "adopted": {
+    "ranking": {
+     "n_nights": 67,
+     "n_constant_nights": 7,
+     "median_constant_as_0": 0.749,
+     "IQR_constant_as_0": [
+      0.321,
+      0.854
+     ],
+     "median_defined_only": 0.781,
+     "IQR_defined_only": [
+      0.507,
+      0.871
+     ]
+    },
+    "tiers": {
+     "n_nights": 907,
+     "freq_ratio_elevated": 1.075,
+     "county_nights_elevated": {
+      "analysis": 1712,
+      "forecast": 1841
+     },
+     "state_elevated": {
+      "events": 67,
+      "hits": 46,
+      "misses": 21,
+      "false_alarms": 18
+     },
+     "freq_ratio_likely": 1.419,
+     "county_nights_likely": {
+      "analysis": 217,
+      "forecast": 308
+     },
+     "state_likely": {
+      "events": 19,
+      "hits": 12,
+      "misses": 7,
+      "false_alarms": 5
+     },
+     "freq_ratio_severe": 1.603,
+     "county_nights_severe": {
+      "analysis": 68,
+      "forecast": 109
+     },
+     "state_severe": {
+      "events": 6,
+      "hits": 6,
+      "misses": 0,
+      "false_alarms": 4
+     },
+     "county_elevated": {
+      "hits": 1147,
+      "misses": 565,
+      "false_alarms": 694,
+      "POD": 0.67,
+      "FAR": 0.377,
+      "CSI": 0.477
+     },
+     "union": {
+      "n": 2406,
+      "same_tier": 0.36,
+      "within_one_tier": 0.98,
+      "under": 0.27,
+      "over": 0.371
+     },
+     "freq_ratio_elevated_ci95": [
+      0.87,
+      1.31
+     ]
+    },
+    "loss_night": {
+     "ratio": 1.229,
+     "ci95": [
+      0.7,
+      1.9
+     ]
+    },
+    "v1_style_freeze_nights": {
+     "tier_agree_all_counties": 0.718,
+     "under": 0.145,
+     "over": 0.138,
+     "state_top_tier_reached": 0.612
+    },
+    "monthly_2020-11_2024-12": {
+     "n_rows": 2212,
+     "n_exposed": 867,
+     "n_exposed_with_loss": 73,
+     "spearman_S_forecast_vs_d": 0.373,
+     "spearman_S_analysis_vs_d": 0.366,
+     "spearman_S_forecast_vs_S_analysis": 0.846,
+     "S_total_forecast_over_analysis": 1.733,
+     "S_total_over_d_total_forecast": 0.687,
+     "S_total_over_d_total_analysis": 0.399
+    },
+    "monthly_2021-01_2024-12_v1_period": {
+     "n_rows": 2010,
+     "n_exposed": 756,
+     "n_exposed_with_loss": 72,
+     "spearman_S_forecast_vs_d": 0.394,
+     "spearman_S_analysis_vs_d": 0.386,
+     "spearman_S_forecast_vs_S_analysis": 0.848,
+     "S_total_forecast_over_analysis": 1.659,
+     "S_total_over_d_total_forecast": 0.644,
+     "S_total_over_d_total_analysis": 0.39
+    }
+   },
+   "deployed": {
+    "ranking": {
+     "n_nights": 67,
+     "n_constant_nights": 1,
+     "median_constant_as_0": 0.755,
+     "IQR_constant_as_0": [
+      0.522,
+      0.863
+     ],
+     "median_defined_only": 0.759,
+     "IQR_defined_only": [
+      0.545,
+      0.864
+     ]
+    },
+    "tiers": {
+     "n_nights": 907,
+     "freq_ratio_elevated": 1.921,
+     "county_nights_elevated": {
+      "analysis": 1712,
+      "forecast": 3288
+     },
+     "state_elevated": {
+      "events": 67,
+      "hits": 56,
+      "misses": 11,
+      "false_alarms": 57
+     },
+     "freq_ratio_likely": 3.668,
+     "county_nights_likely": {
+      "analysis": 217,
+      "forecast": 796
+     },
+     "state_likely": {
+      "events": 19,
+      "hits": 16,
+      "misses": 3,
+      "false_alarms": 21
+     },
+     "freq_ratio_severe": 5.515,
+     "county_nights_severe": {
+      "analysis": 68,
+      "forecast": 375
+     },
+     "state_severe": {
+      "events": 6,
+      "hits": 6,
+      "misses": 0,
+      "false_alarms": 15
+     },
+     "county_elevated": {
+      "hits": 1348,
+      "misses": 364,
+      "false_alarms": 1940,
+      "POD": 0.787,
+      "FAR": 0.59,
+      "CSI": 0.369
+     },
+     "union": {
+      "n": 3652,
+      "same_tier": 0.186,
+      "within_one_tier": 0.927,
+      "under": 0.105,
+      "over": 0.709
+     },
+     "freq_ratio_elevated_ci95": [
+      1.57,
+      2.44
+     ]
+    },
+    "loss_night": {
+     "ratio": 3.031,
+     "ci95": [
+      2.0,
+      5.1
+     ]
+    },
+    "v1_style_freeze_nights": {
+     "tier_agree_all_counties": 0.541,
+     "under": 0.085,
+     "over": 0.374,
+     "state_top_tier_reached": 0.791
+    },
+    "monthly_2020-11_2024-12": {
+     "n_rows": 2212,
+     "n_exposed": 867,
+     "n_exposed_with_loss": 73,
+     "spearman_S_forecast_vs_d": 0.366,
+     "spearman_S_analysis_vs_d": 0.366,
+     "spearman_S_forecast_vs_S_analysis": 0.795,
+     "S_total_forecast_over_analysis": 3.692,
+     "S_total_over_d_total_forecast": 1.406,
+     "S_total_over_d_total_analysis": 0.399
+    },
+    "monthly_2021-01_2024-12_v1_period": {
+     "n_rows": 2010,
+     "n_exposed": 756,
+     "n_exposed_with_loss": 72,
+     "spearman_S_forecast_vs_d": 0.387,
+     "spearman_S_analysis_vs_d": 0.386,
+     "spearman_S_forecast_vs_S_analysis": 0.803,
+     "S_total_forecast_over_analysis": 3.422,
+     "S_total_over_d_total_forecast": 1.283,
+     "S_total_over_d_total_analysis": 0.39
+    }
+   },
+   "persistence": {
+    "ranking": {
+     "n_nights": 67,
+     "n_constant_nights": 7,
+     "median_constant_as_0": 0.802,
+     "IQR_constant_as_0": [
+      0.32,
+      0.922
+     ],
+     "median_defined_only": 0.86,
+     "IQR_defined_only": [
+      0.472,
+      0.923
+     ]
+    },
+    "tiers": {
+     "n_nights": 907,
+     "freq_ratio_elevated": 1.0,
+     "county_nights_elevated": {
+      "analysis": 1712,
+      "forecast": 1712
+     },
+     "state_elevated": {
+      "events": 67,
+      "hits": 42,
+      "misses": 25,
+      "false_alarms": 25
+     },
+     "freq_ratio_likely": 1.0,
+     "county_nights_likely": {
+      "analysis": 217,
+      "forecast": 217
+     },
+     "state_likely": {
+      "events": 19,
+      "hits": 10,
+      "misses": 9,
+      "false_alarms": 9
+     },
+     "freq_ratio_severe": 1.0,
+     "county_nights_severe": {
+      "analysis": 68,
+      "forecast": 68
+     },
+     "state_severe": {
+      "events": 6,
+      "hits": 3,
+      "misses": 3,
+      "false_alarms": 3
+     },
+     "county_elevated": {
+      "hits": 994,
+      "misses": 718,
+      "false_alarms": 718,
+      "POD": 0.581,
+      "FAR": 0.419,
+      "CSI": 0.409
+     },
+     "union": {
+      "n": 2430,
+      "same_tier": 0.318,
+      "within_one_tier": 0.956,
+      "under": 0.333,
+      "over": 0.349
+     },
+     "freq_ratio_elevated_ci95": [
+      0.79,
+      1.3
+     ]
+    },
+    "loss_night": {
+     "ratio": 1.004,
+     "ci95": [
+      0.5,
+      1.87
+     ]
+    },
+    "v1_style_freeze_nights": {
+     "tier_agree_all_counties": 0.704,
+     "under": 0.18,
+     "over": 0.116,
+     "state_top_tier_reached": 0.552
+    }
+   }
+  },
+  "48": {
+   "n_valid_nights": 907,
+   "n_freeze_nights": 67,
+   "n_loss_nights": 666,
+   "none": {
+    "ranking": {
+     "n_nights": 67,
+     "n_constant_nights": 15,
+     "median_constant_as_0": 0.619,
+     "IQR_constant_as_0": [
+      0.192,
+      0.84
+     ],
+     "median_defined_only": 0.757,
+     "IQR_defined_only": [
+      0.561,
+      0.856
+     ]
+    },
+    "tiers": {
+     "n_nights": 907,
+     "freq_ratio_elevated": 0.622,
+     "county_nights_elevated": {
+      "analysis": 1712,
+      "forecast": 1065
+     },
+     "state_elevated": {
+      "events": 67,
+      "hits": 36,
+      "misses": 31,
+      "false_alarms": 7
+     },
+     "freq_ratio_likely": 0.539,
+     "county_nights_likely": {
+      "analysis": 217,
+      "forecast": 117
+     },
+     "state_likely": {
+      "events": 19,
+      "hits": 7,
+      "misses": 12,
+      "false_alarms": 2
+     },
+     "freq_ratio_severe": 0.515,
+     "county_nights_severe": {
+      "analysis": 68,
+      "forecast": 35
+     },
+     "state_severe": {
+      "events": 6,
+      "hits": 3,
+      "misses": 3,
+      "false_alarms": 0
+     },
+     "county_elevated": {
+      "hits": 892,
+      "misses": 820,
+      "false_alarms": 173,
+      "POD": 0.521,
+      "FAR": 0.162,
+      "CSI": 0.473
+     },
+     "union": {
+      "n": 1885,
+      "same_tier": 0.37,
+      "within_one_tier": 0.975,
+      "under": 0.51,
+      "over": 0.12
+     },
+     "freq_ratio_elevated_ci95": [
+      0.47,
+      0.77
+     ]
+    },
+    "loss_night": {
+     "ratio": 0.504,
+     "ci95": [
+      0.21,
+      0.87
+     ]
+    },
+    "v1_style_freeze_nights": {
+     "tier_agree_all_counties": 0.739,
+     "under": 0.214,
+     "over": 0.047,
+     "state_top_tier_reached": 0.358
+    },
+    "monthly_2020-11_2024-12": {
+     "n_rows": 2212,
+     "n_exposed": 867,
+     "n_exposed_with_loss": 73,
+     "spearman_S_forecast_vs_d": 0.359,
+     "spearman_S_analysis_vs_d": 0.366,
+     "spearman_S_forecast_vs_S_analysis": 0.846,
+     "S_total_forecast_over_analysis": 0.832,
+     "S_total_over_d_total_forecast": 0.331,
+     "S_total_over_d_total_analysis": 0.399
+    },
+    "monthly_2021-01_2024-12_v1_period": {
+     "n_rows": 2010,
+     "n_exposed": 756,
+     "n_exposed_with_loss": 72,
+     "spearman_S_forecast_vs_d": 0.386,
+     "spearman_S_analysis_vs_d": 0.386,
+     "spearman_S_forecast_vs_S_analysis": 0.833,
+     "S_total_forecast_over_analysis": 0.795,
+     "S_total_over_d_total_forecast": 0.31,
+     "S_total_over_d_total_analysis": 0.39
+    }
+   },
+   "adopted": {
+    "ranking": {
+     "n_nights": 67,
+     "n_constant_nights": 10,
+     "median_constant_as_0": 0.724,
+     "IQR_constant_as_0": [
+      0.353,
+      0.859
+     ],
+     "median_defined_only": 0.763,
+     "IQR_defined_only": [
+      0.566,
+      0.883
+     ]
+    },
+    "tiers": {
+     "n_nights": 907,
+     "freq_ratio_elevated": 1.052,
+     "county_nights_elevated": {
+      "analysis": 1712,
+      "forecast": 1801
+     },
+     "state_elevated": {
+      "events": 67,
+      "hits": 47,
+      "misses": 20,
+      "false_alarms": 18
+     },
+     "freq_ratio_likely": 1.392,
+     "county_nights_likely": {
+      "analysis": 217,
+      "forecast": 302
+     },
+     "state_likely": {
+      "events": 19,
+      "hits": 12,
+      "misses": 7,
+      "false_alarms": 5
+     },
+     "freq_ratio_severe": 1.456,
+     "county_nights_severe": {
+      "analysis": 68,
+      "forecast": 99
+     },
+     "state_severe": {
+      "events": 6,
+      "hits": 6,
+      "misses": 0,
+      "false_alarms": 2
+     },
+     "county_elevated": {
+      "hits": 1160,
+      "misses": 552,
+      "false_alarms": 641,
+      "POD": 0.678,
+      "FAR": 0.356,
+      "CSI": 0.493
+     },
+     "union": {
+      "n": 2353,
+      "same_tier": 0.368,
+      "within_one_tier": 0.981,
+      "under": 0.275,
+      "over": 0.358
+     },
+     "freq_ratio_elevated_ci95": [
+      0.87,
+      1.25
+     ]
+    },
+    "loss_night": {
+     "ratio": 1.084,
+     "ci95": [
+      0.63,
+      1.76
+     ]
+    },
+    "v1_style_freeze_nights": {
+     "tier_agree_all_counties": 0.718,
+     "under": 0.144,
+     "over": 0.138,
+     "state_top_tier_reached": 0.627
+    },
+    "monthly_2020-11_2024-12": {
+     "n_rows": 2212,
+     "n_exposed": 867,
+     "n_exposed_with_loss": 73,
+     "spearman_S_forecast_vs_d": 0.362,
+     "spearman_S_analysis_vs_d": 0.366,
+     "spearman_S_forecast_vs_S_analysis": 0.85,
+     "S_total_forecast_over_analysis": 1.567,
+     "S_total_over_d_total_forecast": 0.62,
+     "S_total_over_d_total_analysis": 0.399
+    },
+    "monthly_2021-01_2024-12_v1_period": {
+     "n_rows": 2010,
+     "n_exposed": 756,
+     "n_exposed_with_loss": 72,
+     "spearman_S_forecast_vs_d": 0.389,
+     "spearman_S_analysis_vs_d": 0.386,
+     "spearman_S_forecast_vs_S_analysis": 0.847,
+     "S_total_forecast_over_analysis": 1.45,
+     "S_total_over_d_total_forecast": 0.563,
+     "S_total_over_d_total_analysis": 0.39
+    }
+   },
+   "deployed": {
+    "ranking": {
+     "n_nights": 67,
+     "n_constant_nights": 1,
+     "median_constant_as_0": 0.733,
+     "IQR_constant_as_0": [
+      0.559,
+      0.86
+     ],
+     "median_defined_only": 0.734,
+     "IQR_defined_only": [
+      0.564,
+      0.863
+     ]
+    },
+    "tiers": {
+     "n_nights": 907,
+     "freq_ratio_elevated": 1.889,
+     "county_nights_elevated": {
+      "analysis": 1712,
+      "forecast": 3234
+     },
+     "state_elevated": {
+      "events": 67,
+      "hits": 56,
+      "misses": 11,
+      "false_alarms": 48
+     },
+     "freq_ratio_likely": 3.747,
+     "county_nights_likely": {
+      "analysis": 217,
+      "forecast": 813
+     },
+     "state_likely": {
+      "events": 19,
+      "hits": 16,
+      "misses": 3,
+      "false_alarms": 19
+     },
+     "freq_ratio_severe": 5.529,
+     "county_nights_severe": {
+      "analysis": 68,
+      "forecast": 376
+     },
+     "state_severe": {
+      "events": 6,
+      "hits": 6,
+      "misses": 0,
+      "false_alarms": 16
+     },
+     "county_elevated": {
+      "hits": 1356,
+      "misses": 356,
+      "false_alarms": 1878,
+      "POD": 0.792,
+      "FAR": 0.581,
+      "CSI": 0.378
+     },
+     "union": {
+      "n": 3590,
+      "same_tier": 0.191,
+      "within_one_tier": 0.922,
+      "under": 0.105,
+      "over": 0.704
+     },
+     "freq_ratio_elevated_ci95": [
+      1.52,
+      2.36
+     ]
+    },
+    "loss_night": {
+     "ratio": 2.77,
+     "ci95": [
+      1.85,
+      4.68
+     ]
+    },
+    "v1_style_freeze_nights": {
+     "tier_agree_all_counties": 0.54,
+     "under": 0.084,
+     "over": 0.376,
+     "state_top_tier_reached": 0.791
+    },
+    "monthly_2020-11_2024-12": {
+     "n_rows": 2212,
+     "n_exposed": 867,
+     "n_exposed_with_loss": 73,
+     "spearman_S_forecast_vs_d": 0.36,
+     "spearman_S_analysis_vs_d": 0.366,
+     "spearman_S_forecast_vs_S_analysis": 0.801,
+     "S_total_forecast_over_analysis": 3.384,
+     "S_total_over_d_total_forecast": 1.292,
+     "S_total_over_d_total_analysis": 0.399
+    },
+    "monthly_2021-01_2024-12_v1_period": {
+     "n_rows": 2010,
+     "n_exposed": 756,
+     "n_exposed_with_loss": 72,
+     "spearman_S_forecast_vs_d": 0.385,
+     "spearman_S_analysis_vs_d": 0.386,
+     "spearman_S_forecast_vs_S_analysis": 0.809,
+     "S_total_forecast_over_analysis": 3.065,
+     "S_total_over_d_total_forecast": 1.152,
+     "S_total_over_d_total_analysis": 0.39
+    }
+   },
+   "persistence": {
+    "ranking": {
+     "n_nights": 67,
+     "n_constant_nights": 23,
+     "median_constant_as_0": 0.042,
+     "IQR_constant_as_0": [
+      0.0,
+      0.631
+     ],
+     "median_defined_only": 0.432,
+     "IQR_defined_only": [
+      0.091,
+      0.739
+     ]
+    },
+    "tiers": {
+     "n_nights": 907,
+     "freq_ratio_elevated": 1.0,
+     "county_nights_elevated": {
+      "analysis": 1712,
+      "forecast": 1712
+     },
+     "state_elevated": {
+      "events": 67,
+      "hits": 28,
+      "misses": 39,
+      "false_alarms": 39
+     },
+     "freq_ratio_likely": 1.0,
+     "county_nights_likely": {
+      "analysis": 217,
+      "forecast": 217
+     },
+     "state_likely": {
+      "events": 19,
+      "hits": 4,
+      "misses": 15,
+      "false_alarms": 15
+     },
+     "freq_ratio_severe": 1.0,
+     "county_nights_severe": {
+      "analysis": 68,
+      "forecast": 68
+     },
+     "state_severe": {
+      "events": 6,
+      "hits": 1,
+      "misses": 5,
+      "false_alarms": 5
+     },
+     "county_elevated": {
+      "hits": 479,
+      "misses": 1233,
+      "false_alarms": 1233,
+      "POD": 0.28,
+      "FAR": 0.72,
+      "CSI": 0.163
+     },
+     "union": {
+      "n": 2945,
+      "same_tier": 0.108,
+      "within_one_tier": 0.901,
+      "under": 0.435,
+      "over": 0.456
+     },
+     "freq_ratio_elevated_ci95": [
+      0.7,
+      1.43
+     ]
+    },
+    "loss_night": {
+     "ratio": 1.013,
+     "ci95": [
+      0.38,
+      2.64
+     ]
+    },
+    "v1_style_freeze_nights": {
+     "tier_agree_all_counties": 0.586,
+     "under": 0.286,
+     "over": 0.128,
+     "state_top_tier_reached": 0.358
+    }
+   }
+  },
+  "72": {
+   "n_valid_nights": 907,
+   "n_freeze_nights": 67,
+   "n_loss_nights": 666,
+   "none": {
+    "ranking": {
+     "n_nights": 67,
+     "n_constant_nights": 14,
+     "median_constant_as_0": 0.574,
+     "IQR_constant_as_0": [
+      0.2,
+      0.818
+     ],
+     "median_defined_only": 0.744,
+     "IQR_defined_only": [
+      0.452,
+      0.85
+     ]
+    },
+    "tiers": {
+     "n_nights": 907,
+     "freq_ratio_elevated": 0.602,
+     "county_nights_elevated": {
+      "analysis": 1712,
+      "forecast": 1031
+     },
+     "state_elevated": {
+      "events": 67,
+      "hits": 35,
+      "misses": 32,
+      "false_alarms": 3
+     },
+     "freq_ratio_likely": 0.493,
+     "county_nights_likely": {
+      "analysis": 217,
+      "forecast": 107
+     },
+     "state_likely": {
+      "events": 19,
+      "hits": 7,
+      "misses": 12,
+      "false_alarms": 3
+     },
+     "freq_ratio_severe": 0.397,
+     "county_nights_severe": {
+      "analysis": 68,
+      "forecast": 27
+     },
+     "state_severe": {
+      "events": 6,
+      "hits": 2,
+      "misses": 4,
+      "false_alarms": 0
+     },
+     "county_elevated": {
+      "hits": 874,
+      "misses": 838,
+      "false_alarms": 157,
+      "POD": 0.511,
+      "FAR": 0.152,
+      "CSI": 0.468
+     },
+     "union": {
+      "n": 1869,
+      "same_tier": 0.37,
+      "within_one_tier": 0.972,
+      "under": 0.523,
+      "over": 0.106
+     },
+     "freq_ratio_elevated_ci95": [
+      0.47,
+      0.74
+     ]
+    },
+    "loss_night": {
+     "ratio": 0.468,
+     "ci95": [
+      0.19,
+      0.78
+     ]
+    },
+    "v1_style_freeze_nights": {
+     "tier_agree_all_counties": 0.741,
+     "under": 0.218,
+     "over": 0.041,
+     "state_top_tier_reached": 0.328
+    },
+    "monthly_2020-11_2024-12": {
+     "n_rows": 2212,
+     "n_exposed": 867,
+     "n_exposed_with_loss": 73,
+     "spearman_S_forecast_vs_d": 0.353,
+     "spearman_S_analysis_vs_d": 0.366,
+     "spearman_S_forecast_vs_S_analysis": 0.809,
+     "S_total_forecast_over_analysis": 0.748,
+     "S_total_over_d_total_forecast": 0.298,
+     "S_total_over_d_total_analysis": 0.399
+    },
+    "monthly_2021-01_2024-12_v1_period": {
+     "n_rows": 2010,
+     "n_exposed": 756,
+     "n_exposed_with_loss": 72,
+     "spearman_S_forecast_vs_d": 0.384,
+     "spearman_S_analysis_vs_d": 0.386,
+     "spearman_S_forecast_vs_S_analysis": 0.797,
+     "S_total_forecast_over_analysis": 0.703,
+     "S_total_over_d_total_forecast": 0.274,
+     "S_total_over_d_total_analysis": 0.39
+    }
+   },
+   "adopted": {
+    "ranking": {
+     "n_nights": 67,
+     "n_constant_nights": 10,
+     "median_constant_as_0": 0.691,
+     "IQR_constant_as_0": [
+      0.42,
+      0.848
+     ],
+     "median_defined_only": 0.723,
+     "IQR_defined_only": [
+      0.525,
+      0.861
+     ]
+    },
+    "tiers": {
+     "n_nights": 907,
+     "freq_ratio_elevated": 0.968,
+     "county_nights_elevated": {
+      "analysis": 1712,
+      "forecast": 1658
+     },
+     "state_elevated": {
+      "events": 67,
+      "hits": 46,
+      "misses": 21,
+      "false_alarms": 16
+     },
+     "freq_ratio_likely": 1.35,
+     "county_nights_likely": {
+      "analysis": 217,
+      "forecast": 293
+     },
+     "state_likely": {
+      "events": 19,
+      "hits": 10,
+      "misses": 9,
+      "false_alarms": 4
+     },
+     "freq_ratio_severe": 1.25,
+     "county_nights_severe": {
+      "analysis": 68,
+      "forecast": 85
+     },
+     "state_severe": {
+      "events": 6,
+      "hits": 5,
+      "misses": 1,
+      "false_alarms": 3
+     },
+     "county_elevated": {
+      "hits": 1152,
+      "misses": 560,
+      "false_alarms": 506,
+      "POD": 0.673,
+      "FAR": 0.305,
+      "CSI": 0.519
+     },
+     "union": {
+      "n": 2218,
+      "same_tier": 0.388,
+      "within_one_tier": 0.981,
+      "under": 0.296,
+      "over": 0.316
+     },
+     "freq_ratio_elevated_ci95": [
+      0.8,
+      1.16
+     ]
+    },
+    "loss_night": {
+     "ratio": 0.988,
+     "ci95": [
+      0.53,
+      1.51
+     ]
+    },
+    "v1_style_freeze_nights": {
+     "tier_agree_all_counties": 0.725,
+     "under": 0.146,
+     "over": 0.129,
+     "state_top_tier_reached": 0.567
+    },
+    "monthly_2020-11_2024-12": {
+     "n_rows": 2212,
+     "n_exposed": 867,
+     "n_exposed_with_loss": 73,
+     "spearman_S_forecast_vs_d": 0.365,
+     "spearman_S_analysis_vs_d": 0.366,
+     "spearman_S_forecast_vs_S_analysis": 0.853,
+     "S_total_forecast_over_analysis": 1.426,
+     "S_total_over_d_total_forecast": 0.565,
+     "S_total_over_d_total_analysis": 0.399
+    },
+    "monthly_2021-01_2024-12_v1_period": {
+     "n_rows": 2010,
+     "n_exposed": 756,
+     "n_exposed_with_loss": 72,
+     "spearman_S_forecast_vs_d": 0.394,
+     "spearman_S_analysis_vs_d": 0.386,
+     "spearman_S_forecast_vs_S_analysis": 0.85,
+     "S_total_forecast_over_analysis": 1.291,
+     "S_total_over_d_total_forecast": 0.502,
+     "S_total_over_d_total_analysis": 0.39
+    }
+   },
+   "deployed": {
+    "ranking": {
+     "n_nights": 67,
+     "n_constant_nights": 2,
+     "median_constant_as_0": 0.726,
+     "IQR_constant_as_0": [
+      0.521,
+      0.859
+     ],
+     "median_defined_only": 0.731,
+     "IQR_defined_only": [
+      0.542,
+      0.86
+     ]
+    },
+    "tiers": {
+     "n_nights": 907,
+     "freq_ratio_elevated": 1.838,
+     "county_nights_elevated": {
+      "analysis": 1712,
+      "forecast": 3147
+     },
+     "state_elevated": {
+      "events": 67,
+      "hits": 56,
+      "misses": 11,
+      "false_alarms": 48
+     },
+     "freq_ratio_likely": 3.627,
+     "county_nights_likely": {
+      "analysis": 217,
+      "forecast": 787
+     },
+     "state_likely": {
+      "events": 19,
+      "hits": 16,
+      "misses": 3,
+      "false_alarms": 20
+     },
+     "freq_ratio_severe": 5.5,
+     "county_nights_severe": {
+      "analysis": 68,
+      "forecast": 374
+     },
+     "state_severe": {
+      "events": 6,
+      "hits": 6,
+      "misses": 0,
+      "false_alarms": 14
+     },
+     "county_elevated": {
+      "hits": 1380,
+      "misses": 332,
+      "false_alarms": 1767,
+      "POD": 0.806,
+      "FAR": 0.561,
+      "CSI": 0.397
+     },
+     "union": {
+      "n": 3479,
+      "same_tier": 0.207,
+      "within_one_tier": 0.92,
+      "under": 0.104,
+      "over": 0.689
+     },
+     "freq_ratio_elevated_ci95": [
+      1.5,
+      2.27
+     ]
+    },
+    "loss_night": {
+     "ratio": 2.541,
+     "ci95": [
+      1.75,
+      4.22
+     ]
+    },
+    "v1_style_freeze_nights": {
+     "tier_agree_all_counties": 0.553,
+     "under": 0.081,
+     "over": 0.366,
+     "state_top_tier_reached": 0.791
+    },
+    "monthly_2020-11_2024-12": {
+     "n_rows": 2212,
+     "n_exposed": 867,
+     "n_exposed_with_loss": 73,
+     "spearman_S_forecast_vs_d": 0.358,
+     "spearman_S_analysis_vs_d": 0.366,
+     "spearman_S_forecast_vs_S_analysis": 0.795,
+     "S_total_forecast_over_analysis": 3.118,
+     "S_total_over_d_total_forecast": 1.195,
+     "S_total_over_d_total_analysis": 0.399
+    },
+    "monthly_2021-01_2024-12_v1_period": {
+     "n_rows": 2010,
+     "n_exposed": 756,
+     "n_exposed_with_loss": 72,
+     "spearman_S_forecast_vs_d": 0.386,
+     "spearman_S_analysis_vs_d": 0.386,
+     "spearman_S_forecast_vs_S_analysis": 0.802,
+     "S_total_forecast_over_analysis": 2.763,
+     "S_total_over_d_total_forecast": 1.042,
+     "S_total_over_d_total_analysis": 0.39
+    }
+   },
+   "persistence": {
+    "ranking": {
+     "n_nights": 67,
+     "n_constant_nights": 30,
+     "median_constant_as_0": 0.0,
+     "IQR_constant_as_0": [
+      0.0,
+      0.468
+     ],
+     "median_defined_only": 0.385,
+     "IQR_defined_only": [
+      0.016,
+      0.676
+     ]
+    },
+    "tiers": {
+     "n_nights": 907,
+     "freq_ratio_elevated": 1.0,
+     "county_nights_elevated": {
+      "analysis": 1712,
+      "forecast": 1712
+     },
+     "state_elevated": {
+      "events": 67,
+      "hits": 20,
+      "misses": 47,
+      "false_alarms": 47
+     },
+     "freq_ratio_likely": 1.0,
+     "county_nights_likely": {
+      "analysis": 217,
+      "forecast": 217
+     },
+     "state_likely": {
+      "events": 19,
+      "hits": 2,
+      "misses": 17,
+      "false_alarms": 17
+     },
+     "freq_ratio_severe": 1.0,
+     "county_nights_severe": {
+      "analysis": 68,
+      "forecast": 68
+     },
+     "state_severe": {
+      "events": 6,
+      "hits": 0,
+      "misses": 6,
+      "false_alarms": 6
+     },
+     "county_elevated": {
+      "hits": 335,
+      "misses": 1377,
+      "false_alarms": 1377,
+      "POD": 0.196,
+      "FAR": 0.804,
+      "CSI": 0.108
+     },
+     "union": {
+      "n": 3089,
+      "same_tier": 0.066,
+      "within_one_tier": 0.886,
+      "under": 0.465,
+      "over": 0.469
+     },
+     "freq_ratio_elevated_ci95": [
+      0.68,
+      1.51
+     ]
+    },
+    "loss_night": {
+     "ratio": 1.02,
+     "ci95": [
+      0.34,
+      2.85
+     ]
+    },
+    "v1_style_freeze_nights": {
+     "tier_agree_all_counties": 0.583,
+     "under": 0.32,
+     "over": 0.097,
+     "state_top_tier_reached": 0.239
+    }
+   }
+  },
+  "120": {
+   "n_valid_nights": 907,
+   "n_freeze_nights": 67,
+   "n_loss_nights": 666,
+   "none": {
+    "ranking": {
+     "n_nights": 67,
+     "n_constant_nights": 17,
+     "median_constant_as_0": 0.442,
+     "IQR_constant_as_0": [
+      0.0,
+      0.797
+     ],
+     "median_defined_only": 0.691,
+     "IQR_defined_only": [
+      0.311,
+      0.827
+     ]
+    },
+    "tiers": {
+     "n_nights": 907,
+     "freq_ratio_elevated": 0.505,
+     "county_nights_elevated": {
+      "analysis": 1712,
+      "forecast": 865
+     },
+     "state_elevated": {
+      "events": 67,
+      "hits": 35,
+      "misses": 32,
+      "false_alarms": 4
+     },
+     "freq_ratio_likely": 0.424,
+     "county_nights_likely": {
+      "analysis": 217,
+      "forecast": 92
+     },
+     "state_likely": {
+      "events": 19,
+      "hits": 5,
+      "misses": 14,
+      "false_alarms": 0
+     },
+     "freq_ratio_severe": 0.5,
+     "county_nights_severe": {
+      "analysis": 68,
+      "forecast": 34
+     },
+     "state_severe": {
+      "events": 6,
+      "hits": 2,
+      "misses": 4,
+      "false_alarms": 0
+     },
+     "county_elevated": {
+      "hits": 740,
+      "misses": 972,
+      "false_alarms": 125,
+      "POD": 0.432,
+      "FAR": 0.145,
+      "CSI": 0.403
+     },
+     "union": {
+      "n": 1837,
+      "same_tier": 0.297,
+      "within_one_tier": 0.972,
+      "under": 0.613,
+      "over": 0.09
+     },
+     "freq_ratio_elevated_ci95": [
+      0.37,
+      0.65
+     ]
+    },
+    "loss_night": {
+     "ratio": 0.302,
+     "ci95": [
+      0.1,
+      0.49
+     ]
+    },
+    "v1_style_freeze_nights": {
+     "tier_agree_all_counties": 0.717,
+     "under": 0.251,
+     "over": 0.032,
+     "state_top_tier_reached": 0.328
+    },
+    "monthly_2020-11_2024-12": {
+     "n_rows": 2212,
+     "n_exposed": 867,
+     "n_exposed_with_loss": 73,
+     "spearman_S_forecast_vs_d": 0.318,
+     "spearman_S_analysis_vs_d": 0.366,
+     "spearman_S_forecast_vs_S_analysis": 0.677,
+     "S_total_forecast_over_analysis": 0.452,
+     "S_total_over_d_total_forecast": 0.178,
+     "S_total_over_d_total_analysis": 0.399
+    },
+    "monthly_2021-01_2024-12_v1_period": {
+     "n_rows": 2010,
+     "n_exposed": 756,
+     "n_exposed_with_loss": 72,
+     "spearman_S_forecast_vs_d": 0.35,
+     "spearman_S_analysis_vs_d": 0.386,
+     "spearman_S_forecast_vs_S_analysis": 0.657,
+     "S_total_forecast_over_analysis": 0.422,
+     "S_total_over_d_total_forecast": 0.164,
+     "S_total_over_d_total_analysis": 0.39
+    }
+   },
+   "adopted": {
+    "ranking": {
+     "n_nights": 67,
+     "n_constant_nights": 13,
+     "median_constant_as_0": 0.587,
+     "IQR_constant_as_0": [
+      0.034,
+      0.84
+     ],
+     "median_defined_only": 0.718,
+     "IQR_defined_only": [
+      0.443,
+      0.856
+     ]
+    },
+    "tiers": {
+     "n_nights": 907,
+     "freq_ratio_elevated": 0.882,
+     "county_nights_elevated": {
+      "analysis": 1712,
+      "forecast": 1510
+     },
+     "state_elevated": {
+      "events": 67,
+      "hits": 44,
+      "misses": 23,
+      "false_alarms": 12
+     },
+     "freq_ratio_likely": 0.94,
+     "county_nights_likely": {
+      "analysis": 217,
+      "forecast": 204
+     },
+     "state_likely": {
+      "events": 19,
+      "hits": 10,
+      "misses": 9,
+      "false_alarms": 2
+     },
+     "freq_ratio_severe": 1.103,
+     "county_nights_severe": {
+      "analysis": 68,
+      "forecast": 75
+     },
+     "state_severe": {
+      "events": 6,
+      "hits": 2,
+      "misses": 4,
+      "false_alarms": 1
+     },
+     "county_elevated": {
+      "hits": 1060,
+      "misses": 652,
+      "false_alarms": 450,
+      "POD": 0.619,
+      "FAR": 0.298,
+      "CSI": 0.49
+     },
+     "union": {
+      "n": 2162,
+      "same_tier": 0.396,
+      "within_one_tier": 0.979,
+      "under": 0.35,
+      "over": 0.253
+     },
+     "freq_ratio_elevated_ci95": [
+      0.72,
+      1.07
+     ]
+    },
+    "loss_night": {
+     "ratio": 0.631,
+     "ci95": [
+      0.23,
+      1.01
+     ]
+    },
+    "v1_style_freeze_nights": {
+     "tier_agree_all_counties": 0.73,
+     "under": 0.169,
+     "over": 0.102,
+     "state_top_tier_reached": 0.478
+    },
+    "monthly_2020-11_2024-12": {
+     "n_rows": 2212,
+     "n_exposed": 867,
+     "n_exposed_with_loss": 73,
+     "spearman_S_forecast_vs_d": 0.34,
+     "spearman_S_analysis_vs_d": 0.366,
+     "spearman_S_forecast_vs_S_analysis": 0.783,
+     "S_total_forecast_over_analysis": 0.935,
+     "S_total_over_d_total_forecast": 0.364,
+     "S_total_over_d_total_analysis": 0.399
+    },
+    "monthly_2021-01_2024-12_v1_period": {
+     "n_rows": 2010,
+     "n_exposed": 756,
+     "n_exposed_with_loss": 72,
+     "spearman_S_forecast_vs_d": 0.368,
+     "spearman_S_analysis_vs_d": 0.386,
+     "spearman_S_forecast_vs_S_analysis": 0.768,
+     "S_total_forecast_over_analysis": 0.813,
+     "S_total_over_d_total_forecast": 0.316,
+     "S_total_over_d_total_analysis": 0.39
+    }
+   },
+   "deployed": {
+    "ranking": {
+     "n_nights": 67,
+     "n_constant_nights": 7,
+     "median_constant_as_0": 0.682,
+     "IQR_constant_as_0": [
+      0.173,
+      0.852
+     ],
+     "median_defined_only": 0.707,
+     "IQR_defined_only": [
+      0.45,
+      0.861
+     ]
+    },
+    "tiers": {
+     "n_nights": 907,
+     "freq_ratio_elevated": 1.737,
+     "county_nights_elevated": {
+      "analysis": 1712,
+      "forecast": 2973
+     },
+     "state_elevated": {
+      "events": 67,
+      "hits": 53,
+      "misses": 14,
+      "false_alarms": 41
+     },
+     "freq_ratio_likely": 2.903,
+     "county_nights_likely": {
+      "analysis": 217,
+      "forecast": 630
+     },
+     "state_likely": {
+      "events": 19,
+      "hits": 14,
+      "misses": 5,
+      "false_alarms": 15
+     },
+     "freq_ratio_severe": 3.985,
+     "county_nights_severe": {
+      "analysis": 68,
+      "forecast": 271
+     },
+     "state_severe": {
+      "events": 6,
+      "hits": 6,
+      "misses": 0,
+      "false_alarms": 7
+     },
+     "county_elevated": {
+      "hits": 1393,
+      "misses": 319,
+      "false_alarms": 1580,
+      "POD": 0.814,
+      "FAR": 0.531,
+      "CSI": 0.423
+     },
+     "union": {
+      "n": 3292,
+      "same_tier": 0.269,
+      "within_one_tier": 0.95,
+      "under": 0.105,
+      "over": 0.626
+     },
+     "freq_ratio_elevated_ci95": [
+      1.47,
+      2.16
+     ]
+    },
+    "loss_night": {
+     "ratio": 1.641,
+     "ci95": [
+      0.95,
+      2.86
+     ]
+    },
+    "v1_style_freeze_nights": {
+     "tier_agree_all_counties": 0.599,
+     "under": 0.077,
+     "over": 0.324,
+     "state_top_tier_reached": 0.716
+    },
+    "monthly_2020-11_2024-12": {
+     "n_rows": 2212,
+     "n_exposed": 867,
+     "n_exposed_with_loss": 73,
+     "spearman_S_forecast_vs_d": 0.357,
+     "spearman_S_analysis_vs_d": 0.366,
+     "spearman_S_forecast_vs_S_analysis": 0.812,
+     "S_total_forecast_over_analysis": 2.24,
+     "S_total_over_d_total_forecast": 0.843,
+     "S_total_over_d_total_analysis": 0.399
+    },
+    "monthly_2021-01_2024-12_v1_period": {
+     "n_rows": 2010,
+     "n_exposed": 756,
+     "n_exposed_with_loss": 72,
+     "spearman_S_forecast_vs_d": 0.387,
+     "spearman_S_analysis_vs_d": 0.386,
+     "spearman_S_forecast_vs_S_analysis": 0.824,
+     "S_total_forecast_over_analysis": 1.878,
+     "S_total_over_d_total_forecast": 0.704,
+     "S_total_over_d_total_analysis": 0.39
+    }
+   },
+   "persistence": {
+    "ranking": {
+     "n_nights": 67,
+     "n_constant_nights": 36,
+     "median_constant_as_0": 0.0,
+     "IQR_constant_as_0": [
+      0.0,
+      0.145
+     ],
+     "median_defined_only": 0.204,
+     "IQR_defined_only": [
+      -0.033,
+      0.518
+     ]
+    },
+    "tiers": {
+     "n_nights": 907,
+     "freq_ratio_elevated": 1.0,
+     "county_nights_elevated": {
+      "analysis": 1712,
+      "forecast": 1712
+     },
+     "state_elevated": {
+      "events": 67,
+      "hits": 14,
+      "misses": 53,
+      "false_alarms": 53
+     },
+     "freq_ratio_likely": 1.0,
+     "county_nights_likely": {
+      "analysis": 217,
+      "forecast": 217
+     },
+     "state_likely": {
+      "events": 19,
+      "hits": 1,
+      "misses": 18,
+      "false_alarms": 18
+     },
+     "freq_ratio_severe": 1.0,
+     "county_nights_severe": {
+      "analysis": 68,
+      "forecast": 68
+     },
+     "state_severe": {
+      "events": 6,
+      "hits": 0,
+      "misses": 6,
+      "false_alarms": 6
+     },
+     "county_elevated": {
+      "hits": 277,
+      "misses": 1435,
+      "false_alarms": 1435,
+      "POD": 0.162,
+      "FAR": 0.838,
+      "CSI": 0.088
+     },
+     "union": {
+      "n": 3147,
+      "same_tier": 0.038,
+      "within_one_tier": 0.888,
+      "under": 0.49,
+      "over": 0.472
+     },
+     "freq_ratio_elevated_ci95": [
+      0.68,
+      1.45
+     ]
+    },
+    "loss_night": {
+     "ratio": 1.02,
+     "ci95": [
+      0.37,
+      2.73
+     ]
+    },
+    "v1_style_freeze_nights": {
+     "tier_agree_all_counties": 0.589,
+     "under": 0.344,
+     "over": 0.068,
+     "state_top_tier_reached": 0.134
+    }
+   }
+  },
+  "168": {
+   "n_valid_nights": 907,
+   "n_freeze_nights": 67,
+   "n_loss_nights": 666,
+   "none": {
+    "ranking": {
+     "n_nights": 67,
+     "n_constant_nights": 33,
+     "median_constant_as_0": 0.0,
+     "IQR_constant_as_0": [
+      0.0,
+      0.52
+     ],
+     "median_defined_only": 0.52,
+     "IQR_defined_only": [
+      0.127,
+      0.767
+     ]
+    },
+    "tiers": {
+     "n_nights": 907,
+     "freq_ratio_elevated": 0.238,
+     "county_nights_elevated": {
+      "analysis": 1712,
+      "forecast": 407
+     },
+     "state_elevated": {
+      "events": 67,
+      "hits": 17,
+      "misses": 50,
+      "false_alarms": 4
+     },
+     "freq_ratio_likely": 0.134,
+     "county_nights_likely": {
+      "analysis": 217,
+      "forecast": 29
+     },
+     "state_likely": {
+      "events": 19,
+      "hits": 2,
+      "misses": 17,
+      "false_alarms": 0
+     },
+     "freq_ratio_severe": 0.206,
+     "county_nights_severe": {
+      "analysis": 68,
+      "forecast": 14
+     },
+     "state_severe": {
+      "events": 6,
+      "hits": 1,
+      "misses": 5,
+      "false_alarms": 0
+     },
+     "county_elevated": {
+      "hits": 340,
+      "misses": 1372,
+      "false_alarms": 67,
+      "POD": 0.199,
+      "FAR": 0.165,
+      "CSI": 0.191
+     },
+     "union": {
+      "n": 1779,
+      "same_tier": 0.115,
+      "within_one_tier": 0.942,
+      "under": 0.847,
+      "over": 0.038
+     },
+     "freq_ratio_elevated_ci95": [
+      0.13,
+      0.36
+     ]
+    },
+    "loss_night": {
+     "ratio": 0.03,
+     "ci95": [
+      0.0,
+      0.07
+     ]
+    },
+    "v1_style_freeze_nights": {
+     "tier_agree_all_counties": 0.656,
+     "under": 0.335,
+     "over": 0.009,
+     "state_top_tier_reached": 0.149
+    },
+    "monthly_2020-11_2024-12": {
+     "n_rows": 2212,
+     "n_exposed": 867,
+     "n_exposed_with_loss": 73,
+     "spearman_S_forecast_vs_d": 0.298,
+     "spearman_S_analysis_vs_d": 0.366,
+     "spearman_S_forecast_vs_S_analysis": 0.47,
+     "S_total_forecast_over_analysis": 0.053,
+     "S_total_over_d_total_forecast": 0.021,
+     "S_total_over_d_total_analysis": 0.399
+    },
+    "monthly_2021-01_2024-12_v1_period": {
+     "n_rows": 2010,
+     "n_exposed": 756,
+     "n_exposed_with_loss": 72,
+     "spearman_S_forecast_vs_d": 0.294,
+     "spearman_S_analysis_vs_d": 0.386,
+     "spearman_S_forecast_vs_S_analysis": 0.53,
+     "S_total_forecast_over_analysis": 0.054,
+     "S_total_over_d_total_forecast": 0.021,
+     "S_total_over_d_total_analysis": 0.39
+    }
+   },
+   "adopted": {
+    "ranking": {
+     "n_nights": 67,
+     "n_constant_nights": 11,
+     "median_constant_as_0": 0.401,
+     "IQR_constant_as_0": [
+      0.035,
+      0.777
+     ],
+     "median_defined_only": 0.5,
+     "IQR_defined_only": [
+      0.238,
+      0.802
+     ]
+    },
+    "tiers": {
+     "n_nights": 907,
+     "freq_ratio_elevated": 1.014,
+     "county_nights_elevated": {
+      "analysis": 1712,
+      "forecast": 1736
+     },
+     "state_elevated": {
+      "events": 67,
+      "hits": 39,
+      "misses": 28,
+      "false_alarms": 21
+     },
+     "freq_ratio_likely": 0.783,
+     "county_nights_likely": {
+      "analysis": 217,
+      "forecast": 170
+     },
+     "state_likely": {
+      "events": 19,
+      "hits": 6,
+      "misses": 13,
+      "false_alarms": 4
+     },
+     "freq_ratio_severe": 1.044,
+     "county_nights_severe": {
+      "analysis": 68,
+      "forecast": 71
+     },
+     "state_severe": {
+      "events": 6,
+      "hits": 3,
+      "misses": 3,
+      "false_alarms": 0
+     },
+     "county_elevated": {
+      "hits": 908,
+      "misses": 804,
+      "false_alarms": 828,
+      "POD": 0.53,
+      "FAR": 0.477,
+      "CSI": 0.357
+     },
+     "union": {
+      "n": 2540,
+      "same_tier": 0.296,
+      "within_one_tier": 0.982,
+      "under": 0.353,
+      "over": 0.351
+     },
+     "freq_ratio_elevated_ci95": [
+      0.77,
+      1.34
+     ]
+    },
+    "loss_night": {
+     "ratio": 0.407,
+     "ci95": [
+      0.14,
+      0.78
+     ]
+    },
+    "v1_style_freeze_nights": {
+     "tier_agree_all_counties": 0.69,
+     "under": 0.2,
+     "over": 0.11,
+     "state_top_tier_reached": 0.433
+    },
+    "monthly_2020-11_2024-12": {
+     "n_rows": 2212,
+     "n_exposed": 867,
+     "n_exposed_with_loss": 73,
+     "spearman_S_forecast_vs_d": 0.369,
+     "spearman_S_analysis_vs_d": 0.366,
+     "spearman_S_forecast_vs_S_analysis": 0.762,
+     "S_total_forecast_over_analysis": 0.651,
+     "S_total_over_d_total_forecast": 0.254,
+     "S_total_over_d_total_analysis": 0.399
+    },
+    "monthly_2021-01_2024-12_v1_period": {
+     "n_rows": 2010,
+     "n_exposed": 756,
+     "n_exposed_with_loss": 72,
+     "spearman_S_forecast_vs_d": 0.379,
+     "spearman_S_analysis_vs_d": 0.386,
+     "spearman_S_forecast_vs_S_analysis": 0.809,
+     "S_total_forecast_over_analysis": 0.667,
+     "S_total_over_d_total_forecast": 0.254,
+     "S_total_over_d_total_analysis": 0.39
+    }
+   },
+   "deployed": {
+    "ranking": {
+     "n_nights": 67,
+     "n_constant_nights": 8,
+     "median_constant_as_0": 0.5,
+     "IQR_constant_as_0": [
+      0.121,
+      0.786
+     ],
+     "median_defined_only": 0.519,
+     "IQR_defined_only": [
+      0.277,
+      0.806
+     ]
+    },
+    "tiers": {
+     "n_nights": 907,
+     "freq_ratio_elevated": 1.429,
+     "county_nights_elevated": {
+      "analysis": 1712,
+      "forecast": 2447
+     },
+     "state_elevated": {
+      "events": 67,
+      "hits": 46,
+      "misses": 21,
+      "false_alarms": 33
+     },
+     "freq_ratio_likely": 1.806,
+     "county_nights_likely": {
+      "analysis": 217,
+      "forecast": 392
+     },
+     "state_likely": {
+      "events": 19,
+      "hits": 8,
+      "misses": 11,
+      "false_alarms": 13
+     },
+     "freq_ratio_severe": 1.618,
+     "county_nights_severe": {
+      "analysis": 68,
+      "forecast": 110
+     },
+     "state_severe": {
+      "events": 6,
+      "hits": 5,
+      "misses": 1,
+      "false_alarms": 3
+     },
+     "county_elevated": {
+      "hits": 1094,
+      "misses": 618,
+      "false_alarms": 1353,
+      "POD": 0.639,
+      "FAR": 0.553,
+      "CSI": 0.357
+     },
+     "union": {
+      "n": 3065,
+      "same_tier": 0.263,
+      "within_one_tier": 0.965,
+      "under": 0.225,
+      "over": 0.512
+     },
+     "freq_ratio_elevated_ci95": [
+      1.12,
+      1.85
+     ]
+    },
+    "loss_night": {
+     "ratio": 0.777,
+     "ci95": [
+      0.36,
+      1.39
+     ]
+    },
+    "v1_style_freeze_nights": {
+     "tier_agree_all_counties": 0.645,
+     "under": 0.153,
+     "over": 0.202,
+     "state_top_tier_reached": 0.537
+    },
+    "monthly_2020-11_2024-12": {
+     "n_rows": 2212,
+     "n_exposed": 867,
+     "n_exposed_with_loss": 73,
+     "spearman_S_forecast_vs_d": 0.371,
+     "spearman_S_analysis_vs_d": 0.366,
+     "spearman_S_forecast_vs_S_analysis": 0.797,
+     "S_total_forecast_over_analysis": 1.174,
+     "S_total_over_d_total_forecast": 0.437,
+     "S_total_over_d_total_analysis": 0.399
+    },
+    "monthly_2021-01_2024-12_v1_period": {
+     "n_rows": 2010,
+     "n_exposed": 756,
+     "n_exposed_with_loss": 72,
+     "spearman_S_forecast_vs_d": 0.383,
+     "spearman_S_analysis_vs_d": 0.386,
+     "spearman_S_forecast_vs_S_analysis": 0.807,
+     "S_total_forecast_over_analysis": 1.196,
+     "S_total_over_d_total_forecast": 0.434,
+     "S_total_over_d_total_analysis": 0.39
+    }
+   },
+   "persistence": {
+    "ranking": {
+     "n_nights": 67,
+     "n_constant_nights": 38,
+     "median_constant_as_0": 0.0,
+     "IQR_constant_as_0": [
+      0.0,
+      0.001
+     ],
+     "median_defined_only": 0.078,
+     "IQR_defined_only": [
+      -0.103,
+      0.315
+     ]
+    },
+    "tiers": {
+     "n_nights": 907,
+     "freq_ratio_elevated": 1.0,
+     "county_nights_elevated": {
+      "analysis": 1712,
+      "forecast": 1712
+     },
+     "state_elevated": {
+      "events": 67,
+      "hits": 11,
+      "misses": 56,
+      "false_alarms": 56
+     },
+     "freq_ratio_likely": 1.0,
+     "county_nights_likely": {
+      "analysis": 217,
+      "forecast": 217
+     },
+     "state_likely": {
+      "events": 19,
+      "hits": 0,
+      "misses": 19,
+      "false_alarms": 19
+     },
+     "freq_ratio_severe": 1.0,
+     "county_nights_severe": {
+      "analysis": 68,
+      "forecast": 68
+     },
+     "state_severe": {
+      "events": 6,
+      "hits": 0,
+      "misses": 6,
+      "false_alarms": 6
+     },
+     "county_elevated": {
+      "hits": 173,
+      "misses": 1539,
+      "false_alarms": 1539,
+      "POD": 0.101,
+      "FAR": 0.899,
+      "CSI": 0.053
+     },
+     "union": {
+      "n": 3251,
+      "same_tier": 0.042,
+      "within_one_tier": 0.876,
+      "under": 0.484,
+      "over": 0.474
+     },
+     "freq_ratio_elevated_ci95": [
+      0.66,
+      1.45
+     ]
+    },
+    "loss_night": {
+     "ratio": 1.021,
+     "ci95": [
+      0.38,
+      2.88
+     ]
+    },
+    "v1_style_freeze_nights": {
+     "tier_agree_all_counties": 0.593,
+     "under": 0.351,
+     "over": 0.056,
+     "state_top_tier_reached": 0.119
+    }
+   }
+  }
+ },
+ "product_view": {
+  "1": {
+   "n_target_nights": 907,
+   "n_loss_nights": 666,
+   "leads_h": [
+    24
+   ],
+   "none": {
+    "n_nights": 907,
+    "freq_ratio_elevated": 1.0,
+    "county_nights_elevated": {
+     "analysis": 14885,
+     "forecast": 14884
+    },
+    "state_elevated": {
+     "events": 441,
+     "hits": 436,
+     "misses": 5,
+     "false_alarms": 5
+    },
+    "freq_ratio_likely": 0.997,
+    "county_nights_likely": {
+     "analysis": 3682,
+     "forecast": 3671
+    },
+    "state_likely": {
+     "events": 226,
+     "hits": 224,
+     "misses": 2,
+     "false_alarms": 0
+    },
+    "freq_ratio_severe": 0.993,
+    "county_nights_severe": {
+     "analysis": 1373,
+     "forecast": 1364
+    },
+    "state_severe": {
+     "events": 93,
+     "hits": 92,
+     "misses": 1,
+     "false_alarms": 0
+    },
+    "county_elevated": {
+     "hits": 14784,
+     "misses": 101,
+     "false_alarms": 100,
+     "POD": 0.993,
+     "FAR": 0.007,
+     "CSI": 0.987
+    },
+    "union": {
+     "n": 14985,
+     "same_tier": 0.978,
+     "within_one_tier": 0.999,
+     "under": 0.012,
+     "over": 0.01
+    },
+    "loss_ratio": 0.999,
+    "upgrade_events": {
+     "events": 480,
+     "hits": 302,
+     "misses": 178,
+     "false_upgrades": 157,
+     "county_nights": 60769
+    }
+   },
+   "adopted": {
+    "n_nights": 907,
+    "freq_ratio_elevated": 1.028,
+    "county_nights_elevated": {
+     "analysis": 14885,
+     "forecast": 15308
+    },
+    "state_elevated": {
+     "events": 441,
+     "hits": 440,
+     "misses": 1,
+     "false_alarms": 7
+    },
+    "freq_ratio_likely": 1.031,
+    "county_nights_likely": {
+     "analysis": 3682,
+     "forecast": 3797
+    },
+    "state_likely": {
+     "events": 226,
+     "hits": 225,
+     "misses": 1,
+     "false_alarms": 1
+    },
+    "freq_ratio_severe": 1.039,
+    "county_nights_severe": {
+     "analysis": 1373,
+     "forecast": 1426
+    },
+    "state_severe": {
+     "events": 93,
+     "hits": 93,
+     "misses": 0,
+     "false_alarms": 2
+    },
+    "county_elevated": {
+     "hits": 14841,
+     "misses": 44,
+     "false_alarms": 467,
+     "POD": 0.997,
+     "FAR": 0.031,
+     "CSI": 0.967
+    },
+    "union": {
+     "n": 15352,
+     "same_tier": 0.953,
+     "within_one_tier": 0.998,
+     "under": 0.005,
+     "over": 0.042
+    },
+    "loss_ratio": 1.034,
+    "upgrade_events": {
+     "events": 480,
+     "hits": 402,
+     "misses": 78,
+     "false_upgrades": 641,
+     "county_nights": 60769
+    }
+   },
+   "deployed": {
+    "n_nights": 907,
+    "freq_ratio_elevated": 1.091,
+    "county_nights_elevated": {
+     "analysis": 14885,
+     "forecast": 16233
+    },
+    "state_elevated": {
+     "events": 441,
+     "hits": 441,
+     "misses": 0,
+     "false_alarms": 23
+    },
+    "freq_ratio_likely": 1.135,
+    "county_nights_likely": {
+     "analysis": 3682,
+     "forecast": 4179
+    },
+    "state_likely": {
+     "events": 226,
+     "hits": 226,
+     "misses": 0,
+     "false_alarms": 9
+    },
+    "freq_ratio_severe": 1.205,
+    "county_nights_severe": {
+     "analysis": 1373,
+     "forecast": 1654
+    },
+    "state_severe": {
+     "events": 93,
+     "hits": 93,
+     "misses": 0,
+     "false_alarms": 10
+    },
+    "county_elevated": {
+     "hits": 14879,
+     "misses": 6,
+     "false_alarms": 1354,
+     "POD": 1.0,
+     "FAR": 0.083,
+     "CSI": 0.916
+    },
+    "union": {
+     "n": 16239,
+     "same_tier": 0.881,
+     "within_one_tier": 0.988,
+     "under": 0.0,
+     "over": 0.119
+    },
+    "loss_ratio": 1.147,
+    "upgrade_events": {
+     "events": 480,
+     "hits": 472,
+     "misses": 8,
+     "false_upgrades": 1932,
+     "county_nights": 60769
+    }
+   },
+   "stopped_at_last_observation": {
+    "n_nights": 907,
+    "freq_ratio_elevated": 0.976,
+    "county_nights_elevated": {
+     "analysis": 14885,
+     "forecast": 14527
+    },
+    "state_elevated": {
+     "events": 441,
+     "hits": 432,
+     "misses": 9,
+     "false_alarms": 0
+    },
+    "freq_ratio_likely": 0.968,
+    "county_nights_likely": {
+     "analysis": 3682,
+     "forecast": 3566
+    },
+    "state_likely": {
+     "events": 226,
+     "hits": 220,
+     "misses": 6,
+     "false_alarms": 0
+    },
+    "freq_ratio_severe": 0.967,
+    "county_nights_severe": {
+     "analysis": 1373,
+     "forecast": 1328
+    },
+    "state_severe": {
+     "events": 93,
+     "hits": 90,
+     "misses": 3,
+     "false_alarms": 0
+    },
+    "county_elevated": {
+     "hits": 14527,
+     "misses": 358,
+     "false_alarms": 0,
+     "POD": 0.976,
+     "FAR": 0.0,
+     "CSI": 0.976
+    },
+    "union": {
+     "n": 14885,
+     "same_tier": 0.968,
+     "within_one_tier": 0.998,
+     "under": 0.032,
+     "over": 0.0
+    },
+    "loss_ratio": 0.97,
+    "upgrade_events": {
+     "events": 480,
+     "hits": 0,
+     "misses": 480,
+     "false_upgrades": 0,
+     "county_nights": 60769
+    }
+   }
+  },
+  "2": {
+   "n_target_nights": 901,
+   "n_loss_nights": 661,
+   "leads_h": [
+    24,
+    48
+   ],
+   "none": {
+    "n_nights": 901,
+    "freq_ratio_elevated": 0.996,
+    "county_nights_elevated": {
+     "analysis": 14885,
+     "forecast": 14826
+    },
+    "state_elevated": {
+     "events": 441,
+     "hits": 434,
+     "misses": 7,
+     "false_alarms": 4
+    },
+    "freq_ratio_likely": 0.986,
+    "county_nights_likely": {
+     "analysis": 3682,
+     "forecast": 3631
+    },
+    "state_likely": {
+     "events": 226,
+     "hits": 220,
+     "misses": 6,
+     "false_alarms": 0
+    },
+    "freq_ratio_severe": 0.977,
+    "county_nights_severe": {
+     "analysis": 1373,
+     "forecast": 1342
+    },
+    "state_severe": {
+     "events": 93,
+     "hits": 91,
+     "misses": 2,
+     "false_alarms": 0
+    },
+    "county_elevated": {
+     "hits": 14687,
+     "misses": 198,
+     "false_alarms": 139,
+     "POD": 0.987,
+     "FAR": 0.009,
+     "CSI": 0.978
+    },
+    "union": {
+     "n": 15024,
+     "same_tier": 0.963,
+     "within_one_tier": 0.999,
+     "under": 0.023,
+     "over": 0.014
+    },
+    "loss_ratio": 0.991,
+    "upgrade_events": {
+     "events": 921,
+     "hits": 578,
+     "misses": 343,
+     "false_upgrades": 209,
+     "county_nights": 60367
+    }
+   },
+   "adopted": {
+    "n_nights": 901,
+    "freq_ratio_elevated": 1.046,
+    "county_nights_elevated": {
+     "analysis": 14885,
+     "forecast": 15570
+    },
+    "state_elevated": {
+     "events": 441,
+     "hits": 440,
+     "misses": 1,
+     "false_alarms": 9
+    },
+    "freq_ratio_likely": 1.041,
+    "county_nights_likely": {
+     "analysis": 3682,
+     "forecast": 3834
+    },
+    "state_likely": {
+     "events": 226,
+     "hits": 224,
+     "misses": 2,
+     "false_alarms": 1
+    },
+    "freq_ratio_severe": 1.055,
+    "county_nights_severe": {
+     "analysis": 1373,
+     "forecast": 1449
+    },
+    "state_severe": {
+     "events": 93,
+     "hits": 93,
+     "misses": 0,
+     "false_alarms": 2
+    },
+    "county_elevated": {
+     "hits": 14823,
+     "misses": 62,
+     "false_alarms": 747,
+     "POD": 0.996,
+     "FAR": 0.048,
+     "CSI": 0.948
+    },
+    "union": {
+     "n": 15632,
+     "same_tier": 0.929,
+     "within_one_tier": 0.998,
+     "under": 0.007,
+     "over": 0.064
+    },
+    "loss_ratio": 1.052,
+    "upgrade_events": {
+     "events": 921,
+     "hits": 804,
+     "misses": 117,
+     "false_upgrades": 996,
+     "county_nights": 60367
+    }
+   },
+   "deployed": {
+    "n_nights": 901,
+    "freq_ratio_elevated": 1.14,
+    "county_nights_elevated": {
+     "analysis": 14885,
+     "forecast": 16965
+    },
+    "state_elevated": {
+     "events": 441,
+     "hits": 441,
+     "misses": 0,
+     "false_alarms": 36
+    },
+    "freq_ratio_likely": 1.225,
+    "county_nights_likely": {
+     "analysis": 3682,
+     "forecast": 4512
+    },
+    "state_likely": {
+     "events": 226,
+     "hits": 226,
+     "misses": 0,
+     "false_alarms": 12
+    },
+    "freq_ratio_severe": 1.319,
+    "county_nights_severe": {
+     "analysis": 1373,
+     "forecast": 1811
+    },
+    "state_severe": {
+     "events": 93,
+     "hits": 93,
+     "misses": 0,
+     "false_alarms": 17
+    },
+    "county_elevated": {
+     "hits": 14879,
+     "misses": 6,
+     "false_alarms": 2086,
+     "POD": 1.0,
+     "FAR": 0.123,
+     "CSI": 0.877
+    },
+    "union": {
+     "n": 16971,
+     "same_tier": 0.819,
+     "within_one_tier": 0.983,
+     "under": 0.0,
+     "over": 0.181
+    },
+    "loss_ratio": 1.238,
+    "upgrade_events": {
+     "events": 921,
+     "hits": 913,
+     "misses": 8,
+     "false_upgrades": 3064,
+     "county_nights": 60367
+    }
+   },
+   "stopped_at_last_observation": {
+    "n_nights": 901,
+    "freq_ratio_elevated": 0.952,
+    "county_nights_elevated": {
+     "analysis": 14885,
+     "forecast": 14169
+    },
+    "state_elevated": {
+     "events": 441,
+     "hits": 423,
+     "misses": 18,
+     "false_alarms": 0
+    },
+    "freq_ratio_likely": 0.937,
+    "county_nights_likely": {
+     "analysis": 3682,
+     "forecast": 3450
+    },
+    "state_likely": {
+     "events": 226,
+     "hits": 214,
+     "misses": 12,
+     "false_alarms": 0
+    },
+    "freq_ratio_severe": 0.934,
+    "county_nights_severe": {
+     "analysis": 1373,
+     "forecast": 1283
+    },
+    "state_severe": {
+     "events": 93,
+     "hits": 87,
+     "misses": 6,
+     "false_alarms": 0
+    },
+    "county_elevated": {
+     "hits": 14169,
+     "misses": 716,
+     "false_alarms": 0,
+     "POD": 0.952,
+     "FAR": 0.0,
+     "CSI": 0.952
+    },
+    "union": {
+     "n": 14885,
+     "same_tier": 0.938,
+     "within_one_tier": 0.993,
+     "under": 0.062,
+     "over": 0.0
+    },
+    "loss_ratio": 0.94,
+    "upgrade_events": {
+     "events": 921,
+     "hits": 0,
+     "misses": 921,
+     "false_upgrades": 0,
+     "county_nights": 60367
+    }
+   }
+  },
+  "3": {
+   "n_target_nights": 895,
+   "n_loss_nights": 656,
+   "leads_h": [
+    24,
+    48,
+    72
+   ],
+   "none": {
+    "n_nights": 895,
+    "freq_ratio_elevated": 0.989,
+    "county_nights_elevated": {
+     "analysis": 14885,
+     "forecast": 14724
+    },
+    "state_elevated": {
+     "events": 441,
+     "hits": 429,
+     "misses": 12,
+     "false_alarms": 3
+    },
+    "freq_ratio_likely": 0.975,
+    "county_nights_likely": {
+     "analysis": 3682,
+     "forecast": 3590
+    },
+    "state_likely": {
+     "events": 226,
+     "hits": 217,
+     "misses": 9,
+     "false_alarms": 0
+    },
+    "freq_ratio_severe": 0.956,
+    "county_nights_severe": {
+     "analysis": 1373,
+     "forecast": 1313
+    },
+    "state_severe": {
+     "events": 93,
+     "hits": 89,
+     "misses": 4,
+     "false_alarms": 0
+    },
+    "county_elevated": {
+     "hits": 14558,
+     "misses": 327,
+     "false_alarms": 166,
+     "POD": 0.978,
+     "FAR": 0.011,
+     "CSI": 0.967
+    },
+    "union": {
+     "n": 15051,
+     "same_tier": 0.948,
+     "within_one_tier": 0.998,
+     "under": 0.036,
+     "over": 0.016
+    },
+    "loss_ratio": 0.982,
+    "upgrade_events": {
+     "events": 1361,
+     "hits": 820,
+     "misses": 541,
+     "false_upgrades": 247,
+     "county_nights": 59965
+    }
+   },
+   "adopted": {
+    "n_nights": 895,
+    "freq_ratio_elevated": 1.055,
+    "county_nights_elevated": {
+     "analysis": 14885,
+     "forecast": 15703
+    },
+    "state_elevated": {
+     "events": 441,
+     "hits": 440,
+     "misses": 1,
+     "false_alarms": 10
+    },
+    "freq_ratio_likely": 1.055,
+    "county_nights_likely": {
+     "analysis": 3682,
+     "forecast": 3883
+    },
+    "state_likely": {
+     "events": 226,
+     "hits": 221,
+     "misses": 5,
+     "false_alarms": 1
+    },
+    "freq_ratio_severe": 1.065,
+    "county_nights_severe": {
+     "analysis": 1373,
+     "forecast": 1462
+    },
+    "state_severe": {
+     "events": 93,
+     "hits": 93,
+     "misses": 0,
+     "false_alarms": 3
+    },
+    "county_elevated": {
+     "hits": 14789,
+     "misses": 96,
+     "false_alarms": 914,
+     "POD": 0.994,
+     "FAR": 0.058,
+     "CSI": 0.936
+    },
+    "union": {
+     "n": 15799,
+     "same_tier": 0.91,
+     "within_one_tier": 0.997,
+     "under": 0.011,
+     "over": 0.079
+    },
+    "loss_ratio": 1.064,
+    "upgrade_events": {
+     "events": 1361,
+     "hits": 1183,
+     "misses": 178,
+     "false_upgrades": 1249,
+     "county_nights": 59965
+    }
+   },
+   "deployed": {
+    "n_nights": 895,
+    "freq_ratio_elevated": 1.182,
+    "county_nights_elevated": {
+     "analysis": 14885,
+     "forecast": 17599
+    },
+    "state_elevated": {
+     "events": 441,
+     "hits": 441,
+     "misses": 0,
+     "false_alarms": 46
+    },
+    "freq_ratio_likely": 1.308,
+    "county_nights_likely": {
+     "analysis": 3682,
+     "forecast": 4816
+    },
+    "state_likely": {
+     "events": 226,
+     "hits": 226,
+     "misses": 0,
+     "false_alarms": 15
+    },
+    "freq_ratio_severe": 1.434,
+    "county_nights_severe": {
+     "analysis": 1373,
+     "forecast": 1969
+    },
+    "state_severe": {
+     "events": 93,
+     "hits": 93,
+     "misses": 0,
+     "false_alarms": 23
+    },
+    "county_elevated": {
+     "hits": 14878,
+     "misses": 7,
+     "false_alarms": 2721,
+     "POD": 1.0,
+     "FAR": 0.155,
+     "CSI": 0.845
+    },
+    "union": {
+     "n": 17606,
+     "same_tier": 0.769,
+     "within_one_tier": 0.978,
+     "under": 0.001,
+     "over": 0.231
+    },
+    "loss_ratio": 1.314,
+    "upgrade_events": {
+     "events": 1361,
+     "hits": 1351,
+     "misses": 10,
+     "false_upgrades": 4062,
+     "county_nights": 59965
+    }
+   },
+   "stopped_at_last_observation": {
+    "n_nights": 895,
+    "freq_ratio_elevated": 0.928,
+    "county_nights_elevated": {
+     "analysis": 14885,
+     "forecast": 13811
+    },
+    "state_elevated": {
+     "events": 441,
+     "hits": 414,
+     "misses": 27,
+     "false_alarms": 0
+    },
+    "freq_ratio_likely": 0.905,
+    "county_nights_likely": {
+     "analysis": 3682,
+     "forecast": 3334
+    },
+    "state_likely": {
+     "events": 226,
+     "hits": 208,
+     "misses": 18,
+     "false_alarms": 0
+    },
+    "freq_ratio_severe": 0.902,
+    "county_nights_severe": {
+     "analysis": 1373,
+     "forecast": 1238
+    },
+    "state_severe": {
+     "events": 93,
+     "hits": 84,
+     "misses": 9,
+     "false_alarms": 0
+    },
+    "county_elevated": {
+     "hits": 13811,
+     "misses": 1074,
+     "false_alarms": 0,
+     "POD": 0.928,
+     "FAR": 0.0,
+     "CSI": 0.928
+    },
+    "union": {
+     "n": 14885,
+     "same_tier": 0.909,
+     "within_one_tier": 0.988,
+     "under": 0.091,
+     "over": 0.0
+    },
+    "loss_ratio": 0.91,
+    "upgrade_events": {
+     "events": 1361,
+     "hits": 0,
+     "misses": 1361,
+     "false_upgrades": 0,
+     "county_nights": 59965
+    }
+   }
+  }
+ },
+ "v1_recheck": {
+  "ranking_defined_only_adopted": {
+   "12": 0.756,
+   "24": 0.781,
+   "48": 0.763,
+   "72": 0.723,
+   "120": 0.718,
+   "168": 0.5
+  },
+  "ranking_defined_only_deployed": {
+   "12": 0.748,
+   "24": 0.759,
+   "48": 0.734,
+   "72": 0.731,
+   "120": 0.707,
+   "168": 0.519
+  },
+  "ranking_constant_as_0_adopted": {
+   "12": 0.735,
+   "24": 0.749,
+   "48": 0.724,
+   "72": 0.691,
+   "120": 0.587,
+   "168": 0.401
+  },
+  "ranking_constant_as_0_deployed": {
+   "12": 0.74,
+   "24": 0.755,
+   "48": 0.733,
+   "72": 0.726,
+   "120": 0.682,
+   "168": 0.5
+  },
+  "v1_values": {
+   "ranking_12_to_72h": "0.73-0.76",
+   "ranking_120h": 0.71,
+   "ranking_168h": 0.52,
+   "end_to_end_48h_forecast_vs_analysis": [
+    0.385,
+    0.386
+   ]
+  },
+  "end_to_end_48h_v1_period": {
+   "none": [
+    0.386,
+    0.386
+   ],
+   "adopted": [
+    0.389,
+    0.386
+   ],
+   "deployed": [
+    0.385,
+    0.386
+   ]
+  }
+ },
+ "wall_s": 2
+}

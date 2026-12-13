@@ -1,0 +1,160 @@
+{
+  "rows": 513,
+  "seasons": [
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "params_full": {
+    "theta": {
+      "w_h_p90": 0.5223,
+      "r_max": 0.0,
+      "h_max": 0.0774
+    },
+    "gamma_w": 1.5502440732827714,
+    "tau": {
+      "w_h_p90": 25.0,
+      "r_max": 27.013591911536487,
+      "h_max": 0.8066023655232508
+    },
+    "scale": {
+      "w_h_p90": 25.0,
+      "r_max": 115.28181106286092,
+      "h_max": 17.34079502900779
+    }
+  },
+  "spearman_all_rows": 0.39875529609367,
+  "hurricane_seasons": {
+    "2005": {
+      "n": 26.0,
+      "spearman_obs_pred": 0.097,
+      "obs_weighted_d": 0.37,
+      "pred_weighted_d": 0.378
+    },
+    "2006": {
+      "n": 26.0,
+      "spearman_obs_pred": 0.679,
+      "obs_weighted_d": -0.13,
+      "pred_weighted_d": 0.241
+    },
+    "2017": {
+      "n": 25.0,
+      "spearman_obs_pred": 0.525,
+      "obs_weighted_d": 0.108,
+      "pred_weighted_d": 0.018
+    },
+    "2018": {
+      "n": 25.0,
+      "spearman_obs_pred": 0.114,
+      "obs_weighted_d": 0.317,
+      "pred_weighted_d": 0.305
+    },
+    "2019": {
+      "n": 25.0,
+      "spearman_obs_pred": 0.091,
+      "obs_weighted_d": -0.609,
+      "pred_weighted_d": 0.004
+    },
+    "2023": {
+      "n": 22.0,
+      "spearman_obs_pred": 0.556,
+      "obs_weighted_d": 0.57,
+      "pred_weighted_d": 0.431
+    },
+    "2024": {
+      "n": 22.0,
+      "spearman_obs_pred": -0.011,
+      "obs_weighted_d": -0.192,
+      "pred_weighted_d": 0.028
+    },
+    "2025": {
+      "n": 14.0,
+      "spearman_obs_pred": -0.204,
+      "obs_weighted_d": 0.263,
+      "pred_weighted_d": 0.218
+    }
+  },
+  "cross_source": {
+    "county_seasons_with_both": 110,
+    "with_positive_rma": 75,
+    "spearman_d_rma_vs_d_prod_obs_positive": 0.613854907539118,
+    "spearman_d_rma_vs_d_prod_obs_all": 0.6528317912653507,
+    "median_d_rma_over_d_prod_obs_positive": 1.9373889043363575,
+    "by_season": {
+      "2005": {
+        "n": 18.0,
+        "n_pos": 17.0,
+        "spearman": 0.562,
+        "mean_d_rma": 0.501,
+        "mean_d_prod_obs": 0.319
+      },
+      "2006": {
+        "n": 19.0,
+        "n_pos": 14.0,
+        "spearman": 0.427,
+        "mean_d_rma": 0.322,
+        "mean_d_prod_obs": -0.221
+      },
+      "2017": {
+        "n": 16.0,
+        "n_pos": 4.0,
+        "spearman": 0.168,
+        "mean_d_rma": 0.086,
+        "mean_d_prod_obs": 0.14
+      },
+      "2018": {
+        "n": 13.0,
+        "n_pos": 13.0,
+        "spearman": 0.522,
+        "mean_d_rma": 0.601,
+        "mean_d_prod_obs": 0.324
+      },
+      "2019": {
+        "n": 14.0,
+        "n_pos": 0.0,
+        "spearman": NaN,
+        "mean_d_rma": 0.0,
+        "mean_d_prod_obs": -0.673
+      },
+      "2023": {
+        "n": 11.0,
+        "n_pos": 11.0,
+        "spearman": 0.873,
+        "mean_d_rma": 0.637,
+        "mean_d_prod_obs": 0.533
+      },
+      "2024": {
+        "n": 10.0,
+        "n_pos": 7.0,
+        "spearman": -0.313,
+        "mean_d_rma": 0.128,
+        "mean_d_prod_obs": -0.114
+      },
+      "2025": {
+        "n": 9.0,
+        "n_pos": 9.0,
+        "spearman": 0.333,
+        "mean_d_rma": 0.612,
+        "mean_d_prod_obs": 0.305
+      }
+    }
+  }
+}

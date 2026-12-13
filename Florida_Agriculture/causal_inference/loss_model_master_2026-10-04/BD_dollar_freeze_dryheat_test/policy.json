@@ -1,0 +1,24 @@
+{
+ "frozen": "2026-11-22, before any dollar number of this test was computed. Seen beforehand: one interface call per hazard (to time it) and the size of the recorded-payout samples.",
+ "status": "trial requested by the user on 2026-11-22; adopted on 2026-11-23 (Discussion sentence and Supplementary Table 2 of the manuscript)",
+ "question": "The paper states the accuracy of the dollar conversion for hurricanes only (AN_assessment, 1,188 county-months with H >= 1; 215 with a recorded payout above US$100,000). How does the same conversion do for freezes and dry heat?",
+ "prediction": "the product interface, deployed parameters, no refit: assess_freeze_risk(county, last day of month, window = days of the month) and assess_drought_risk(county, YYYY-09-30); totals.expected_insurance_equivalent_usd = sum over crop groups of LC(S_g) x insured liability of the month (Agents/Geospatial_Loss_Reporting_Agent.py). No claim probability factor, no truncation.",
+ "units": {
+  "freeze": "67 counties x the months November-March of 2004-01..2024-12 (every unit, no selection)",
+  "dry_heat": "67 counties x the April-September seasons of 2004..2024, evaluated on 30 September (every unit, no selection)"
+ },
+ "recorded": {
+  "freeze": "sum over crop groups of I_freeze (indemnity with cause Freeze, Frost, Cold Wet Weather or Cold Winter) of AO_freeze/panel_prism_winter.csv.gz for the county-month; 0 where the panel has no row",
+  "dry_heat": "sum over crop groups of I (drought and heat causes) of AP_drought_heat/panel_season_spei120.csv.gz for the county-season; 0 where the panel has no row"
+ },
+ "secondary_dry_heat": "the interface takes the liability of the units active in September; a second prediction uses the season liability and coverage mix of the panel itself (LC(S_g) with the panel's L_cov columns x panel liability), to separate the model from the liability lookup",
+ "metrics": [
+  "counts: units, units at or above the elevated tier (Fz_C >= 1.3; Dz_season >= 1.34), units with recorded payout > US$100,000, units with predicted payout > US$100,000",
+  "total ratio = sum predicted / sum recorded: all units, units at or above elevated, and by tier",
+  "Spearman of predicted with recorded: all units and units at or above elevated",
+  "on units with recorded payout > US$100,000 (the statistic the paper gives for hurricanes; it selects on the outcome): share within a factor of 2, 5 and 10, median and quartiles of predicted / recorded",
+  "on units with predicted payout > US$100,000 (selects on the prediction): the same shares and ratios, a predicted payout with no recorded payout counting as outside every factor",
+  "the hurricane numbers recomputed with the same code from AN_assessment/assessment_vs_rma_all_storm_county_months_v4.csv, beside them"
+ ],
+ "note": "the product parameters were fitted on all years, so this is an in-sample check of the dollar conversion, as the hurricane interface check is. No decision rule: a measurement."
+}

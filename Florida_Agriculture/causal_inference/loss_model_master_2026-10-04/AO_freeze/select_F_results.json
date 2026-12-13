@@ -1,0 +1,353 @@
+{
+ "F1_depth0_cold": {
+  "stormevents_freeze_auc": 0.87,
+  "stormevents_top1pct_precision": 0.029,
+  "claim_calibration": [
+   {
+    "bin": "(-1e-09, 1e-09]",
+    "n": 8472,
+    "p_claim": 0.021,
+    "p_big": 0.008
+   },
+   {
+    "bin": "(1e-09, 2.197]",
+    "n": 868,
+    "p_claim": 0.12,
+    "p_big": 0.068
+   },
+   {
+    "bin": "(2.197, 4.438]",
+    "n": 521,
+    "p_claim": 0.165,
+    "p_big": 0.079
+   },
+   {
+    "bin": "(4.438, 6.736]",
+    "n": 260,
+    "p_claim": 0.081,
+    "p_big": 0.042
+   },
+   {
+    "bin": "(6.736, 1000000000.0]",
+    "n": 87,
+    "p_claim": 0.126,
+    "p_big": 0.011
+   }
+  ],
+  "rma_loyo_winter_spearman": 0.317,
+  "rma_loyo_winter_ratio": 0.757,
+  "n_winter_rows": 4882
+ },
+ "F1_depth_m2_cold": {
+  "stormevents_freeze_auc": 0.731,
+  "stormevents_top1pct_precision": 0.029,
+  "claim_calibration": [
+   {
+    "bin": "(-1e-09, 1e-09]",
+    "n": 9287,
+    "p_claim": 0.029,
+    "p_big": 0.012
+   },
+   {
+    "bin": "(1e-09, 1.873]",
+    "n": 462,
+    "p_claim": 0.177,
+    "p_big": 0.089
+   },
+   {
+    "bin": "(1.873, 3.703]",
+    "n": 275,
+    "p_claim": 0.12,
+    "p_big": 0.065
+   },
+   {
+    "bin": "(3.703, 5.341]",
+    "n": 139,
+    "p_claim": 0.065,
+    "p_big": 0.014
+   },
+   {
+    "bin": "(5.341, 1000000000.0]",
+    "n": 45,
+    "p_claim": 0.156,
+    "p_big": 0.022
+   }
+  ],
+  "rma_loyo_winter_spearman": 0.331,
+  "rma_loyo_winter_ratio": 0.567,
+  "n_winter_rows": 2705
+ },
+ "F2_degh0_cold": {
+  "stormevents_freeze_auc": 0.871,
+  "stormevents_top1pct_precision": 0.034,
+  "claim_calibration": [
+   {
+    "bin": "(-1e-09, 1e-09]",
+    "n": 8472,
+    "p_claim": 0.021,
+    "p_big": 0.008
+   },
+   {
+    "bin": "(1e-09, 5.827]",
+    "n": 868,
+    "p_claim": 0.113,
+    "p_big": 0.06
+   },
+   {
+    "bin": "(5.827, 26.876]",
+    "n": 521,
+    "p_claim": 0.169,
+    "p_big": 0.086
+   },
+   {
+    "bin": "(26.876, 52.329]",
+    "n": 260,
+    "p_claim": 0.1,
+    "p_big": 0.054
+   },
+   {
+    "bin": "(52.329, 1000000000.0]",
+    "n": 87,
+    "p_claim": 0.115,
+    "p_big": 0.011
+   }
+  ],
+  "rma_loyo_winter_spearman": 0.342,
+  "rma_loyo_winter_ratio": 0.54,
+  "n_winter_rows": 4882
+ },
+ "F2_degh_m2_cold": {
+  "stormevents_freeze_auc": 0.731,
+  "stormevents_top1pct_precision": 0.028,
+  "claim_calibration": [
+   {
+    "bin": "(-1e-09, 1e-09]",
+    "n": 9287,
+    "p_claim": 0.029,
+    "p_big": 0.012
+   },
+   {
+    "bin": "(1e-09, 4.853]",
+    "n": 461,
+    "p_claim": 0.184,
+    "p_big": 0.095
+   },
+   {
+    "bin": "(4.853, 17.75]",
+    "n": 276,
+    "p_claim": 0.112,
+    "p_big": 0.054
+   },
+   {
+    "bin": "(17.75, 33.578]",
+    "n": 138,
+    "p_claim": 0.058,
+    "p_big": 0.014
+   },
+   {
+    "bin": "(33.578, 1000000000.0]",
+    "n": 46,
+    "p_claim": 0.152,
+    "p_big": 0.022
+   }
+  ],
+  "rma_loyo_winter_spearman": 0.462,
+  "rma_loyo_winter_ratio": 0.44,
+  "n_winter_rows": 2705
+ },
+ "F3_depth0_x_hours0_cold": {
+  "stormevents_freeze_auc": 0.871,
+  "stormevents_top1pct_precision": 0.034,
+  "claim_calibration": [
+   {
+    "bin": "(-1e-09, 1e-09]",
+    "n": 8472,
+    "p_claim": 0.021,
+    "p_big": 0.008
+   },
+   {
+    "bin": "(1e-09, 10.374]",
+    "n": 868,
+    "p_claim": 0.116,
+    "p_big": 0.062
+   },
+   {
+    "bin": "(10.374, 47.864]",
+    "n": 521,
+    "p_claim": 0.165,
+    "p_big": 0.084
+   },
+   {
+    "bin": "(47.864, 93.969]",
+    "n": 260,
+    "p_claim": 0.096,
+    "p_big": 0.05
+   },
+   {
+    "bin": "(93.969, 1000000000.0]",
+    "n": 87,
+    "p_claim": 0.115,
+    "p_big": 0.011
+   }
+  ],
+  "rma_loyo_winter_spearman": 0.363,
+  "rma_loyo_winter_ratio": 0.534,
+  "n_winter_rows": 4882
+ },
+ "F3_depth_m2_x_hours_m2": {
+  "stormevents_freeze_auc": 0.731,
+  "stormevents_top1pct_precision": 0.029,
+  "claim_calibration": [
+   {
+    "bin": "(-1e-09, 1e-09]",
+    "n": 9287,
+    "p_claim": 0.029,
+    "p_big": 0.012
+   },
+   {
+    "bin": "(1e-09, 8.071]",
+    "n": 461,
+    "p_claim": 0.167,
+    "p_big": 0.085
+   },
+   {
+    "bin": "(8.071, 34.195]",
+    "n": 276,
+    "p_claim": 0.138,
+    "p_big": 0.065
+   },
+   {
+    "bin": "(34.195, 72.528]",
+    "n": 139,
+    "p_claim": 0.072,
+    "p_big": 0.029
+   },
+   {
+    "bin": "(72.528, 1000000000.0]",
+    "n": 45,
+    "p_claim": 0.133,
+    "p_big": 0.022
+   }
+  ],
+  "rma_loyo_winter_spearman": 0.462,
+  "rma_loyo_winter_ratio": 0.445,
+  "n_winter_rows": 2705
+ },
+ "F1_depth0_mean": {
+  "stormevents_freeze_auc": 0.776,
+  "stormevents_top1pct_precision": 0.03,
+  "claim_calibration": [
+   {
+    "bin": "(-1e-09, 1e-09]",
+    "n": 8961,
+    "p_claim": 0.028,
+    "p_big": 0.012
+   },
+   {
+    "bin": "(1e-09, 1.997]",
+    "n": 624,
+    "p_claim": 0.133,
+    "p_big": 0.067
+   },
+   {
+    "bin": "(1.997, 4.232]",
+    "n": 373,
+    "p_claim": 0.131,
+    "p_big": 0.062
+   },
+   {
+    "bin": "(4.232, 6.342]",
+    "n": 187,
+    "p_claim": 0.059,
+    "p_big": 0.021
+   },
+   {
+    "bin": "(6.342, 1000000000.0]",
+    "n": 63,
+    "p_claim": 0.143,
+    "p_big": 0.016
+   }
+  ],
+  "rma_loyo_winter_spearman": 0.307,
+  "rma_loyo_winter_ratio": 0.631,
+  "n_winter_rows": 3722
+ },
+ "F2_degh0_mean": {
+  "stormevents_freeze_auc": 0.87,
+  "stormevents_top1pct_precision": 0.032,
+  "claim_calibration": [
+   {
+    "bin": "(-1e-09, 1e-09]",
+    "n": 8472,
+    "p_claim": 0.021,
+    "p_big": 0.008
+   },
+   {
+    "bin": "(1e-09, 2.653]",
+    "n": 868,
+    "p_claim": 0.134,
+    "p_big": 0.074
+   },
+   {
+    "bin": "(2.653, 18.599]",
+    "n": 521,
+    "p_claim": 0.14,
+    "p_big": 0.067
+   },
+   {
+    "bin": "(18.599, 44.824]",
+    "n": 260,
+    "p_claim": 0.096,
+    "p_big": 0.046
+   },
+   {
+    "bin": "(44.824, 1000000000.0]",
+    "n": 87,
+    "p_claim": 0.092,
+    "p_big": 0.011
+   }
+  ],
+  "rma_loyo_winter_spearman": 0.31,
+  "rma_loyo_winter_ratio": 0.374,
+  "n_winter_rows": 4882
+ },
+ "F2_degh0_cold_sq": {
+  "stormevents_freeze_auc": 0.871,
+  "stormevents_top1pct_precision": 0.034,
+  "claim_calibration": [
+   {
+    "bin": "(-1e-09, 1e-09]",
+    "n": 8472,
+    "p_claim": 0.021,
+    "p_big": 0.008
+   },
+   {
+    "bin": "(1e-09, 3.396]",
+    "n": 868,
+    "p_claim": 0.113,
+    "p_big": 0.06
+   },
+   {
+    "bin": "(3.396, 72.229]",
+    "n": 521,
+    "p_claim": 0.169,
+    "p_big": 0.086
+   },
+   {
+    "bin": "(72.229, 273.835]",
+    "n": 260,
+    "p_claim": 0.1,
+    "p_big": 0.054
+   },
+   {
+    "bin": "(273.835, 1000000000.0]",
+    "n": 87,
+    "p_claim": 0.115,
+    "p_big": 0.011
+   }
+  ],
+  "rma_loyo_winter_spearman": 0.391,
+  "rma_loyo_winter_ratio": 0.292,
+  "n_winter_rows": 4882
+ }
+}

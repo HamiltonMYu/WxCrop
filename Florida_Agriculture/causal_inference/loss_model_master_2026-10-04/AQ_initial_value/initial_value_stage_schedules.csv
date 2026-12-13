@@ -1,0 +1,17 @@
+crop_group,rma_crop,plan,stage,fraction_of_guarantee,start_rule,end_rule,practice,years_verified,source_files
+vegetable,Fresh Market Tomatoes,Dollar,1,0.50,planting,day 29 after planting,transplanted,"2009-2019 fact sheets + CP 13-0086 + CP 24-0086 (2024+, Wayback copy): unchanged 2007-2024+",raw_rma/20??_fl_freshmarkettomatoes.pdf; raw_rma/2019_flfmtomatoesdollar.pdf; raw_rma/CP_tomato_13-0086.pdf
+vegetable,Fresh Market Tomatoes,Dollar,2,0.75,day 30,day 59,transplanted,"2009-2019 fact sheets + CP 13-0086 + CP 24-0086 (2024+, Wayback copy): unchanged 2007-2024+",same
+vegetable,Fresh Market Tomatoes,Dollar,3,0.90,day 60,day 74,transplanted,"2009-2019 fact sheets + CP 13-0086 + CP 24-0086 (2024+, Wayback copy): unchanged 2007-2024+",same
+vegetable,Fresh Market Tomatoes,Dollar,final,1.00,earlier of day 75 or harvest begin,harvest end,transplanted,"2009-2019 fact sheets + CP 13-0086 + CP 24-0086 (2024+, Wayback copy): unchanged 2007-2024+",same
+vegetable,Fresh Market Tomatoes,Dollar,1-3-final (direct seeded),0.50/0.75/0.90/1.00,planting,days 60 / 90 / 105,direct seeded,"2009-2019 fact sheets + CP 13-0086 + CP 24-0086 (2024+, Wayback copy): unchanged 2007-2024+",same
+vegetable,Fresh Market Peppers,Dollar,1,0.65,planting,day 44 after planting,transplanted,CP 99-083 (1999) = CP 24-083 (2024+); FL fact sheets 2008-2019,raw_rma/CP_pepper_99-083.pdf; raw_rma/CP_pepper_24-083.pdf; raw_rma/20??_flpeppers.pdf
+vegetable,Fresh Market Peppers,Dollar,2,0.85,day 45,day 79,transplanted,1999-2024+,same
+vegetable,Fresh Market Peppers,Dollar,final,1.00,earlier of day 80 or harvest begin,harvest end,transplanted,1999-2024+,same
+vegetable,Fresh Market Peppers,Dollar,1-2-final (direct seeded),0.65/0.85/1.00,planting,days 74 / 110,direct seeded,1999-2024+,same
+vegetable,Fresh Market Sweet Corn,Dollar,1,0.65,planting,tasseling (tassel visible above whorl),all,CP 23-0044 (2023+),raw_rma/CP_sweetcorn_23-0044.pdf
+vegetable,Fresh Market Sweet Corn,Dollar,final,1.00,tasseling,harvest,all,CP 23-0044,same
+other_fruit,Strawberries,Dollar pilot (to 2020) / PRH (2021+),single,1.00,planting,harvest,all,2007 FL fact sheet and pilot provisions 00-110c show a single guarantee with no stages; PRH is yield-based,raw_rma/2007_flstrawberry.pdf; raw_rma/CP_strawberry_pilot_00-110c.pdf
+peanut;cotton;grain_oilseed;potatoes,APH / Revenue Protection,APH,none,n/a,planting (coverage attaches at planting),harvest,all,no stage schedule in APH plans; use budgets,
+citrus;sugarcane;blueberries,tree/plant asset,n/a,n/a,n/a,n/a,n/a,n/a,initial value already in crop_value_age.csv fix_floor (citrus 0.67; blueberries 0.20; sugarcane 0.25),../../crop_value_age.csv
+vegetable,Cabbage,APH (yield),none,n/a,planting (coverage begins when planted in each planting period),harvest,all,"CP 10-0072 (2010) and 23-0072 (2023+, Wayback copy): APH plan with replant payment in cwt; no dollar stages",raw_rma/CP_cabbage_10-0072.pdf; raw_rma/wayback_Cabbage-Crop-Provisions-23-0072.pdf; raw_rma/2012_il_cabbage.pdf
+vegetable,Fresh Market Beans,Dollar (FL from 2025),none found,n/a,planting period,harvest,all,"CP 25-0105 (Wayback copy, 3,444 words) contains replant provisions but no stage table; FL program only from 2025 so not in the 2004-2024 panel",raw_rma/wayback_Fresh_Market_Bean.250105.pdf

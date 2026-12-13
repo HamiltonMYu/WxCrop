@@ -1,0 +1,93 @@
+{
+ "deployed wind, rain of the day": {
+  "auc_H_cyclone_county_days": 0.9813,
+  "ufifas_order_through_S": 0.703,
+  "nass_citrus_spearman": 0.634,
+  "rma_storm_month_spearman": 0.408,
+  "ufifas_by_storm": {
+   "Debby": 0.735,
+   "Helene": 0.73,
+   "Ian": 0.767,
+   "Idalia": 0.701,
+   "Milton": 0.804
+  }
+ },
+ "per-day wind, rain of the day": {
+  "auc_H_cyclone_county_days": 0.9753,
+  "ufifas_order_through_S": 0.695,
+  "nass_citrus_spearman": 0.613,
+  "rma_storm_month_spearman": 0.423,
+  "ufifas_by_storm": {
+   "Debby": 0.738,
+   "Helene": 0.692,
+   "Ian": 0.755,
+   "Idalia": 0.703,
+   "Milton": 0.79
+  }
+ },
+ "per-day wind, largest rain of the day and its neighbours on storm days": {
+  "auc_H_cyclone_county_days": 0.9787,
+  "ufifas_order_through_S": 0.704,
+  "nass_citrus_spearman": 0.635,
+  "rma_storm_month_spearman": 0.425,
+  "ufifas_by_storm": {
+   "Debby": 0.737,
+   "Helene": 0.731,
+   "Ian": 0.766,
+   "Idalia": 0.701,
+   "Milton": 0.804
+  }
+ },
+ "per-day wind, no rain multiplier": {
+  "auc_H_cyclone_county_days": 0.9741,
+  "ufifas_order_through_S": 0.684,
+  "nass_citrus_spearman": 0.643,
+  "rma_storm_month_spearman": 0.387,
+  "ufifas_by_storm": {
+   "Debby": 0.751,
+   "Helene": 0.662,
+   "Ian": 0.77,
+   "Idalia": 0.669,
+   "Milton": 0.805
+  }
+ },
+ "deployed wind, no rain multiplier": {
+  "auc_H_cyclone_county_days": 0.9802,
+  "ufifas_order_through_S": 0.685,
+  "nass_citrus_spearman": 0.644,
+  "rma_storm_month_spearman": 0.386,
+  "ufifas_by_storm": {
+   "Debby": 0.749,
+   "Helene": 0.662,
+   "Ian": 0.77,
+   "Idalia": 0.669,
+   "Milton": 0.805
+  }
+ },
+ "per-day wind, largest rain of the day and the day before on storm days": {
+  "auc_H_cyclone_county_days": 0.9775,
+  "ufifas_order_through_S": 0.703,
+  "nass_citrus_spearman": 0.633,
+  "rma_storm_month_spearman": 0.427,
+  "ufifas_by_storm": {
+   "Debby": 0.737,
+   "Helene": 0.731,
+   "Ian": 0.766,
+   "Idalia": 0.701,
+   "Milton": 0.804
+  }
+ },
+ "per-day wind, largest rain of the day and the day after on storm days": {
+  "auc_H_cyclone_county_days": 0.9769,
+  "ufifas_order_through_S": 0.696,
+  "nass_citrus_spearman": 0.618,
+  "rma_storm_month_spearman": 0.421,
+  "ufifas_by_storm": {
+   "Debby": 0.738,
+   "Helene": 0.693,
+   "Ian": 0.755,
+   "Idalia": 0.703,
+   "Milton": 0.796
+  }
+ }
+}

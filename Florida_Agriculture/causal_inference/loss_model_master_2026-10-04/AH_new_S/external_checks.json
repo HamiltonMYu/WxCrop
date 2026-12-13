@@ -1,0 +1,119 @@
+{
+ "A_nass_citrus": {
+  "n": 110,
+  "seasons": [
+   2005,
+   2006,
+   2017,
+   2018,
+   2019,
+   2023,
+   2024,
+   2025
+  ],
+  "spearman_S_vs_d_prod": 0.613,
+  "spearman_wind_vs_d_prod": 0.643,
+  "spearman_dRMA_vs_d_prod": 0.653,
+  "median_ratio_S_over_kappa_to_d_prod_where_S>0.05": 0.74,
+  "season_2005_spearman_S/wind/dRMA": [
+   0.18,
+   0.21,
+   0.56,
+   18
+  ],
+  "season_2006_spearman_S/wind/dRMA": [
+   0.62,
+   0.65,
+   0.43,
+   19
+  ],
+  "season_2017_spearman_S/wind/dRMA": [
+   0.36,
+   0.21,
+   0.17,
+   16
+  ],
+  "season_2018_spearman_S/wind/dRMA": [
+   0.49,
+   0.51,
+   0.52,
+   13
+  ],
+  "season_2019_spearman_S/wind/dRMA": [
+   -0.95,
+   -0.95,
+   NaN,
+   14
+  ],
+  "season_2023_spearman_S/wind/dRMA": [
+   0.83,
+   0.95,
+   0.87,
+   11
+  ],
+  "season_2024_spearman_S/wind/dRMA": [
+   0.04,
+   0.31,
+   -0.31,
+   10
+  ],
+  "season_2025_spearman_S/wind/dRMA": [
+   -0.35,
+   -0.42,
+   0.33,
+   9
+  ]
+ },
+ "B_ufifas": {
+  "n": 237,
+  "Debby": {
+   "n": 41,
+   "spearman_new_valw": 0.517,
+   "spearman_new_maxg": 0.612,
+   "spearman_old_S": 0.347,
+   "concord_new": 0.676,
+   "concord_old": 0.606
+  },
+  "Helene": {
+   "n": 49,
+   "spearman_new_valw": 0.564,
+   "spearman_new_maxg": 0.533,
+   "spearman_old_S": 0.59,
+   "concord_new": 0.701,
+   "concord_old": 0.701
+  },
+  "Ian": {
+   "n": 51,
+   "spearman_new_valw": 0.511,
+   "spearman_new_maxg": 0.68,
+   "spearman_old_S": NaN,
+   "concord_new": 0.678,
+   "concord_old": 0.498
+  },
+  "Idalia": {
+   "n": 45,
+   "spearman_new_valw": 0.25,
+   "spearman_new_maxg": 0.555,
+   "spearman_old_S": 0.47,
+   "concord_new": 0.582,
+   "concord_old": 0.666
+  },
+  "Milton": {
+   "n": 51,
+   "spearman_new_valw": 0.668,
+   "spearman_new_maxg": 0.769,
+   "spearman_old_S": 0.625,
+   "concord_new": 0.744,
+   "concord_old": 0.718
+  },
+  "pooled_all_pairs_concordance_new/old": [
+   0.654,
+   0.499,
+   27963
+  ],
+  "pooled_spearman_new/old": [
+   0.437,
+   0.478
+  ]
+ }
+}

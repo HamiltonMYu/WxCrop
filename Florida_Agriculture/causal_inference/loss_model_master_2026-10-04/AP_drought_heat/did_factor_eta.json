@@ -1,0 +1,402 @@
+{
+ "freeze": {
+  "T": "Fz >= 4.8 (as did_freeze_drought.py)",
+  "z_m": "standardised F (cold depth below design temperature)",
+  "rows": 10099,
+  "treated": 477,
+  "factors": {
+   "TCC": {
+    "coef": {
+     "T": {
+      "beta": -0.1143,
+      "ci": [
+       -0.2874,
+       0.0588
+      ]
+     },
+     "zm": {
+      "beta": 0.016,
+      "ci": [
+       0.0086,
+       0.0234
+      ]
+     },
+     "Tzm": {
+      "beta": 0.0452,
+      "ci": [
+       -0.0256,
+       0.116
+      ]
+     },
+     "zx": {
+      "beta": 0.0034,
+      "ci": [
+       -0.0004,
+       0.0072
+      ]
+     },
+     "Tzx": {
+      "beta": -0.0266,
+      "ci": [
+       -0.067,
+       0.0138
+      ]
+     }
+    },
+    "n": 10099,
+    "clusters": 21,
+    "eta": -0.0266,
+    "expected_sign": "-",
+    "sign_ok": true,
+    "ci_excludes_zero": false,
+    "perm_p95_abs": 0.0238,
+    "p_two_sided": 0.03,
+    "permutation": "within county"
+   },
+   "W10N": {
+    "coef": {
+     "T": {
+      "beta": -0.0758,
+      "ci": [
+       -0.2855,
+       0.1339
+      ]
+     },
+     "zm": {
+      "beta": 0.0149,
+      "ci": [
+       0.0079,
+       0.022
+      ]
+     },
+     "Tzm": {
+      "beta": 0.0385,
+      "ci": [
+       -0.042,
+       0.1191
+      ]
+     },
+     "zx": {
+      "beta": 0.0001,
+      "ci": [
+       -0.0017,
+       0.0019
+      ]
+     },
+     "Tzx": {
+      "beta": 0.0007,
+      "ci": [
+       -0.0147,
+       0.016
+      ]
+     }
+    },
+    "n": 10099,
+    "clusters": 21,
+    "eta": 0.0007,
+    "expected_sign": "-",
+    "sign_ok": false,
+    "ci_excludes_zero": false,
+    "perm_p95_abs": 0.0192,
+    "p_two_sided": 0.93,
+    "permutation": "within county"
+   },
+   "WARM14": {
+    "coef": {
+     "T": {
+      "beta": -0.0768,
+      "ci": [
+       -0.2756,
+       0.1221
+      ]
+     },
+     "zm": {
+      "beta": 0.0157,
+      "ci": [
+       0.0086,
+       0.0227
+      ]
+     },
+     "Tzm": {
+      "beta": 0.0393,
+      "ci": [
+       -0.0343,
+       0.1129
+      ]
+     },
+     "zx": {
+      "beta": 0.0002,
+      "ci": [
+       -0.0073,
+       0.0076
+      ]
+     },
+     "Tzx": {
+      "beta": 0.0207,
+      "ci": [
+       0.0001,
+       0.0413
+      ]
+     }
+    },
+    "n": 10099,
+    "clusters": 21,
+    "eta": 0.0207,
+    "expected_sign": "+",
+    "sign_ok": true,
+    "ci_excludes_zero": true,
+    "perm_p95_abs": 0.0337,
+    "p_two_sided": 0.35,
+    "permutation": "within county"
+   },
+   "SOIL": {
+    "coef": {
+     "T": {
+      "beta": -0.0984,
+      "ci": [
+       -0.2799,
+       0.0831
+      ]
+     },
+     "zm": {
+      "beta": 0.0191,
+      "ci": [
+       0.0103,
+       0.0278
+      ]
+     },
+     "Tzm": {
+      "beta": 0.0359,
+      "ci": [
+       -0.0268,
+       0.0985
+      ]
+     },
+     "zx": {
+      "beta": 0.0017,
+      "ci": [
+       -0.0041,
+       0.0075
+      ]
+     },
+     "Tzx": {
+      "beta": -0.0518,
+      "ci": [
+       -0.0733,
+       -0.0303
+      ]
+     }
+    },
+    "n": 10099,
+    "clusters": 21,
+    "eta": -0.0518,
+    "expected_sign": "-",
+    "sign_ok": true,
+    "ci_excludes_zero": true,
+    "perm_p95_abs": 0.0536,
+    "p_two_sided": 0.07,
+    "permutation": "within county"
+   }
+  }
+ },
+ "dry_heat": {
+  "T": "Dz_season >= 1.68 (as did_freeze_drought.py)",
+  "z_m": "standardised slow season deficit (SPEI-120 part of Dz_season)",
+  "rows": 1125,
+  "treated": 317,
+  "factors": {
+   "heat": {
+    "coef": {
+     "T": {
+      "beta": -0.0445,
+      "ci": [
+       -0.0815,
+       -0.0075
+      ]
+     },
+     "zm": {
+      "beta": 0.0474,
+      "ci": [
+       -0.0043,
+       0.0992
+      ]
+     },
+     "Tzm": {
+      "beta": -0.0245,
+      "ci": [
+       -0.0892,
+       0.0402
+      ]
+     },
+     "zx": {
+      "beta": 0.057,
+      "ci": [
+       0.0151,
+       0.099
+      ]
+     },
+     "Tzx": {
+      "beta": 0.032,
+      "ci": [
+       -0.0079,
+       0.0718
+      ]
+     }
+    },
+    "n": 1125,
+    "clusters": 21,
+    "eta": 0.032,
+    "expected_sign": "+",
+    "sign_ok": true,
+    "ci_excludes_zero": false,
+    "perm_p95_abs": 0.0175,
+    "p_two_sided": 0.0,
+    "permutation": "within county"
+   },
+   "flash": {
+    "coef": {
+     "T": {
+      "beta": -0.0233,
+      "ci": [
+       -0.0568,
+       0.0102
+      ]
+     },
+     "zm": {
+      "beta": 0.0624,
+      "ci": [
+       0.0041,
+       0.1206
+      ]
+     },
+     "Tzm": {
+      "beta": -0.0413,
+      "ci": [
+       -0.1167,
+       0.034
+      ]
+     },
+     "zx": {
+      "beta": 0.0207,
+      "ci": [
+       -0.0058,
+       0.0472
+      ]
+     },
+     "Tzx": {
+      "beta": 0.0074,
+      "ci": [
+       -0.0334,
+       0.0481
+      ]
+     }
+    },
+    "n": 1125,
+    "clusters": 21,
+    "eta": 0.0074,
+    "expected_sign": "+",
+    "sign_ok": true,
+    "ci_excludes_zero": false,
+    "perm_p95_abs": 0.0136,
+    "p_two_sided": 0.34,
+    "permutation": "within county"
+   },
+   "vpd": {
+    "coef": {
+     "T": {
+      "beta": 0.0029,
+      "ci": [
+       -0.0357,
+       0.0416
+      ]
+     },
+     "zm": {
+      "beta": 0.0515,
+      "ci": [
+       -0.0233,
+       0.1262
+      ]
+     },
+     "Tzm": {
+      "beta": -0.0445,
+      "ci": [
+       -0.1378,
+       0.0488
+      ]
+     },
+     "zx": {
+      "beta": 0.0217,
+      "ci": [
+       -0.0439,
+       0.0873
+      ]
+     },
+     "Tzx": {
+      "beta": 0.0087,
+      "ci": [
+       -0.0119,
+       0.0294
+      ]
+     }
+    },
+    "n": 1125,
+    "clusters": 21,
+    "eta": 0.0087,
+    "expected_sign": "+",
+    "sign_ok": true,
+    "ci_excludes_zero": false,
+    "perm_p95_abs": 0.017,
+    "p_two_sided": 0.345,
+    "permutation": "within county"
+   },
+   "irr": {
+    "coef": {
+     "T": {
+      "beta": 0.0031,
+      "ci": [
+       -0.0293,
+       0.0355
+      ]
+     },
+     "zm": {
+      "beta": 0.0576,
+      "ci": [
+       0.0001,
+       0.1152
+      ]
+     },
+     "Tzm": {
+      "beta": -0.0494,
+      "ci": [
+       -0.1272,
+       0.0283
+      ]
+     },
+     "zx": {
+      "beta": -0.0,
+      "ci": [
+       -0.0,
+       -0.0
+      ]
+     },
+     "Tzx": {
+      "beta": -0.0313,
+      "ci": [
+       -0.0565,
+       -0.0061
+      ]
+     }
+    },
+    "n": 1125,
+    "clusters": 21,
+    "eta": -0.0313,
+    "expected_sign": "-",
+    "sign_ok": true,
+    "ci_excludes_zero": true,
+    "perm_p95_abs": 0.0188,
+    "p_two_sided": 0.0,
+    "permutation": "across counties"
+   }
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "n_county_months_obs_gt_100k": 215,
+ "retrospective_u1": {
+  "same_decade_class": 0.693,
+  "adjacent_decade_class": 0.986,
+  "within_2x": 0.47,
+  "within_5x": 0.814,
+  "within_10x": 0.921,
+  "median_ratio": 0.948,
+  "moderate_H1_4": {
+   "n": 118,
+   "median_ratio": 0.643,
+   "share_below_half": 0.39
+  }
+ },
+ "daily_interface": {
+  "same_decade_class": 0.623,
+  "adjacent_decade_class": 0.981,
+  "within_2x": 0.395,
+  "within_5x": 0.781,
+  "within_10x": 0.916,
+  "median_ratio": 0.787,
+  "moderate_H1_4": {
+   "n": 118,
+   "median_ratio": 0.494,
+   "share_below_half": 0.5
+  }
+ },
+ "source": "assessment_vs_rma_all_storm_county_months_v4.csv"
+}

@@ -1,0 +1,90 @@
+{
+ "kappa_claim": {
+  "citrus": 2.24,
+  "cotton": 2.337,
+  "grain_oilseed": 12.372,
+  "other_fruit": 2.091,
+  "peanut": 6.714,
+  "sugarcane": 0.001,
+  "tobacco": 2.384,
+  "vegetable": 1.621
+ },
+ "baseline_claim_prob": {
+  "citrus": 0.002,
+  "cotton": 0.067,
+  "grain_oilseed": 0.072,
+  "other_fruit": 0.025,
+  "peanut": 0.104,
+  "sugarcane": 0.001,
+  "tobacco": 0.044,
+  "vegetable": 0.145
+ },
+ "form": "P_g = 1 - (1 - b_g) * exp(-k_g * eta_g); eta_g = theta_g phi_g^gamma H_month_max",
+ "loyo_storm_months_H_ge_1": {
+  "n": 1660,
+  "brier": 0.1774,
+  "brier_climatology": 0.2235,
+  "calibration_deciles": [
+   {
+    "dec": "(-0.000999485, 0.105]",
+    "n": 166,
+    "pred": 0.062,
+    "obs": 0.048
+   },
+   {
+    "dec": "(0.105, 0.154]",
+    "n": 166,
+    "pred": 0.133,
+    "obs": 0.145
+   },
+   {
+    "dec": "(0.154, 0.186]",
+    "n": 166,
+    "pred": 0.17,
+    "obs": 0.145
+   },
+   {
+    "dec": "(0.186, 0.227]",
+    "n": 166,
+    "pred": 0.207,
+    "obs": 0.211
+   },
+   {
+    "dec": "(0.227, 0.27]",
+    "n": 166,
+    "pred": 0.245,
+    "obs": 0.259
+   },
+   {
+    "dec": "(0.27, 0.33]",
+    "n": 166,
+    "pred": 0.3,
+    "obs": 0.331
+   },
+   {
+    "dec": "(0.33, 0.4]",
+    "n": 166,
+    "pred": 0.366,
+    "obs": 0.373
+   },
+   {
+    "dec": "(0.4, 0.502]",
+    "n": 166,
+    "pred": 0.447,
+    "obs": 0.476
+   },
+   {
+    "dec": "(0.502, 0.674]",
+    "n": 166,
+    "pred": 0.578,
+    "obs": 0.627
+   },
+   {
+    "dec": "(0.674, 1.0]",
+    "n": 166,
+    "pred": 0.832,
+    "obs": 0.759
+   }
+  ]
+ }
+}

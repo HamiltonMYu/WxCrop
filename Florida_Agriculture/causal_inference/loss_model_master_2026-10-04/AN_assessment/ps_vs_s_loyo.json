@@ -1,0 +1,234 @@
+{
+ "note": "LOYO; S refit per fold (theta, gamma, a, w0), P refit per fold (k_g, b_g); P x S uses both",
+ "rows": 24053,
+ "storm_w18": {
+  "S": {
+   "n": 1837,
+   "spearman": 0.397,
+   "ratio": 1.018,
+   "ratio_by_wind": {
+    "18-25": 0.987,
+    "25-33": 1.235,
+    "33-42": 0.82,
+    "42-999": 1.034
+   },
+   "ratio_by_group": {
+    "citrus": 1.096,
+    "cotton": 1.048,
+    "grain_oilseed": 0.764,
+    "other_fruit": 1.267,
+    "peanut": 0.848,
+    "tobacco": 1.171,
+    "vegetable": 0.848
+   },
+   "top20_within_2x": 0.9
+  },
+  "PS": {
+   "n": 1837,
+   "spearman": 0.438,
+   "ratio": 0.57,
+   "ratio_by_wind": {
+    "18-25": 0.234,
+    "25-33": 0.587,
+    "33-42": 0.497,
+    "42-999": 0.849
+   },
+   "ratio_by_group": {
+    "citrus": 0.627,
+    "cotton": 0.632,
+    "grain_oilseed": 0.426,
+    "other_fruit": 0.213,
+    "peanut": 0.621,
+    "tobacco": 0.527,
+    "vegetable": 0.393
+   },
+   "top20_within_2x": 0.5
+  },
+  "mean_P": 0.291,
+  "share_d_pos": 0.369
+ },
+ "H_1_2": {
+  "S": {
+   "n": 838,
+   "spearman": 0.122,
+   "ratio": 1.037,
+   "ratio_by_wind": {
+    "18-25": 1.003,
+    "25-33": 670.232,
+    "33-42": 0.0,
+    "42-999": 0.0
+   },
+   "ratio_by_group": {
+    "citrus": 1.882,
+    "cotton": 0.953,
+    "grain_oilseed": 0.436,
+    "other_fruit": 4.086,
+    "peanut": 0.467,
+    "tobacco": 0.558,
+    "vegetable": 0.514
+   },
+   "top20_within_2x": 0.1
+  },
+  "PS": {
+   "n": 838,
+   "spearman": 0.198,
+   "ratio": 0.238,
+   "ratio_by_wind": {
+    "18-25": 0.232,
+    "25-33": 165.809,
+    "33-42": 0.0,
+    "42-999": 0.0
+   },
+   "ratio_by_group": {
+    "citrus": 0.358,
+    "cotton": 0.302,
+    "grain_oilseed": 0.092,
+    "other_fruit": 0.312,
+    "peanut": 0.195,
+    "tobacco": 0.114,
+    "vegetable": 0.134
+   },
+   "top20_within_2x": 0.0
+  },
+  "mean_P": 0.18,
+  "share_d_pos": 0.234
+ },
+ "H_2_4": {
+  "S": {
+   "n": 418,
+   "spearman": 0.176,
+   "ratio": 0.982,
+   "ratio_by_wind": {
+    "18-25": 0.775,
+    "25-33": 1.061,
+    "33-42": 65759293835778.69,
+    "42-999": 0.0
+   },
+   "ratio_by_group": {
+    "citrus": 1.23,
+    "cotton": 0.77,
+    "grain_oilseed": 0.394,
+    "other_fruit": 1.407,
+    "peanut": 0.616,
+    "tobacco": 0.531,
+    "vegetable": 1.04
+   },
+   "top20_within_2x": 0.55
+  },
+  "PS": {
+   "n": 418,
+   "spearman": 0.24,
+   "ratio": 0.412,
+   "ratio_by_wind": {
+    "18-25": 0.265,
+    "25-33": 0.469,
+    "33-42": 18500509688513.934,
+    "42-999": 0.0
+   },
+   "ratio_by_group": {
+    "citrus": 0.464,
+    "cotton": 0.382,
+    "grain_oilseed": 0.126,
+    "other_fruit": 0.156,
+    "peanut": 0.386,
+    "tobacco": 0.165,
+    "vegetable": 0.422
+   },
+   "top20_within_2x": 0.1
+  },
+  "mean_P": 0.314,
+  "share_d_pos": 0.405
+ },
+ "H_ge4": {
+  "S": {
+   "n": 342,
+   "spearman": 0.546,
+   "ratio": 1.014,
+   "ratio_by_wind": {
+    "18-25": 0.0,
+    "25-33": 1.47,
+    "33-42": 0.82,
+    "42-999": 1.034
+   },
+   "ratio_by_group": {
+    "citrus": 0.935,
+    "cotton": 1.446,
+    "grain_oilseed": 1.248,
+    "other_fruit": 0.952,
+    "peanut": 1.526,
+    "tobacco": 1.811,
+    "vegetable": 1.147
+   },
+   "top20_within_2x": 0.9
+  },
+  "PS": {
+   "n": 342,
+   "spearman": 0.538,
+   "ratio": 0.743,
+   "ratio_by_wind": {
+    "18-25": 0.0,
+    "25-33": 0.793,
+    "33-42": 0.497,
+    "42-999": 0.849
+   },
+   "ratio_by_group": {
+    "citrus": 0.691,
+    "cotton": 1.347,
+    "grain_oilseed": 0.89,
+    "other_fruit": 0.246,
+    "peanut": 1.434,
+    "tobacco": 1.013,
+    "vegetable": 0.684
+   },
+   "top20_within_2x": 0.55
+  },
+  "mean_P": 0.58,
+  "share_d_pos": 0.739
+ },
+ "all": {
+  "S": {
+   "n": 24053,
+   "spearman": 0.173,
+   "ratio": 0.409,
+   "ratio_by_wind": {
+    "18-25": 0.987,
+    "25-33": 1.235,
+    "33-42": 0.82,
+    "42-999": 1.034
+   },
+   "ratio_by_group": {
+    "citrus": 0.996,
+    "cotton": 0.321,
+    "grain_oilseed": 0.197,
+    "other_fruit": 0.355,
+    "peanut": 0.218,
+    "tobacco": 0.313,
+    "vegetable": 0.152
+   },
+   "top20_within_2x": 0.85
+  },
+  "PS": {
+   "n": 24053,
+   "spearman": 0.176,
+   "ratio": 0.192,
+   "ratio_by_wind": {
+    "18-25": 0.234,
+    "25-33": 0.587,
+    "33-42": 0.497,
+    "42-999": 0.849
+   },
+   "ratio_by_group": {
+    "citrus": 0.465,
+    "cotton": 0.161,
+    "grain_oilseed": 0.098,
+    "other_fruit": 0.054,
+    "peanut": 0.14,
+    "tobacco": 0.124,
+    "vegetable": 0.063
+   },
+   "top20_within_2x": 0.5
+  },
+  "mean_P": 0.079,
+  "share_d_pos": 0.125
+ }
+}

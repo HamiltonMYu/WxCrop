@@ -1,0 +1,1814 @@
+{
+ "policy": "Fit / validate the daily four-factor S against NOAA StormEvents (Florida, 2004-2024).\n\nPolicy (written before running):\n  * S = ((1+w)(1+r)(1+h)(1+d)-1)/15 with the frozen 2004-2021 Q95 denominators (candidate.json).\n  * Unit = county x UTC day, 67 counties, 2004-01-01..2024-12-31.\n  * Labels from StormEvents: a county-day is positive for a class if any event of that class\n    covers the day (begin..end, local date, capped at 14 days) in that county. Zone (Z) records\n    are mapped to counties with the NWS bp05mr24 correlation table (one zone -> several counties).\n  * Classes: TC, WIND (non-TC), FLOOD, WEATHER = TC|WIND|FLOOD, FREEZE (negative control:\n    S has no temperature term, so detection should be near chance).\n  * Metrics: AUC (Mann-Whitney) of S and of each factor; precision of the top 1% county-days.\n  * Weight fit: logistic regression of WEATHER on log1p(w,r,h,d), leave-one-year-out 2004-2024;\n    held-out AUC compared with equal-weight S. Coefficients = implied weights.\n  * Damage ranking: county-events with DAMAGE_CROPS>0 or DAMAGE_PROPERTY>0 (TC/WIND/FLOOD);\n    feature = max S over the event window; Spearman pooled and within episodes with >=5 counties.\n",
+ "n_county_days": 513957,
+ "detection": {
+  "TC": {
+   "positives": 1760,
+   "base_rate": 0.0034244109915810075,
+   "S": {
+    "auc": 0.9128,
+    "top1pct_precision": 0.1195
+   },
+   "w": {
+    "auc": 0.9464,
+    "top1pct_precision": 0.1817
+   },
+   "r": {
+    "auc": 0.8998,
+    "top1pct_precision": 0.1251
+   },
+   "h": {
+    "auc": 0.8379,
+    "top1pct_precision": 0.0911
+   },
+   "d": {
+    "auc": 0.7287,
+    "top1pct_precision": 0.0136
+   },
+   "sum": {
+    "auc": 0.9193,
+    "top1pct_precision": 0.1139
+   },
+   "max": {
+    "auc": 0.9297,
+    "top1pct_precision": 0.1076
+   }
+  },
+  "WIND": {
+   "positives": 5266,
+   "base_rate": 0.010245993341855447,
+   "S": {
+    "auc": 0.8028,
+    "top1pct_precision": 0.0655
+   },
+   "w": {
+    "auc": 0.6207,
+    "top1pct_precision": 0.1158
+   },
+   "r": {
+    "auc": 0.8718,
+    "top1pct_precision": 0.0822
+   },
+   "h": {
+    "auc": 0.7448,
+    "top1pct_precision": 0.0453
+   },
+   "d": {
+    "auc": 0.5874,
+    "top1pct_precision": 0.009
+   },
+   "sum": {
+    "auc": 0.8,
+    "top1pct_precision": 0.0586
+   },
+   "max": {
+    "auc": 0.7154,
+    "top1pct_precision": 0.0533
+   }
+  },
+  "FLOOD": {
+   "positives": 3495,
+   "base_rate": 0.006800179781577058,
+   "S": {
+    "auc": 0.8941,
+    "top1pct_precision": 0.1919
+   },
+   "w": {
+    "auc": 0.6128,
+    "top1pct_precision": 0.0747
+   },
+   "r": {
+    "auc": 0.8639,
+    "top1pct_precision": 0.1974
+   },
+   "h": {
+    "auc": 0.8777,
+    "top1pct_precision": 0.161
+   },
+   "d": {
+    "auc": 0.7749,
+    "top1pct_precision": 0.0411
+   },
+   "sum": {
+    "auc": 0.8927,
+    "top1pct_precision": 0.1883
+   },
+   "max": {
+    "auc": 0.8431,
+    "top1pct_precision": 0.1808
+   }
+  },
+  "FREEZE": {
+   "positives": 434,
+   "base_rate": 0.0008444286195148621,
+   "S": {
+    "auc": 0.2822,
+    "top1pct_precision": 0.0
+   },
+   "w": {
+    "auc": 0.4822,
+    "top1pct_precision": 0.0
+   },
+   "r": {
+    "auc": 0.2008,
+    "top1pct_precision": 0.0
+   },
+   "h": {
+    "auc": 0.3322,
+    "top1pct_precision": 0.0
+   },
+   "d": {
+    "auc": 0.3342,
+    "top1pct_precision": 0.0
+   },
+   "sum": {
+    "auc": 0.2931,
+    "top1pct_precision": 0.0
+   },
+   "max": {
+    "auc": 0.4042,
+    "top1pct_precision": 0.0
+   }
+  },
+  "WEATHER": {
+   "positives": 9913,
+   "base_rate": 0.019287605772467346,
+   "S": {
+    "auc": 0.8488,
+    "top1pct_precision": 0.3163
+   },
+   "w": {
+    "auc": 0.6683,
+    "top1pct_precision": 0.3291
+   },
+   "r": {
+    "auc": 0.8725,
+    "top1pct_precision": 0.3393
+   },
+   "h": {
+    "auc": 0.7999,
+    "top1pct_precision": 0.2487
+   },
+   "d": {
+    "auc": 0.6679,
+    "top1pct_precision": 0.0577
+   },
+   "sum": {
+    "auc": 0.848,
+    "top1pct_precision": 0.3007
+   },
+   "max": {
+    "auc": 0.7896,
+    "top1pct_precision": 0.2837
+   }
+  }
+ },
+ "loyo_logistic": [
+  {
+   "class": "WEATHER",
+   "heldout_auc_logistic": 0.8745,
+   "auc_equal_weight_S": 0.8488,
+   "auc_w_only": 0.6683,
+   "coef_log1p_wrhd": [
+    2.878,
+    2.377,
+    0.463,
+    0.356
+   ],
+   "intercept": -6.424
+  },
+  {
+   "class": "TC",
+   "heldout_auc_logistic": 0.9579,
+   "auc_equal_weight_S": 0.9128,
+   "auc_w_only": 0.9464,
+   "coef_log1p_wrhd": [
+    10.02,
+    1.26,
+    0.211,
+    0.504
+   ],
+   "intercept": -12.51
+  }
+ ],
+ "damage_ranking": {
+  "crop_usd": {
+   "n_county_events": 106,
+   "n_episodes": 47,
+   "pooled_spearman_S_max": 0.646,
+   "pooled_spearman_w_max": 0.683,
+   "pooled_spearman_r_max": 0.613,
+   "pooled_spearman_h_max": 0.616,
+   "pooled_spearman_d_max": 0.515,
+   "within_episode": [
+    {
+     "episode": 119520,
+     "year": 2017,
+     "n": 11,
+     "cls": "TC",
+     "rho_S": 0.155,
+     "rho_w": 0.782
+    },
+    {
+     "episode": 130185,
+     "year": 2018,
+     "n": 10,
+     "cls": "TC",
+     "rho_S": 0.389,
+     "rho_w": -0.234
+    },
+    {
+     "episode": 193050,
+     "year": 2024,
+     "n": 5,
+     "cls": "TC",
+     "rho_S": 0.7,
+     "rho_w": 0.7
+    },
+    {
+     "episode": 1181033,
+     "year": 2004,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": -0.2,
+     "rho_w": 0.2
+    },
+    {
+     "episode": 1181041,
+     "year": 2004,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": 0.0,
+     "rho_w": 0.1
+    }
+   ],
+   "within_episode_median_rho_S": 0.155,
+   "within_episode_median_rho_w": 0.2
+  },
+  "prop_usd": {
+   "n_county_events": 4484,
+   "n_episodes": 1798,
+   "pooled_spearman_S_max": 0.376,
+   "pooled_spearman_w_max": 0.367,
+   "pooled_spearman_r_max": 0.358,
+   "pooled_spearman_h_max": 0.337,
+   "pooled_spearman_d_max": 0.266,
+   "within_episode": [
+    {
+     "episode": 1339,
+     "year": 2006,
+     "n": 9,
+     "cls": "WIND",
+     "rho_S": 0.018,
+     "rho_w": 0.018
+    },
+    {
+     "episode": 3104,
+     "year": 2007,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": -0.132,
+     "rho_w": 0.816
+    },
+    {
+     "episode": 3896,
+     "year": 2007,
+     "n": 12,
+     "cls": "WIND",
+     "rho_S": -0.263,
+     "rho_w": -0.359
+    },
+    {
+     "episode": 7403,
+     "year": 2007,
+     "n": 6,
+     "cls": "WIND",
+     "rho_S": -0.045,
+     "rho_w": -0.134
+    },
+    {
+     "episode": 12161,
+     "year": 2008,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": -0.761,
+     "rho_w": -0.761
+    },
+    {
+     "episode": 14793,
+     "year": 2008,
+     "n": 10,
+     "cls": "WIND",
+     "rho_S": 0.08,
+     "rho_w": 0.526
+    },
+    {
+     "episode": 18527,
+     "year": 2008,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": 0.0,
+     "rho_w": 0.0
+    },
+    {
+     "episode": 19549,
+     "year": 2008,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": -0.791,
+     "rho_w": 0.791
+    },
+    {
+     "episode": 22486,
+     "year": 2008,
+     "n": 10,
+     "cls": "FLOOD",
+     "rho_S": 0.686,
+     "rho_w": -0.465
+    },
+    {
+     "episode": 22709,
+     "year": 2008,
+     "n": 18,
+     "cls": "TC",
+     "rho_S": 0.679,
+     "rho_w": 0.105
+    },
+    {
+     "episode": 23411,
+     "year": 2008,
+     "n": 5,
+     "cls": "TC",
+     "rho_S": NaN,
+     "rho_w": 0.866
+    },
+    {
+     "episode": 26422,
+     "year": 2008,
+     "n": 8,
+     "cls": "FLOOD",
+     "rho_S": -0.016,
+     "rho_w": 0.187
+    },
+    {
+     "episode": 29606,
+     "year": 2009,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": 0.229,
+     "rho_w": -0.229
+    },
+    {
+     "episode": 31222,
+     "year": 2009,
+     "n": 7,
+     "cls": "WIND",
+     "rho_S": 0.636,
+     "rho_w": 0.374
+    },
+    {
+     "episode": 31249,
+     "year": 2009,
+     "n": 7,
+     "cls": "WIND",
+     "rho_S": -0.591,
+     "rho_w": 0.591
+    },
+    {
+     "episode": 34740,
+     "year": 2009,
+     "n": 6,
+     "cls": "TC",
+     "rho_S": -0.116,
+     "rho_w": -0.029
+    },
+    {
+     "episode": 34741,
+     "year": 2009,
+     "n": 5,
+     "cls": "FLOOD",
+     "rho_S": -0.894,
+     "rho_w": -0.894
+    },
+    {
+     "episode": 35075,
+     "year": 2009,
+     "n": 6,
+     "cls": "WIND",
+     "rho_S": 0.0,
+     "rho_w": 0.0
+    },
+    {
+     "episode": 37569,
+     "year": 2010,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": -0.057,
+     "rho_w": -0.057
+    },
+    {
+     "episode": 37612,
+     "year": 2010,
+     "n": 7,
+     "cls": "WIND",
+     "rho_S": 0.319,
+     "rho_w": 0.319
+    },
+    {
+     "episode": 38770,
+     "year": 2010,
+     "n": 6,
+     "cls": "WIND",
+     "rho_S": -0.045,
+     "rho_w": 0.851
+    },
+    {
+     "episode": 41827,
+     "year": 2010,
+     "n": 7,
+     "cls": "WIND",
+     "rho_S": 0.673,
+     "rho_w": -0.964
+    },
+    {
+     "episode": 48231,
+     "year": 2011,
+     "n": 20,
+     "cls": "WIND",
+     "rho_S": 0.133,
+     "rho_w": -0.392
+    },
+    {
+     "episode": 49612,
+     "year": 2011,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": -0.872,
+     "rho_w": 0.667
+    },
+    {
+     "episode": 50162,
+     "year": 2011,
+     "n": 33,
+     "cls": "WIND",
+     "rho_S": -0.2,
+     "rho_w": 0.13
+    },
+    {
+     "episode": 50495,
+     "year": 2011,
+     "n": 7,
+     "cls": "WIND",
+     "rho_S": 0.846,
+     "rho_w": 0.173
+    },
+    {
+     "episode": 51911,
+     "year": 2011,
+     "n": 19,
+     "cls": "WIND",
+     "rho_S": 0.421,
+     "rho_w": -0.022
+    },
+    {
+     "episode": 52473,
+     "year": 2011,
+     "n": 11,
+     "cls": "WIND",
+     "rho_S": -0.385,
+     "rho_w": -0.479
+    },
+    {
+     "episode": 52684,
+     "year": 2011,
+     "n": 13,
+     "cls": "WIND",
+     "rho_S": -0.217,
+     "rho_w": 0.204
+    },
+    {
+     "episode": 52686,
+     "year": 2011,
+     "n": 17,
+     "cls": "WIND",
+     "rho_S": -0.874,
+     "rho_w": -0.874
+    },
+    {
+     "episode": 55278,
+     "year": 2011,
+     "n": 28,
+     "cls": "WIND",
+     "rho_S": 0.243,
+     "rho_w": -0.008
+    },
+    {
+     "episode": 57630,
+     "year": 2011,
+     "n": 18,
+     "cls": "WIND",
+     "rho_S": -0.119,
+     "rho_w": -0.719
+    },
+    {
+     "episode": 60217,
+     "year": 2012,
+     "n": 8,
+     "cls": "WIND",
+     "rho_S": -0.124,
+     "rho_w": 0.547
+    },
+    {
+     "episode": 60963,
+     "year": 2012,
+     "n": 13,
+     "cls": "WIND",
+     "rho_S": 0.123,
+     "rho_w": -0.123
+    },
+    {
+     "episode": 61727,
+     "year": 2012,
+     "n": 15,
+     "cls": "WIND",
+     "rho_S": -0.544,
+     "rho_w": -0.544
+    },
+    {
+     "episode": 62713,
+     "year": 2012,
+     "n": 10,
+     "cls": "WIND",
+     "rho_S": 0.0,
+     "rho_w": 0.0
+    },
+    {
+     "episode": 62917,
+     "year": 2012,
+     "n": 9,
+     "cls": "WIND",
+     "rho_S": -0.141,
+     "rho_w": 0.344
+    },
+    {
+     "episode": 62969,
+     "year": 2012,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": 0.108,
+     "rho_w": 0.108
+    },
+    {
+     "episode": 63337,
+     "year": 2012,
+     "n": 10,
+     "cls": "WIND",
+     "rho_S": 0.077,
+     "rho_w": -0.202
+    },
+    {
+     "episode": 63584,
+     "year": 2012,
+     "n": 23,
+     "cls": "TC",
+     "rho_S": 0.349,
+     "rho_w": -0.092
+    },
+    {
+     "episode": 63634,
+     "year": 2012,
+     "n": 13,
+     "cls": "WIND",
+     "rho_S": -0.001,
+     "rho_w": -0.007
+    },
+    {
+     "episode": 64305,
+     "year": 2012,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": -0.559,
+     "rho_w": -0.559
+    },
+    {
+     "episode": 64988,
+     "year": 2012,
+     "n": 7,
+     "cls": "WIND",
+     "rho_S": 0.617,
+     "rho_w": 0.021
+    },
+    {
+     "episode": 64998,
+     "year": 2012,
+     "n": 6,
+     "cls": "WIND",
+     "rho_S": -0.613,
+     "rho_w": 0.226
+    },
+    {
+     "episode": 65167,
+     "year": 2012,
+     "n": 7,
+     "cls": "WIND",
+     "rho_S": 0.683,
+     "rho_w": -0.683
+    },
+    {
+     "episode": 65347,
+     "year": 2012,
+     "n": 22,
+     "cls": "WIND",
+     "rho_S": 0.32,
+     "rho_w": -0.036
+    },
+    {
+     "episode": 65646,
+     "year": 2012,
+     "n": 8,
+     "cls": "WIND",
+     "rho_S": -0.497,
+     "rho_w": -0.26
+    },
+    {
+     "episode": 65804,
+     "year": 2012,
+     "n": 20,
+     "cls": "FLOOD",
+     "rho_S": 0.521,
+     "rho_w": -0.002
+    },
+    {
+     "episode": 65948,
+     "year": 2012,
+     "n": 5,
+     "cls": "FLOOD",
+     "rho_S": 0.1,
+     "rho_w": 0.1
+    },
+    {
+     "episode": 68284,
+     "year": 2012,
+     "n": 7,
+     "cls": "TC",
+     "rho_S": 0.094,
+     "rho_w": -0.094
+    },
+    {
+     "episode": 69463,
+     "year": 2012,
+     "n": 7,
+     "cls": "WIND",
+     "rho_S": -0.495,
+     "rho_w": -0.862
+    },
+    {
+     "episode": 69591,
+     "year": 2012,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": 0.462,
+     "rho_w": -0.359
+    },
+    {
+     "episode": 70306,
+     "year": 2013,
+     "n": 19,
+     "cls": "WIND",
+     "rho_S": 0.407,
+     "rho_w": 0.291
+    },
+    {
+     "episode": 71038,
+     "year": 2013,
+     "n": 12,
+     "cls": "FLOOD",
+     "rho_S": 0.289,
+     "rho_w": -0.785
+    },
+    {
+     "episode": 72897,
+     "year": 2013,
+     "n": 5,
+     "cls": "FLOOD",
+     "rho_S": 0.132,
+     "rho_w": -0.553
+    },
+    {
+     "episode": 73184,
+     "year": 2013,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": NaN,
+     "rho_w": NaN
+    },
+    {
+     "episode": 74861,
+     "year": 2013,
+     "n": 6,
+     "cls": "WIND",
+     "rho_S": -0.112,
+     "rho_w": 0.335
+    },
+    {
+     "episode": 75652,
+     "year": 2013,
+     "n": 15,
+     "cls": "WIND",
+     "rho_S": 0.143,
+     "rho_w": 0.063
+    },
+    {
+     "episode": 75662,
+     "year": 2013,
+     "n": 20,
+     "cls": "WIND",
+     "rho_S": -0.312,
+     "rho_w": -0.228
+    },
+    {
+     "episode": 77891,
+     "year": 2013,
+     "n": 8,
+     "cls": "WIND",
+     "rho_S": -0.556,
+     "rho_w": 0.556
+    },
+    {
+     "episode": 78271,
+     "year": 2013,
+     "n": 6,
+     "cls": "WIND",
+     "rho_S": 0.273,
+     "rho_w": -0.152
+    },
+    {
+     "episode": 79302,
+     "year": 2013,
+     "n": 7,
+     "cls": "WIND",
+     "rho_S": 0.54,
+     "rho_w": -0.54
+    },
+    {
+     "episode": 80690,
+     "year": 2014,
+     "n": 57,
+     "cls": "WIND",
+     "rho_S": -0.229,
+     "rho_w": 0.036
+    },
+    {
+     "episode": 82250,
+     "year": 2014,
+     "n": 7,
+     "cls": "WIND",
+     "rho_S": NaN,
+     "rho_w": NaN
+    },
+    {
+     "episode": 82647,
+     "year": 2014,
+     "n": 7,
+     "cls": "WIND",
+     "rho_S": -0.641,
+     "rho_w": 0.019
+    },
+    {
+     "episode": 84344,
+     "year": 2014,
+     "n": 11,
+     "cls": "WIND",
+     "rho_S": -0.396,
+     "rho_w": -0.396
+    },
+    {
+     "episode": 84386,
+     "year": 2014,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": -0.791,
+     "rho_w": -0.791
+    },
+    {
+     "episode": 85150,
+     "year": 2014,
+     "n": 5,
+     "cls": "FLOOD",
+     "rho_S": 0.872,
+     "rho_w": 0.783
+    },
+    {
+     "episode": 85260,
+     "year": 2014,
+     "n": 20,
+     "cls": "WIND",
+     "rho_S": -0.059,
+     "rho_w": -0.035
+    },
+    {
+     "episode": 85525,
+     "year": 2014,
+     "n": 9,
+     "cls": "WIND",
+     "rho_S": 0.0,
+     "rho_w": 0.325
+    },
+    {
+     "episode": 85583,
+     "year": 2014,
+     "n": 32,
+     "cls": "WIND",
+     "rho_S": 0.266,
+     "rho_w": -0.214
+    },
+    {
+     "episode": 85588,
+     "year": 2014,
+     "n": 8,
+     "cls": "WIND",
+     "rho_S": 0.535,
+     "rho_w": 0.201
+    },
+    {
+     "episode": 86494,
+     "year": 2014,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": NaN,
+     "rho_w": NaN
+    },
+    {
+     "episode": 87035,
+     "year": 2014,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": NaN,
+     "rho_w": NaN
+    },
+    {
+     "episode": 87803,
+     "year": 2014,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": -0.559,
+     "rho_w": 0.559
+    },
+    {
+     "episode": 88281,
+     "year": 2014,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": 0.75,
+     "rho_w": 0.125
+    },
+    {
+     "episode": 88905,
+     "year": 2014,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": 0.363,
+     "rho_w": -0.725
+    },
+    {
+     "episode": 89084,
+     "year": 2014,
+     "n": 6,
+     "cls": "WIND",
+     "rho_S": -0.789,
+     "rho_w": -0.789
+    },
+    {
+     "episode": 89839,
+     "year": 2014,
+     "n": 14,
+     "cls": "WIND",
+     "rho_S": -0.228,
+     "rho_w": 0.02
+    },
+    {
+     "episode": 91386,
+     "year": 2014,
+     "n": 7,
+     "cls": "WIND",
+     "rho_S": 0.104,
+     "rho_w": 0.312
+    },
+    {
+     "episode": 91390,
+     "year": 2014,
+     "n": 8,
+     "cls": "WIND",
+     "rho_S": 0.145,
+     "rho_w": 0.026
+    },
+    {
+     "episode": 91413,
+     "year": 2014,
+     "n": 7,
+     "cls": "WIND",
+     "rho_S": 0.428,
+     "rho_w": -0.428
+    },
+    {
+     "episode": 92495,
+     "year": 2015,
+     "n": 15,
+     "cls": "WIND",
+     "rho_S": -0.258,
+     "rho_w": 0.378
+    },
+    {
+     "episode": 93681,
+     "year": 2015,
+     "n": 6,
+     "cls": "WIND",
+     "rho_S": 0.223,
+     "rho_w": -0.017
+    },
+    {
+     "episode": 94065,
+     "year": 2015,
+     "n": 14,
+     "cls": "FLOOD",
+     "rho_S": NaN,
+     "rho_w": NaN
+    },
+    {
+     "episode": 94079,
+     "year": 2015,
+     "n": 13,
+     "cls": "WIND",
+     "rho_S": 0.161,
+     "rho_w": 0.149
+    },
+    {
+     "episode": 95954,
+     "year": 2015,
+     "n": 6,
+     "cls": "WIND",
+     "rho_S": -0.63,
+     "rho_w": -0.42
+    },
+    {
+     "episode": 95958,
+     "year": 2015,
+     "n": 19,
+     "cls": "WIND",
+     "rho_S": -0.108,
+     "rho_w": -0.549
+    },
+    {
+     "episode": 97098,
+     "year": 2015,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": 0.46,
+     "rho_w": -0.189
+    },
+    {
+     "episode": 97225,
+     "year": 2015,
+     "n": 6,
+     "cls": "FLOOD",
+     "rho_S": 0.377,
+     "rho_w": -0.087
+    },
+    {
+     "episode": 98496,
+     "year": 2015,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": -0.459,
+     "rho_w": 0.229
+    },
+    {
+     "episode": 98497,
+     "year": 2015,
+     "n": 10,
+     "cls": "WIND",
+     "rho_S": -0.561,
+     "rho_w": -0.708
+    },
+    {
+     "episode": 98498,
+     "year": 2015,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": 0.447,
+     "rho_w": -0.447
+    },
+    {
+     "episode": 100482,
+     "year": 2015,
+     "n": 12,
+     "cls": "FLOOD",
+     "rho_S": 0.739,
+     "rho_w": 0.739
+    },
+    {
+     "episode": 101853,
+     "year": 2016,
+     "n": 6,
+     "cls": "WIND",
+     "rho_S": 0.189,
+     "rho_w": -0.189
+    },
+    {
+     "episode": 101881,
+     "year": 2016,
+     "n": 8,
+     "cls": "WIND",
+     "rho_S": 0.125,
+     "rho_w": -0.4
+    },
+    {
+     "episode": 102536,
+     "year": 2015,
+     "n": 10,
+     "cls": "WIND",
+     "rho_S": -0.131,
+     "rho_w": -0.131
+    },
+    {
+     "episode": 102643,
+     "year": 2016,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": -0.649,
+     "rho_w": -0.649
+    },
+    {
+     "episode": 102649,
+     "year": 2016,
+     "n": 9,
+     "cls": "WIND",
+     "rho_S": -0.276,
+     "rho_w": -0.379
+    },
+    {
+     "episode": 103637,
+     "year": 2016,
+     "n": 8,
+     "cls": "WIND",
+     "rho_S": 0.718,
+     "rho_w": -0.332
+    },
+    {
+     "episode": 103720,
+     "year": 2016,
+     "n": 9,
+     "cls": "WIND",
+     "rho_S": -0.262,
+     "rho_w": 0.483
+    },
+    {
+     "episode": 104272,
+     "year": 2016,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": NaN,
+     "rho_w": NaN
+    },
+    {
+     "episode": 104424,
+     "year": 2016,
+     "n": 11,
+     "cls": "WIND",
+     "rho_S": -0.427,
+     "rho_w": -0.796
+    },
+    {
+     "episode": 105223,
+     "year": 2016,
+     "n": 11,
+     "cls": "WIND",
+     "rho_S": -0.817,
+     "rho_w": -0.63
+    },
+    {
+     "episode": 105339,
+     "year": 2016,
+     "n": 12,
+     "cls": "TC",
+     "rho_S": -0.324,
+     "rho_w": -0.018
+    },
+    {
+     "episode": 105764,
+     "year": 2016,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": -0.527,
+     "rho_w": 0.0
+    },
+    {
+     "episode": 108553,
+     "year": 2016,
+     "n": 15,
+     "cls": "TC",
+     "rho_S": 0.482,
+     "rho_w": 0.293
+    },
+    {
+     "episode": 108576,
+     "year": 2016,
+     "n": 17,
+     "cls": "FLOOD",
+     "rho_S": 0.275,
+     "rho_w": 0.271
+    },
+    {
+     "episode": 112072,
+     "year": 2017,
+     "n": 11,
+     "cls": "WIND",
+     "rho_S": 0.672,
+     "rho_w": 0.643
+    },
+    {
+     "episode": 112357,
+     "year": 2017,
+     "n": 7,
+     "cls": "WIND",
+     "rho_S": -0.529,
+     "rho_w": -0.548
+    },
+    {
+     "episode": 112362,
+     "year": 2017,
+     "n": 13,
+     "cls": "WIND",
+     "rho_S": -0.197,
+     "rho_w": -0.085
+    },
+    {
+     "episode": 112444,
+     "year": 2017,
+     "n": 9,
+     "cls": "WIND",
+     "rho_S": -0.592,
+     "rho_w": -0.541
+    },
+    {
+     "episode": 113432,
+     "year": 2017,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": -0.544,
+     "rho_w": 0.544
+    },
+    {
+     "episode": 114922,
+     "year": 2017,
+     "n": 7,
+     "cls": "WIND",
+     "rho_S": 0.224,
+     "rho_w": 0.056
+    },
+    {
+     "episode": 115553,
+     "year": 2017,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": -0.354,
+     "rho_w": -0.825
+    },
+    {
+     "episode": 117617,
+     "year": 2017,
+     "n": 6,
+     "cls": "WIND",
+     "rho_S": -1.0,
+     "rho_w": -1.0
+    },
+    {
+     "episode": 118236,
+     "year": 2017,
+     "n": 6,
+     "cls": "FLOOD",
+     "rho_S": 0.543,
+     "rho_w": 0.543
+    },
+    {
+     "episode": 118772,
+     "year": 2017,
+     "n": 9,
+     "cls": "TC",
+     "rho_S": 0.083,
+     "rho_w": 0.567
+    },
+    {
+     "episode": 119520,
+     "year": 2017,
+     "n": 32,
+     "cls": "TC",
+     "rho_S": 0.33,
+     "rho_w": 0.156
+    },
+    {
+     "episode": 119912,
+     "year": 2017,
+     "n": 25,
+     "cls": "TC",
+     "rho_S": 0.761,
+     "rho_w": 0.74
+    },
+    {
+     "episode": 119916,
+     "year": 2017,
+     "n": 11,
+     "cls": "TC",
+     "rho_S": -0.529,
+     "rho_w": -0.412
+    },
+    {
+     "episode": 122977,
+     "year": 2018,
+     "n": 6,
+     "cls": "WIND",
+     "rho_S": -0.137,
+     "rho_w": 0.343
+    },
+    {
+     "episode": 123407,
+     "year": 2018,
+     "n": 9,
+     "cls": "WIND",
+     "rho_S": 0.123,
+     "rho_w": -0.217
+    },
+    {
+     "episode": 125383,
+     "year": 2018,
+     "n": 6,
+     "cls": "WIND",
+     "rho_S": -0.463,
+     "rho_w": -0.617
+    },
+    {
+     "episode": 125826,
+     "year": 2018,
+     "n": 8,
+     "cls": "WIND",
+     "rho_S": -0.672,
+     "rho_w": 0.42
+    },
+    {
+     "episode": 126794,
+     "year": 2018,
+     "n": 6,
+     "cls": "WIND",
+     "rho_S": -0.635,
+     "rho_w": 0.889
+    },
+    {
+     "episode": 127752,
+     "year": 2018,
+     "n": 26,
+     "cls": "WIND",
+     "rho_S": -0.291,
+     "rho_w": 0.234
+    },
+    {
+     "episode": 129852,
+     "year": 2018,
+     "n": 9,
+     "cls": "WIND",
+     "rho_S": 0.023,
+     "rho_w": 0.367
+    },
+    {
+     "episode": 130185,
+     "year": 2018,
+     "n": 28,
+     "cls": "TC",
+     "rho_S": 0.798,
+     "rho_w": 0.498
+    },
+    {
+     "episode": 132642,
+     "year": 2019,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": -0.079,
+     "rho_w": 0.605
+    },
+    {
+     "episode": 132921,
+     "year": 2019,
+     "n": 6,
+     "cls": "WIND",
+     "rho_S": 0.548,
+     "rho_w": -0.548
+    },
+    {
+     "episode": 134872,
+     "year": 2019,
+     "n": 23,
+     "cls": "WIND",
+     "rho_S": -0.143,
+     "rho_w": -0.267
+    },
+    {
+     "episode": 134886,
+     "year": 2019,
+     "n": 9,
+     "cls": "WIND",
+     "rho_S": -0.12,
+     "rho_w": 0.2
+    },
+    {
+     "episode": 135329,
+     "year": 2019,
+     "n": 9,
+     "cls": "WIND",
+     "rho_S": -0.637,
+     "rho_w": 0.248
+    },
+    {
+     "episode": 136717,
+     "year": 2019,
+     "n": 7,
+     "cls": "WIND",
+     "rho_S": 0.149,
+     "rho_w": 0.447
+    },
+    {
+     "episode": 144925,
+     "year": 2020,
+     "n": 8,
+     "cls": "WIND",
+     "rho_S": -0.273,
+     "rho_w": 0.323
+    },
+    {
+     "episode": 144988,
+     "year": 2020,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": 0.5,
+     "rho_w": 0.289
+    },
+    {
+     "episode": 147391,
+     "year": 2020,
+     "n": 25,
+     "cls": "WIND",
+     "rho_S": -0.195,
+     "rho_w": -0.191
+    },
+    {
+     "episode": 148509,
+     "year": 2020,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": -0.612,
+     "rho_w": 0.612
+    },
+    {
+     "episode": 149682,
+     "year": 2020,
+     "n": 10,
+     "cls": "WIND",
+     "rho_S": -0.558,
+     "rho_w": -0.349
+    },
+    {
+     "episode": 149683,
+     "year": 2020,
+     "n": 8,
+     "cls": "WIND",
+     "rho_S": -0.378,
+     "rho_w": -0.378
+    },
+    {
+     "episode": 151398,
+     "year": 2020,
+     "n": 14,
+     "cls": "WIND",
+     "rho_S": 0.637,
+     "rho_w": 0.768
+    },
+    {
+     "episode": 151832,
+     "year": 2020,
+     "n": 8,
+     "cls": "WIND",
+     "rho_S": 0.855,
+     "rho_w": 0.771
+    },
+    {
+     "episode": 153671,
+     "year": 2020,
+     "n": 8,
+     "cls": "TC",
+     "rho_S": 0.521,
+     "rho_w": 0.485
+    },
+    {
+     "episode": 153891,
+     "year": 2020,
+     "n": 6,
+     "cls": "WIND",
+     "rho_S": 0.0,
+     "rho_w": -0.984
+    },
+    {
+     "episode": 154936,
+     "year": 2021,
+     "n": 12,
+     "cls": "WIND",
+     "rho_S": -0.425,
+     "rho_w": -0.138
+    },
+    {
+     "episode": 156811,
+     "year": 2021,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": -0.761,
+     "rho_w": -0.761
+    },
+    {
+     "episode": 156913,
+     "year": 2021,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": -0.103,
+     "rho_w": -0.205
+    },
+    {
+     "episode": 157115,
+     "year": 2021,
+     "n": 12,
+     "cls": "WIND",
+     "rho_S": -0.045,
+     "rho_w": -0.313
+    },
+    {
+     "episode": 158908,
+     "year": 2021,
+     "n": 6,
+     "cls": "FLOOD",
+     "rho_S": 0.765,
+     "rho_w": 0.353
+    },
+    {
+     "episode": 160808,
+     "year": 2021,
+     "n": 5,
+     "cls": "TC",
+     "rho_S": 0.0,
+     "rho_w": -0.745
+    },
+    {
+     "episode": 162055,
+     "year": 2021,
+     "n": 9,
+     "cls": "TC",
+     "rho_S": 0.335,
+     "rho_w": -0.659
+    },
+    {
+     "episode": 162251,
+     "year": 2021,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": 0.0,
+     "rho_w": -0.86
+    },
+    {
+     "episode": 162302,
+     "year": 2021,
+     "n": 24,
+     "cls": "FLOOD",
+     "rho_S": 0.536,
+     "rho_w": -0.015
+    },
+    {
+     "episode": 164627,
+     "year": 2022,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": 0.289,
+     "rho_w": 0.289
+    },
+    {
+     "episode": 166498,
+     "year": 2022,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": -0.406,
+     "rho_w": -0.189
+    },
+    {
+     "episode": 167112,
+     "year": 2022,
+     "n": 7,
+     "cls": "FLOOD",
+     "rho_S": -0.56,
+     "rho_w": -0.56
+    },
+    {
+     "episode": 170224,
+     "year": 2022,
+     "n": 8,
+     "cls": "WIND",
+     "rho_S": 0.728,
+     "rho_w": 0.42
+    },
+    {
+     "episode": 171357,
+     "year": 2022,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": 0.968,
+     "rho_w": 0.0
+    },
+    {
+     "episode": 174569,
+     "year": 2022,
+     "n": 8,
+     "cls": "FLOOD",
+     "rho_S": 0.743,
+     "rho_w": -0.216
+    },
+    {
+     "episode": 174632,
+     "year": 2022,
+     "n": 15,
+     "cls": "TC",
+     "rho_S": 0.714,
+     "rho_w": 0.827
+    },
+    {
+     "episode": 176386,
+     "year": 2023,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": 0.363,
+     "rho_w": 0.0
+    },
+    {
+     "episode": 179093,
+     "year": 2023,
+     "n": 6,
+     "cls": "WIND",
+     "rho_S": 0.826,
+     "rho_w": -0.826
+    },
+    {
+     "episode": 179096,
+     "year": 2023,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": -0.86,
+     "rho_w": 0.0
+    },
+    {
+     "episode": 181173,
+     "year": 2023,
+     "n": 7,
+     "cls": "WIND",
+     "rho_S": -0.549,
+     "rho_w": -0.412
+    },
+    {
+     "episode": 181174,
+     "year": 2023,
+     "n": 20,
+     "cls": "WIND",
+     "rho_S": 0.085,
+     "rho_w": 0.055
+    },
+    {
+     "episode": 182998,
+     "year": 2023,
+     "n": 5,
+     "cls": "FLOOD",
+     "rho_S": 0.791,
+     "rho_w": 0.395
+    },
+    {
+     "episode": 182999,
+     "year": 2023,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": -0.363,
+     "rho_w": -0.725
+    },
+    {
+     "episode": 184238,
+     "year": 2023,
+     "n": 10,
+     "cls": "WIND",
+     "rho_S": -0.507,
+     "rho_w": 0.663
+    },
+    {
+     "episode": 184689,
+     "year": 2023,
+     "n": 10,
+     "cls": "TC",
+     "rho_S": 0.875,
+     "rho_w": -0.403
+    },
+    {
+     "episode": 185790,
+     "year": 2023,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": 0.0,
+     "rho_w": 0.0
+    },
+    {
+     "episode": 186653,
+     "year": 2023,
+     "n": 8,
+     "cls": "WIND",
+     "rho_S": -0.255,
+     "rho_w": -0.396
+    },
+    {
+     "episode": 186965,
+     "year": 2024,
+     "n": 37,
+     "cls": "WIND",
+     "rho_S": -0.071,
+     "rho_w": -0.121
+    },
+    {
+     "episode": 186968,
+     "year": 2024,
+     "n": 6,
+     "cls": "WIND",
+     "rho_S": -0.105,
+     "rho_w": 0.105
+    },
+    {
+     "episode": 187097,
+     "year": 2023,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": 0.344,
+     "rho_w": 0.344
+    },
+    {
+     "episode": 190398,
+     "year": 2024,
+     "n": 8,
+     "cls": "FLOOD",
+     "rho_S": 0.503,
+     "rho_w": -0.168
+    },
+    {
+     "episode": 191056,
+     "year": 2024,
+     "n": 6,
+     "cls": "WIND",
+     "rho_S": -0.448,
+     "rho_w": -0.448
+    },
+    {
+     "episode": 191961,
+     "year": 2024,
+     "n": 8,
+     "cls": "WIND",
+     "rho_S": -0.311,
+     "rho_w": 0.584
+    },
+    {
+     "episode": 193050,
+     "year": 2024,
+     "n": 8,
+     "cls": "TC",
+     "rho_S": 0.599,
+     "rho_w": 0.438
+    },
+    {
+     "episode": 193811,
+     "year": 2024,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": -0.791,
+     "rho_w": 0.0
+    },
+    {
+     "episode": 195637,
+     "year": 2024,
+     "n": 12,
+     "cls": "TC",
+     "rho_S": -0.289,
+     "rho_w": 0.607
+    },
+    {
+     "episode": 197213,
+     "year": 2024,
+     "n": 11,
+     "cls": "TC",
+     "rho_S": 0.788,
+     "rho_w": 0.724
+    },
+    {
+     "episode": 1179869,
+     "year": 2004,
+     "n": 5,
+     "cls": "TC",
+     "rho_S": 1.0,
+     "rho_w": 0.5
+    },
+    {
+     "episode": 1179870,
+     "year": 2004,
+     "n": 5,
+     "cls": "TC",
+     "rho_S": 0.2,
+     "rho_w": 0.5
+    },
+    {
+     "episode": 1180472,
+     "year": 2004,
+     "n": 14,
+     "cls": "TC",
+     "rho_S": 0.722,
+     "rho_w": 0.474
+    },
+    {
+     "episode": 1180474,
+     "year": 2004,
+     "n": 6,
+     "cls": "TC",
+     "rho_S": -0.429,
+     "rho_w": -0.429
+    },
+    {
+     "episode": 1180476,
+     "year": 2004,
+     "n": 17,
+     "cls": "TC",
+     "rho_S": 0.183,
+     "rho_w": 0.828
+    },
+    {
+     "episode": 1181033,
+     "year": 2004,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": 0.6,
+     "rho_w": -0.6
+    },
+    {
+     "episode": 1181041,
+     "year": 2004,
+     "n": 5,
+     "cls": "WIND",
+     "rho_S": 0.4,
+     "rho_w": 0.3
+    },
+    {
+     "episode": 1191571,
+     "year": 2005,
+     "n": 5,
+     "cls": "TC",
+     "rho_S": 0.354,
+     "rho_w": 0.0
+    },
+    {
+     "episode": 1195140,
+     "year": 2005,
+     "n": 18,
+     "cls": "TC",
+     "rho_S": -0.201,
+     "rho_w": 0.535
+    },
+    {
+     "episode": 1198354,
+     "year": 2005,
+     "n": 5,
+     "cls": "TC",
+     "rho_S": 0.205,
+     "rho_w": 0.872
+    },
+    {
+     "episode": 1200005,
+     "year": 2005,
+     "n": 5,
+     "cls": "TC",
+     "rho_S": -0.1,
+     "rho_w": 0.1
+    },
+    {
+     "episode": 1213339,
+     "year": 2006,
+     "n": 8,
+     "cls": "TC",
+     "rho_S": 0.089,
+     "rho_w": 0.166
+    }
+   ],
+   "within_episode_median_rho_S": NaN,
+   "within_episode_median_rho_w": NaN
+  }
+ }
+}

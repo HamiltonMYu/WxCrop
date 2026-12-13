@@ -1,0 +1,61 @@
+FLORIDA multi-year parcel agricultural inputs: statewide FSAID × CDL × CSB audit
+
+Local offline audit completed: 67 counties, 19 CDL years, 3,233,058 parcel×year records routed by map date.
+It also includes 3 same-base-year diagnostics, with 3,741,972 comparison records in total.
+
+Scope and meaning:
+- 2008–2025 have a three-source comparison. 2004 has only FSAID/CDL and cannot claim three-source validation.
+- 2005–2007 were not available through the public Florida CDL interface in this retrieval. They stay missing and are not filled with later crops as that year's observation.
+- 2026 is outside this annual CDL comparison, which runs through 2025. 2025 cannot be treated as a 2026 measurement.
+- CSB crop labels come from CDL. Some FSAID labels also come from CDL. The agreement rate is not three independent pieces of evidence and is not a measured accuracy.
+- For older FSAID versions, the crop/boundary proxy year is kept separate from the query year. A cross-year mismatch may reflect crop rotation or land change and does not by itself show that one source is wrong.
+- CDL uses the 30 m annual product provided by this interface. It does not claim the highest resolution available for every year.
+- The coverage denominator is the parcel area of the selected FSAID version, not all real farmland in history. A later boundary cannot automatically recover farmland that disappeared in earlier years. The audit of the parcels included statewide is not the same as full historical agricultural coverage.
+- Actual planting date, maturity, yield, unit value and real loss were not verified.
+- Fallow production status and remotely sensed perennial vegetation cover are kept separate. They are not restored to a production crop and not set to zero loss automatically.
+
+Audit results routed by the existing map dates (80% is a pre-specified engineering screening threshold, not an accuracy):
+year | FSAID base | parcels | CDL valid-area coverage | CSB valid-area coverage | passed three-source crop coverage screen | corresponding area share
+2004 | 2018 | 170,259 | 99.9% | 0.0% | 0 | 0.0%
+2008 | 2018 | 170,259 | 100.0% | 33.2% | 6,905 | 8.8%
+2009 | 2018 | 170,259 | 100.0% | 33.2% | 6,768 | 8.5%
+2010 | 2018 | 170,259 | 100.0% | 33.2% | 7,260 | 9.7%
+2011 | 2018 | 170,259 | 100.0% | 33.2% | 7,622 | 9.0%
+2012 | 2018 | 170,259 | 100.0% | 33.2% | 6,952 | 8.8%
+2013 | 2018 | 170,259 | 100.0% | 33.2% | 7,567 | 9.5%
+2014 | 2018 | 170,259 | 100.0% | 33.2% | 7,838 | 9.2%
+2015 | 2018 | 170,259 | 100.0% | 33.2% | 7,569 | 8.7%
+2016 | 2018 | 170,259 | 100.0% | 32.4% | 7,180 | 8.7%
+2017 | 2018 | 170,259 | 100.0% | 32.4% | 7,628 | 8.9%
+2018 | 2018 | 170,259 | 100.0% | 31.7% | 7,818 | 8.4%
+2019 | 2018 | 170,259 | 100.0% | 31.7% | 8,119 | 8.7%
+2020 | 2018 | 170,259 | 100.0% | 31.7% | 8,182 | 9.2%
+2021 | 2018 | 170,259 | 100.0% | 31.7% | 7,810 | 9.1%
+2022 | 2018 | 170,259 | 100.0% | 31.7% | 7,779 | 9.3%
+2023 | 2022 | 172,112 | 100.0% | 31.7% | 7,497 | 10.7%
+2024 | 2023 | 171,135 | 100.0% | 31.8% | 4,119 | 6.4%
+2025 | 2024 | 165,667 | 100.0% | 32.1% | 4,170 | 6.6%
+
+Same-base-year diagnostics (comparable labels, but still not ground truth):
+year | parcels | parcels with comparable labels | CDL main class mismatch | fallow cover/status mismatch
+2018 | 170,259 | 81,012 | 40,592 | 11,799
+2022 | 172,112 | 85,572 | 35,326 | 15,024
+2023 | 171,135 | 85,596 | 35,403 | 14,540
+2024 | 165,667 | 84,530 | 38,072 | 15,714
+
+Linking to the model:
+Agents/Crop_Input_Quality.py provides load_frozen_audit(year) and filter_inputs(...). Records match uniquely on base_year + year + ALG_ID. Missing data, geometry problems, insufficient coverage, crops that cannot be mapped and unconfirmed fallow status all keep their reasons.
+Historical proxies require an explicit allow_temporal_proxy=True. This is a historical reconstruction choice the user allowed earlier, and the proxy flag stays. CSB cross-year boundaries serve only this retrospective diagnostic and are not used as features or screening conditions in historical forecast backtests.
+Passing the screen means only that crop coverage has support. It does not mean production value or maturity has been verified. The contribution of excluded parcels is missing, not zero, and is not extrapolated to the whole county from the remaining area.
+No old model was retrained, no original crop label was rewritten and no online map data was replaced.
+
+Files: year_summary.csv, year_inventory.csv, crop_crosswalk.csv. audit/ holds per-parcel records and county/crop summaries. complete.json is the completion record.
+Screen sensitivity: all three tiers 60%, 80% and 90% are stored in year_summary.csv and the per-parcel table. The threshold was not chosen from the results.
+Additional quality evidence: official_cdl_class_accuracy.csv holds the official USDA per-crop pixel validation metrics for Florida for 2008–2023, with missing values left empty. These state-level metrics are not used as parcel probabilities. The official metadata for 2024/2025 switched to a national basis, and national accuracy is not used in place of Florida accuracy.
+Some CDL years also use an avocado mask based on FSAID (see source_lineage_notes.json), which further shows that the three sources are not fully independent.
+The latest CDL officially offers 10 m and 30 m products. This round uses the already downloaded 30 m product to control resources and keep a consistent comparison across years. The added benefit of 10 m was not tested.
+Resources: all heavy tasks run serially, with a 3 GiB hard cap on process address space, a single CPU and a 64 MiB GDAL cache. Data are read from public sources, with no new paid model calls.
+Failure records are kept. The original exactextract route was dropped because of memory anomalies and crashes. The new method uses tiled exact pixel intersection, per-parcel area conservation and reusable geometry weights.
+
+Geometry screen note: the overlap and repaired-area flags are conservative engineering checks. Small boundary or coordinate precision differences can also trigger them. A flag does not prove that the whole parcel is wrong. The per-parcel table keeps the continuous overlap area and repaired-area change, and the threshold was not widened based on these results.
+Space overhead note: 30 GiB is the safety margin of free server disk, not a cache this task needs. 3 GiB is the single-process address space cap, not added disk. The original compressed rasters and reusable spatial weights can be reused in later updates. The national temporary extraction directory has been cleaned up.

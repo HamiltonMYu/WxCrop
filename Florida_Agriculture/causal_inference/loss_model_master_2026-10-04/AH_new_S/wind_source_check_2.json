@@ -1,0 +1,129 @@
+{
+ "scale_k_hurdat_over_era5_on_storm_cells": 1.47,
+ "hurdat_priority_pm1": {
+  "rma_storm_spearman": 0.424,
+  "rma_storm_ratio": 0.966,
+  "nass": 0.636,
+  "ufifas_concord": 0.701,
+  "ufifas_by_event": {
+   "Debby": 0.62,
+   "Helene": 0.62,
+   "Ian": 0.71,
+   "Idalia": 0.53,
+   "Milton": 0.8
+  },
+  "TC_auc": 0.979
+ },
+ "hurdat_priority_pm3": {
+  "rma_storm_spearman": 0.41,
+  "rma_storm_ratio": 0.951,
+  "nass": 0.636,
+  "ufifas_concord": 0.701,
+  "ufifas_by_event": {
+   "Debby": 0.62,
+   "Helene": 0.62,
+   "Ian": 0.71,
+   "Idalia": 0.53,
+   "Milton": 0.8
+  },
+  "TC_auc": 0.902
+ },
+ "hurdat_on_storm_days_statewide": {
+  "rma_storm_spearman": 0.424,
+  "rma_storm_ratio": 0.966,
+  "nass": 0.636,
+  "ufifas_concord": 0.701,
+  "ufifas_by_event": {
+   "Debby": 0.62,
+   "Helene": 0.62,
+   "Ian": 0.71,
+   "Idalia": 0.53,
+   "Milton": 0.8
+  },
+  "TC_auc": 0.977
+ },
+ "hurdat_only": {
+  "rma_storm_spearman": 0.394,
+  "rma_storm_ratio": 0.943,
+  "nass": 0.636,
+  "ufifas_concord": 0.701,
+  "ufifas_by_event": {
+   "Debby": 0.62,
+   "Helene": 0.62,
+   "Ian": 0.71,
+   "Idalia": 0.53,
+   "Milton": 0.8
+  },
+  "TC_auc": 0.917
+ },
+ "era5_only": {
+  "rma_storm_spearman": 0.405,
+  "rma_storm_ratio": 0.684,
+  "nass": 0.577,
+  "ufifas_concord": 0.64,
+  "ufifas_by_event": {
+   "Debby": 0.62,
+   "Helene": 0.26,
+   "Ian": 0.69,
+   "Idalia": 0.53,
+   "Milton": 0.72
+  },
+  "TC_auc": 0.952
+ },
+ "max_current": {
+  "rma_storm_spearman": 0.425,
+  "rma_storm_ratio": 1.017,
+  "nass": 0.627,
+  "ufifas_concord": 0.686,
+  "ufifas_by_event": {
+   "Debby": 0.63,
+   "Helene": 0.51,
+   "Ian": 0.71,
+   "Idalia": 0.53,
+   "Milton": 0.8
+  },
+  "TC_auc": 0.98
+ },
+ "mean_where_both": {
+  "rma_storm_spearman": 0.426,
+  "rma_storm_ratio": 0.807,
+  "nass": 0.622,
+  "ufifas_concord": 0.682,
+  "ufifas_by_event": {
+   "Debby": 0.63,
+   "Helene": 0.38,
+   "Ian": 0.73,
+   "Idalia": 0.53,
+   "Milton": 0.79
+  },
+  "TC_auc": 0.977
+ },
+ "era5_scaled_k": {
+  "rma_storm_spearman": 0.403,
+  "rma_storm_ratio": 1.454,
+  "nass": 0.573,
+  "ufifas_concord": 0.643,
+  "ufifas_by_event": {
+   "Debby": 0.63,
+   "Helene": 0.26,
+   "Ian": 0.69,
+   "Idalia": 0.55,
+   "Milton": 0.72
+  },
+  "TC_auc": 0.961
+ },
+ "geo_mean_where_both": {
+  "rma_storm_spearman": 0.424,
+  "rma_storm_ratio": 0.786,
+  "nass": 0.621,
+  "ufifas_concord": 0.681,
+  "ufifas_by_event": {
+   "Debby": 0.63,
+   "Helene": 0.37,
+   "Ian": 0.73,
+   "Idalia": 0.53,
+   "Milton": 0.78
+  },
+  "TC_auc": 0.976
+ }
+}

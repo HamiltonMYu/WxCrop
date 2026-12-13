@@ -1,0 +1,104 @@
+{
+ "r_t": {
+  "multipliers": [
+   "r_t"
+  ],
+  "rma_loyo": {
+   "storm_spearman": 0.396,
+   "ratio": 1.018,
+   "bins": {
+    "[18, 25)": 0.99,
+    "[25, 33)": 1.23,
+    "[33, 42)": 0.82,
+    "[42, 100)": 1.03
+   }
+  },
+  "params": {
+   "w0": 4.73,
+   "gamma": 0.453,
+   "coef": {
+    "r_t": 0.221
+   }
+  },
+  "stormevents_TC_auc_H": 0.979,
+  "ufifas_concord_H": 0.705,
+  "ufifas_by_event_H": {
+   "Debby": 0.62,
+   "Helene": 0.65,
+   "Ian": 0.71,
+   "Idalia": 0.55,
+   "Milton": 0.79
+  },
+  "nass_citrus_S": 0.635
+ },
+ "r_t+h_t": {
+  "multipliers": [
+   "r_t",
+   "h_t"
+  ],
+  "rma_loyo": {
+   "storm_spearman": 0.381,
+   "ratio": 1.006,
+   "bins": {
+    "[18, 25)": 0.98,
+    "[25, 33)": 1.2,
+    "[33, 42)": 0.79,
+    "[42, 100)": 1.04
+   }
+  },
+  "params": {
+   "w0": 4.36,
+   "gamma": 0.58,
+   "coef": {
+    "r_t": 0.036,
+    "h_t": 0.122
+   }
+  },
+  "stormevents_TC_auc_H": 0.977,
+  "ufifas_concord_H": 0.7,
+  "ufifas_by_event_H": {
+   "Debby": 0.59,
+   "Helene": 0.6,
+   "Ian": 0.71,
+   "Idalia": 0.51,
+   "Milton": 0.8
+  },
+  "nass_citrus_S": 0.642
+ },
+ "r_t+h_t+d_t": {
+  "multipliers": [
+   "r_t",
+   "h_t",
+   "d_t"
+  ],
+  "rma_loyo": {
+   "storm_spearman": 0.378,
+   "ratio": 1.003,
+   "bins": {
+    "[18, 25)": 0.97,
+    "[25, 33)": 1.21,
+    "[33, 42)": 0.78,
+    "[42, 100)": 1.04
+   }
+  },
+  "params": {
+   "w0": 4.66,
+   "gamma": 0.507,
+   "coef": {
+    "r_t": 0.025,
+    "h_t": 0.191,
+    "d_t": -0.186
+   }
+  },
+  "stormevents_TC_auc_H": 0.975,
+  "ufifas_concord_H": 0.698,
+  "ufifas_by_event_H": {
+   "Debby": 0.6,
+   "Helene": 0.56,
+   "Ian": 0.7,
+   "Idalia": 0.5,
+   "Milton": 0.78
+  },
+  "nass_citrus_S": 0.637
+ }
+}

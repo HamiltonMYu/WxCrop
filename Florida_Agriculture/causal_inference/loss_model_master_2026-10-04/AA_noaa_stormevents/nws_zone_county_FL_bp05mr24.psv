@@ -1,0 +1,126 @@
+FL|120|JAX|Eastern Hamilton|FL120|Hamilton|12047|E|nn|30.4942|-82.8552
+FL|220|JAX|Western Hamilton|FL220|Hamilton|12047|E|nn|30.5003|-83.1184
+FL|021|JAX|Suwannee|FL021|Suwannee|12121|E|nn|30.1956|-82.9915
+FL|023|JAX|Baker|FL023|Baker|12003|E|ne|30.331|-82.2846
+FL|024|JAX|Inland Nassau|FL024|Nassau|12089|E|ne|30.6095|-81.8085
+FL|030|JAX|Union|FL030|Union|12125|E|nn|30.0439|-82.3714
+FL|031|JAX|Bradford|FL031|Bradford|12007|E|nn|29.9502|-82.1689
+FL|033|JAX|Inland St. Johns|FL033|St. Johns|12109|E|ne|29.8671|-81.4979
+FL|035|JAX|Gilchrist|FL035|Gilchrist|12041|E|nn|29.7259|-82.8005
+FL|038|JAX|Inland Flagler|FL038|Flagler|12035|E|ne|29.4499|-81.3306
+FL|124|JAX|Coastal Nassau|FL124|Nassau|12089|E|ne|30.6095|-81.8085
+FL|125|JAX|Coastal Duval|FL125|Duval|12031|E|ne|30.352|-81.5262
+FL|132|JAX|Eastern Clay|FL132|Clay|12019|E|ne|30.0117|-81.6792
+FL|133|JAX|Coastal St. Johns|FL133|St. Johns|12109|E|ne|29.9525|-81.3629
+FL|136|JAX|Eastern Alachua |FL136|Alachua|12001|E|nn|29.6896|-82.2664
+FL|137|JAX|Eastern Putnam|FL137|Putnam|12107|E|ne|29.5498|-81.612
+FL|138|JAX|Coastal Flagler|FL138|Flagler|12035|E|ne|29.5436|-81.1875
+FL|140|JAX|Eastern Marion |FL140|Marion|12083|E|nn|29.217|-81.7957
+FL|225|JAX|Trout River|FL225|Duval|12031|E|ne|30.4129|-81.7184
+FL|232|JAX|Western Clay|FL232|Clay|12019|E|ne|29.9783|-81.8881
+FL|236|JAX|Western Alachua |FL236|Alachua|12001|E|nn|29.6482|-82.523
+FL|237|JAX|Western Putnam|FL237|Putnam|12107|E|ne|29.6558|-81.8502
+FL|240|JAX|Central Marion |FL240|Marion|12083|E|nn|29.2233|-82.0497
+FL|325|JAX|South Central Duval|FL325|Duval|12031|E|ne|30.2148|-81.6487
+FL|340|JAX|Western Marion |FL340|Marion|12083|E|nn|29.1889|-82.3279
+FL|425|JAX|Western Duval|FL425|Duval|12031|E|ne|30.3364|-81.8388
+FL|076|KEY|Monroe Upper Keys|FL076|Upper Keys in Monroe|12087|E|se|25.1472|-80.4195
+FL|077|KEY|Monroe Middle Keys|FL077|Middle Keys in Monroe|12087|E|se|24.7471|-80.9876
+FL|078|KEY|Monroe Lower Keys|FL078|Lower Keys in Monroe|12087|E||24.6514|-81.5527
+FL|063|MFL|Glades|FL063|Glades|12043|E|ss|26.9605|-81.2397
+FL|066|MFL|Hendry|FL066|Hendry|12051|E|ss|26.5473|-81.1718
+FL|067|MFL|Inland Palm Beach County|FL067|Palm Beach|12099|E|se|26.6172|-80.5109
+FL|068|MFL|Metro Palm Beach County|FL068|Palm Beach|12099|E|se|26.6222|-80.1464
+FL|069|MFL|Coastal Collier County|FL069|Collier|12021|E|sw|26.015|-81.6017
+FL|070|MFL|Inland Collier County|FL070|Collier|12021|E|sw|26.138|-81.293
+FL|071|MFL|Inland Broward County|FL071|Broward|12011|E|se|26.1632|-80.6145
+FL|072|MFL|Metro Broward County|FL072|Broward|12011|E|se|26.1257|-80.2706
+FL|073|MFL|Inland Miami-Dade County|FL073|Miami-Dade|12086|E|se|25.6928|-80.6786
+FL|074|MFL|Metropolitan Miami Dade|FL074|Miami-Dade|12086|E|se|25.7790|-80.3602
+FL|075|MFL|Mainland Monroe|FL075|Mainland Monroe|12087|E|sw|25.5205|-81.0326
+FL|168|MFL|Coastal Palm Beach County|FL168|Palm Beach|12099|E|se|26.7053|-80.0806
+FL|172|MFL|Coastal Broward County|FL172|Broward|12011|E|se|26.1498|-80.1266
+FL|173|MFL|Coastal Miami Dade County|FL173|Miami-Dade|12086|E|se|25.5815|-80.3117
+FL|174|MFL|Far South Miami-Dade County|FL174|Miami-Dade|12086|E|se|25.299|-80.6497
+FL|041|MLB|Inland Volusia County|FL041|Volusia|12127|E|ec|29.0622|-81.2756
+FL|044|MLB|Northern Lake County|FL044|Lake|12069|E|ec|28.9313|-81.6301
+FL|045|MLB|Orange|FL045|Orange|12095|E|ec|28.5148|-81.3238
+FL|046|MLB|Seminole|FL046|Seminole|12117|E|ec|28.717|-81.2362
+FL|053|MLB|Osceola|FL053|Osceola|12097|E|ec|28.0627|-81.1495
+FL|058|MLB|Okeechobee|FL058|Okeechobee|12093|E|ec|27.4283|-80.9015
+FL|141|MLB|Coastal Volusia County|FL141|Volusia|12127|E|ec|29.0562|-80.9907
+FL|144|MLB|Southern Lake County|FL144|Lake|12069|E|ec|28.5634|-81.8061
+FL|154|MLB|Coastal Indian River|FL154|Indian River|12061|E|ec|27.6872|-80.4549
+FL|159|MLB|Coastal St. Lucie|FL159|St. Lucie|12111|E|ec|27.3965|-80.3424
+FL|164|MLB|Coastal Martin|FL164|Martin|12085|E|ec|27.104|-80.2014
+FL|247|MLB|Inland Northern Brevard|FL247|Brevard|12009|E|ec|28.6092|-80.9007
+FL|254|MLB|Inland Indian River|FL254|Indian River|12061|E|ec|27.6955|-80.6904
+FL|259|MLB|Inland St. Lucie|FL259|St. Lucie|12111|E|ec|27.3694|-80.5329
+FL|264|MLB|Inland Martin|FL264|Martin|12085|E|ec|27.0779|-80.4514
+FL|347|MLB|Mainland Northern Brevard|FL347|Brevard|12009|E|ec|28.5862|-80.8265
+FL|447|MLB|Northern Brevard Barrier Islands|FL447|Brevard|12009|E|ec|28.5687|-80.6731
+FL|547|MLB|Inland Southern Brevard|FL547|Brevard|12009|E|ec|28.0506|-80.7634
+FL|647|MLB|Mainland Southern Brevard|FL647|Brevard|12009|E|ec|28.0939|-80.6434
+FL|747|MLB|Southern Brevard Barrier Islands|FL747|Brevard|12009|E|ec|28.235|-80.6167
+FL|201|MOB|Escambia Inland|FL201|Escambia|12033|C|nw|30.8725|-87.4324
+FL|202|MOB|Escambia Coastal|FL202|Escambia|12033|C|nw|30.51|-87.3166
+FL|203|MOB|Santa Rosa Inland|FL203|Santa Rosa|12113|C|nw|30.8503|-87.036
+FL|204|MOB|Santa Rosa Coastal|FL204|Santa Rosa|12113|C|nw|30.5786|-86.9928
+FL|205|MOB|Okaloosa Inland|FL205|Okaloosa|12091|C|nw|30.8517|-86.5894
+FL|206|MOB|Okaloosa Coastal|FL206|Okaloosa|12091|C|nw|30.563|-86.6034
+FL|007|TAE|North Walton|FL007|Walton|12131|C|pa|30.8499|-86.2133
+FL|008|TAE|Central Walton|FL008|Walton|12131|C|pa|30.5928|-86.1117
+FL|009|TAE|Holmes|FL009|Holmes|12059|C|pa|30.8679|-85.8143
+FL|010|TAE|Washington|FL010|Washington|12133|C|pa|30.6107|-85.6653
+FL|011|TAE|Jackson|FL011|Jackson|12063|C|pa|30.78|-84.9213
+FL|011|TAE|Jackson|FL011|Jackson|12063|C|pa|30.7956|-85.2194
+FL|012|TAE|Inland Bay|FL012|Bay|12005|C|pa|30.366|-85.5408
+FL|013|TAE|Calhoun|FL013|Calhoun|12013|C|pa|30.4061|-85.1972
+FL|014|TAE|Inland Gulf|FL014|Gulf|12045|CE|pa|29.9507|-85.1548
+FL|014|TAE|Inland Gulf|FL014|Gulf|12045|CE|pa|30.0103|-85.211
+FL|015|TAE|Inland Franklin|FL015|Franklin|12037|E|bb|29.9462|-84.8653
+FL|016|TAE|Gadsden|FL016|Gadsden|12039|E|bb|30.5795|-84.6137
+FL|017|TAE|Leon|FL017|Leon|12073|E|bb|30.4581|-84.2779
+FL|018|TAE|Inland Jefferson|FL018|Jefferson|12065|E|bb|30.4578|-83.8865
+FL|019|TAE|Madison|FL019|Madison|12079|E|bb|30.4442|-83.47
+FL|026|TAE|Liberty|FL026|Liberty|12077|E|bb|30.2414|-84.8829
+FL|027|TAE|Inland Wakulla|FL027|Wakulla|12129|E|bb|30.2017|-84.4474
+FL|028|TAE|Inland Taylor|FL028|Taylor|12123|E|bb|30.0954|-83.5767
+FL|029|TAE|Lafayette|FL029|Lafayette|12067|E|bb|29.9855|-83.1811
+FL|034|TAE|Inland Dixie|FL034|Dixie|12029|E|bb|29.6711|-83.1235
+FL|108|TAE|South Walton|FL108|Walton|12131|C|pa|30.4183|-86.171
+FL|108|TAE|South Walton|FL108|Walton|12131|C|pa|30.4183|-86.171
+FL|112|TAE|Coastal Bay|FL112|Bay|12005|E|pa|30.2213|-85.6654
+FL|114|TAE|Coastal Gulf|FL114|Gulf|12045|CE|pa|29.8173|-85.2726
+FL|115|TAE|Coastal Franklin|FL115|Franklin|12037|E|bb|29.8382|-84.7899
+FL|118|TAE|Coastal Jefferson|FL118|Jefferson|12065|E|bb|30.1477|-84.0221
+FL|127|TAE|Coastal Wakulla|FL127|Wakulla|12129|E|bb|30.0968|-84.3009
+FL|128|TAE|Coastal Taylor|FL128|Taylor|12123|E|bb|29.9259|-83.6703
+FL|134|TAE|Coastal Dixie|FL134|Dixie|12029|E|bb|29.4924|-83.2251
+FL|043|TBW|Sumter|FL043|Sumter|12119|E|cc|28.7046|-82.081
+FL|050|TBW|Pinellas|FL050|Pinellas|12103|E|wc|27.9283|-82.7219
+FL|052|TBW|Polk|FL052|Polk|12105|E|cc|27.9489|-81.6978
+FL|056|TBW|Hardee|FL056|Hardee|12049|E|cc|27.4927|-81.8099
+FL|057|TBW|Highlands|FL057|Highlands|12055|E|sc|27.3434|-81.3409
+FL|061|TBW|De Soto|FL061|DeSoto|12027|E|sc|27.1863|-81.8093
+FL|139|TBW|Coastal Levy|FL139|Levy|12075|E|nn|29.3216|-82.7385
+FL|142|TBW|Coastal Citrus|FL142|Citrus|12017|E|wc|28.8507|-82.4673
+FL|148|TBW|Coastal Hernando|FL148|Hernando|12053|E|wc|28.5528|-82.4209
+FL|149|TBW|Inland Pasco|FL149|Pasco|12101|E|wc|28.3093|-82.3912
+FL|151|TBW|Coastal Hillsborough|FL151|Hillsborough|12057|E|wc|27.9291|-82.4769
+FL|155|TBW|Coastal Manatee|FL155|Manatee|12081|E|wc|27.4713|-82.2978
+FL|160|TBW|Coastal Sarasota|FL160|Sarasota|12115|E|wc|27.1806|-82.3219
+FL|162|TBW|Coastal Charlotte|FL162|Charlotte|12015|E|sw|26.9118|-82.1135
+FL|165|TBW|Coastal Lee|FL165|Lee|12071|E|sw|26.6135|-81.8902
+FL|239|TBW|Inland Levy|FL239|Levy|12075|E|nn|29.3216|-82.7385
+FL|242|TBW|inland Citrus|FL242|Citrus|12017|E|wc|28.8507|-82.4673
+FL|248|TBW|Inland Hernando|FL248|Hernando|12053|E|wc|28.5528|-82.4209
+FL|249|TBW|Coastal Pasco|FL249|Pasco|12101|E|wc|28.3093|-82.3912
+FL|251|TBW|Inland Hillsborough|FL251|Hillsborough|12057|E|wc|27.9311|-82.2469
+FL|255|TBW|Inland Manatee|FL255|Manatee|12081|E|wc|27.4713|-82.2978
+FL|260|TBW|Inland Sarasota|FL260|Sarasota|12115|E|wc|27.1806|-82.3219
+FL|262|TBW|Inland Charlotte|FL262|Charlotte|12015|E|sw|26.9037|-81.7547
+FL|265|TBW|Inland Lee|FL265|Lee|12071|E|sw|26.5785|-81.8208
+FL|322|JAX|Northern Columbia|FL322|Columbia|12023|E|nn|30.4143|-82.5870
+FL|422|JAX|Southeastern Columbia|FL422|Columbia|12023|E|nn|30.1473|-82.5731
+FL|522|JAX|Southwestern Columbia|FL522|Columbia|12023|E|nn|30.0264|-82.7012

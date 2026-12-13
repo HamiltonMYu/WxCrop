@@ -1,0 +1,1795 @@
+{
+ "policy": "policy_v2.json",
+ "n_dates": 155,
+ "n_counties": 67,
+ "groups": [
+  "citrus",
+  "cotton",
+  "grain_oilseed",
+  "other_fruit",
+  "peanut",
+  "sugarcane",
+  "tobacco",
+  "vegetable"
+ ],
+ "checks": {
+  "dz_ref": 0.0,
+  "dz_nbm": 0.0,
+  "dz_persist": 0.0,
+  "S_ref_vs_table": 2.0182e-08,
+  "S_ref_vs_table_worst_date": "2023-08-09",
+  "S_ref_vs_table_mean_abs": 1.195e-09
+ },
+ "by_lead": {
+  "1": {
+   "nbm_fill": {
+    "v1_index": {
+     "dz_MAE": 0.0022,
+     "dz_bias": -0.0005,
+     "dz_MAE_ref_tier_ge2": 0.0029,
+     "spearman_by_date": {
+      "median": 1.0,
+      "q25": 1.0,
+      "q75": 1.0,
+      "n_dates": 155,
+      "dates_skipped_constant": 0
+     },
+     "tier_all": {
+      "n": 10385,
+      "same_tier": 0.999,
+      "under": 0.001,
+      "over": 0.001,
+      "ci95_same_tier": [
+       0.998,
+       0.999
+      ]
+     },
+     "tier_ref_ge2": {
+      "n": 1956,
+      "same_tier": 0.994,
+      "under": 0.005,
+      "over": 0.002,
+      "ci95_same_tier": [
+       0.99,
+       0.997
+      ]
+     },
+     "share_ref_tier_ge2": 0.188
+    },
+    "tiers": {
+     "n_county_dates": 10385,
+     "frequency": {
+      "elevated": {
+       "n_source": 1953,
+       "n_reference": 1956,
+       "ratio": 0.998,
+       "ratio_ci95": [
+        0.995,
+        1.002
+       ],
+       "bootstrap_dropped": 0
+      },
+      "likely": {
+       "n_source": 674,
+       "n_reference": 675,
+       "ratio": 0.999,
+       "ratio_ci95": [
+        0.992,
+        1.005
+       ],
+       "bootstrap_dropped": 0
+      },
+      "severe": {
+       "n_source": 27,
+       "n_reference": 26,
+       "ratio": 1.038,
+       "ratio_ci95": [
+        1.0,
+        1.133
+       ],
+       "bootstrap_dropped": 0
+      }
+     },
+     "county_date_elevated": {
+      "hits": 1950,
+      "misses": 6,
+      "false_alarms": 3,
+      "POD": 0.997,
+      "FAR": 0.002,
+      "CSI": 0.995,
+      "CSI_ci95": [
+       0.992,
+       0.998
+      ]
+     },
+     "state_level": {
+      "n_dates": 155,
+      "elevated": {
+       "hits": 102,
+       "misses": 0,
+       "false_alarms": 0,
+       "correct_negatives": 53
+      },
+      "likely": {
+       "hits": 75,
+       "misses": 0,
+       "false_alarms": 0,
+       "correct_negatives": 80
+      },
+      "severe": {
+       "hits": 8,
+       "misses": 0,
+       "false_alarms": 0,
+       "correct_negatives": 147
+      },
+      "top_tier_same_share": 1.0,
+      "top_tier_reached_share": 1.0
+     },
+     "union_at_or_above_elevated": {
+      "n": 1959,
+      "same_tier": 0.992,
+      "within_one_tier": 1.0,
+      "under": 0.005,
+      "over": 0.003
+     }
+    },
+    "loss": {
+     "loss_ratio_liability_weighted": 0.9998,
+     "loss_ratio_unweighted_all_pairs": 0.9994,
+     "loss_ratio_ci95": [
+      0.9991,
+      1.0004
+     ],
+     "loss_ratio_by_group": {
+      "citrus": 0.9996,
+      "cotton": 0.9998,
+      "grain_oilseed": 0.9999,
+      "other_fruit": 0.9998,
+      "peanut": 0.9998,
+      "sugarcane": 0.9992,
+      "tobacco": 0.9999,
+      "vegetable": 1.0
+     },
+     "spearman_by_date_insured_pairs": {
+      "median": 1.0,
+      "q25": 0.9998,
+      "q75": 1.0,
+      "min": 0.8894,
+      "n_dates": 136,
+      "dates_skipped_constant": 19,
+      "min_date": "2021-04-01",
+      "n_dates_below_0.95": 1,
+      "dates_below_0.95": [
+       "2021-04-01"
+      ]
+     },
+     "spearman_by_date_all_pairs": {
+      "median": 1.0,
+      "q25": 1.0,
+      "q75": 1.0,
+      "min": 0.9331,
+      "n_dates": 155,
+      "dates_skipped_constant": 0
+     },
+     "change_pp": {
+      "liability_weighted_mean_abs": 0.0091,
+      "liability_weighted_mean_signed": -0.0006,
+      "p99_abs_insured_pairs": 0.501,
+      "max_abs_insured_pairs": 3.729,
+      "reference_liability_weighted_mean_S_pct": 3.281,
+      "n_insured_pair_dates": 13844
+     }
+    }
+   },
+   "persistence": {
+    "v1_index": {
+     "dz_MAE": 0.0151,
+     "dz_bias": -0.0119,
+     "dz_MAE_ref_tier_ge2": 0.0089,
+     "spearman_by_date": {
+      "median": 1.0,
+      "q25": 0.998,
+      "q75": 1.0,
+      "n_dates": 150,
+      "dates_skipped_constant": 5
+     },
+     "tier_all": {
+      "n": 10385,
+      "same_tier": 0.996,
+      "under": 0.003,
+      "over": 0.001,
+      "ci95_same_tier": [
+       0.994,
+       0.997
+      ]
+     },
+     "tier_ref_ge2": {
+      "n": 1956,
+      "same_tier": 0.982,
+      "under": 0.016,
+      "over": 0.003,
+      "ci95_same_tier": [
+       0.973,
+       0.989
+      ]
+     },
+     "share_ref_tier_ge2": 0.188
+    },
+    "tiers": {
+     "n_county_dates": 10385,
+     "frequency": {
+      "elevated": {
+       "n_source": 1941,
+       "n_reference": 1956,
+       "ratio": 0.992,
+       "ratio_ci95": [
+        0.984,
+        0.999
+       ],
+       "bootstrap_dropped": 0
+      },
+      "likely": {
+       "n_source": 672,
+       "n_reference": 675,
+       "ratio": 0.996,
+       "ratio_ci95": [
+        0.985,
+        1.008
+       ],
+       "bootstrap_dropped": 0
+      },
+      "severe": {
+       "n_source": 26,
+       "n_reference": 26,
+       "ratio": 1.0,
+       "ratio_ci95": [
+        1.0,
+        1.0
+       ],
+       "bootstrap_dropped": 1
+      }
+     },
+     "county_date_elevated": {
+      "hits": 1933,
+      "misses": 23,
+      "false_alarms": 8,
+      "POD": 0.988,
+      "FAR": 0.004,
+      "CSI": 0.984,
+      "CSI_ci95": [
+       0.976,
+       0.991
+      ]
+     },
+     "state_level": {
+      "n_dates": 155,
+      "elevated": {
+       "hits": 101,
+       "misses": 1,
+       "false_alarms": 2,
+       "correct_negatives": 51
+      },
+      "likely": {
+       "hits": 75,
+       "misses": 0,
+       "false_alarms": 0,
+       "correct_negatives": 80
+      },
+      "severe": {
+       "hits": 8,
+       "misses": 0,
+       "false_alarms": 0,
+       "correct_negatives": 147
+      },
+      "top_tier_same_share": 0.981,
+      "top_tier_reached_share": 0.994
+     },
+     "union_at_or_above_elevated": {
+      "n": 1964,
+      "same_tier": 0.978,
+      "within_one_tier": 1.0,
+      "under": 0.016,
+      "over": 0.007
+     }
+    },
+    "loss": {
+     "loss_ratio_liability_weighted": 0.9816,
+     "loss_ratio_unweighted_all_pairs": 0.9852,
+     "loss_ratio_ci95": [
+      0.9653,
+      0.9925
+     ],
+     "loss_ratio_by_group": {
+      "citrus": 0.9783,
+      "cotton": 0.9832,
+      "grain_oilseed": 0.9848,
+      "other_fruit": 0.9812,
+      "peanut": 0.9827,
+      "sugarcane": 0.9761,
+      "tobacco": 0.988,
+      "vegetable": 0.9786
+     },
+     "spearman_by_date_insured_pairs": {
+      "median": 0.9998,
+      "q25": 0.999,
+      "q75": 1.0,
+      "min": 0.9419,
+      "n_dates": 131,
+      "dates_skipped_constant": 24,
+      "min_date": "2021-05-26",
+      "n_dates_below_0.95": 2,
+      "dates_below_0.95": [
+       "2021-05-26",
+       "2022-06-05"
+      ]
+     },
+     "spearman_by_date_all_pairs": {
+      "median": 0.9999,
+      "q25": 0.9996,
+      "q75": 1.0,
+      "min": 0.9623,
+      "n_dates": 150,
+      "dates_skipped_constant": 5
+     },
+     "change_pp": {
+      "liability_weighted_mean_abs": 0.0669,
+      "liability_weighted_mean_signed": -0.0604,
+      "p99_abs_insured_pairs": 2.89,
+      "max_abs_insured_pairs": 8.924,
+      "reference_liability_weighted_mean_S_pct": 3.281,
+      "n_insured_pair_dates": 13844
+     }
+    }
+   }
+  },
+  "3": {
+   "nbm_fill": {
+    "v1_index": {
+     "dz_MAE": 0.0065,
+     "dz_bias": 0.0006,
+     "dz_MAE_ref_tier_ge2": 0.0087,
+     "spearman_by_date": {
+      "median": 1.0,
+      "q25": 0.998,
+      "q75": 1.0,
+      "n_dates": 155,
+      "dates_skipped_constant": 0
+     },
+     "tier_all": {
+      "n": 10385,
+      "same_tier": 0.994,
+      "under": 0.003,
+      "over": 0.003,
+      "ci95_same_tier": [
+       0.992,
+       0.996
+      ]
+     },
+     "tier_ref_ge2": {
+      "n": 1956,
+      "same_tier": 0.979,
+      "under": 0.015,
+      "over": 0.006,
+      "ci95_same_tier": [
+       0.97,
+       0.987
+      ]
+     },
+     "share_ref_tier_ge2": 0.188
+    },
+    "tiers": {
+     "n_county_dates": 10385,
+     "frequency": {
+      "elevated": {
+       "n_source": 1953,
+       "n_reference": 1956,
+       "ratio": 0.998,
+       "ratio_ci95": [
+        0.991,
+        1.005
+       ],
+       "bootstrap_dropped": 0
+      },
+      "likely": {
+       "n_source": 674,
+       "n_reference": 675,
+       "ratio": 0.999,
+       "ratio_ci95": [
+        0.984,
+        1.013
+       ],
+       "bootstrap_dropped": 0
+      },
+      "severe": {
+       "n_source": 28,
+       "n_reference": 26,
+       "ratio": 1.077,
+       "ratio_ci95": [
+        1.0,
+        1.296
+       ],
+       "bootstrap_dropped": 0
+      }
+     },
+     "county_date_elevated": {
+      "hits": 1936,
+      "misses": 20,
+      "false_alarms": 17,
+      "POD": 0.99,
+      "FAR": 0.009,
+      "CSI": 0.981,
+      "CSI_ci95": [
+       0.972,
+       0.989
+      ]
+     },
+     "state_level": {
+      "n_dates": 155,
+      "elevated": {
+       "hits": 101,
+       "misses": 1,
+       "false_alarms": 0,
+       "correct_negatives": 53
+      },
+      "likely": {
+       "hits": 75,
+       "misses": 0,
+       "false_alarms": 0,
+       "correct_negatives": 80
+      },
+      "severe": {
+       "hits": 8,
+       "misses": 0,
+       "false_alarms": 0,
+       "correct_negatives": 147
+      },
+      "top_tier_same_share": 0.994,
+      "top_tier_reached_share": 0.994
+     },
+     "union_at_or_above_elevated": {
+      "n": 1973,
+      "same_tier": 0.971,
+      "within_one_tier": 1.0,
+      "under": 0.015,
+      "over": 0.014
+     }
+    },
+    "loss": {
+     "loss_ratio_liability_weighted": 1.0023,
+     "loss_ratio_unweighted_all_pairs": 1.0008,
+     "loss_ratio_ci95": [
+      1.0003,
+      1.0044
+     ],
+     "loss_ratio_by_group": {
+      "citrus": 1.0007,
+      "cotton": 1.004,
+      "grain_oilseed": 1.0021,
+      "other_fruit": 1.0016,
+      "peanut": 1.0031,
+      "sugarcane": 0.9994,
+      "tobacco": 1.0016,
+      "vegetable": 1.0003
+     },
+     "spearman_by_date_insured_pairs": {
+      "median": 0.9998,
+      "q25": 0.9992,
+      "q75": 1.0,
+      "min": 0.9216,
+      "n_dates": 136,
+      "dates_skipped_constant": 19,
+      "min_date": "2021-04-01",
+      "n_dates_below_0.95": 1,
+      "dates_below_0.95": [
+       "2021-04-01"
+      ]
+     },
+     "spearman_by_date_all_pairs": {
+      "median": 0.9999,
+      "q25": 0.9996,
+      "q75": 1.0,
+      "min": 0.933,
+      "n_dates": 155,
+      "dates_skipped_constant": 0
+     },
+     "change_pp": {
+      "liability_weighted_mean_abs": 0.0239,
+      "liability_weighted_mean_signed": 0.0074,
+      "p99_abs_insured_pairs": 1.22,
+      "max_abs_insured_pairs": 8.033,
+      "reference_liability_weighted_mean_S_pct": 3.281,
+      "n_insured_pair_dates": 13844
+     }
+    }
+   },
+   "persistence": {
+    "v1_index": {
+     "dz_MAE": 0.0277,
+     "dz_bias": -0.0194,
+     "dz_MAE_ref_tier_ge2": 0.0303,
+     "spearman_by_date": {
+      "median": 0.998,
+      "q25": 0.992,
+      "q75": 0.999,
+      "n_dates": 150,
+      "dates_skipped_constant": 5
+     },
+     "tier_all": {
+      "n": 10385,
+      "same_tier": 0.986,
+      "under": 0.011,
+      "over": 0.003,
+      "ci95_same_tier": [
+       0.981,
+       0.99
+      ]
+     },
+     "tier_ref_ge2": {
+      "n": 1956,
+      "same_tier": 0.936,
+      "under": 0.059,
+      "over": 0.005,
+      "ci95_same_tier": [
+       0.911,
+       0.954
+      ]
+     },
+     "share_ref_tier_ge2": 0.188
+    },
+    "tiers": {
+     "n_county_dates": 10385,
+     "frequency": {
+      "elevated": {
+       "n_source": 1891,
+       "n_reference": 1956,
+       "ratio": 0.967,
+       "ratio_ci95": [
+        0.949,
+        0.983
+       ],
+       "bootstrap_dropped": 0
+      },
+      "likely": {
+       "n_source": 653,
+       "n_reference": 675,
+       "ratio": 0.967,
+       "ratio_ci95": [
+        0.937,
+        0.993
+       ],
+       "bootstrap_dropped": 0
+      },
+      "severe": {
+       "n_source": 23,
+       "n_reference": 26,
+       "ratio": 0.885,
+       "ratio_ci95": [
+        0.643,
+        1.0
+       ],
+       "bootstrap_dropped": 0
+      }
+     },
+     "county_date_elevated": {
+      "hits": 1873,
+      "misses": 83,
+      "false_alarms": 18,
+      "POD": 0.958,
+      "FAR": 0.01,
+      "CSI": 0.949,
+      "CSI_ci95": [
+       0.933,
+       0.965
+      ]
+     },
+     "state_level": {
+      "n_dates": 155,
+      "elevated": {
+       "hits": 101,
+       "misses": 1,
+       "false_alarms": 2,
+       "correct_negatives": 51
+      },
+      "likely": {
+       "hits": 75,
+       "misses": 0,
+       "false_alarms": 1,
+       "correct_negatives": 79
+      },
+      "severe": {
+       "hits": 7,
+       "misses": 1,
+       "false_alarms": 0,
+       "correct_negatives": 147
+      },
+      "top_tier_same_share": 0.968,
+      "top_tier_reached_share": 0.987
+     },
+     "union_at_or_above_elevated": {
+      "n": 1974,
+      "same_tier": 0.927,
+      "within_one_tier": 0.999,
+      "under": 0.059,
+      "over": 0.014
+     }
+    },
+    "loss": {
+     "loss_ratio_liability_weighted": 0.9671,
+     "loss_ratio_unweighted_all_pairs": 0.9727,
+     "loss_ratio_ci95": [
+      0.9494,
+      0.9817
+     ],
+     "loss_ratio_by_group": {
+      "citrus": 0.9731,
+      "cotton": 0.9564,
+      "grain_oilseed": 0.9722,
+      "other_fruit": 0.9746,
+      "peanut": 0.964,
+      "sugarcane": 0.9696,
+      "tobacco": 0.9799,
+      "vegetable": 0.9762
+     },
+     "spearman_by_date_insured_pairs": {
+      "median": 0.999,
+      "q25": 0.995,
+      "q75": 0.9998,
+      "min": 0.7416,
+      "n_dates": 131,
+      "dates_skipped_constant": 24,
+      "min_date": "2021-04-16",
+      "n_dates_below_0.95": 11,
+      "dates_below_0.95": [
+       "2021-04-06",
+       "2021-04-16",
+       "2021-05-26",
+       "2022-06-05",
+       "2022-06-25",
+       "2023-04-21",
+       "2023-08-14",
+       "2024-04-16",
+       "2024-04-21",
+       "2024-04-26",
+       "2024-08-24"
+      ]
+     },
+     "spearman_by_date_all_pairs": {
+      "median": 0.9995,
+      "q25": 0.9969,
+      "q75": 0.9999,
+      "min": 0.8287,
+      "n_dates": 150,
+      "dates_skipped_constant": 5
+     },
+     "change_pp": {
+      "liability_weighted_mean_abs": 0.1239,
+      "liability_weighted_mean_signed": -0.108,
+      "p99_abs_insured_pairs": 4.777,
+      "max_abs_insured_pairs": 14.023,
+      "reference_liability_weighted_mean_S_pct": 3.281,
+      "n_insured_pair_dates": 13844
+     }
+    }
+   }
+  },
+  "5": {
+   "nbm_fill": {
+    "v1_index": {
+     "dz_MAE": 0.0136,
+     "dz_bias": 0.0031,
+     "dz_MAE_ref_tier_ge2": 0.0182,
+     "spearman_by_date": {
+      "median": 0.999,
+      "q25": 0.995,
+      "q75": 1.0,
+      "n_dates": 155,
+      "dates_skipped_constant": 0
+     },
+     "tier_all": {
+      "n": 10385,
+      "same_tier": 0.989,
+      "under": 0.004,
+      "over": 0.007,
+      "ci95_same_tier": [
+       0.986,
+       0.992
+      ]
+     },
+     "tier_ref_ge2": {
+      "n": 1956,
+      "same_tier": 0.965,
+      "under": 0.022,
+      "over": 0.013,
+      "ci95_same_tier": [
+       0.953,
+       0.975
+      ]
+     },
+     "share_ref_tier_ge2": 0.188
+    },
+    "tiers": {
+     "n_county_dates": 10385,
+     "frequency": {
+      "elevated": {
+       "n_source": 1969,
+       "n_reference": 1956,
+       "ratio": 1.007,
+       "ratio_ci95": [
+        0.995,
+        1.02
+       ],
+       "bootstrap_dropped": 0
+      },
+      "likely": {
+       "n_source": 687,
+       "n_reference": 675,
+       "ratio": 1.018,
+       "ratio_ci95": [
+        0.999,
+        1.037
+       ],
+       "bootstrap_dropped": 0
+      },
+      "severe": {
+       "n_source": 30,
+       "n_reference": 26,
+       "ratio": 1.154,
+       "ratio_ci95": [
+        1.0,
+        1.303
+       ],
+       "bootstrap_dropped": 0
+      }
+     },
+     "county_date_elevated": {
+      "hits": 1923,
+      "misses": 33,
+      "false_alarms": 46,
+      "POD": 0.983,
+      "FAR": 0.023,
+      "CSI": 0.961,
+      "CSI_ci95": [
+       0.949,
+       0.972
+      ]
+     },
+     "state_level": {
+      "n_dates": 155,
+      "elevated": {
+       "hits": 101,
+       "misses": 1,
+       "false_alarms": 3,
+       "correct_negatives": 50
+      },
+      "likely": {
+       "hits": 75,
+       "misses": 0,
+       "false_alarms": 1,
+       "correct_negatives": 79
+      },
+      "severe": {
+       "hits": 8,
+       "misses": 0,
+       "false_alarms": 0,
+       "correct_negatives": 147
+      },
+      "top_tier_same_share": 0.968,
+      "top_tier_reached_share": 0.994
+     },
+     "union_at_or_above_elevated": {
+      "n": 2002,
+      "same_tier": 0.943,
+      "within_one_tier": 1.0,
+      "under": 0.021,
+      "over": 0.036
+     }
+    },
+    "loss": {
+     "loss_ratio_liability_weighted": 1.005,
+     "loss_ratio_unweighted_all_pairs": 1.0035,
+     "loss_ratio_ci95": [
+      1.0016,
+      1.0081
+     ],
+     "loss_ratio_by_group": {
+      "citrus": 1.0024,
+      "cotton": 1.0069,
+      "grain_oilseed": 1.0065,
+      "other_fruit": 1.0046,
+      "peanut": 1.0061,
+      "sugarcane": 0.9998,
+      "tobacco": 1.0063,
+      "vegetable": 1.0021
+     },
+     "spearman_by_date_insured_pairs": {
+      "median": 0.9995,
+      "q25": 0.9967,
+      "q75": 0.9999,
+      "min": 0.9161,
+      "n_dates": 136,
+      "dates_skipped_constant": 19,
+      "min_date": "2021-04-01",
+      "n_dates_below_0.95": 2,
+      "dates_below_0.95": [
+       "2021-04-01",
+       "2022-04-21"
+      ]
+     },
+     "spearman_by_date_all_pairs": {
+      "median": 0.9997,
+      "q25": 0.9986,
+      "q75": 0.9999,
+      "min": 0.9189,
+      "n_dates": 155,
+      "dates_skipped_constant": 0
+     },
+     "change_pp": {
+      "liability_weighted_mean_abs": 0.046,
+      "liability_weighted_mean_signed": 0.0164,
+      "p99_abs_insured_pairs": 1.804,
+      "max_abs_insured_pairs": 8.038,
+      "reference_liability_weighted_mean_S_pct": 3.281,
+      "n_insured_pair_dates": 13844
+     }
+    }
+   },
+   "persistence": {
+    "v1_index": {
+     "dz_MAE": 0.0574,
+     "dz_bias": -0.0444,
+     "dz_MAE_ref_tier_ge2": 0.0854,
+     "spearman_by_date": {
+      "median": 0.994,
+      "q25": 0.979,
+      "q75": 0.999,
+      "n_dates": 150,
+      "dates_skipped_constant": 5
+     },
+     "tier_all": {
+      "n": 10385,
+      "same_tier": 0.973,
+      "under": 0.024,
+      "over": 0.003,
+      "ci95_same_tier": [
+       0.964,
+       0.981
+      ]
+     },
+     "tier_ref_ge2": {
+      "n": 1956,
+      "same_tier": 0.868,
+      "under": 0.126,
+      "over": 0.007,
+      "ci95_same_tier": [
+       0.825,
+       0.906
+      ]
+     },
+     "share_ref_tier_ge2": 0.188
+    },
+    "tiers": {
+     "n_county_dates": 10385,
+     "frequency": {
+      "elevated": {
+       "n_source": 1789,
+       "n_reference": 1956,
+       "ratio": 0.915,
+       "ratio_ci95": [
+        0.873,
+        0.952
+       ],
+       "bootstrap_dropped": 0
+      },
+      "likely": {
+       "n_source": 615,
+       "n_reference": 675,
+       "ratio": 0.911,
+       "ratio_ci95": [
+        0.858,
+        0.958
+       ],
+       "bootstrap_dropped": 0
+      },
+      "severe": {
+       "n_source": 22,
+       "n_reference": 26,
+       "ratio": 0.846,
+       "ratio_ci95": [
+        0.608,
+        1.0
+       ],
+       "bootstrap_dropped": 0
+      }
+     },
+     "county_date_elevated": {
+      "hits": 1767,
+      "misses": 189,
+      "false_alarms": 22,
+      "POD": 0.903,
+      "FAR": 0.012,
+      "CSI": 0.893,
+      "CSI_ci95": [
+       0.852,
+       0.929
+      ]
+     },
+     "state_level": {
+      "n_dates": 155,
+      "elevated": {
+       "hits": 94,
+       "misses": 8,
+       "false_alarms": 3,
+       "correct_negatives": 50
+      },
+      "likely": {
+       "hits": 69,
+       "misses": 6,
+       "false_alarms": 1,
+       "correct_negatives": 79
+      },
+      "severe": {
+       "hits": 7,
+       "misses": 1,
+       "false_alarms": 0,
+       "correct_negatives": 147
+      },
+      "top_tier_same_share": 0.89,
+      "top_tier_reached_share": 0.916
+     },
+     "union_at_or_above_elevated": {
+      "n": 1978,
+      "same_tier": 0.858,
+      "within_one_tier": 0.99,
+      "under": 0.124,
+      "over": 0.018
+     }
+    },
+    "loss": {
+     "loss_ratio_liability_weighted": 0.9447,
+     "loss_ratio_unweighted_all_pairs": 0.9424,
+     "loss_ratio_ci95": [
+      0.9197,
+      0.9637
+     ],
+     "loss_ratio_by_group": {
+      "citrus": 0.9563,
+      "cotton": 0.931,
+      "grain_oilseed": 0.9455,
+      "other_fruit": 0.9552,
+      "peanut": 0.9372,
+      "sugarcane": 0.958,
+      "tobacco": 0.9538,
+      "vegetable": 0.9663
+     },
+     "spearman_by_date_insured_pairs": {
+      "median": 0.9965,
+      "q25": 0.9828,
+      "q75": 0.9994,
+      "min": 0.2404,
+      "n_dates": 131,
+      "dates_skipped_constant": 24,
+      "min_date": "2022-06-05",
+      "n_dates_below_0.95": 19,
+      "dates_below_0.95": [
+       "2021-04-06",
+       "2021-04-16",
+       "2021-05-26",
+       "2021-05-31",
+       "2021-06-05",
+       "2022-04-26",
+       "2022-05-01",
+       "2022-06-05",
+       "2022-06-25",
+       "2023-04-06",
+       "2023-04-21",
+       "2023-06-05",
+       "2023-08-14",
+       "2024-04-11",
+       "2024-04-16",
+       "2024-04-21",
+       "2024-04-26",
+       "2024-05-11",
+       "2024-08-24"
+      ]
+     },
+     "spearman_by_date_all_pairs": {
+      "median": 0.998,
+      "q25": 0.9876,
+      "q75": 0.9997,
+      "min": 0.4249,
+      "n_dates": 150,
+      "dates_skipped_constant": 5
+     },
+     "change_pp": {
+      "liability_weighted_mean_abs": 0.2072,
+      "liability_weighted_mean_signed": -0.1814,
+      "p99_abs_insured_pairs": 7.727,
+      "max_abs_insured_pairs": 17.17,
+      "reference_liability_weighted_mean_S_pct": 3.281,
+      "n_insured_pair_dates": 13844
+     }
+    }
+   }
+  },
+  "7": {
+   "nbm_fill": {
+    "v1_index": {
+     "dz_MAE": 0.0219,
+     "dz_bias": 0.0059,
+     "dz_MAE_ref_tier_ge2": 0.0271,
+     "spearman_by_date": {
+      "median": 0.997,
+      "q25": 0.989,
+      "q75": 0.999,
+      "n_dates": 155,
+      "dates_skipped_constant": 0
+     },
+     "tier_all": {
+      "n": 10385,
+      "same_tier": 0.984,
+      "under": 0.006,
+      "over": 0.01,
+      "ci95_same_tier": [
+       0.98,
+       0.988
+      ]
+     },
+     "tier_ref_ge2": {
+      "n": 1956,
+      "same_tier": 0.951,
+      "under": 0.032,
+      "over": 0.017,
+      "ci95_same_tier": [
+       0.936,
+       0.965
+      ]
+     },
+     "share_ref_tier_ge2": 0.188
+    },
+    "tiers": {
+     "n_county_dates": 10385,
+     "frequency": {
+      "elevated": {
+       "n_source": 1977,
+       "n_reference": 1956,
+       "ratio": 1.011,
+       "ratio_ci95": [
+        0.992,
+        1.032
+       ],
+       "bootstrap_dropped": 0
+      },
+      "likely": {
+       "n_source": 689,
+       "n_reference": 675,
+       "ratio": 1.021,
+       "ratio_ci95": [
+        1.001,
+        1.039
+       ],
+       "bootstrap_dropped": 0
+      },
+      "severe": {
+       "n_source": 30,
+       "n_reference": 26,
+       "ratio": 1.154,
+       "ratio_ci95": [
+        0.941,
+        1.345
+       ],
+       "bootstrap_dropped": 0
+      }
+     },
+     "county_date_elevated": {
+      "hits": 1909,
+      "misses": 47,
+      "false_alarms": 68,
+      "POD": 0.976,
+      "FAR": 0.034,
+      "CSI": 0.943,
+      "CSI_ci95": [
+       0.923,
+       0.96
+      ]
+     },
+     "state_level": {
+      "n_dates": 155,
+      "elevated": {
+       "hits": 101,
+       "misses": 1,
+       "false_alarms": 3,
+       "correct_negatives": 50
+      },
+      "likely": {
+       "hits": 75,
+       "misses": 0,
+       "false_alarms": 0,
+       "correct_negatives": 80
+      },
+      "severe": {
+       "hits": 8,
+       "misses": 0,
+       "false_alarms": 0,
+       "correct_negatives": 147
+      },
+      "top_tier_same_share": 0.974,
+      "top_tier_reached_share": 0.994
+     },
+     "union_at_or_above_elevated": {
+      "n": 2024,
+      "same_tier": 0.919,
+      "within_one_tier": 1.0,
+      "under": 0.031,
+      "over": 0.05
+     }
+    },
+    "loss": {
+     "loss_ratio_liability_weighted": 1.0111,
+     "loss_ratio_unweighted_all_pairs": 1.0067,
+     "loss_ratio_ci95": [
+      1.006,
+      1.0159
+     ],
+     "loss_ratio_by_group": {
+      "citrus": 1.0029,
+      "cotton": 1.0175,
+      "grain_oilseed": 1.0126,
+      "other_fruit": 1.0048,
+      "peanut": 1.0153,
+      "sugarcane": 0.9997,
+      "tobacco": 1.0091,
+      "vegetable": 1.0023
+     },
+     "spearman_by_date_insured_pairs": {
+      "median": 0.9982,
+      "q25": 0.9931,
+      "q75": 0.9997,
+      "min": 0.8293,
+      "n_dates": 136,
+      "dates_skipped_constant": 19,
+      "min_date": "2024-04-01",
+      "n_dates_below_0.95": 9,
+      "dates_below_0.95": [
+       "2021-04-01",
+       "2021-04-06",
+       "2021-05-16",
+       "2022-04-06",
+       "2022-04-21",
+       "2023-04-01",
+       "2024-04-01",
+       "2024-04-06",
+       "2024-04-16"
+      ]
+     },
+     "spearman_by_date_all_pairs": {
+      "median": 0.999,
+      "q25": 0.995,
+      "q75": 0.9998,
+      "min": 0.8161,
+      "n_dates": 155,
+      "dates_skipped_constant": 0
+     },
+     "change_pp": {
+      "liability_weighted_mean_abs": 0.0766,
+      "liability_weighted_mean_signed": 0.0363,
+      "p99_abs_insured_pairs": 2.759,
+      "max_abs_insured_pairs": 9.148,
+      "reference_liability_weighted_mean_S_pct": 3.281,
+      "n_insured_pair_dates": 13844
+     }
+    }
+   },
+   "persistence": {
+    "v1_index": {
+     "dz_MAE": 0.0771,
+     "dz_bias": -0.0601,
+     "dz_MAE_ref_tier_ge2": 0.1064,
+     "spearman_by_date": {
+      "median": 0.989,
+      "q25": 0.962,
+      "q75": 0.997,
+      "n_dates": 145,
+      "dates_skipped_constant": 10
+     },
+     "tier_all": {
+      "n": 10385,
+      "same_tier": 0.966,
+      "under": 0.03,
+      "over": 0.004,
+      "ci95_same_tier": [
+       0.955,
+       0.975
+      ]
+     },
+     "tier_ref_ge2": {
+      "n": 1956,
+      "same_tier": 0.831,
+      "under": 0.159,
+      "over": 0.01,
+      "ci95_same_tier": [
+       0.78,
+       0.872
+      ]
+     },
+     "share_ref_tier_ge2": 0.188
+    },
+    "tiers": {
+     "n_county_dates": 10385,
+     "frequency": {
+      "elevated": {
+       "n_source": 1745,
+       "n_reference": 1956,
+       "ratio": 0.892,
+       "ratio_ci95": [
+        0.85,
+        0.93
+       ],
+       "bootstrap_dropped": 0
+      },
+      "likely": {
+       "n_source": 601,
+       "n_reference": 675,
+       "ratio": 0.89,
+       "ratio_ci95": [
+        0.83,
+        0.941
+       ],
+       "bootstrap_dropped": 0
+      },
+      "severe": {
+       "n_source": 20,
+       "n_reference": 26,
+       "ratio": 0.769,
+       "ratio_ci95": [
+        0.419,
+        1.0
+       ],
+       "bootstrap_dropped": 0
+      }
+     },
+     "county_date_elevated": {
+      "hits": 1721,
+      "misses": 235,
+      "false_alarms": 24,
+      "POD": 0.88,
+      "FAR": 0.014,
+      "CSI": 0.869,
+      "CSI_ci95": [
+       0.826,
+       0.908
+      ]
+     },
+     "state_level": {
+      "n_dates": 155,
+      "elevated": {
+       "hits": 95,
+       "misses": 7,
+       "false_alarms": 3,
+       "correct_negatives": 50
+      },
+      "likely": {
+       "hits": 70,
+       "misses": 5,
+       "false_alarms": 1,
+       "correct_negatives": 79
+      },
+      "severe": {
+       "hits": 6,
+       "misses": 2,
+       "false_alarms": 0,
+       "correct_negatives": 147
+      },
+      "top_tier_same_share": 0.897,
+      "top_tier_reached_share": 0.923
+     },
+     "union_at_or_above_elevated": {
+      "n": 1980,
+      "same_tier": 0.821,
+      "within_one_tier": 0.988,
+      "under": 0.157,
+      "over": 0.022
+     }
+    },
+    "loss": {
+     "loss_ratio_liability_weighted": 0.9189,
+     "loss_ratio_unweighted_all_pairs": 0.921,
+     "loss_ratio_ci95": [
+      0.8866,
+      0.9434
+     ],
+     "loss_ratio_by_group": {
+      "citrus": 0.9317,
+      "cotton": 0.9,
+      "grain_oilseed": 0.9247,
+      "other_fruit": 0.9332,
+      "peanut": 0.9107,
+      "sugarcane": 0.9302,
+      "tobacco": 0.9383,
+      "vegetable": 0.9435
+     },
+     "spearman_by_date_insured_pairs": {
+      "median": 0.9928,
+      "q25": 0.9688,
+      "q75": 0.9988,
+      "min": 0.2412,
+      "n_dates": 126,
+      "dates_skipped_constant": 29,
+      "min_date": "2022-06-05",
+      "n_dates_below_0.95": 26,
+      "dates_below_0.95": [
+       "2021-04-11",
+       "2021-04-16",
+       "2021-04-21",
+       "2021-05-26",
+       "2021-05-31",
+       "2021-06-05",
+       "2022-04-26",
+       "2022-05-01",
+       "2022-05-26",
+       "2022-06-05",
+       "2022-06-10",
+       "2022-06-25",
+       "2022-06-30",
+       "2023-04-21",
+       "2023-04-26",
+       "2023-06-05",
+       "2023-08-14",
+       "2024-04-11",
+       "2024-04-16",
+       "2024-04-21",
+       "2024-04-26",
+       "2024-05-01",
+       "2024-05-11",
+       "2024-05-16",
+       "2024-08-24",
+       "2024-08-29"
+      ]
+     },
+     "spearman_by_date_all_pairs": {
+      "median": 0.9961,
+      "q25": 0.9791,
+      "q75": 0.9992,
+      "min": 0.4215,
+      "n_dates": 145,
+      "dates_skipped_constant": 10
+     },
+     "change_pp": {
+      "liability_weighted_mean_abs": 0.2975,
+      "liability_weighted_mean_signed": -0.2659,
+      "p99_abs_insured_pairs": 9.125,
+      "max_abs_insured_pairs": 20.076,
+      "reference_liability_weighted_mean_S_pct": 3.281,
+      "n_insured_pair_dates": 13844
+     }
+    }
+   }
+  }
+ },
+ "season_value_vs_insured_losses_2021_2024": {
+  "n_rows": 412,
+  "n_exposed": 412,
+  "n_exposed_with_loss": 163,
+  "checks": {
+   "dz_nbm": 0.0,
+   "S_ref_vs_table": 2.0925e-08
+  },
+  "sources": {
+   "table": {
+    "spearman_exposed": 0.5523,
+    "spearman_all_rows": 0.5523,
+    "ratio_exposed": 0.5453,
+    "by_group": {
+     "citrus": {
+      "n": 47,
+      "spearman": 0.2538
+     },
+     "cotton": {
+      "n": 58,
+      "spearman": 0.5827
+     },
+     "grain_oilseed": {
+      "n": 80,
+      "spearman": 0.2943
+     },
+     "other_fruit": {
+      "n": 42,
+      "spearman": -0.0993
+     },
+     "peanut": {
+      "n": 75,
+      "spearman": 0.4924
+     },
+     "vegetable": {
+      "n": 78,
+      "spearman": -0.133
+     }
+    }
+   },
+   "reference": {
+    "spearman_exposed": 0.5523,
+    "spearman_all_rows": 0.5523,
+    "ratio_exposed": 0.5453,
+    "by_group": {
+     "citrus": {
+      "n": 47,
+      "spearman": 0.2538
+     },
+     "cotton": {
+      "n": 58,
+      "spearman": 0.5827
+     },
+     "grain_oilseed": {
+      "n": 80,
+      "spearman": 0.2943
+     },
+     "other_fruit": {
+      "n": 42,
+      "spearman": -0.0993
+     },
+     "peanut": {
+      "n": 75,
+      "spearman": 0.4924
+     },
+     "vegetable": {
+      "n": 78,
+      "spearman": -0.133
+     }
+    }
+   },
+   "nbm_fill_L1": {
+    "spearman_exposed": 0.5525,
+    "spearman_all_rows": 0.5525,
+    "ratio_exposed": 0.5455,
+    "by_group": {
+     "citrus": {
+      "n": 47,
+      "spearman": 0.2538
+     },
+     "cotton": {
+      "n": 58,
+      "spearman": 0.5827
+     },
+     "grain_oilseed": {
+      "n": 80,
+      "spearman": 0.2943
+     },
+     "other_fruit": {
+      "n": 42,
+      "spearman": -0.0993
+     },
+     "peanut": {
+      "n": 75,
+      "spearman": 0.4924
+     },
+     "vegetable": {
+      "n": 78,
+      "spearman": -0.133
+     }
+    }
+   },
+   "nbm_fill_L3": {
+    "spearman_exposed": 0.5498,
+    "spearman_all_rows": 0.5498,
+    "ratio_exposed": 0.5432,
+    "by_group": {
+     "citrus": {
+      "n": 47,
+      "spearman": 0.2538
+     },
+     "cotton": {
+      "n": 58,
+      "spearman": 0.5769
+     },
+     "grain_oilseed": {
+      "n": 80,
+      "spearman": 0.2801
+     },
+     "other_fruit": {
+      "n": 42,
+      "spearman": -0.0993
+     },
+     "peanut": {
+      "n": 75,
+      "spearman": 0.4867
+     },
+     "vegetable": {
+      "n": 78,
+      "spearman": -0.133
+     }
+    }
+   },
+   "nbm_fill_L5": {
+    "spearman_exposed": 0.5486,
+    "spearman_all_rows": 0.5486,
+    "ratio_exposed": 0.5423,
+    "by_group": {
+     "citrus": {
+      "n": 47,
+      "spearman": 0.2538
+     },
+     "cotton": {
+      "n": 58,
+      "spearman": 0.5841
+     },
+     "grain_oilseed": {
+      "n": 80,
+      "spearman": 0.2755
+     },
+     "other_fruit": {
+      "n": 42,
+      "spearman": -0.0993
+     },
+     "peanut": {
+      "n": 75,
+      "spearman": 0.4842
+     },
+     "vegetable": {
+      "n": 78,
+      "spearman": -0.1406
+     }
+    }
+   },
+   "nbm_fill_L7": {
+    "spearman_exposed": 0.5476,
+    "spearman_all_rows": 0.5476,
+    "ratio_exposed": 0.5426,
+    "by_group": {
+     "citrus": {
+      "n": 47,
+      "spearman": 0.2538
+     },
+     "cotton": {
+      "n": 58,
+      "spearman": 0.5701
+     },
+     "grain_oilseed": {
+      "n": 80,
+      "spearman": 0.2752
+     },
+     "other_fruit": {
+      "n": 42,
+      "spearman": -0.0993
+     },
+     "peanut": {
+      "n": 75,
+      "spearman": 0.4826
+     },
+     "vegetable": {
+      "n": 78,
+      "spearman": -0.1349
+     }
+    }
+   },
+   "persistence_L1": {
+    "spearman_exposed": 0.551,
+    "spearman_all_rows": 0.551,
+    "ratio_exposed": 0.5442,
+    "by_group": {
+     "citrus": {
+      "n": 47,
+      "spearman": 0.2538
+     },
+     "cotton": {
+      "n": 58,
+      "spearman": 0.582
+     },
+     "grain_oilseed": {
+      "n": 80,
+      "spearman": 0.2844
+     },
+     "other_fruit": {
+      "n": 42,
+      "spearman": -0.0993
+     },
+     "peanut": {
+      "n": 75,
+      "spearman": 0.4914
+     },
+     "vegetable": {
+      "n": 78,
+      "spearman": -0.1371
+     }
+    }
+   },
+   "persistence_L3": {
+    "spearman_exposed": 0.5496,
+    "spearman_all_rows": 0.5496,
+    "ratio_exposed": 0.5429,
+    "by_group": {
+     "citrus": {
+      "n": 47,
+      "spearman": 0.2538
+     },
+     "cotton": {
+      "n": 58,
+      "spearman": 0.5861
+     },
+     "grain_oilseed": {
+      "n": 80,
+      "spearman": 0.279
+     },
+     "other_fruit": {
+      "n": 42,
+      "spearman": -0.092
+     },
+     "peanut": {
+      "n": 75,
+      "spearman": 0.4868
+     },
+     "vegetable": {
+      "n": 78,
+      "spearman": -0.144
+     }
+    }
+   },
+   "persistence_L5": {
+    "spearman_exposed": 0.5429,
+    "spearman_all_rows": 0.5429,
+    "ratio_exposed": 0.5408,
+    "by_group": {
+     "citrus": {
+      "n": 47,
+      "spearman": 0.2465
+     },
+     "cotton": {
+      "n": 58,
+      "spearman": 0.553
+     },
+     "grain_oilseed": {
+      "n": 80,
+      "spearman": 0.2502
+     },
+     "other_fruit": {
+      "n": 42,
+      "spearman": -0.092
+     },
+     "peanut": {
+      "n": 75,
+      "spearman": 0.4771
+     },
+     "vegetable": {
+      "n": 78,
+      "spearman": -0.144
+     }
+    }
+   },
+   "persistence_L7": {
+    "spearman_exposed": 0.5394,
+    "spearman_all_rows": 0.5394,
+    "ratio_exposed": 0.5384,
+    "by_group": {
+     "citrus": {
+      "n": 47,
+      "spearman": 0.2465
+     },
+     "cotton": {
+      "n": 58,
+      "spearman": 0.5268
+     },
+     "grain_oilseed": {
+      "n": 80,
+      "spearman": 0.2501
+     },
+     "other_fruit": {
+      "n": 42,
+      "spearman": -0.092
+     },
+     "peanut": {
+      "n": 75,
+      "spearman": 0.4696
+     },
+     "vegetable": {
+      "n": 78,
+      "spearman": -0.144
+     }
+    }
+   }
+  },
+  "change_caused_by_the_fill": {
+   "nbm_fill": {
+    "1": {
+     "season_end_Dz_max_abs": 0.01,
+     "season_end_Dz_mean_abs": 0.00011,
+     "season_end_S_max_abs_pp_panel_rows": 0.2224,
+     "season_end_S_mean_abs_pp_panel_rows": 0.00346
+    },
+    "3": {
+     "season_end_Dz_max_abs": 0.1676,
+     "season_end_Dz_mean_abs": 0.00365,
+     "season_end_S_max_abs_pp_panel_rows": 2.8024,
+     "season_end_S_mean_abs_pp_panel_rows": 0.06688
+    },
+    "5": {
+     "season_end_Dz_max_abs": 0.4366,
+     "season_end_Dz_mean_abs": 0.00605,
+     "season_end_S_max_abs_pp_panel_rows": 3.689,
+     "season_end_S_mean_abs_pp_panel_rows": 0.09838
+    },
+    "7": {
+     "season_end_Dz_max_abs": 0.2242,
+     "season_end_Dz_mean_abs": 0.00511,
+     "season_end_S_max_abs_pp_panel_rows": 3.4926,
+     "season_end_S_mean_abs_pp_panel_rows": 0.09854
+    }
+   },
+   "persistence": {
+    "1": {
+     "season_end_Dz_max_abs": 0.1368,
+     "season_end_Dz_mean_abs": 0.0028,
+     "season_end_S_max_abs_pp_panel_rows": 2.4088,
+     "season_end_S_mean_abs_pp_panel_rows": 0.04186
+    },
+    "3": {
+     "season_end_Dz_max_abs": 0.4293,
+     "season_end_Dz_mean_abs": 0.00818,
+     "season_end_S_max_abs_pp_panel_rows": 3.1626,
+     "season_end_S_mean_abs_pp_panel_rows": 0.08973
+    },
+    "5": {
+     "season_end_Dz_max_abs": 0.4244,
+     "season_end_Dz_mean_abs": 0.01326,
+     "season_end_S_max_abs_pp_panel_rows": 4.6898,
+     "season_end_S_mean_abs_pp_panel_rows": 0.17595
+    },
+    "7": {
+     "season_end_Dz_max_abs": 0.4401,
+     "season_end_Dz_mean_abs": 0.01724,
+     "season_end_S_max_abs_pp_panel_rows": 7.5334,
+     "season_end_S_mean_abs_pp_panel_rows": 0.24835
+    }
+   }
+  },
+  "spearman_S_source_vs_S_reference_panel_rows": {
+   "table": 1.0,
+   "nbm_fill_L1": 1.0,
+   "nbm_fill_L3": 0.99962,
+   "nbm_fill_L5": 0.99924,
+   "nbm_fill_L7": 0.99928,
+   "persistence_L1": 0.99979,
+   "persistence_L3": 0.99948,
+   "persistence_L5": 0.99802,
+   "persistence_L7": 0.99607
+  }
+ },
+ "reading_rule": {
+  "A_fill_leaves_index_and_loss_essentially_unchanged": {
+   "freq_ratio_elevated_L7": 1.011,
+   "loss_ratio_L7": 1.0111,
+   "holds": true
+  },
+  "B_fill_beats_persistence_at_every_lead": {
+   "by_lead": {
+    "1": {
+     "CSI_nbm": 0.995,
+     "CSI_persistence": 0.984,
+     "abs_loss_ratio_minus_1_nbm": 0.0002,
+     "abs_loss_ratio_minus_1_persistence": 0.0184,
+     "nbm_better_on_both": true
+    },
+    "3": {
+     "CSI_nbm": 0.981,
+     "CSI_persistence": 0.949,
+     "abs_loss_ratio_minus_1_nbm": 0.0023,
+     "abs_loss_ratio_minus_1_persistence": 0.0329,
+     "nbm_better_on_both": true
+    },
+    "5": {
+     "CSI_nbm": 0.961,
+     "CSI_persistence": 0.893,
+     "abs_loss_ratio_minus_1_nbm": 0.005,
+     "abs_loss_ratio_minus_1_persistence": 0.0553,
+     "nbm_better_on_both": true
+    },
+    "7": {
+     "CSI_nbm": 0.943,
+     "CSI_persistence": 0.869,
+     "abs_loss_ratio_minus_1_nbm": 0.0111,
+     "abs_loss_ratio_minus_1_persistence": 0.0811,
+     "nbm_better_on_both": true
+    }
+   },
+   "holds": true
+  }
+ },
+ "wall_s": 20
+}

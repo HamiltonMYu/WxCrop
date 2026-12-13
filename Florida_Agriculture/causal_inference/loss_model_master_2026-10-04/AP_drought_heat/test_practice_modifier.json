@@ -1,0 +1,23 @@
+{
+ "base_C": {
+  "spearman_exposed": 0.577,
+  "ratio": 1.053,
+  "peanut": 0.504,
+  "cotton": 0.455,
+  "grain_oilseed": 0.363
+ },
+ "nonirr_share": {
+  "coef": 0.279,
+  "perm_p95_abs": 0.138,
+  "p": 0.0,
+  "expected": "+",
+  "sign_ok": true,
+  "loyo": {
+   "spearman_exposed": 0.625,
+   "ratio": 1.041,
+   "peanut": 0.481,
+   "cotton": 0.513,
+   "grain_oilseed": 0.651
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "frozen": "2026-11-18, before any v3 number was computed. Seen beforehand: the v2 tables, and for Hurricane Ian the advisory times and daily maximum county winds of the v2 sources (daily_wind.csv).",
+ "why": "v2 measures lead time to the storm, not to the day: 'L h ahead' is the last advisory issued at least L h before the first 18 m/s wind in Florida, and every later day of the storm is computed from that one advisory. The freeze and dry-heat tests, and the product, measure lead to the day shown on the map (the freeze forecast for a night comes from the run L h before that night; the product draws each forecast day from the latest advisory). For a storm whose strongest day comes a day or more after its first winds the two differ: for Ian the v2 '24 h' advisory (2022-09-26 12 UTC) was issued 55 h before landfall (2022-09-28 19 UTC). v3 re-measures the hurricane forecast with lead counted to the target day, the definition of the other two hazards.",
+ "definition": {
+  "target_day_lead": "for a UTC day D and a lead of L days (1, 2, 3, 4), the wind of day D comes from the last official forecast (a-deck OFCL, tau 0..120 h, with tau 0 and at least two points) whose initial time is at or before 12 UTC of day D - L. That forecast is released about 15 UTC (11 a.m. EDT) of D - L: the late-morning advisory L days before.",
+  "storm_day_field": "the forecast points of that one advisory, hourly interpolation, same radial profile as the best track (build_ofcl_wind / build_hurdat_wind_dose); maximum over the hours that fall in day D only; county p90. Kept as a storm day when the field reaches 10 m/s anywhere in Florida. Days tried per storm: every UTC day from the first advisory to five days after the last one, so that days on which a forecast puts the storm on Florida and the best track does not are counted.",
+  "elsewhere": "as v2: ERA5 daily maximum gust / 1.3 on every county-day without a storm field of the source; observed rain for every source",
+  "secondary_early": "the same with initial time at or before 00 UTC of day D - L (12 h older: at least 24 L h before the start of the target day), to show how much the hour of issue matters",
+  "storm_sample": "the analogue of the v2 strict rule: at lead L, the storms that have an advisory at or before the cutoff for their onset day (UTC day of the first 18 m/s wind in Florida, 10 m/s if never; advisory_index.csv). Best-track days of such a storm that precede its first usable advisory fall back to ERA5/1.3."
+ },
+ "unchanged_from_v2": "reference (best-track field by UTC day), deployed parameters, tiers 1/2/4, storm window = union of best-track days and the source's days, county-storm value = maximum over the window, every metric and the storm bootstrap of eval_daily_v2.evaluate, ERA5-only baseline on the same storms",
+ "report": "the v2 table A/B/C columns for day-lead 1..4 (primary and early) beside the v2 onset-lead rows; per storm: reference loss, source loss and ratio at each lead, with Ian shown separately; no decision rule, this is a measurement. Which lead definition the paper table uses is the user's decision.",
+ "addendum_rain_2026-11-18": {
+  "status": "added after the wind-only v3 numbers (eval_dayahead.json) were computed and before any forecast rain of this design was read",
+  "what": "the forecast-rain test of policy_rain.json repeated with lead counted to the target day, on the 2021-2024 storms (those of daily_wind_nbm.csv) that are in the v3 sample at each lead (1, 2, 3 days, primary cut-off)",
+  "rain_rule": "every UTC day D of a storm's window (union of best-track days and the day-lead forecast days) takes the NBM rain of day D from the run at 12 UTC of D - L: four 6-h APCP accumulations ending 06, 12, 18, 24 UTC of D, all from one run, stepped back 6 h at a time (up to 8 steps) when a field is missing; reader, county mean and the Monroe rule as in policy_rain.json main results (Monroe keeps the harness value)",
+  "sources": "(a) best-track wind + observed rain = reference; (b) day-lead official wind + observed rain; (c) day-lead official wind + forecast rain = full forecast; (d) best-track wind + forecast rain",
+  "metrics": "eval_daily_v2.evaluate unchanged; per storm loss for Ian"
+ },
+ "addendum_nbm_wind_2026-11-18": {
+  "status": "added after the user adopted the target-day lead for the paper table, before any NBM gust of this design was read",
+  "what": "the NHC-against-NBM county wind comparison of v2 table E repeated with lead counted to the target day: NBM 10 m gust / 1.3 from the run at 12 UTC of D - L (maximum over the hours of day D, county p90), on the best-track days of the 2021-2024 storms, beside the day-lead official wind on the same storms; county-storm wind MAE where either source reaches 15 m/s (eval_daily_v2.evaluate), leads 1, 2, 3 days. NBM windows = best-track days, as in v2."
+ }
+}

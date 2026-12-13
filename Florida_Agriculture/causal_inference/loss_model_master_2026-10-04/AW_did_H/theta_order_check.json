@@ -1,0 +1,33 @@
+{
+ "spearman_theta_vs_beta_g": 0.786,
+ "p": 0.021,
+ "n_groups": 8,
+ "order_theta_desc": [
+  "T_cotton",
+  "T_tobacco",
+  "T_vegetable",
+  "T_citrus",
+  "T_peanut",
+  "T_other_fruit",
+  "T_grain_oilseed",
+  "T_sugarcane"
+ ],
+ "order_beta_desc": [
+  "T_cotton",
+  "T_citrus",
+  "T_peanut",
+  "T_tobacco",
+  "T_vegetable",
+  "T_grain_oilseed",
+  "T_other_fruit",
+  "T_sugarcane"
+ ],
+ "groups_with_zero_in_ci": [
+  "T_other_fruit",
+  "T_sugarcane"
+ ],
+ "rank_of_zero_groups_in_theta": {
+  "T_other_fruit": 6,
+  "T_sugarcane": 8
+ }
+}

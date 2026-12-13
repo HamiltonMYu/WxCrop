@@ -1,0 +1,224 @@
+{
+ "tier_bounds": [
+  1.335244963401088,
+  1.7746930661500937,
+  2.779917681593446
+ ],
+ "definitions": "Does the winter segment topping out at the likely tier agree with the labels? (2026-12-10)\nWinter index = implemented variant (half_year_check.py, A0), value on 31 March, tiers by the deployed boundaries.\nLabels, as in gate_season_v2.py for the summer table: (1) U.S. Drought Monitor, a half-year is a drought half-year when D2 or worse covers at least half the county in at least a\nquarter of its weeks, (2) RMA dry-heat payouts of field crops (peanut, cotton, grain and oilseed, tobacco), any payout and payouts above 100,000 USD.\nThe summer table is rebuilt the same way by tier so that the two halves can be read side by side.",
+ "usdm_by_tier_winter_31_mar": [
+  {
+   "tier": "baseline",
+   "n": 871,
+   "drought_half_year": 0.029,
+   "D3_quarter_of_weeks": 0.007,
+   "any_D3_week": 0.024,
+   "mean_dsci": 35.223
+  },
+  {
+   "tier": "elevated",
+   "n": 437,
+   "drought_half_year": 0.16,
+   "D3_quarter_of_weeks": 0.046,
+   "any_D3_week": 0.08,
+   "mean_dsci": 99.353
+  },
+  {
+   "tier": "likely",
+   "n": 166,
+   "drought_half_year": 0.578,
+   "D3_quarter_of_weeks": 0.386,
+   "any_D3_week": 0.5,
+   "mean_dsci": 205.628
+  },
+  {
+   "tier": "severe",
+   "n": 0,
+   "drought_half_year": NaN,
+   "D3_quarter_of_weeks": NaN,
+   "any_D3_week": NaN,
+   "mean_dsci": NaN
+  }
+ ],
+ "usdm_by_tier_summer_30_sep": [
+  {
+   "tier": "baseline",
+   "n": 597,
+   "drought_half_year": 0.059,
+   "D3_quarter_of_weeks": 0.025,
+   "any_D3_week": 0.052,
+   "mean_dsci": 30.218
+  },
+  {
+   "tier": "elevated",
+   "n": 419,
+   "drought_half_year": 0.098,
+   "D3_quarter_of_weeks": 0.033,
+   "any_D3_week": 0.079,
+   "mean_dsci": 42.942
+  },
+  {
+   "tier": "likely",
+   "n": 330,
+   "drought_half_year": 0.133,
+   "D3_quarter_of_weeks": 0.021,
+   "any_D3_week": 0.103,
+   "mean_dsci": 76.915
+  },
+  {
+   "tier": "severe",
+   "n": 128,
+   "drought_half_year": 0.617,
+   "D3_quarter_of_weeks": 0.273,
+   "any_D3_week": 0.492,
+   "mean_dsci": 210.759
+  }
+ ],
+ "usdm_base_rates": {
+  "winter_drought_half_years": 0.13,
+  "summer_drought_seasons": 0.135,
+  "winter_D3_quarter": 0.061,
+  "summer_D3_quarter": 0.048,
+  "n_winter": 1474,
+  "n_summer": 1474
+ },
+ "top_tenth_winter": {
+  "threshold": 1.807,
+  "n": 148,
+  "drought_half_year": 0.595,
+  "D3_quarter_of_weeks": 0.412,
+  "mean_dsci": 213.4
+ },
+ "top_tenth_summer": {
+  "threshold": 2.644,
+  "n": 148,
+  "drought_half_year": 0.574,
+  "D3_quarter_of_weeks": 0.25,
+  "mean_dsci": 200.5
+ },
+ "winter_drought_half_years_by_tier": {
+  "baseline": 25,
+  "elevated": 70,
+  "likely": 96,
+  "severe": 0
+ },
+ "summer_drought_seasons_by_tier": {
+  "baseline": 35,
+  "elevated": 41,
+  "likely": 44,
+  "severe": 79
+ },
+ "winter_D3_half_years_by_tier": {
+  "baseline": 6,
+  "elevated": 20,
+  "likely": 64,
+  "severe": 0
+ },
+ "summer_D3_seasons_by_tier": {
+  "baseline": 15,
+  "elevated": 14,
+  "likely": 7,
+  "severe": 35
+ },
+ "rma_by_tier_summer": [
+  {
+   "tier": "baseline",
+   "n": 212,
+   "any_payout": 0.665,
+   "payout_above_100k": 0.236,
+   "mean_loss_cost": 0.002,
+   "usd_m": 39.881
+  },
+  {
+   "tier": "elevated",
+   "n": 106,
+   "any_payout": 0.811,
+   "payout_above_100k": 0.481,
+   "mean_loss_cost": 0.005,
+   "usd_m": 43.559
+  },
+  {
+   "tier": "likely",
+   "n": 64,
+   "any_payout": 0.844,
+   "payout_above_100k": 0.672,
+   "mean_loss_cost": 0.008,
+   "usd_m": 45.297
+  },
+  {
+   "tier": "severe",
+   "n": 43,
+   "any_payout": 0.907,
+   "payout_above_100k": 0.744,
+   "mean_loss_cost": 0.009,
+   "usd_m": 25.074
+  }
+ ],
+ "rma_by_tier_winter_recorded_oct-mar": [
+  {
+   "tier": "baseline",
+   "n": 234,
+   "any_payout": 0.205,
+   "payout_above_100k": 0.043,
+   "mean_loss_cost": 0.0,
+   "usd_m": 5.943
+  },
+  {
+   "tier": "elevated",
+   "n": 148,
+   "any_payout": 0.345,
+   "payout_above_100k": 0.095,
+   "mean_loss_cost": 0.001,
+   "usd_m": 6.084
+  },
+  {
+   "tier": "likely",
+   "n": 43,
+   "any_payout": 0.186,
+   "payout_above_100k": 0.023,
+   "mean_loss_cost": 0.0,
+   "usd_m": 0.355
+  },
+  {
+   "tier": "severe",
+   "n": 0,
+   "any_payout": NaN,
+   "payout_above_100k": NaN,
+   "mean_loss_cost": NaN,
+   "usd_m": 0.0
+  }
+ ],
+ "rma_by_tier_winter_recorded_jan-mar": [
+  {
+   "tier": "baseline",
+   "n": 234,
+   "any_payout": 0.056,
+   "payout_above_100k": 0.004,
+   "mean_loss_cost": 0.0,
+   "usd_m": 0.63
+  },
+  {
+   "tier": "elevated",
+   "n": 148,
+   "any_payout": 0.101,
+   "payout_above_100k": 0.0,
+   "mean_loss_cost": 0.0,
+   "usd_m": 0.296
+  },
+  {
+   "tier": "likely",
+   "n": 43,
+   "any_payout": 0.093,
+   "payout_above_100k": 0.0,
+   "mean_loss_cost": 0.0,
+   "usd_m": 0.127
+  },
+  {
+   "tier": "severe",
+   "n": 0,
+   "any_payout": NaN,
+   "payout_above_100k": NaN,
+   "mean_loss_cost": NaN,
+   "usd_m": 0.0
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "gate_pm1_day": {
+  "nass": 0.626,
+  "ufifas_concord": 0.686,
+  "ufifas_by_event": {
+   "Debby": 0.65,
+   "Helene": 0.49,
+   "Ian": 0.71,
+   "Idalia": 0.56,
+   "Milton": 0.8
+  },
+  "TC_auc": 0.959,
+  "share_days_S>0.01_citrus": 0.0276
+ },
+ "gate_pm3_days": {
+  "nass": 0.626,
+  "ufifas_concord": 0.686,
+  "ufifas_by_event": {
+   "Debby": 0.65,
+   "Helene": 0.49,
+   "Ian": 0.71,
+   "Idalia": 0.56,
+   "Milton": 0.8
+  },
+  "TC_auc": 0.963,
+  "share_days_S>0.01_citrus": 0.0282
+ },
+ "no_gate": {
+  "nass": 0.628,
+  "ufifas_concord": 0.686,
+  "ufifas_by_event": {
+   "Debby": 0.65,
+   "Helene": 0.49,
+   "Ian": 0.71,
+   "Idalia": 0.56,
+   "Milton": 0.8
+  },
+  "TC_auc": 0.961,
+  "share_days_S>0.01_citrus": 0.0396
+ }
+}

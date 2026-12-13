@@ -1,0 +1,101 @@
+{
+ "rain": {
+  "multiplier": "rain",
+  "rma_loyo": {
+   "storm_spearman": 0.397,
+   "ratio": 1.018,
+   "bins": {
+    "[18, 25)": 0.99,
+    "[25, 33)": 1.24,
+    "[33, 42)": 0.82,
+    "[42, 100)": 1.03
+   }
+  },
+  "params": {
+   "w0": 4.73,
+   "a": 0.221,
+   "gamma": 0.453
+  },
+  "stormevents_TC_auc_H": 0.976,
+  "ufifas_concord_H": 0.705,
+  "ufifas_by_event_H": {
+   "Debby": 0.61,
+   "Helene": 0.65,
+   "Ian": 0.71,
+   "Idalia": 0.55,
+   "Milton": 0.79
+  },
+  "nass_citrus_S": 0.633,
+  "mult_perm": {
+   "obs": 0.221,
+   "null_p95": 0.098,
+   "p": 0.0
+  }
+ },
+ "ponding": {
+  "multiplier": "ponding",
+  "rma_loyo": {
+   "storm_spearman": 0.379,
+   "ratio": 1.01,
+   "bins": {
+    "[18, 25)": 0.99,
+    "[25, 33)": 1.19,
+    "[33, 42)": 0.8,
+    "[42, 100)": 1.05
+   }
+  },
+  "params": {
+   "w0": 4.55,
+   "a": 0.138,
+   "gamma": 0.594
+  },
+  "stormevents_TC_auc_H": 0.976,
+  "ufifas_concord_H": 0.7,
+  "ufifas_by_event_H": {
+   "Debby": 0.6,
+   "Helene": 0.58,
+   "Ian": 0.71,
+   "Idalia": 0.5,
+   "Milton": 0.8
+  },
+  "nass_citrus_S": 0.644,
+  "mult_perm": {
+   "obs": 0.138,
+   "null_p95": 0.045,
+   "p": 0.0
+  }
+ },
+ "wet_hours": {
+  "multiplier": "wet_hours",
+  "rma_loyo": {
+   "storm_spearman": 0.367,
+   "ratio": 1.013,
+   "bins": {
+    "[18, 25)": 1.0,
+    "[25, 33)": 1.19,
+    "[33, 42)": 0.81,
+    "[42, 100)": 1.04
+   }
+  },
+  "params": {
+   "w0": 6.57,
+   "a": 0.144,
+   "gamma": 0.503
+  },
+  "stormevents_TC_auc_H": 0.974,
+  "ufifas_concord_H": 0.693,
+  "ufifas_by_event_H": {
+   "Debby": 0.65,
+   "Helene": 0.49,
+   "Ian": 0.72,
+   "Idalia": 0.5,
+   "Milton": 0.81
+  },
+  "nass_citrus_S": 0.654,
+  "mult_perm": {
+   "obs": 0.144,
+   "null_p95": 0.044,
+   "p": 0.0
+  }
+ }
+}

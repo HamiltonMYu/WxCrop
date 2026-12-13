@@ -1,0 +1,422 @@
+Crop,cal_key,lifecycle,CROP2023,acres,standing
+ImprovedPastures,Forage,perennial,Grazing Land,1728464.2959367307,True
+Grass_Pasture,Forage,perennial,Grazing Land,909295.9634523873,True
+Sugarcane,Sugarcane,semi-perennial,Sugarcane,569317.6053555235,True
+SeasonalGrazing,Forage,perennial,Grazing Land,492644.8883968009,True
+UnimprovedPastures,Forage,perennial,Grazing Land,428106.3816995605,True
+WoodlandPastures,Forage,perennial,Grazing Land,399615.8807610653,True
+Citrus,Citrus,perennial,Citrus,370212.7988788898,True
+Fallow_Citrus,Fallow,none,Fallow,350678.7358622495,False
+Hay,Forage,perennial,Hay,277430.7089610219,True
+Pasture,Forage,perennial,Grazing Land,227679.84692401913,True
+Peanuts,Peanuts,annual,Field Crops,177096.61318628094,False
+Rangeland,Forage,perennial,Grazing Land,127418.65805024133,True
+Cotton,Cotton,annual,Field Crops,86911.79106799778,False
+OpenLands,NonCrop,none,Other,78996.31571840223,False
+SmallVeg,MixedVegetables,annual,Vegetables (Fresh Market),75348.57552437605,False
+Corn,FieldCorn,annual,Field Crops,72862.49970509022,False
+HorseFarms,NonCrop,none,Livestock,72664.1274290666,False
+Cropland_Pastureland,Forage,perennial,Other,66709.38045005548,True
+Sod,Forage,perennial,Sod,63606.14508162208,True
+Tomatoes,Tomatoes,annual,Vegetables (Fresh Market),40312.87357599761,False
+SpecialtyFarms,NonCrop,none,Other,34110.04564937731,False
+Fallow_Sod,Fallow,none,Fallow,33932.842413501974,False
+Oats,SmallGrains,annual,Field Crops,32162.51640496207,False
+Fallow_TreeCrops,Fallow,none,Fallow,30684.97632693013,False
+Herbaceous(DryPrairie),Forage,perennial,Other,27050.84317414985,True
+Fallow_CabbagePalms,Fallow,none,Fallow,25997.930432514553,False
+ContainerNursery,Nursery,continuous,Greenhouse/Nursery,23909.542680144106,True
+RowCrops,MixedVegetables,annual,Other,21975.469692558636,False
+Cotton_Peanuts,Peanuts,annual,Field Crops,20326.45277737593,False
+Fallow_Sugarcane,Fallow,none,Fallow,19941.557252020408,False
+FieldCrops,FieldCorn,annual,Field Crops,19100.371468197274,False
+Fallow_Ornamentals,Fallow,none,Fallow,18341.066676325834,False
+Fallow_SmallVeg,Fallow,none,Fallow,15566.38370342443,False
+Nursery,Nursery,continuous,Greenhouse/Nursery,15037.561853839432,True
+OtherGroves,OtherFruitTree,perennial,Greenhouse/Nursery,13912.200366021521,True
+Potatoes,Potatoes,annual,Potatoes,13681.39958245665,False
+Fallow_Tomatoes,Fallow,none,Fallow,12907.487825832159,False
+TomatoesFall_TomatoesSpring,Tomatoes,annual,Vegetables (Fresh Market),12807.750685566667,False
+Dairy,NonCrop,none,Livestock,12537.927219679983,False
+Sorghum,Sorghum,annual,Field Crops,12048.1051901874,False
+Soybeans,Soybeans,annual,Field Crops,10466.771684545924,False
+GreenBeans,MixedVegetables,annual,Vegetables (Fresh Market),10107.054678609726,False
+Avocados,OtherFruitTree,perennial,Fruit (Non-citrus),9705.192457335737,True
+FieldNursery,Nursery,continuous,Greenhouse/Nursery,9608.672106097356,True
+Fallow_NurseriesVineyards,Fallow,none,Fallow,9470.137989944415,False
+Blueberries,Blueberries,perennial,Fruit (Non-citrus),8988.84048315829,True
+Brushland_Shrub,NonCrop,none,Other,8663.553889774714,False
+WildlifeStripCrops,NonCrop,none,Other,8637.418704107595,False
+Corn_Potatoes,Potatoes,annual,Potatoes,8524.737551768487,False
+Fallow_Melons,Fallow,none,Fallow,8453.025950132076,False
+TreeNurseries,Nursery,continuous,Greenhouse/Nursery,8166.522401556893,True
+Melons,Cucurbits,annual,Vegetables (Fresh Market),7816.658989191128,False
+Watermelon,Cucurbits,annual,Vegetables (Fresh Market),6995.979634539714,False
+Fallow_TreeNurseries,Fallow,none,Fallow,6916.647673631671,False
+Fallow_Fern,Fallow,none,Fallow,5823.2945421558115,False
+SweetCorn,SweetCorn,annual,Vegetables (Fresh Market),5789.720973940633,False
+Potatoes_Sorghum,Potatoes,annual,Potatoes,5588.287719797281,False
+FeedingOperations,NonCrop,none,Livestock,5533.084386163265,False
+Fallow_Vegetables,Fallow,none,Fallow,5447.834367540618,False
+Strawberries,Strawberries,annual,Fruit (Non-citrus),4707.679197164748,False
+Aquaculture,NonCrop,none,Aquaculture,4698.766358950961,False
+Ornamentals,Nursery,continuous,Greenhouse/Nursery,4687.943134787135,True
+FieldCorn,FieldCorn,annual,Field Crops,4601.155423132356,False
+Corn_Peanuts,Peanuts,annual,Field Crops,4402.383992945685,False
+Fallow_Blueberries,Fallow,none,Fallow,4249.155221240037,False
+Melons_Strawberries,Strawberries,annual,Fruit (Non-citrus),4235.062506883541,False
+Millet,FieldCorn,annual,Field Crops,3787.500831314759,False
+Rye,SmallGrains,annual,Field Crops,3776.2894519236534,False
+Corn_Rye,SmallGrains,annual,Field Crops,3762.1645611152785,False
+Peanuts_Rye,Peanuts,annual,Field Crops,3706.940531193659,False
+Fallow_TomatoesSpring,Fallow,none,Fallow,3526.0257405321277,False
+Fallow_TomatoesFall_TomatoesSpring,Fallow,none,Fallow,3448.8724133938636,False
+PerennialPeanuts,Peanuts,annual,Hay,3142.8451462000544,False
+Fallow_ContainerNursery,Fallow,none,Fallow,3047.3329695116263,False
+Fallow,Fallow,none,Fallow,2999.2248570565066,False
+Fallow_Potatoes,Fallow,none,Fallow,2985.8842491805503,False
+Fallow_FieldNursery,Fallow,none,Fallow,2975.6435953239857,False
+Leatherleaf,Nursery,continuous,Greenhouse/Nursery,2749.881000774658,True
+PalmNursery,Nursery,continuous,Greenhouse/Nursery,2744.9925000629846,True
+AsparagusFern,Nursery,continuous,Greenhouse/Nursery,2641.02926960043,True
+PoultryFeedingOperations,NonCrop,none,Livestock,2609.4099231305113,False
+Cabbage,Cabbage,annual,Vegetables (Fresh Market),2410.6719654805056,False
+Fallow_Hay,Fallow,none,Fallow,2354.220574420078,False
+CucumbersFall_TomatoesSpring,Cucurbits,annual,Vegetables (Fresh Market),2267.642820568728,False
+Carrots_Corn,FieldCorn,annual,Vegetables (Fresh Market),2195.7588939074935,False
+Fallow_Strawberries,Fallow,none,Fallow,2161.5330592546698,False
+Peppers,Peppers,annual,Vegetables (Fresh Market),2151.5732442258263,False
+Fallow_Pecans,Fallow,none,Fallow,2032.3111958142283,False
+SmallVeg_Tomatoes,Tomatoes,annual,Vegetables (Fresh Market),1979.5656595011164,False
+Grains,FieldCorn,annual,Field Crops,1973.9582353737521,False
+Fallow_Peanuts,Fallow,none,Fallow,1972.423218213567,False
+Fallow_Watermelon,Fallow,none,Fallow,1959.3881774858025,False
+Beans_Peanuts_Rye,Peanuts,annual,Vegetables (Fresh Market),1922.3492811480528,False
+CornSilage,Forage,perennial,Field Crops,1856.7961831586683,True
+PeppersSpring_PeppersFall,Peppers,annual,Vegetables (Fresh Market),1818.8255323737997,False
+Corn_Cotton,Cotton,annual,Field Crops,1734.788334895375,False
+Fallow_Nursery,Fallow,none,Fallow,1731.409997454282,False
+Corn_Oats,SmallGrains,annual,Field Crops,1702.8685283634381,False
+CattleFeedingOperations,NonCrop,none,Livestock,1701.1322656314212,False
+TropicalFishFarms,NonCrop,none,Aquaculture,1675.0486230086017,False
+Vegetables,MixedVegetables,annual,Vegetables (Fresh Market),1591.1064815397003,False
+Peanuts_Wheat,Peanuts,annual,Field Crops,1505.5673233869684,False
+Carrots,Cabbage,annual,Vegetables (Fresh Market),1482.5467940938693,False
+CucumbersFall,Cucurbits,annual,Vegetables (Fresh Market),1473.6959307877669,False
+Beans,MixedVegetables,annual,Vegetables (Fresh Market),1452.1256450701214,False
+SmallVegFall_SmallVegSpring,MixedVegetables,annual,Vegetables (Fresh Market),1449.4200159875884,False
+Fallow_RowCrops,Fallow,none,Fallow,1372.566694165128,False
+SmallVeg_Strawberries,Strawberries,annual,Fruit (Non-citrus),1343.4233628342172,False
+Fallow_Melons_SmallVegFall,Fallow,none,Fallow,1256.3269136760107,False
+Fallow_MixedVegetables,Fallow,none,Fallow,1154.7256933596348,False
+Melons_SmallVegFall,Cucurbits,annual,Vegetables (Fresh Market),1065.7694096824416,False
+Beans_Corn_Rye,SmallGrains,annual,Vegetables (Fresh Market),1063.1434022520377,False
+Corn_Melons_Peanuts,Peanuts,annual,Vegetables (Fresh Market),1063.039527797597,False
+Fallow_TomatoesFall,Fallow,none,Fallow,1036.7840194849568,False
+GreenBeans_Potatoes,Potatoes,annual,Potatoes,1015.4229444107998,False
+Bamboo,Nursery,continuous,Greenhouse/Nursery,1012.3943405079433,True
+GreenhouseNursery,Nursery,continuous,Greenhouse/Nursery,990.748061808905,True
+PeppersSpring_Strawberries,Strawberries,annual,Fruit (Non-citrus),989.3816749058838,False
+Potatoes_Watermelon,Potatoes,annual,Potatoes,935.1277443273004,False
+Caladium,Nursery,continuous,Greenhouse/Nursery,910.7649059528601,True
+Pongamia,OtherFruitTree,perennial,Fruit (Non-citrus),900.2264927035899,True
+CucumbersSpring_Strawberries,Strawberries,annual,Fruit (Non-citrus),893.359164043784,False
+Fallow_SmallVegFall_SmallVegSpring,Fallow,none,Fallow,883.1398985209709,False
+Corn_Soybeans,Soybeans,annual,Field Crops,871.8183203077648,False
+Oats_Peanuts,Peanuts,annual,Field Crops,870.0696115576187,False
+Strawberries_Zucchini,Strawberries,annual,Fruit (Non-citrus),797.3602222499887,False
+Cabbage_Cabbage_Sorghum,Sorghum,annual,Vegetables (Fresh Market),783.4036793944232,False
+Cabbage_Sorghum,Sorghum,annual,Vegetables (Fresh Market),782.4534520384777,False
+Tobacco_Rye,SmallGrains,annual,Greenhouse/Nursery,754.4666136138384,False
+Broccoli,Cabbage,annual,Vegetables (Fresh Market),744.1716872743544,False
+Fallow_PeanutsFall_SweetCorn,Fallow,none,Fallow,742.9344041524438,False
+SweetPotatoes,Potatoes,annual,Vegetables (Fresh Market),724.4223299787719,False
+Fallow_GreenhouseNursery,Fallow,none,Fallow,720.1021906932934,False
+Greens_Sorghum,Sorghum,annual,Vegetables (Fresh Market),719.8690559251544,False
+Pecans,OtherFruitTree,perennial,Fruit (Non-citrus),702.9730550268243,True
+Greens,MixedVegetables,annual,Vegetables (Fresh Market),692.6977351059569,False
+Fallow_GreenBeans,Fallow,none,Fallow,679.6855666519529,False
+Cabbage_Potatoes,Potatoes,annual,Potatoes,671.010172335809,False
+Corn_Sorghum_Rye,Sorghum,annual,Field Crops,664.7164260098605,False
+Fallow_Corn,Fallow,none,Fallow,653.8797791385211,False
+Fallow_Cabbage,Fallow,none,Fallow,645.0250611458317,False
+Millet_Rye,SmallGrains,annual,Field Crops,642.2198414244333,False
+CucumbersFall_CucumbersSpring,Cucurbits,annual,Vegetables (Fresh Market),624.222754181442,False
+TropicalFruit,OtherFruitTree,perennial,Fruit (Non-citrus),591.7951456861309,True
+Bermudagrass,Forage,perennial,Hay,585.3386334814627,True
+Livestock,NonCrop,none,Livestock,582.5636403670967,False
+Fallow_Cropland,Fallow,none,Fallow,555.4495177506449,False
+PeppersFall_TomatoesSpring,Tomatoes,annual,Vegetables (Fresh Market),531.1949806975749,False
+CucumbersSpring_PeppersFall,Cucurbits,annual,Vegetables (Fresh Market),509.013262186211,False
+Zucchini,Cucurbits,annual,Vegetables (Fresh Market),502.14632409763544,False
+Cabbage_Corn,FieldCorn,annual,Vegetables (Fresh Market),501.529811136085,False
+DryBeans,MixedVegetables,annual,Field Crops,501.39680836520114,False
+SmallVegSpring_Strawberries,Strawberries,annual,Fruit (Non-citrus),477.2793629544707,False
+Aspidistra,Nursery,continuous,Greenhouse/Nursery,477.1453747877016,True
+Peas,MixedVegetables,annual,Vegetables (Fresh Market),467.1083754544923,False
+Corn_Peas_Rye,SmallGrains,annual,Vegetables (Fresh Market),453.46619721109784,False
+Mangos,OtherFruitTree,perennial,Fruit (Non-citrus),448.6693965479413,True
+Cotton_Peanuts_Soybeans,Peanuts,annual,Field Crops,445.03632303867926,False
+Fallow_Leatherleaf,Fallow,none,Fallow,440.5736997181946,False
+Peaches,OtherFruitTree,perennial,Fruit (Non-citrus),424.64200810137675,True
+Fallow_Peaches,Fallow,none,Fallow,423.11732850410397,False
+Fallow_SmallVeg_Strawberries,Fallow,none,Fallow,410.3365752263663,False
+MixedCrops,FieldCorn,annual,Field Crops,407.06696167767694,False
+Pittosporum,Nursery,continuous,Greenhouse/Nursery,406.06869323823594,True
+ImprovedPastures_Hay,Forage,perennial,Grazing Land,405.88925427194874,True
+Fern,Nursery,continuous,Greenhouse/Nursery,395.5161898430778,True
+Pasture_Peanuts,Forage,perennial,Field Crops,395.2595972079058,True
+Melons_TomatoesSpring,Cucurbits,annual,Vegetables (Fresh Market),390.2428546150588,False
+Fallow_Cotton,Fallow,none,Fallow,387.2377662651976,False
+Fallow_SweetCorn,Fallow,none,Fallow,387.06387311361635,False
+Fallow_SmallVegFall,Fallow,none,Fallow,384.25228912575733,False
+Cabbage_Cabbage_Corn,FieldCorn,annual,Vegetables (Fresh Market),383.43726504928327,False
+Peanuts_Soybeans,Peanuts,annual,Field Crops,380.00981241513324,False
+Hay_Potatoes,Forage,perennial,Potatoes,362.8633495934507,True
+Fallow_AsparagusFern,Fallow,none,Fallow,357.9019538971987,False
+Fallow_Rangeland,Fallow,none,Fallow,350.0316259745293,False
+Fallow_Melons_Tomatoes,Fallow,none,Fallow,349.9318031524182,False
+Fallow_Grapes,Fallow,none,Fallow,335.3950250680023,False
+Fallow_PeppersSpring_Strawberries,Fallow,none,Fallow,331.6555496607697,False
+Rye_Vegetables,SmallGrains,annual,Vegetables (Fresh Market),331.2266707479973,False
+Beans_Corn,FieldCorn,annual,Vegetables (Fresh Market),327.32131177979437,False
+Fallow_Melons_Strawberries,Fallow,none,Fallow,325.91262281141144,False
+PeppersFall,Peppers,annual,Vegetables (Fresh Market),323.3048797821635,False
+Arugula_WaterCress,NonCrop,none,Vegetables (Fresh Market),322.5708041067388,False
+Corn_Wheat,SmallGrains,annual,Field Crops,321.72382174976974,False
+Corn_Oats_Peanuts,Peanuts,annual,Field Crops,318.06126543332635,False
+Fallow_Dairy,Fallow,none,Fallow,307.3070086628637,False
+Beans_Peas,MixedVegetables,annual,Vegetables (Fresh Market),302.65652645624795,False
+Fallow_SmallVegFall_TomatoesSpring,Fallow,none,Fallow,301.5389746693132,False
+Carrots_Rye,SmallGrains,annual,Vegetables (Fresh Market),286.09328157588845,False
+Soybeans_Cotton,Cotton,annual,Field Crops,284.26129627012756,False
+Greens_Greens_Sorghum,Sorghum,annual,Vegetables (Fresh Market),282.99619916072714,False
+Fallow_Potatoes_Sorghum,Fallow,none,Fallow,278.0346116402467,False
+Grapes,OtherFruitTree,perennial,Fruit (Non-citrus),277.0353962808723,True
+BokChoy_Cabbage,Cabbage,annual,Vegetables (Fresh Market),273.9491455245858,False
+Cabbage_Corn_Potatoes,Potatoes,annual,Vegetables (Fresh Market),269.3031479111588,False
+Alfalfa,Forage,perennial,Hay,265.29618991793507,True
+SweetCorn_Zucchini,SweetCorn,annual,Vegetables (Fresh Market),265.1166971166695,False
+Poultry,NonCrop,none,Livestock,251.03456346095757,False
+Watercress,NonCrop,none,Vegetables (Fresh Market),246.9367868302197,False
+Radish,Cabbage,annual,Vegetables (Fresh Market),244.92811804145185,False
+Fallow_CucumbersFall_CucumbersSpring,Fallow,none,Fallow,239.9535391967466,False
+Fallow_Turf,Fallow,none,Fallow,232.55089051812715,False
+Fallow_Melons_TomatoesFall,Fallow,none,Fallow,229.21508316091158,False
+Vegetables_Watermelon,Cucurbits,annual,Vegetables (Fresh Market),216.54393793796822,False
+Broccoli_Cabbage_Cabbage,Cabbage,annual,Vegetables (Fresh Market),206.4209419967463,False
+Pasture_Rye,Forage,perennial,Field Crops,206.22712212074194,True
+Eggplant_Strawberries,Strawberries,annual,Fruit (Non-citrus),205.39241613346863,False
+PoultryBeesTropicalFish,NonCrop,none,Livestock,203.13298368530792,False
+Fallow_Avocados,Fallow,none,Fallow,202.35260197964752,False
+Satsuma,Citrus,perennial,Citrus,200.06031342976374,True
+Rye_Peas,SmallGrains,annual,Field Crops,197.04796837845262,False
+Strawberries_TomatoesSpring,Strawberries,annual,Fruit (Non-citrus),193.7830310444768,False
+PeppersFall_Squash_Zucchini,Cucurbits,annual,Vegetables (Fresh Market),188.46200244749525,False
+Fallow_PeppersFall,Fallow,none,Fallow,179.49128913219556,False
+Longan,OtherFruitTree,perennial,Fruit (Non-citrus),177.73522092659692,True
+Fallow_Melons_PeppersFall,Fallow,none,Fallow,177.69411971046225,False
+Cucumbers_SmallVeg,Cucurbits,annual,Vegetables (Fresh Market),175.91260025071193,False
+Fallow_Aspidistra,Fallow,none,Fallow,174.2902493142191,False
+Broccoli_Sorghum_Sorghum,Sorghum,annual,Vegetables (Fresh Market),173.71402467330466,False
+Hay_Melons,Forage,perennial,Vegetables (Fresh Market),171.32274128786838,True
+Fallow_Peppers,Fallow,none,Fallow,168.735656846348,False
+CucumbersFall_Melons,Cucurbits,annual,Vegetables (Fresh Market),166.3240395979118,False
+Fallow_WoodlandPastures,Fallow,none,Fallow,162.5637326927156,False
+Cucumbers,Cucurbits,annual,Vegetables (Fresh Market),158.91920913724334,False
+Cabbage_Potatoes_Sorghum,Potatoes,annual,Potatoes,158.66207042125077,False
+GatorFarm,NonCrop,none,Aquaculture,156.68809469581396,False
+Cabbage_Greens,Cabbage,annual,Vegetables (Fresh Market),154.05281657934285,False
+Corn_Greens,FieldCorn,annual,Vegetables (Fresh Market),152.42185581944108,False
+Wheat,SmallGrains,annual,Field Crops,152.06245631861796,False
+Rye_SmallGrains,SmallGrains,annual,Field Crops,146.26450749035138,False
+Fallow_Corn_Potatoes,Fallow,none,Fallow,145.2786974952784,False
+Fallow_PalmNursery,Fallow,none,Fallow,142.07568791733758,False
+Dragonfruit,OtherFruitTree,perennial,Fruit (Non-citrus),140.77717658478107,True
+Melons_Cucumbers_Peppers,Cucurbits,annual,Vegetables (Fresh Market),140.05891462101528,False
+Fallow_Cotton_Peanuts,Fallow,none,Fallow,139.7306219594468,False
+Peppers_Strawberries,Strawberries,annual,Fruit (Non-citrus),135.94488119258,False
+PeppersSpring,Peppers,annual,Vegetables (Fresh Market),135.5051011965742,False
+Fallow_Cucumbers,Fallow,none,Fallow,134.37381239421106,False
+Fallow_Mangos,Fallow,none,Fallow,127.67858922145359,False
+MixedVegetables_Sorghum,Sorghum,annual,Vegetables (Fresh Market),127.35152034890724,False
+Hay_Oats,Forage,perennial,Field Crops,127.03096432988109,True
+Carrots_Peanuts,Peanuts,annual,Vegetables (Fresh Market),125.98213191951416,False
+Fallow_FieldCorn,Fallow,none,Fallow,125.9805379351552,False
+Fallow_Melons_Peanuts,Fallow,none,Fallow,124.17741297923504,False
+Eggplant_Zucchini,Cucurbits,annual,Vegetables (Fresh Market),124.05828595489938,False
+Cantaloupe,Cucurbits,annual,Vegetables (Fresh Market),121.97887757441187,False
+Strawberries_Tomatoes,Strawberries,annual,Fruit (Non-citrus),119.36874768435567,False
+Cotton_Rye,Cotton,annual,Field Crops,118.79600906240347,False
+Fallow_Cabbage_Corn,Fallow,none,Fallow,116.4919993838956,False
+Beans_Rye,SmallGrains,annual,Vegetables (Fresh Market),115.64967378951613,False
+Berries,OtherFruitTree,perennial,Fruit (Non-citrus),113.2765849234174,True
+Fallow_Cabbage_Potatoes,Fallow,none,Fallow,112.23361161094537,False
+Fallow_Caladium,Fallow,none,Fallow,111.8611352859443,False
+Broccoli_Broccoli_Sorghum,Sorghum,annual,Vegetables (Fresh Market),111.69444318690708,False
+Melons_SmallVegSpring_SmallVegFall,Cucurbits,annual,Vegetables (Fresh Market),111.57175112763701,False
+Broccoli_Broccoli_Corn,FieldCorn,annual,Vegetables (Fresh Market),109.17287833214797,False
+Corn_Cucumbers,FieldCorn,annual,Vegetables (Fresh Market),106.16367503791635,False
+Cabbage_Kale,Cabbage,annual,Vegetables (Fresh Market),105.38363337423237,False
+Fallow_Olives,Fallow,none,Fallow,104.31706600610633,False
+Oats_Pasture,Forage,perennial,Field Crops,103.28353586574099,True
+ShrimpFarm,NonCrop,none,Aquaculture,100.88974035122601,False
+Cabbage_Greens_Sorghum,Sorghum,annual,Vegetables (Fresh Market),100.01446098296267,False
+Cotton_Wheat,Cotton,annual,Field Crops,98.74928674326969,False
+Bahiagrass,Forage,perennial,Hay,96.84147519033615,True
+Fallow_SpecialtyFarms,Fallow,none,Fallow,96.7672680737431,False
+Millet_Peanuts,Peanuts,annual,Field Crops,95.81814158550108,False
+Fallow_Onions,Fallow,none,Fallow,94.75150921213458,False
+Fallow_CucumbersSpring_PeppersSpring,Fallow,none,Fallow,94.09891399657246,False
+Fallow_Peppers_Tomatoes,Fallow,none,Fallow,93.49787447049896,False
+TimberNursery,Nursery,continuous,Greenhouse/Nursery,92.20302486178348,True
+Fallow_Strawberries_TomatoesSpring,Fallow,none,Fallow,92.01966206952788,False
+Fallow_SmallVeg_Tomatoes,Fallow,none,Fallow,91.77016540775449,False
+FieldCorn_Hay,Forage,perennial,Field Crops,91.58668184965427,True
+Greens_Potatoes_Sorghum,Potatoes,annual,Potatoes,91.44448699039715,False
+Fallow_Oats,Fallow,none,Fallow,90.9853182792905,False
+Fallow_Peas,Fallow,none,Fallow,90.81308660831668,False
+Broccoli_Greens_Sorghum,Sorghum,annual,Vegetables (Fresh Market),90.2795751451702,False
+Fallow_Zucchini,Fallow,none,Fallow,89.97157295254657,False
+Corn_Spinach,FieldCorn,annual,Vegetables (Fresh Market),89.46664445992394,False
+Peas_Strawberries,Strawberries,annual,Fruit (Non-citrus),89.14317035002195,False
+Fallow_PeanutsSpring,Fallow,none,Fallow,88.81773198065827,False
+Fallow_Vegetables_Watermelon,Fallow,none,Fallow,88.56878984931282,False
+Eggplant_Peppers,Peppers,annual,Vegetables (Fresh Market),88.41661171320625,False
+Fallow_Melons_TomatoesSpring,Fallow,none,Fallow,88.29942905401485,False
+Fallow_Soybeans,Fallow,none,Fallow,87.82159584626802,False
+Cucumbers_Strawberries,Strawberries,annual,Fruit (Non-citrus),85.40973251951385,False
+Squash,Cucurbits,annual,Vegetables (Fresh Market),83.89974727619102,False
+Fallow_PeppersFall_PeppersSpring,Fallow,none,Fallow,82.66831718188008,False
+Broccoli_Broccoli_Melon,Cucurbits,annual,Vegetables (Fresh Market),82.54727843593211,False
+Fallow_Greens,Fallow,none,Fallow,82.10785666215078,False
+Carambola,OtherFruitTree,perennial,Fruit (Non-citrus),79.63798758577427,True
+Cotton_Beans,Cotton,annual,Field Crops,77.92303637805924,False
+Onions_Sorghum_Vegetables,Sorghum,annual,Vegetables (Fresh Market),75.75485361551841,False
+SweetCorn_Grains,SweetCorn,annual,Vegetables (Fresh Market),75.57360596320962,False
+Fallow_Cantaloupe,Fallow,none,Fallow,75.42008575901956,False
+Fallow_SmallVegSpring,Fallow,none,Fallow,73.92789033513785,False
+Cabbage_Corn_Greens,FieldCorn,annual,Vegetables (Fresh Market),73.32678999407271,False
+Cabbage_Cabbage,Cabbage,annual,Vegetables (Fresh Market),73.1727660375278,False
+Broccoli_Potatoes_Sorghum,Potatoes,annual,Potatoes,73.02656529721142,False
+Fallow_Sorghum,Fallow,none,Fallow,71.66554485892382,False
+Fallow_Melons_Zucchini,Fallow,none,Fallow,71.64670171438328,False
+Cabbage_Onions_Vegetables,Cabbage,annual,Vegetables (Fresh Market),70.79147946134397,False
+Tobacco,Nursery,continuous,Greenhouse/Nursery,70.6694847142905,True
+Fallow_Pittosporum,Fallow,none,Fallow,69.46422811642472,False
+Sorghum_Rye,Sorghum,annual,Field Crops,68.51311968159457,False
+Lemons,Citrus,perennial,Citrus,68.31340070150537,True
+SmallGrains,SmallGrains,annual,Field Crops,67.8452990092189,False
+Strawberries_TomatoesFall,Strawberries,annual,Fruit (Non-citrus),67.74257242150446,False
+Fallow_Aquaculture,Fallow,none,Fallow,65.90270905246842,False
+Fallow_Corn_Pasture,Fallow,none,Fallow,65.12052449029588,False
+Fallow_Grains,Fallow,none,Fallow,63.59265750944367,False
+TomatoesSpring,Tomatoes,annual,Vegetables (Fresh Market),61.35094271924021,False
+Fallow_GreenBeans_Potatoes,Fallow,none,Fallow,61.032032314951934,False
+Corn_Cucumber_Potatoes,Potatoes,annual,Vegetables (Fresh Market),60.05568114289285,False
+Fallow_Cabbage_Cabbage_Corn,Fallow,none,Fallow,59.97656206989133,False
+Fallow_Rye_Watermelon,Fallow,none,Fallow,59.136595428699856,False
+Melons_Peas_Strawberries,Strawberries,annual,Fruit (Non-citrus),55.442108127972645,False
+Blackberries,OtherFruitTree,perennial,Fruit (Non-citrus),55.377957826657614,True
+Corn_Peas_Potatoes,Potatoes,annual,Vegetables (Fresh Market),54.77289237131134,False
+Greens_Sorghum_Vegetables,Sorghum,annual,Vegetables (Fresh Market),54.66587407742708,False
+Rye_Oats,SmallGrains,annual,Field Crops,53.843628378384096,False
+Lychee,OtherFruitTree,perennial,Fruit (Non-citrus),51.96879249285223,True
+Squash_Zucchini,Cucurbits,annual,Vegetables (Fresh Market),51.68126840437176,False
+PeppersSpring_TomatoesFall_Zucchini,Cucurbits,annual,Vegetables (Fresh Market),50.611006451310445,False
+Fallow_Honeydew,Fallow,none,Fallow,50.25665491005509,False
+Fallow_Broccoli,Fallow,none,Fallow,48.75141199536824,False
+Corn_Potatoes_Vegetables,Potatoes,annual,Vegetables (Fresh Market),48.66088836542478,False
+Fallow_CucumbersSpring_Strawberries,Fallow,none,Fallow,48.442635467115714,False
+Corn_Hay,Forage,perennial,Field Crops,48.22256589945596,True
+Fallow_SmallVegSpring_Strawberries,Fallow,none,Fallow,48.050450126460156,False
+CucumbersSpring,Cucurbits,annual,Vegetables (Fresh Market),47.372350557562115,False
+Fallow_PeppersFall_TomatoesSpring,Fallow,none,Fallow,46.70058047864585,False
+Fallow_CollardGreens,Fallow,none,Fallow,46.35791444929964,False
+Onions,Cabbage,annual,Vegetables (Fresh Market),46.129005494382376,False
+Fallow_TropicalFruit,Fallow,none,Fallow,45.84799535814206,False
+Corn_Peas_Peanuts,Peanuts,annual,Vegetables (Fresh Market),45.64444703416508,False
+SnapBeans,MixedVegetables,annual,Vegetables (Fresh Market),43.79902638861534,False
+Greens_Zucchini,Cucurbits,annual,Vegetables (Fresh Market),42.5645920783557,False
+Sorghum_Turnips,Sorghum,annual,Vegetables (Fresh Market),41.207902695133214,False
+Fallow_HorseFarms,Fallow,none,Fallow,40.75846472780437,False
+Greens_Sorghum_Zucchini,Sorghum,annual,Vegetables (Fresh Market),40.54280267565945,False
+Broccoli_Cabbage_Corn,FieldCorn,annual,Vegetables (Fresh Market),39.775227761815955,False
+SmallVegSum_Strawberries,Strawberries,annual,Fruit (Non-citrus),39.040857204642776,False
+Fallow_Carrots_Corn,Fallow,none,Fallow,38.64379964762594,False
+Cabbage_Radishes_Sorghum,Sorghum,annual,Vegetables (Fresh Market),37.49566731760704,False
+Fallow_PeppersSpring,Fallow,none,Fallow,36.1099311880187,False
+CollardGreens_RedPeppers_Spinach,Cabbage,annual,Vegetables (Fresh Market),35.3476432604147,False
+Fallow_PeppersSpring_SmallVegFall,Fallow,none,Fallow,35.27768325063274,False
+Cabbage_Hay,Forage,perennial,Vegetables (Fresh Market),35.19296389564208,True
+Corn_Vegetables,FieldCorn,annual,Vegetables (Fresh Market),35.19171753367752,False
+Fallow_Pasture_Potatoes,Fallow,none,Fallow,34.67441497699985,False
+Fallow_Peanuts_Rye,Fallow,none,Fallow,34.00651406531716,False
+Squash_Watermelon,Cucurbits,annual,Vegetables (Fresh Market),33.8687657954139,False
+GreenBeans_Melons_Zucchini,Cucurbits,annual,Vegetables (Fresh Market),33.52329811524433,False
+Squash_Vegetables,Cucurbits,annual,Vegetables (Fresh Market),28.9731524492397,False
+Fallow_Corn_Soybeans,Fallow,none,Fallow,28.682275878736014,False
+Fallow_DryBeans,Fallow,none,Fallow,28.07901549878501,False
+Liriope,Nursery,continuous,Greenhouse/Nursery,27.73249399206254,True
+Fallow_ImprovedPastures,Fallow,none,Fallow,22.97872340470977,False
+Onions_Sorghum,Sorghum,annual,Vegetables (Fresh Market),22.890579986174153,False
+Cucumber_Potatoes_Sorghum,Potatoes,annual,Potatoes,22.479042994892904,False
+Kale,Cabbage,annual,Vegetables (Fresh Market),22.47224176289026,False
+Fallow_Blackberries,Fallow,none,Fallow,22.118850538989268,False
+Fallow_Eggplant_Strawberries,Fallow,none,Fallow,21.681038131392732,False
+SmallVegFall_Strawberries,Strawberries,annual,Fruit (Non-citrus),21.1151375754026,False
+Peas_Zucchini,Cucurbits,annual,Vegetables (Fresh Market),20.814134902292864,False
+PeppersFall_Strawberries,Strawberries,annual,Fruit (Non-citrus),20.3538692048318,False
+Sorghum_Vegetables,Sorghum,annual,Vegetables (Fresh Market),19.99686455427463,False
+Fallow_Greens_Sorghum,Fallow,none,Fallow,19.945069801264765,False
+Fallow_Beans_Cucumbers_SmallVeg,Fallow,none,Fallow,18.347048360011026,False
+SmallVegFall_SmallVegSpring_SmallVegSum,MixedVegetables,annual,Vegetables (Fresh Market),18.21050043989233,False
+Mustardgreens_Potatoes_Sorghum,Potatoes,annual,Potatoes,17.833921574356783,False
+Squash_Strawberries,Strawberries,annual,Fruit (Non-citrus),17.69595342153125,False
+Fallow_Brushland,Fallow,none,Fallow,17.386358936542983,False
+GreenBeans_Strawberries,Strawberries,annual,Fruit (Non-citrus),16.89591001923376,False
+Fallow_Rye,Fallow,none,Fallow,16.768183786929985,False
+Corn_Strawberries,Strawberries,annual,Fruit (Non-citrus),15.384351618200629,False
+PeppersSpring_SmallVegFall,Peppers,annual,Vegetables (Fresh Market),14.963577723277103,False
+Fallow_Carambola,Fallow,none,Fallow,14.70063033819541,False
+Fallow_Millet_Rye,Fallow,none,Fallow,14.679804175859484,False
+CollardGreens_Corn,FieldCorn,annual,Vegetables (Fresh Market),14.595136831905833,False
+Fallow_FieldCrops,Fallow,none,Fallow,14.5184356616074,False
+Fallow_Corn_Greens,Fallow,none,Fallow,14.115210566642594,False
+Fallow_SeasonalGrazing,Fallow,none,Fallow,14.111452170517742,False
+Cucumber_Melons,Cucurbits,annual,Vegetables (Fresh Market),13.751917532332163,False
+Fallow_Pumpkins,Fallow,none,Fallow,13.434073148661268,False
+Fallow_Cabbage_Cabbage,Fallow,none,Fallow,12.974730075572218,False
+Fallow_Fruit_Nuts,Fallow,none,Fallow,12.50236419963143,False
+Cucumber_Eggplant_Squash,Cucurbits,annual,Vegetables (Fresh Market),12.073609669582721,False
+Fallow_Beans_Peas,Fallow,none,Fallow,11.329492157441376,False
+Fallow_FruitTrees,Fallow,none,Fallow,11.003368179585744,False
+CucumbersFall_Strawberries,Strawberries,annual,Fruit (Non-citrus),10.932051334341962,False
+SmallVegFall_SmallVegSum,MixedVegetables,annual,Vegetables (Fresh Market),10.606304434367196,False
+Papaya,OtherFruitTree,perennial,Fruit (Non-citrus),9.758675506008206,True
+Onions_Strawberries,Strawberries,annual,Fruit (Non-citrus),9.618379612562187,False
+Raddish_Lettuce,Cabbage,annual,Vegetables (Fresh Market),9.60258505863826,False
+Cucumber_Greens_Sorghum,Sorghum,annual,Vegetables (Fresh Market),9.337819806948177,False
+CucumbersSpring_Melons,Cucurbits,annual,Vegetables (Fresh Market),8.59496972594208,False
+Fallow_Peppers_PoleBeans,Fallow,none,Fallow,8.587516077979489,False
+Fallow_Cabbage_Sorghum,Fallow,none,Fallow,8.070517047833587,False
+Onions_Vegetables,Cabbage,annual,Vegetables (Fresh Market),8.028636489537945,False
+Oats_Soybeans,Soybeans,annual,Field Crops,7.13455616093702,False
+Fallow_MagnoliaTrees,Fallow,none,Fallow,7.128616566611727,False
+Fallow_Peas_Zucchini,Fallow,none,Fallow,7.0048734501489465,False
+Persimmon,OtherFruitTree,perennial,Fruit (Non-citrus),6.73412919649382,True
+Fallow_GrapeFruit,Fallow,none,Fallow,5.662237142950989,False
+Fallow_Chestnuts,Fallow,none,Fallow,5.638999165200418,False
+Mamey,OtherFruitTree,perennial,Fruit (Non-citrus),5.539607206885684,True
+Fallow_SmallVegSum_Strawberries,Fallow,none,Fallow,5.463839613333827,False
+MagnoliaTrees,Nursery,continuous,Greenhouse/Nursery,5.041791278360017,True
+Fallow_Liriope,Fallow,none,Fallow,4.416743237439947,False
+Ligustrum,Nursery,continuous,Greenhouse/Nursery,4.317067096070533,True
+MushroomsSpring_MushroomsFall,MixedVegetables,annual,Vegetables (Fresh Market),2.9758955064491714,False
+CoontieFern,Nursery,continuous,Greenhouse/Nursery,2.457313632147811,True
+Caimito,OtherFruitTree,perennial,Fruit (Non-citrus),2.357348382002404,True
+Fallow_Papaya_Mango,Fallow,none,Fallow,1.8353642504599856,False
+Fallow_Squash,Fallow,none,Fallow,1.7378681185510563,False
+Macadamia,OtherFruitTree,perennial,Fruit (Non-citrus),1.7241950211865307,True
+Fallow_Lychee,Fallow,none,Fallow,0.8625586791958852,False
+Herbs,Nursery,continuous,Greenhouse/Nursery,0.45109449080910946,True

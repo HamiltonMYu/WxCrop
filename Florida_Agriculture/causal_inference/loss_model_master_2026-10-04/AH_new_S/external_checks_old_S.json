@@ -1,0 +1,64 @@
+{
+ "A_nass_citrus": {
+  "n": 110,
+  "spearman_old_S_seasonmax": 0.577,
+  "spearman_old_S_seasonsum": 0.498,
+  "spearman_new_S": 0.627,
+  "note": "old S has no scale; magnitude ratio not defined"
+ },
+ "B_ufifas": {
+  "Debby": {
+   "n": 41,
+   "spearman_old_max": 0.484,
+   "spearman_old_mean": 0.449,
+   "spearman_new_maxg": 0.629,
+   "concord_old_max": 0.67,
+   "concord_old_mean": 0.654,
+   "concord_new": 0.745
+  },
+  "Helene": {
+   "n": 49,
+   "spearman_old_max": 0.69,
+   "spearman_old_mean": 0.618,
+   "spearman_new_maxg": 0.508,
+   "concord_old_max": 0.756,
+   "concord_old_mean": 0.719,
+   "concord_new": 0.679
+  },
+  "Ian": {
+   "n": 51,
+   "spearman_old_max": 0.561,
+   "spearman_old_mean": 0.559,
+   "spearman_new_maxg": 0.712,
+   "concord_old_max": 0.695,
+   "concord_old_mean": 0.694,
+   "concord_new": 0.768
+  },
+  "Idalia": {
+   "n": 45,
+   "spearman_old_max": 0.569,
+   "spearman_old_mean": 0.514,
+   "spearman_new_maxg": 0.535,
+   "concord_old_max": 0.706,
+   "concord_old_mean": 0.684,
+   "concord_new": 0.699
+  },
+  "Milton": {
+   "n": 51,
+   "spearman_old_max": 0.698,
+   "spearman_old_mean": 0.659,
+   "spearman_new_maxg": 0.798,
+   "concord_old_max": 0.748,
+   "concord_old_mean": 0.733,
+   "concord_new": 0.805
+  },
+  "pooled_cross_event": {
+   "concord_old_max": 0.66,
+   "concord_old_mean": 0.652,
+   "concord_new": 0.686,
+   "spearman_old_max": 0.457,
+   "spearman_new": 0.508
+  }
+ },
+ "C_stormevents": "see stormevents_detection_check.json (old S TC AUC 0.913, new 0.978; old S better on non-TC flood/wind by design)"
+}

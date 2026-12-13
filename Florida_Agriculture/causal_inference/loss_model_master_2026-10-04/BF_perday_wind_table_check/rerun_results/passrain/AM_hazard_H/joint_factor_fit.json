@@ -1,0 +1,90 @@
+{
+ "n_county_days": 513957,
+ "tc_positives": 1760,
+ "single_auc_rank": {
+  "wind": 0.974,
+  "rain": 0.923,
+  "ponding": 0.838,
+  "wet_hours": 0.729
+ },
+ "loyo_logistic": {
+  "wind": {
+   "heldout_auc": 0.9729,
+   "mean_coef_z": {
+    "wind": 1.13
+   }
+  },
+  "rain": {
+   "heldout_auc": 0.9193,
+   "mean_coef_z": {
+    "rain": 1.95
+   }
+  },
+  "ponding": {
+   "heldout_auc": 0.8161,
+   "mean_coef_z": {
+    "ponding": 0.65
+   }
+  },
+  "wet_hours": {
+   "heldout_auc": 0.716,
+   "mean_coef_z": {
+    "wet_hours": 0.73
+   }
+  },
+  "wind+rain": {
+   "heldout_auc": 0.9787,
+   "mean_coef_z": {
+    "wind": 0.83,
+    "rain": 0.79
+   }
+  },
+  "wind+ponding": {
+   "heldout_auc": 0.9772,
+   "mean_coef_z": {
+    "wind": 1.07,
+    "ponding": 0.16
+   }
+  },
+  "wind+wet_hours": {
+   "heldout_auc": 0.9755,
+   "mean_coef_z": {
+    "wind": 1.1,
+    "wet_hours": 0.27
+   }
+  },
+  "wind+rain+ponding": {
+   "heldout_auc": 0.9772,
+   "mean_coef_z": {
+    "wind": 0.83,
+    "rain": 0.86,
+    "ponding": -0.05
+   }
+  },
+  "wind+rain+wet_hours": {
+   "heldout_auc": 0.9782,
+   "mean_coef_z": {
+    "wind": 0.83,
+    "rain": 0.79,
+    "wet_hours": -0.01
+   }
+  },
+  "wind+ponding+wet_hours": {
+   "heldout_auc": 0.9772,
+   "mean_coef_z": {
+    "wind": 1.07,
+    "ponding": 0.14,
+    "wet_hours": 0.07
+   }
+  },
+  "wind+rain+ponding+wet_hours": {
+   "heldout_auc": 0.9771,
+   "mean_coef_z": {
+    "wind": 0.83,
+    "rain": 0.88,
+    "ponding": -0.11,
+    "wet_hours": 0.13
+   }
+  }
+ }
+}

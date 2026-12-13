@@ -1,0 +1,14 @@
+{
+ "written_before_run": "2026-10-08",
+ "question": "Does hurricane wind exposure cause insured crop loss, and does the design-based effect agree with the fitted dose-response model (U1 / regional wind-only)?",
+ "panel": "county x crop group x loss month, 2004-2024, 9 states (AL FL GA LA MS NC SC TX VA); unit outcome = liability-weighted mean of deductible-inverted damage fraction d; weight = liability",
+ "outcomes": {"d_w": "inverted d from weather-union causes (hurricane trio + excess moisture + wind + flood)", "d_h": "inverted d from hurricane-cause only", "LC_w, LC_h": "loss cost, for comparison with model-predicted LC"},
+ "treatment": "T = 1[county-month HURDAT p90 wind dose >= 25 m/s]; dose bins (0], (0,10], (10,18], (18,25], (25,33], (33,42], >42 for the dose-response",
+ "fixed_effects": "county x group (unit) and state x loss_ym (time); two-way within transformation",
+ "event_study": "leads/lags k = -3..+3 of T stacked by treated month; pre-period coefficients (k<0) are the parallel-trend placebo and must be within noise",
+ "inference": "cluster-robust by state x year (storm seasons); report n clusters; ATT with 95% CI",
+ "samples": ["9 states", "5 transferable states FL GA NC SC AL", "FL only"],
+ "model_comparison": "same two-way-FE regression with model-predicted LC as outcome (lc_U1_final for FL; lc_regional for 9 states, hurricane-only); design ATT vs model-implied ATT on the same treated units",
+ "acceptance": "pre-period placebo coefficients not distinguishable from 0; ATT > 0 with CI excluding 0 in the 5-state and FL samples; model-implied ATT within the design CI = agreement",
+ "no_tuning": "no feature or threshold search; the 25 m/s threshold is the tropical-storm/hurricane-force midpoint used in earlier dose-bin diagnostics; dose bins are those of Y_tail_fix"
+}

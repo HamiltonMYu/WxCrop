@@ -1,0 +1,166 @@
+{
+  "policy": "frozen before any fit; no hyperparameter search on held-out years",
+  "data": {
+    "cutoff_month_by_group": {
+      "citrus": 3,
+      "cotton": 13,
+      "grain_oilseed": 12,
+      "other_fruit": 12,
+      "peanut": 13,
+      "sugarcane": 2,
+      "tobacco": 10,
+      "vegetable": 8
+    },
+    "rows_total": 60799,
+    "rows_added_from_payouts_outside_mapped_universe": 92,
+    "rows_missing_weather_dropped": 664,
+    "usd_missing_weather_dropped": 19557890.68,
+    "positive_weather_rows": 3720,
+    "positive_hurricane_rows": 902,
+    "total_weather_usd": 1144015448.7,
+    "total_hurricane_usd": 635482498.28,
+    "lc_above_1_rows": 4,
+    "storm_month_rows": 22190
+  },
+  "climatology": {
+    "w_max": {
+      "p50": 15.965399460462049,
+      "p95": 23.453358541702894,
+      "p99": 32.27635988881895
+    },
+    "r_max": {
+      "p50": 27.013591911536487,
+      "p95": 83.58923975001909,
+      "p99": 142.2954029743974
+    },
+    "h_max": {
+      "p50": 0.8066023655232508,
+      "p95": 6.557374535949297,
+      "p99": 18.14739739453104
+    },
+    "d_hours": {
+      "p50": 7.151964728254141,
+      "p95": 48.18760745122647,
+      "p99": 85.76218386153398
+    }
+  },
+  "n_years": 21,
+  "pooled": {
+    "zero": {
+      "pooled_ratio_pred_obs": 0.0,
+      "mean_wMAE_lc": 0.005456657409640961,
+      "median_spearman": NaN,
+      "mean_AP": NaN
+    },
+    "tweedie": {
+      "pooled_ratio_pred_obs": 1.223885612039536,
+      "mean_wMAE_lc": 0.00957761452025304,
+      "median_spearman": 0.27122380014902714,
+      "mean_AP": 0.18158279394066343
+    },
+    "censored": {
+      "pooled_ratio_pred_obs": 1.115007602259849,
+      "mean_wMAE_lc": 0.00807194492865957,
+      "median_spearman": 0.2368866682309747,
+      "mean_AP": 0.20197050261983793
+    },
+    "uncensored": {
+      "pooled_ratio_pred_obs": 0.28545152206754476,
+      "mean_wMAE_lc": 0.005070838467742157,
+      "median_spearman": 0.18195333630344665,
+      "mean_AP": 0.17630707772731238
+    },
+    "censored_hurricane_only": {
+      "pooled_ratio_pred_obs": 0.5356591189200196,
+      "mean_wMAE_lc": 0.00565340448335056,
+      "median_spearman": 0.1799175790612527,
+      "mean_AP": 0.17470308502564874
+    }
+  },
+  "years_censored_beats_zero_wMAE": 1,
+  "years_censored_beats_tweedie_wMAE": 7,
+  "calibration_slope_obs_on_pred": {
+    "censored": 0.6830519698377453,
+    "uncensored": 0.9668073093192392,
+    "tweedie": 0.0659964333023918
+  },
+  "pass_checks": {
+    "beats_zero_wMAE_in_2of3_years": false,
+    "pooled_ratio_in_0.5_2": true,
+    "calibration_slope_closer_to_1_than_uncensored": false
+  },
+  "passed_all": false,
+  "full_fit_params": {
+    "tau": {
+      "w_max": 21.5662,
+      "r_max": 27.0136,
+      "h_max": 6.5574,
+      "d_hours": 7.1625
+    },
+    "scale": {
+      "w_max": 16.311,
+      "r_max": 115.2818,
+      "h_max": 17.3408,
+      "d_hours": 78.6102
+    },
+    "theta_global": {
+      "w_max": 0.1933,
+      "r_max": 0.1114,
+      "h_max": 0.027,
+      "d_hours": 0.0
+    },
+    "theta_by_group": {
+      "citrus": {
+        "w_max": 0.7879,
+        "r_max": 0.0068,
+        "h_max": 0.1161,
+        "d_hours": 0.0
+      },
+      "sugarcane": {
+        "w_max": 0.1226,
+        "r_max": 0.083,
+        "h_max": 0.0258,
+        "d_hours": 0.0
+      },
+      "peanut": {
+        "w_max": 0.1746,
+        "r_max": 0.1871,
+        "h_max": 0.0333,
+        "d_hours": 0.0
+      },
+      "cotton": {
+        "w_max": 0.3516,
+        "r_max": 0.1913,
+        "h_max": 0.0274,
+        "d_hours": 0.0
+      },
+      "grain_oilseed": {
+        "w_max": 0.1382,
+        "r_max": 0.1628,
+        "h_max": 0.0192,
+        "d_hours": 0.0
+      },
+      "tobacco": {
+        "w_max": 0.0921,
+        "r_max": 0.289,
+        "h_max": 0.0216,
+        "d_hours": 0.0
+      },
+      "vegetable": {
+        "w_max": 0.1807,
+        "r_max": 0.3556,
+        "h_max": 0.0084,
+        "d_hours": 0.0
+      },
+      "other_fruit": {
+        "w_max": 0.1431,
+        "r_max": 0.0699,
+        "h_max": 0.03,
+        "d_hours": 0.0
+      }
+    },
+    "sigma": 0.1664,
+    "final_penalized_nll": 7901.031404389456
+  },
+  "runtime_s": 1336.5
+}

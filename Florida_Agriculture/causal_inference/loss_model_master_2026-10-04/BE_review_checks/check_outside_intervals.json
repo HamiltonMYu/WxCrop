@@ -1,0 +1,38 @@
+{
+ "citrus_within_season": {
+  "share": 0.686,
+  "pairs": 493,
+  "units": 70,
+  "counties": 19,
+  "ci95_county_bootstrap": [
+   0.6,
+   0.76
+  ],
+  "share_of_draws_above_one_half": 1.0,
+  "leave_one_out": {
+   "2005": 0.738,
+   "2006": 0.624,
+   "2018": 0.682,
+   "2023": 0.667,
+   "2025": 0.711
+  }
+ },
+ "ufifas_within_storm": {
+  "share": 0.68,
+  "pairs": 5536,
+  "units": 237,
+  "counties": 63,
+  "ci95_county_bootstrap": [
+   0.63,
+   0.73
+  ],
+  "share_of_draws_above_one_half": 1.0,
+  "leave_one_out": {
+   "Debby": 0.681,
+   "Helene": 0.675,
+   "Ian": 0.681,
+   "Idalia": 0.702,
+   "Milton": 0.661
+  }
+ }
+}

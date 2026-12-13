@@ -1,0 +1,109 @@
+{
+ "sample_nights": [
+  "2020-12-01",
+  "2020-12-26",
+  "2021-02-03",
+  "2021-02-16",
+  "2022-01-29",
+  "2022-12-23",
+  "2022-12-26",
+  "2023-01-15",
+  "2024-01-17",
+  "2024-12-03",
+  "2025-01-07",
+  "2025-01-12",
+  "2025-01-21",
+  "2025-01-24",
+  "2025-12-15",
+  "2026-01-01",
+  "2026-01-18",
+  "2026-01-26",
+  "2026-01-29",
+  "2026-02-02",
+  "2026-02-05",
+  "2026-02-08",
+  "2026-02-25"
+ ],
+ "cases": {
+  "lead48_k1.0": {
+   "n_nights": 23,
+   "n_county_nights": 1541,
+   "max_abs_diff_F": 0.0028,
+   "mean_abs_diff_F": 2e-05,
+   "tier_differences": 0
+  },
+  "lead48_k3.0": {
+   "n_nights": 23,
+   "n_county_nights": 1541,
+   "max_abs_diff_F": 0.0251,
+   "mean_abs_diff_F": 0.00015,
+   "tier_differences": 0
+  },
+  "lead168_k1.0": {
+   "n_nights": 23,
+   "n_county_nights": 1541,
+   "max_abs_diff_F": 0.0024,
+   "mean_abs_diff_F": 1e-05,
+   "tier_differences": 0
+  },
+  "lead168_k3.6": {
+   "n_nights": 23,
+   "n_county_nights": 1541,
+   "max_abs_diff_F": 0.0196,
+   "mean_abs_diff_F": 0.00015,
+   "tier_differences": 0
+  }
+ },
+ "deployed_value_on_AZ_sample": {
+  "12": {
+   "n_county_nights": 4489,
+   "max_abs_diff_F": 0.0276,
+   "mean_abs_diff_F": 0.00015,
+   "tier_differences": 0,
+   "raw_F_max_abs_diff_vs_AZ": 0.0,
+   "mult_max_abs_diff_vs_AZ": 0.0
+  },
+  "24": {
+   "n_county_nights": 4489,
+   "max_abs_diff_F": 0.0231,
+   "mean_abs_diff_F": 0.00014,
+   "tier_differences": 0,
+   "raw_F_max_abs_diff_vs_AZ": 0.0,
+   "mult_max_abs_diff_vs_AZ": 0.0
+  },
+  "48": {
+   "n_county_nights": 60769,
+   "max_abs_diff_F": 0.0251,
+   "mean_abs_diff_F": 2e-05,
+   "tier_differences": 0,
+   "raw_F_max_abs_diff_vs_AZ": 0.0,
+   "mult_max_abs_diff_vs_AZ": 0.0
+  },
+  "72": {
+   "n_county_nights": 4489,
+   "max_abs_diff_F": 0.0219,
+   "mean_abs_diff_F": 0.00012,
+   "tier_differences": 0,
+   "raw_F_max_abs_diff_vs_AZ": 0.0,
+   "mult_max_abs_diff_vs_AZ": 0.0
+  },
+  "120": {
+   "n_county_nights": 4489,
+   "max_abs_diff_F": 0.0227,
+   "mean_abs_diff_F": 0.00012,
+   "tier_differences": 0,
+   "raw_F_max_abs_diff_vs_AZ": 0.0,
+   "mult_max_abs_diff_vs_AZ": 0.0
+  },
+  "168": {
+   "n_county_nights": 4489,
+   "max_abs_diff_F": 0.0409,
+   "mean_abs_diff_F": 0.0002,
+   "tier_differences": 0,
+   "raw_F_max_abs_diff_vs_AZ": 0.0,
+   "mult_max_abs_diff_vs_AZ": 0.0
+  }
+ },
+ "material": false,
+ "rule": "material if max abs diff of county F > 0.05 degC or any tier differs (policy.json order_check)"
+}

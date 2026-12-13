@@ -1,0 +1,14 @@
+{
+  "hurdat_sha256": "1b9b0c7beed5b4505838658b1d30e159fc84330c60891a58cfcf43ae55c37202",
+  "years": [
+    2004,
+    2024
+  ],
+  "storms_kept": 98,
+  "near_km": 600.0,
+  "grid_cells": 150046,
+  "ag_mask": "FSAID polygons rasterized to 1 km (cell center inside): 30259 ag cells of 150046",
+  "profile": "monotone interpolation through (RMW,Vmax),(R64,64),(R50,50),(R34,34) kt; inside RMW Vmax*sqrt(d/RMW); beyond outermost radius V*sqrt(R/d); RMW from HURDAT2 else Willoughby&Rahn 2004",
+  "county_months": 4690,
+  "runtime_s": 73.3
+}

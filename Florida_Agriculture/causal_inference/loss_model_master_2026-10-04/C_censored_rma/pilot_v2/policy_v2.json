@@ -1,0 +1,10 @@
+{
+  "frozen_utc": "2026-10-04",
+  "status": "frozen before any v2 fit; v1 results (pilot/) were seen and motivate exactly two changes: wind dose and response convexity. No other change.",
+  "change_1_wind_dose": "Replace ERA5 county-mean monthly max gust with a HURDAT2-derived sustained-wind dose on the 1 km county integration grid: hourly-interpolated best track (center, Vmax, quadrant R34/R50/R64; RMW from HURDAT2 where present, else Knaff-type estimate), wind at each cell by monotone interpolation between (RMW,Vmax),(R64,64),(R50,50),(R34,34) kt and a 1/sqrt(d) decay beyond R34; cell lifetime maximum per storm; county statistics = area mean, area p90, and FSAID-2023-agricultural-area-weighted mean (static mask, flagged). Monthly feature = max over storms whose near-Florida hours fall in the month. Primary feature: p90 (parcel-scale proxy: the part of the county that was in the core). ERA5 gust retained as a separate hazard only for months without any tropical cyclone.",
+  "change_2_convexity": "s_k -> s_k^gamma_k with gamma_k = 1 + 3*sigmoid(c_k), learned per hazard (4 params). Everything else as v1: Tobit censored d, 8 crop groups, ridge lambda=1, same unit/universe/cause union/cutoff months.",
+  "metrics": "Per held-out year: liability-weighted RMSE of loss cost vs zero and Tweedie; predicted/observed total ratio (all years pooled, storm months pooled, and 2017/2022/2024 individually); pooled liability-weighted decile calibration (top decile predicted/observed); county-month Spearman in storm months. wMAE-vs-zero is NOT a criterion.",
+  "pass_rule": "(a) pooled ratio in [0.67,1.5]; (b) 2022 and 2024 ratios both >= 0.67 (the v1 failure); (c) wRMSE beats zero in >= 14/21 years and beats Tweedie in >= 11/21; (d) top-decile predicted/observed in [0.7,1.4]. All four -> passed; else not passed. Map output unchanged either way.",
+  "ablations": "v2 with ERA5 gust (convexity only) and v2 with HURDAT dose but gamma fixed at 1 (dose only), to attribute the change.",
+  "cost": "local CPU only"
+}

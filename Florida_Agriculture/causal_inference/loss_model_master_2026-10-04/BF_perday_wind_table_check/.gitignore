@@ -1,0 +1,6 @@
+mirror/
+mirror_control/
+mirror_passrain/
+mirror_prevrain/
+mirror_prevrise/
+*.npz

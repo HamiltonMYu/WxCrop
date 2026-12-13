@@ -1,0 +1,136 @@
+{
+ "years": "2004-2024",
+ "filter": "plans 01,02,03,44,50,90, paper commodity groups, county != 999",
+ "non_weather_excluded": [
+  "Decline in Price",
+  "Insects",
+  "Mycotoxin",
+  "Mycotoxin (Aflatoxin)",
+  "Plant Disease",
+  "Wildlife"
+ ],
+ "families": {
+  "hurricane_tropical": [
+   "Hurricane",
+   "Hurricane/Tropical Depression",
+   "Tropical Depression",
+   "Tropical Storm"
+  ],
+  "excess_moisture_flood": [
+   "Excess Moisture/Precipitation/Rain",
+   "Flood"
+  ],
+  "freeze_cold": [
+   "Cold Wet Weather",
+   "Cold Winter",
+   "Freeze",
+   "Frost"
+  ],
+  "drought_heat": [
+   "Drought",
+   "Failure of Irrigation Supply",
+   "Heat",
+   "Hot Wind"
+  ],
+  "wind_non_cyclone": [
+   "Wind/Excess Wind"
+  ],
+  "hail": [
+   "Hail"
+  ]
+ },
+ "columns": {
+  "Florida": {
+   "share_pct": {
+    "hurricane_tropical": 36.571,
+    "excess_moisture_flood": 30.055,
+    "freeze_cold": 14.367,
+    "drought_heat": 13.105,
+    "wind_non_cyclone": 3.367,
+    "hail": 0.892,
+    "other_weather": 1.643
+   },
+   "weather_payouts_usd_billion": 1.417,
+   "cold_wet_weather_pct": 0.184,
+   "by_cause_usd_million": {
+    "Hurricane/Tropical Depression": 507.06,
+    "Excess Moisture/Precipitation/Rain": 425.09,
+    "Freeze": 192.88,
+    "Drought": 114.81,
+    "Heat": 70.59,
+    "Wind/Excess Wind": 47.72,
+    "Hail": 12.64,
+    "Other (Snow, Lightning, Etc.)": 10.77,
+    "Post Bloom Fruit Drop": 8.63,
+    "Frost": 7.45,
+    "Tropical Depression": 6.97,
+    "Hurricane": 4.24,
+    "Cold Wet Weather": 2.61,
+    "Insufficient Chilling Hours": 2.51,
+    "Tornado": 1.04,
+    "Flood": 0.85,
+    "Cold Winter": 0.67,
+    "Hot Wind": 0.25,
+    "Fire": 0.1,
+    "Other (Snow,Lightning,etc)": 0.08,
+    "Failure of Irrigation Supply": 0.07,
+    "Cyclone": 0.04,
+    "All Other Causes": 0.04,
+    "": 0.03,
+    "Failure of Irrigation Equipment": 0.03,
+    "Earthquake": 0.0
+   }
+  },
+  "nine_states": {
+   "share_pct": {
+    "hurricane_tropical": 5.211,
+    "excess_moisture_flood": 20.471,
+    "freeze_cold": 4.569,
+    "drought_heat": 59.195,
+    "wind_non_cyclone": 4.156,
+    "hail": 5.914,
+    "other_weather": 0.483
+   },
+   "weather_payouts_usd_billion": 34.25,
+   "cold_wet_weather_pct": 0.884,
+   "by_cause_usd_million": {
+    "Drought": 14500.59,
+    "Excess Moisture/Precipitation/Rain": 6791.38,
+    "Heat": 3014.38,
+    "Hot Wind": 2300.28,
+    "Hail": 2025.51,
+    "Hurricane/Tropical Depression": 1563.59,
+    "Wind/Excess Wind": 1423.45,
+    "Freeze": 1141.23,
+    "Failure of Irrigation Supply": 458.94,
+    "Cold Wet Weather": 302.86,
+    "Flood": 220.03,
+    "Tropical Depression": 129.65,
+    "Frost": 104.54,
+    "Hurricane": 89.36,
+    "All Other Causes": 48.04,
+    "Other (Snow, Lightning, Etc.)": 40.27,
+    "Cold Winter": 16.41,
+    "Failure of Irrigation Equipment": 16.07,
+    "Insufficient Chilling Hours": 13.59,
+    "": 13.33,
+    "Post Bloom Fruit Drop": 8.63,
+    "Other (Snow,Lightning,etc)": 8.3,
+    "Failure Of Irrigation Supply": 7.52,
+    "Tornado": 4.12,
+    "Tropical Storm": 2.26,
+    "Fire": 1.88,
+    "Excess Sun": 1.38,
+    "Cyclone": 0.88,
+    "Earthquake": 0.6,
+    "Inability to Prepare Land for Irrigation": 0.34,
+    "Falling Numbers": 0.24,
+    "Asian Soybean Rust": 0.15,
+    "Volcanic Eruption": 0.07,
+    "Federal or State Ordered Destruction": 0.04,
+    "House burn (Pole burn)": 0.03,
+    "Failure Of Irrigation Equipment": 0.02
+   }
+  }
+ }
+}

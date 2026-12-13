@@ -1,0 +1,100 @@
+{
+ "n_days": 559,
+ "pooled": {
+  "spearman": 0.742,
+  "ratio_HRRR_over_ERA5_at_quantile": {
+   "0.5": 0.913,
+   "0.75": 0.942,
+   "0.9": 0.956,
+   "0.95": 0.952,
+   "0.99": 0.955
+  }
+ },
+ "by_county_ratio_q95": {
+  "median": 0.958,
+  "min": 0.87,
+  "max": 1.037,
+  "n_counties": 67
+ },
+ "by_county_spearman_median": 0.748,
+ "source_check": {
+  "hurdat_rule_current": {
+   "ufifas_concord": 0.701,
+   "ufifas_spearman": 0.543,
+   "by_event": {
+    "Debby": 0.62,
+    "Helene": 0.62,
+    "Ian": 0.71,
+    "Idalia": 0.53,
+    "Milton": 0.8
+   },
+   "nass_2017plus_spearman": 0.76,
+   "nass_n": 73
+  },
+  "era5_gust_only": {
+   "ufifas_concord": 0.64,
+   "ufifas_spearman": 0.395,
+   "by_event": {
+    "Debby": 0.62,
+    "Helene": 0.26,
+    "Ian": 0.69,
+    "Idalia": 0.53,
+    "Milton": 0.72
+   },
+   "nass_2017plus_spearman": 0.735,
+   "nass_n": 73
+  },
+  "hrrr_gust_only": {
+   "ufifas_concord": 0.664,
+   "ufifas_spearman": 0.462,
+   "by_event": {
+    "Debby": 0.6,
+    "Helene": 0.34,
+    "Ian": 0.66,
+    "Idalia": 0.61,
+    "Milton": 0.71
+   },
+   "nass_2017plus_spearman": 0.728,
+   "nass_n": 73
+  },
+  "hrrr_gust_div1.3": {
+   "ufifas_concord": 0.661,
+   "ufifas_spearman": 0.456,
+   "by_event": {
+    "Debby": 0.6,
+    "Helene": 0.34,
+    "Ian": 0.66,
+    "Idalia": 0.6,
+    "Milton": 0.73
+   },
+   "nass_2017plus_spearman": 0.726,
+   "nass_n": 73
+  },
+  "hurdat_storm_else_hrrr_div1.3": {
+   "ufifas_concord": 0.701,
+   "ufifas_spearman": 0.543,
+   "by_event": {
+    "Debby": 0.62,
+    "Helene": 0.62,
+    "Ian": 0.71,
+    "Idalia": 0.53,
+    "Milton": 0.8
+   },
+   "nass_2017plus_spearman": 0.758,
+   "nass_n": 73
+  },
+  "max_hurdat_hrrr_div1.3": {
+   "ufifas_concord": 0.701,
+   "ufifas_spearman": 0.543,
+   "by_event": {
+    "Debby": 0.62,
+    "Helene": 0.62,
+    "Ian": 0.71,
+    "Idalia": 0.53,
+    "Milton": 0.8
+   },
+   "nass_2017plus_spearman": 0.758,
+   "nass_n": 73
+  }
+ }
+}

@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "updated_utc": "2026-08-13",
+  "fsaid": {
+    "publisher": "Florida Department of Agriculture and Consumer Services, Office of Agricultural Water Policy",
+    "dataset": "Florida Statewide Agricultural Irrigation Demand (FSAID) XII",
+    "base_year": 2023,
+    "official_page": "https://www.fdacs.gov/Water/Agricultural-Water-Supply-Planning",
+    "official_download": "https://ccmedia.fdacs.gov/content/download/113665/file/fsaid-12.gdb.zip",
+    "expected_layer": "FSAID12_2023_ALG_Final",
+    "local_raw_source": {
+      "path": "sources/fsaid-12.gdb.zip",
+      "bytes": 111157054,
+      "sha256": "20f61568aa87dae66d0dc0050260924029b784dd838f1c4cd08d54dff38cc04b",
+      "downloaded_utc": "2026-08-02"
+    },
+    "raw_source_status": "preserved locally (gitignored source archive) and verified by a successful clean build",
+    "build_script": "build_fsaid_fgb.py",
+    "build_parameters": {
+      "source_crs": "EPSG:3087 (read from source metadata)",
+      "output_crs": "EPSG:4326",
+      "simplify_tolerance_m": 20,
+      "spatial_index": true,
+      "region_assignment": "unsimplified official-geometry centroid latitude: N >= 29.1; S <= 27.3; otherwise C",
+      "permit_id_missing_normalization": "official empty strings normalized to null",
+      "mcd12q2_fields": "excluded/deprecated"
+    },
+    "current_artifact": {
+      "path": "alg_4326.fgb",
+      "features": 171135,
+      "bytes": 85990368,
+      "sha256": "aa8d592b43b7bbb6c7a21115eaa12fd32f9f2e4ed37223e92d2f8d6780564766",
+      "fields": ["ALG_ID", "PermitID", "COUNTY", "WMD", "ACRES2023", "Irrig2023", "CROP2023", "CROPSOURCE", "IRRIG_SYS", "Crop", "Region", "cal_key"],
+      "permit_linkage": {
+        "non_null_features": 71466,
+        "null_features": 99669,
+        "distinct_permit_ids": 13347
+      },
+      "lineage_note": "Clean-built on 2026-08-02 from the preserved official FDACS ZIP. On 2026-08-13, PermitID was joined from the same official ALG layer by the unique ALG_ID key while preserving every prior attribute and geometry exactly; official empty-string PermitID values were normalized to null. All 171,135 output geometries are non-empty and valid."
+    },
+    "archives": [
+      {
+        "path": "alg_4326.with_mcd_2023.archive.fgb",
+        "bytes": 106780528,
+        "sha256": "d71acd34838b5116645ba5ef579fe26755e20ae850e55460ba6c022e3a0a26e6",
+        "status": "archive only; contains deprecated MCD12Q2 ph_* columns and is not served"
+      },
+      {
+        "path": "alg_4326.fgb.bak",
+        "bytes": 83533144,
+        "sha256": "69eead7ebf734c5f51a542850644f8dba542cf1cb7ccb25e4ab7f68cd721f485",
+        "status": "legacy prepared core-field backup; retained for traceability"
+      }
+    ]
+  },
+  "fsaid13": {
+    "publisher": "Florida Department of Agriculture and Consumer Services, Office of Agricultural Water Policy",
+    "dataset": "Florida Statewide Agricultural Irrigation Demand (FSAID) XIII",
+    "base_year": 2024,
+    "official_page": "https://www.fdacs.gov/Water/Agricultural-Water-Supply-Planning",
+    "official_download": "https://ccmedia.fdacs.gov/content/download/122023/file/FSAID13_2024_Final.gdb.zip",
+    "expected_layer": "FSAID13_2024_ALG_Final",
+    "local_raw_source": {
+      "path": "sources/FSAID13_2024_Final.gdb.zip",
+      "bytes": 124234631,
+      "sha256": "3a33e2a4bc23125a570e1a106ca110e16321e92128200c85e0bf34d1bd4ef386",
+      "downloaded_utc": "2026-08-13"
+    },
+    "build_script": "build_fsaid13_fgb.py",
+    "current_artifact": {
+      "path": "alg_4326_fsaid13.fgb",
+      "features": 165667,
+      "bytes": 83179832,
+      "sha256": "d891949c76221b5c09ad07d469908e812d4abe6d38c270b3bd0d8f01b331730b",
+      "fields": ["ALG_ID", "PermitID", "COUNTY", "WMD", "ACRES", "IrrigStatus", "CROP_Group", "CROPSOURCE", "IRRIG_SYS", "Crop", "Region", "cal_key"],
+      "permit_linkage": {
+        "non_null_features": 75164,
+        "null_features": 90503,
+        "distinct_permit_ids": 13568
+      },
+      "normalizations": [
+        "PermitID empty strings to null",
+        "Crop leading/trailing whitespace removed",
+        "Grazing land capitalization variant normalized to Grazing Land"
+      ]
+    },
+    "temporal_caveat": "The 2024 baseline was compiled using later evidence including 2024-2025 aerial imagery, 2025 field/land-cover inputs, and a 2026 DPI active-citrus layer. It is not used as a pre-Milton exposure snapshot under the strict-prior routing policy."
+  },
+  "fsaid_source_registry": {
+    "path": "fsaid_source_registry.json",
+    "policy": "latest available FSAID base_year strictly less than the question/event calendar year; explicit version requests override"
+  },
+  "derived_files": {
+    "crop_lifecycle.csv": "331344ec535e9c8ea1d89a3a3aab03747c23cfe4972539ec4aa59e52a74fed2e",
+    "crop_mapping.json": "7cd9792342334bc4f9f66f9f1a1e4554e817bd766a3d5de81c16729ae8651aa7",
+    "place_bboxes.json": "75b29be1f7d963f60a2cb7aef2136e4c456505678fb21211a654b3038c74b57d",
+    "crop_calendar.json": "655139141c80f77b26e48d0f1dacef954eeccc0324f0376da6a290bf16510d74",
+    "sat_age/ages.csv": "73a68cd9d262d862893e6dcefd4fc0422d4878319977ba8c67f78f19dfd7bf64",
+    "crop_age.json": "f4a0555df09429a72831bb2d203fc8047975854f37f591ffad99e38b25b3427e",
+    "crop_value_fix.json": "fed869a41ace321571a968c40f12bac6fe4eb64aeca8fc10333933d80d2d7f14"
+  },
+  "places": {
+    "source": "U.S. Census Bureau 2025 Cartographic Boundary File, Florida Places, 1:500,000",
+    "url": "https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_12_place_500k.zip",
+    "source_path": "sources/cb_2025_12_place_500k.zip",
+    "source_sha256": "21df5b04e7ec4f20aada2f36396de3bf144b4070c03561744fc47fca20c82cd5",
+    "build_script": "build_place_registry.py",
+    "records": 958,
+    "scope": "bbox envelope of a Census legal/statistical place; not a colloquial metro or agricultural market boundary",
+    "matching": "normalized exact name only; spelling suggestions are never auto-selected"
+  },
+  "calendar_sources": {
+    "VH021_current": {
+      "path": "sources/VH021.pdf",
+      "url": "https://edis.ifas.ufl.edu/publication/VH021/pdf",
+      "document_revision": "2025; PDF modified 2026-02-10",
+      "sha256": "1bef0194ac3bb9a1056834142835e1954e3be2c8644e8d8db0544378e118c9b9",
+      "fitness": "primarily home gardens; representative only for commercial parcel timing"
+    },
+    "VH021_legacy": {
+      "path": "sources/VH021_1994_archived.pdf",
+      "sha256": "05b8ca7b6326cd0dafdf6daa2cd26c1f1cff0ef4d64ba0132d2959a2129eca8f",
+      "status": "archive only; superseded and not used"
+    }
+  },
+  "excluded_from_this_change": [
+    "vulnerability framework/formula/parameters",
+    "benchmark assets and benchmark methodology"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+ "A": {
+  "spearman_exposed": 0.541,
+  "ratio": 1.027,
+  "rho": 0.068,
+  "extra": [
+   0.156,
+   0.121
+  ],
+  "peanut": 0.504,
+  "cotton": 0.432,
+  "grain_oilseed": 0.345,
+  "ratio_2023": 0.46
+ },
+ "B": {
+  "spearman_exposed": 0.571,
+  "ratio": 1.053,
+  "rho": 0.416,
+  "extra": [
+   0.158
+  ],
+  "peanut": 0.469,
+  "cotton": 0.429,
+  "grain_oilseed": 0.347,
+  "ratio_2023": 0.51
+ },
+ "C": {
+  "spearman_exposed": 0.577,
+  "ratio": 1.053,
+  "rho": 0.454,
+  "extra": [
+   -0.292,
+   0.116
+  ],
+  "peanut": 0.504,
+  "cotton": 0.455,
+  "grain_oilseed": 0.363,
+  "ratio_2023": 0.45
+ },
+ "D": {
+  "spearman_exposed": 0.558,
+  "ratio": 1.007,
+  "rho": 0.704,
+  "extra": [],
+  "peanut": 0.43,
+  "cotton": 0.383,
+  "grain_oilseed": 0.326,
+  "ratio_2023": 0.46
+ }
+}

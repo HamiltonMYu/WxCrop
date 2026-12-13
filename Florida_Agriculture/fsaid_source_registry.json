@@ -1,0 +1,106 @@
+{
+  "schema_version": "fsaid-source-registry/v1",
+  "selection_policy": {
+    "name": "prior_base_year_with_earliest_fallback",
+    "rule": "For an event or question in calendar year Y, select the newest available FSAID source whose base_year is strictly less than Y. An explicit FSAID version request overrides temporal routing. If no earlier source exists, use the earliest installed source as a proxy.",
+    "no_timeline": "Use the latest available source and disclose that no question timeline was detected.",
+    "before_coverage": "Use earliest installed compatible FSAID source as an explicitly disclosed temporal proxy; strict_prior_satisfied remains false.",
+    "temporal_interpretation": "Retrospective reconstruction by source base year, not a guarantee the source had been published at query event time."
+  },
+  "sources": [
+    {
+      "id": "fsaid7",
+      "version": "FSAID VII",
+      "base_year": 2018,
+      "artifact": "alg_4326_fsaid7.fgb",
+      "derived_evidence_compatible": false,
+      "field_map": {
+        "ALG_ID": "ALG_ID",
+        "PermitID": "PermitID",
+        "COUNTY": "COUNTY",
+        "WMD": "WMD",
+        "Crop": "Crop",
+        "IRRIG_SYS": "IRRIG_SYS",
+        "CROPSOURCE": "CROPSOURCE",
+        "Region": "Region",
+        "cal_key": "cal_key",
+        "CROP2023": "CROP2018",
+        "ACRES2023": "ACRES2018",
+        "Irrig2023": "Irrig2018"
+      },
+      "source_url": "https://services.arcgis.com/s8wtJX9suxFen6TA/arcgis/rest/services/FSAID_Raw_Test/FeatureServer/6",
+      "source_host": "SJRWMD public hosted layer",
+      "missing_fields": [
+        "IRRIG_SYS"
+      ],
+      "artifact_sha256": "2cc0ffbf645d1965ecc74ae72a6b4496e0b194168c510ea9a4402cb413aefe9a"
+    },
+    {
+      "id": "fsaid11",
+      "version": "FSAID XI",
+      "base_year": 2022,
+      "artifact": "alg_4326_fsaid11.fgb",
+      "derived_evidence_compatible": false,
+      "field_map": {
+        "ALG_ID": "ALG_ID",
+        "PermitID": "PermitID",
+        "COUNTY": "COUNTY",
+        "WMD": "WMD",
+        "Crop": "Crop",
+        "IRRIG_SYS": "IRRIG_SYS",
+        "CROPSOURCE": "CROPSOURCE",
+        "Region": "Region",
+        "cal_key": "cal_key",
+        "CROP2023": "CROP2022",
+        "ACRES2023": "ACRES2022",
+        "Irrig2023": "Irrig2022"
+      },
+      "source_url": "https://services.arcgis.com/LBbVDC0hKPAnLRpO/arcgis/rest/services/FSAID11_2022_ALG_Final/FeatureServer/0",
+      "source_host": "University of Florida hosted mirror",
+      "missing_fields": [],
+      "artifact_sha256": "c003d025f50e4976a03f57d86d055b0aab3049143792ce83fd645d2ef692b0b8"
+    },
+    {
+      "id": "fsaid12",
+      "version": "FSAID XII",
+      "base_year": 2023,
+      "artifact": "alg_4326.fgb",
+      "derived_evidence_compatible": true,
+      "field_map": {
+        "ALG_ID": "ALG_ID",
+        "PermitID": "PermitID",
+        "COUNTY": "COUNTY",
+        "WMD": "WMD",
+        "Crop": "Crop",
+        "CROP2023": "CROP2023",
+        "ACRES2023": "ACRES2023",
+        "Irrig2023": "Irrig2023",
+        "IRRIG_SYS": "IRRIG_SYS",
+        "CROPSOURCE": "CROPSOURCE",
+        "Region": "Region",
+        "cal_key": "cal_key"
+      }
+    },
+    {
+      "id": "fsaid13",
+      "version": "FSAID XIII",
+      "base_year": 2024,
+      "artifact": "alg_4326_fsaid13.fgb",
+      "derived_evidence_compatible": false,
+      "field_map": {
+        "ALG_ID": "ALG_ID",
+        "PermitID": "PermitID",
+        "COUNTY": "COUNTY",
+        "WMD": "WMD",
+        "Crop": "Crop",
+        "CROP2023": "CROP_Group",
+        "ACRES2023": "ACRES",
+        "Irrig2023": "IrrigStatus",
+        "IRRIG_SYS": "IRRIG_SYS",
+        "CROPSOURCE": "CROPSOURCE",
+        "Region": "Region",
+        "cal_key": "cal_key"
+      }
+    }
+  ]
+}

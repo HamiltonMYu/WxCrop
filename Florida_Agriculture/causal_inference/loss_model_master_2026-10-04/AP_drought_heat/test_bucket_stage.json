@@ -1,0 +1,52 @@
+{
+ "C_v3": {
+  "spearman_exposed": 0.577,
+  "ratio": 1.053,
+  "rho": 0.45,
+  "extra": [
+   -0.293,
+   0.116
+  ],
+  "peanut": 0.504,
+  "cotton": 0.455,
+  "grain_oilseed": 0.363
+ },
+ "bucket": {
+  "spearman_exposed": 0.58,
+  "ratio": 1.04,
+  "rho": 0.36,
+  "extra": [
+   -3.498,
+   0.091
+  ],
+  "peanut": 0.5,
+  "cotton": 0.441,
+  "grain_oilseed": 0.339
+ },
+ "C_plus_stage": {
+  "spearman_exposed": 0.575,
+  "ratio": 1.056,
+  "rho": 0.52,
+  "extra": [
+   -0.676,
+   0.096,
+   -0.597
+  ],
+  "peanut": 0.497,
+  "cotton": 0.457,
+  "grain_oilseed": 0.307
+ },
+ "bucket_plus_stage": {
+  "spearman_exposed": 0.584,
+  "ratio": 1.03,
+  "rho": 0.47,
+  "extra": [
+   -10.76,
+   0.067,
+   -2.154
+  ],
+  "peanut": 0.516,
+  "cotton": 0.463,
+  "grain_oilseed": 0.318
+ }
+}

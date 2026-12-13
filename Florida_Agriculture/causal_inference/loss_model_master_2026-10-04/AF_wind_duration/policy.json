@@ -1,0 +1,5 @@
+{"frozen_utc":"2026-10-09",
+ "feature":"Wind duration from the same HURDAT2 hourly parametric field as the v2 dose (1 km county grid): per cell, hours with sustained wind >= 18 / 25 / 33 m/s per storm; county p90 of cell-hours and ag-weighted mean; county-month = sum over storms in the month.",
+ "design_test":"FL county x group x month TWFE (AB §7), outcome d_w; controls z(log1p) peak wind p90, daily-max rain, monthly rain; add z(log1p hours>=18 p90) and hours>=25; within-county permutation 200; subsamples all / storm months. Also T x duration.",
+ "model_test":"if the design main effect passes, add hours>=18 p90 as a hazard to H1 (Y_tail_fix) with per-group theta, LOYO 2004-2024 + 2 permutation seeds, judged on the 20-25 m/s band ratio and Irma/Michael/Charley ratios (the periphery gap).",
+ "pass":"design: beyond permutation in all-months and storm months with positive sign; model: band 20-25 ratio moves toward 1 and metrics exceed both permutation seeds."}

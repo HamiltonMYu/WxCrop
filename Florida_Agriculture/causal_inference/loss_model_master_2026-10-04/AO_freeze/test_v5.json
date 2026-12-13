@@ -1,0 +1,132 @@
+{
+ "base": {
+  "spearman_exposed": 0.368,
+  "ratio": 1.009,
+  "citrus": 0.484,
+  "vegetable": 0.299,
+  "other_fruit": 0.201
+ },
+ "z_TCC": {
+  "coef": -0.445,
+  "perm_p95_abs": 0.126,
+  "p": 0.0,
+  "expected": "-",
+  "sign_ok": true,
+  "loyo": {
+   "spearman_exposed": 0.372,
+   "ratio": 0.994,
+   "citrus": 0.503,
+   "vegetable": 0.303,
+   "other_fruit": 0.194
+  }
+ },
+ "z_W10N": {
+  "coef": -0.32,
+  "perm_p95_abs": 0.171,
+  "p": 0.0,
+  "expected": "+",
+  "sign_ok": false,
+  "loyo": {
+   "spearman_exposed": 0.373,
+   "ratio": 1.014,
+   "citrus": 0.508,
+   "vegetable": 0.308,
+   "other_fruit": 0.199
+  }
+ },
+ "z_WARM14_a": {
+  "coef": -0.13,
+  "perm_p95_abs": 0.09,
+  "p": 0.0,
+  "expected": "+",
+  "sign_ok": false,
+  "loyo": {
+   "spearman_exposed": 0.371,
+   "ratio": 1.067,
+   "citrus": 0.496,
+   "vegetable": 0.305,
+   "other_fruit": 0.19
+  }
+ },
+ "z_CHILL30": {
+  "coef": 0.103,
+  "perm_p95_abs": 0.28,
+  "p": 0.49,
+  "expected": "-",
+  "sign_ok": false,
+  "loyo": {
+   "spearman_exposed": 0.365,
+   "ratio": 0.97,
+   "citrus": 0.466,
+   "vegetable": 0.289,
+   "other_fruit": 0.201
+  }
+ },
+ "z_SOIL_a": {
+  "coef": 0.053,
+  "perm_p95_abs": 0.12,
+  "p": 0.38,
+  "expected": "-",
+  "sign_ok": false,
+  "loyo": {
+   "spearman_exposed": 0.368,
+   "ratio": 1.034,
+   "citrus": 0.477,
+   "vegetable": 0.295,
+   "other_fruit": 0.189
+  }
+ },
+ "z_WTPX": {
+  "coef": -0.069,
+  "perm_p95_abs": 0.173,
+  "p": 0.37,
+  "expected": "-",
+  "sign_ok": true,
+  "loyo": {
+   "spearman_exposed": 0.367,
+   "ratio": 1.015,
+   "citrus": 0.473,
+   "vegetable": 0.296,
+   "other_fruit": 0.193
+  }
+ },
+ "z_SOIL_a_radiative": {
+  "n": 1143,
+  "coef": 0.222,
+  "perm_p95_abs": 0.176,
+  "p": 0.03333333333333333
+ },
+ "z_WTPX_radiative": {
+  "n": 1143,
+  "coef": -0.076,
+  "perm_p95_abs": 0.147,
+  "p": 0.31666666666666665
+ },
+ "z_SOIL_a_advective": {
+  "n": 2798,
+  "coef": 0.076,
+  "perm_p95_abs": 0.179,
+  "p": 0.43333333333333335
+ },
+ "z_WTPX_advective": {
+  "n": 2798,
+  "coef": 0.169,
+  "perm_p95_abs": 0.213,
+  "p": 0.2
+ },
+ "joint": {
+  "mods": [
+   "z_TCC"
+  ],
+  "coefs": {
+   "z_TCC": -0.445
+  },
+  "loyo": {
+   "spearman_exposed": 0.372,
+   "ratio": 0.994,
+   "citrus": 0.503,
+   "vegetable": 0.303,
+   "other_fruit": 0.194
+  }
+ }
+}

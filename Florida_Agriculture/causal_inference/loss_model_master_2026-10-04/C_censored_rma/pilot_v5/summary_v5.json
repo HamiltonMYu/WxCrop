@@ -1,0 +1,156 @@
+{
+  "models": {
+    "E2": {
+      "pooled_ratio": 1.093021066011363,
+      "ratio_2017": 0.7134512860607582,
+      "ratio_2022": 1.1510566284054593,
+      "ratio_2024": 0.7660202711956262,
+      "years_beat_zero_wRMSE": 16,
+      "years_beat_tweedie_wRMSE": 18,
+      "top_decile_pred_over_obs": 1.0786038817292383,
+      "storm_month_spearman_pooled": 0.4138616880195848
+    },
+    "E2_day": {
+      "pooled_ratio": 1.0996186428048953,
+      "ratio_2017": 0.6884880521431138,
+      "ratio_2022": 1.1812588032693916,
+      "ratio_2024": 0.7744501359538285,
+      "years_beat_zero_wRMSE": 16,
+      "years_beat_tweedie_wRMSE": 18,
+      "top_decile_pred_over_obs": 1.0872319451449337,
+      "storm_month_spearman_pooled": 0.41364342896963036
+    }
+  },
+  "vegetable_months": {
+    "E2_2017-09": {
+      "obs_M": 2.0,
+      "pred_M": 13.7,
+      "pheno_w_used": 0.2068527614185575
+    },
+    "E2_2022-09": {
+      "obs_M": 16.8,
+      "pred_M": 12.4,
+      "pheno_w_used": 0.2068527614185575
+    },
+    "E2_2024-10": {
+      "obs_M": 10.8,
+      "pred_M": 11.9,
+      "pheno_w_used": 0.5377340787498853
+    },
+    "E2_day_2017-09": {
+      "obs_M": 2.0,
+      "pred_M": 10.7,
+      "pheno_w_used": 0.1671912270232892
+    },
+    "E2_day_2022-09": {
+      "obs_M": 16.8,
+      "pred_M": 16.8,
+      "pheno_w_used": 0.325616581438893
+    },
+    "E2_day_2024-10": {
+      "obs_M": 10.8,
+      "pred_M": 9.8,
+      "pheno_w_used": 0.4381460789928728
+    }
+  },
+  "pass_E2": true,
+  "pass_E2_day": true,
+  "full_fit_E2_day": {
+    "tau": {
+      "w_h_p90": 20.472,
+      "w_era_nontc": 15.965,
+      "r_max": 27.014,
+      "h_max": 6.557,
+      "d_hours": 40.416,
+      "r_sum": 99.084,
+      "r_sum_lag1": 99.521
+    },
+    "theta_global": {
+      "w_h_p90": 0.4149,
+      "w_era_nontc": 0.0128,
+      "r_max": 0.0422,
+      "h_max": 0.0058,
+      "d_hours": 0.0,
+      "r_sum": 0.0486,
+      "r_sum_lag1": 0.0305
+    },
+    "theta_by_group": {
+      "citrus": {
+        "w_h_p90": 1.4063,
+        "w_era_nontc": 0.0011,
+        "r_max": 0.0011,
+        "h_max": 0.1179,
+        "d_hours": 0.0,
+        "r_sum": 0.0006,
+        "r_sum_lag1": 0.0005
+      },
+      "sugarcane": {
+        "w_h_p90": 0.1312,
+        "w_era_nontc": 0.0122,
+        "r_max": 0.03,
+        "h_max": 0.0055,
+        "d_hours": 0.0,
+        "r_sum": 0.0264,
+        "r_sum_lag1": 0.0392
+      },
+      "peanut": {
+        "w_h_p90": 0.2016,
+        "w_era_nontc": 0.0032,
+        "r_max": 0.0978,
+        "h_max": 0.0024,
+        "d_hours": 0.0,
+        "r_sum": 0.2093,
+        "r_sum_lag1": 0.1826
+      },
+      "cotton": {
+        "w_h_p90": 0.7938,
+        "w_era_nontc": 0.0049,
+        "r_max": 0.1093,
+        "h_max": 0.0035,
+        "d_hours": 0.0,
+        "r_sum": 0.1688,
+        "r_sum_lag1": 0.2194
+      },
+      "grain_oilseed": {
+        "w_h_p90": 0.2782,
+        "w_era_nontc": 0.0028,
+        "r_max": 0.1225,
+        "h_max": 0.0015,
+        "d_hours": 0.0,
+        "r_sum": 0.1284,
+        "r_sum_lag1": 0.0856
+      },
+      "tobacco": {
+        "w_h_p90": 0.6161,
+        "w_era_nontc": 0.0139,
+        "r_max": 0.0308,
+        "h_max": 0.0033,
+        "d_hours": 0.0,
+        "r_sum": 0.4655,
+        "r_sum_lag1": 0.0121
+      },
+      "vegetable": {
+        "w_h_p90": 0.535,
+        "w_era_nontc": 0.3352,
+        "r_max": 0.3044,
+        "h_max": 0.0017,
+        "d_hours": 0.0,
+        "r_sum": 0.1131,
+        "r_sum_lag1": 0.2119
+      },
+      "other_fruit": {
+        "w_h_p90": 0.3327,
+        "w_era_nontc": 0.2415,
+        "r_max": 0.025,
+        "h_max": 0.0266,
+        "d_hours": 0.0,
+        "r_sum": 0.008,
+        "r_sum_lag1": 0.004
+      }
+    },
+    "sigma": 0.1508,
+    "beta_logR_citrus": 0.23866071596985713,
+    "eta": 0.31111961719879794
+  },
+  "runtime_s": 159.6
+}

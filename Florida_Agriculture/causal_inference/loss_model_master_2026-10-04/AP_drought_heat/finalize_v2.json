@@ -1,0 +1,81 @@
+{
+ "joint_z_F30": {
+  "coef": 0.156,
+  "perm_p95": 0.099,
+  "p": 0.0
+ },
+ "joint_z_H30": {
+  "coef": 0.121,
+  "perm_p95": 0.069,
+  "p": 0.0
+ },
+ "loyo_F30_only": {
+  "spearman_exposed": 0.577,
+  "ratio": 1.019,
+  "peanut": 0.485,
+  "cotton": 0.411,
+  "grain_oilseed": 0.328
+ },
+ "loyo_F30_H30": {
+  "spearman_exposed": 0.581,
+  "ratio": 1.065,
+  "peanut": 0.515,
+  "cotton": 0.441,
+  "grain_oilseed": 0.34
+ },
+ "adopted": {
+  "mods": [
+   "z_F30",
+   "z_H30"
+  ],
+  "coefs": {
+   "z_F30": 0.15626407588508096,
+   "z_H30": 0.12137312948182818
+  },
+  "rho": 0.06825462760479806,
+  "theta": {
+   "citrus": 0.023325132714516805,
+   "cotton": 0.3982699968359444,
+   "grain_oilseed": 0.24017901522207924,
+   "other_fruit": 0.014228762159031202,
+   "peanut": 0.37650400528156325,
+   "sugarcane": 0.004018244095037901,
+   "tobacco": 0.060198746509476826,
+   "vegetable": 0.03007212391814346
+  },
+  "z_stats_raw": {
+   "z_F30": [
+    1.2410234209491027,
+    0.5029791483407221
+   ],
+   "z_H30": [
+    1.1365200907838515,
+    1.0134650332769175
+   ]
+  }
+ },
+ "claim_layer": {
+  "kappa_claim": {
+   "citrus": 1.705,
+   "cotton": 1.884,
+   "grain_oilseed": 2.729,
+   "other_fruit": 0.0,
+   "peanut": 2.804,
+   "sugarcane": 0.0,
+   "tobacco": 1.712,
+   "vegetable": 5.254
+  },
+  "baseline_claim_prob": {
+   "citrus": 0.0,
+   "cotton": 0.165,
+   "grain_oilseed": 0.243,
+   "other_fruit": 0.033,
+   "peanut": 0.412,
+   "sugarcane": 0.0,
+   "tobacco": 0.0,
+   "vegetable": 0.0
+  },
+  "loyo_brier": 0.1383,
+  "brier_climatology": 0.2264
+ }
+}

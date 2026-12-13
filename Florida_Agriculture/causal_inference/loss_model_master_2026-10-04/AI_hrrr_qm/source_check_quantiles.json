@@ -1,0 +1,86 @@
+{
+ "hurdat_rule": {
+  "ufifas_concord": 0.701,
+  "ufifas_spearman": 0.543,
+  "by_event": {
+   "Debby": 0.62,
+   "Helene": 0.62,
+   "Ian": 0.71,
+   "Idalia": 0.53,
+   "Milton": 0.8
+  },
+  "nass_2017plus": 0.759
+ },
+ "hrrr_mean/1.3": {
+  "ufifas_concord": 0.661,
+  "ufifas_spearman": 0.456,
+  "by_event": {
+   "Debby": 0.6,
+   "Helene": 0.34,
+   "Ian": 0.66,
+   "Idalia": 0.6,
+   "Milton": 0.73
+  },
+  "nass_2017plus": 0.727
+ },
+ "hrrr_p90/1.3": {
+  "ufifas_concord": 0.668,
+  "ufifas_spearman": 0.473,
+  "by_event": {
+   "Debby": 0.59,
+   "Helene": 0.36,
+   "Ian": 0.67,
+   "Idalia": 0.61,
+   "Milton": 0.71
+  },
+  "nass_2017plus": 0.675
+ },
+ "hrrr_p95/1.3": {
+  "ufifas_concord": 0.67,
+  "ufifas_spearman": 0.48,
+  "by_event": {
+   "Debby": 0.61,
+   "Helene": 0.37,
+   "Ian": 0.68,
+   "Idalia": 0.62,
+   "Milton": 0.71
+  },
+  "nass_2017plus": 0.649
+ },
+ "hrrr_max/1.3": {
+  "ufifas_concord": 0.671,
+  "ufifas_spearman": 0.482,
+  "by_event": {
+   "Debby": 0.64,
+   "Helene": 0.38,
+   "Ian": 0.66,
+   "Idalia": 0.61,
+   "Milton": 0.73
+  },
+  "nass_2017plus": 0.608
+ },
+ "hurdat_storm_else_hrrr_p90/1.3": {
+  "ufifas_concord": 0.701,
+  "ufifas_spearman": 0.543,
+  "by_event": {
+   "Debby": 0.62,
+   "Helene": 0.62,
+   "Ian": 0.71,
+   "Idalia": 0.53,
+   "Milton": 0.8
+  },
+  "nass_2017plus": 0.744
+ },
+ "max(hurdat, hrrr_p95/1.3)": {
+  "ufifas_concord": 0.701,
+  "ufifas_spearman": 0.544,
+  "by_event": {
+   "Debby": 0.62,
+   "Helene": 0.62,
+   "Ian": 0.71,
+   "Idalia": 0.52,
+   "Milton": 0.8
+  },
+  "nass_2017plus": 0.737
+ }
+}

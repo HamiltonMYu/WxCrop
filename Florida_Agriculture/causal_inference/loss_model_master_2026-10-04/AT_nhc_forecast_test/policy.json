@@ -1,0 +1,20 @@
+{
+ "frozen": "2026-10-11, before any NHC-forecast wind was computed",
+ "question": "Does using NHC official forecasts (ATCF a-deck OFCL) as the storm-day wind source make S/H predictions at least as accurate as the model-only wind (ERA5 gust/1.3), and how fast does accuracy degrade with lead time?",
+ "data": "ATCF a-deck archive (ftp.nhc.noaa.gov/atcf/archive/YYYY/aalNNYYYY.dat.gz), technique OFCL (official forecast: position, vmax, 34/50/64-kt quadrant radii, RMW when given). Storms = the 98 HURDAT storms 2004-2024 that reach >=10 m/s in Florida (storm_county_wind_dose.csv).",
+ "wind_sources_compared": {
+  "hurdat": "current rule (best-track parametric field; the baseline already deployed for history)",
+  "ofcl_analysis": "OFCL tau=0 of every advisory = real-time analysis chain (what is known at the time, before post-storm revision)",
+  "ofcl_lead_L": "for L in {0,24,48,72,96,120} h: per storm, the last advisory issued at least L hours before the storm's closest approach to Florida; its forecast track (tau 0..120) is turned into a wind field",
+  "era5_only": "no storm rule: ERA5 daily max gust / 1.3 every day (model-only reference; it is an analysis, so it is an optimistic stand-in for a model forecast)"
+ },
+ "wind_field": "identical to build_hurdat_wind_dose.py (monotone profile through RMW, R64, R50, R34; Willoughby-Rahn RMW when missing), county p90 over the storm's maximum cell winds, 1 km county grid",
+ "downstream": "unchanged v2.1 model: R=((w-4.68)+/15)^2, gamma 0.43, theta from AH_new_S/final_results.json, rain term from AH daily r_t, phenology daily. Storm days = closest approach +-1 day (each source uses its OWN closest approach time); other days ERA5/1.3. No refitting.",
+ "metrics_all_external": ["StormEvents tropical-cyclone county-day detection AUC (max over groups of S)", "UF/IFAS county x event concordance (ratio labels)", "UF/IFAS by-event Spearman incl. Helene", "NASS county citrus 2004-2024 Spearman (d_prod_obs)", "RMA storm-month Spearman of S vs d_w (storm months w>=18)", "storm-county agreement with HURDAT: Spearman, MAE (m/s), wind-only H tier agreement (1/2/4)"],
+ "decision_rule": {
+  "claim_allowed_if": "at L=72 h the OFCL source is not worse than era5_only on UF/IFAS concordance, NASS Spearman and StormEvents AUC (tolerance: each metric >= era5_only - 0.01) AND not worse than hurdat by more than 0.03 on any of them",
+  "report_regardless": "full lead curve; metrics at L=0 (analysis) and L=24..120",
+  "noise_note": "UF/IFAS has 237 county-events in 6 events and NASS 110 seasons, so differences below ~0.02 are not distinguishable; bootstrap over events/counties reported"
+ },
+ "optional_second_test": "2020-2024 storms only: NBM gust/1.3 (run issued L hours before closest approach) vs OFCL at the same L, storm-county p90 agreement with HURDAT and the same external metrics where n allows. Declared secondary; skipped if NBM archive is incomplete."
+}

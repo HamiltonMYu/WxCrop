@@ -1,0 +1,7 @@
+{"frozen_utc":"2026-10-09",
+ "lessons":"(1) rain as a pure multiplier (a=0.21) under-represents rain-dominated storms (Helene, Idalia: reweighted old S beats new S there; w-only collapses on Helene); R ablation showed removing rain over-predicts citrus 1.4-1.8x. (2) h, d stay out; wetness only as overlay. (3) citrus phenology flat at 1 ignores fruit load seasonality.",
+ "formula_v3":"S_g = 1 - exp(-eta_g); eta_g = theta_g * phi_g(t)^gamma * [ R(w) * exp(a r~) + c * R_r(r) * 1[storm present] ]",
+ "R_r":"((r - r0)_+ / 50)^1 with r = daily-max rain mm, r0 fitted in (20,100) mm; =1 at r0+50 mm. Storm-present gate = HURDAT county dose > 0 that day/month (hurricane-only scope kept).",
+ "citrus_phenology_variant":"fruit-on-tree curve instead of flat 1: 0.4 on Jul 1, linear to 1.0 at Oct 1, 1.0 through Jun 1, linear down to 0.4 by Jul 1 (early/mid oranges Oct-Jan, Valencia Mar-Jun). Flagged as a pre-declared variant; adopted only if NASS citrus Spearman and LOYO citrus ratio both improve.",
+ "parameters":"theta_g(8), gamma, a, w0, rho, c, r0 = 14; LOYO 2004-2024; permutation for c (shuffle rain within county, refit, 100).",
+ "pass":"c>0 beyond permutation; LOYO storm Spearman >= v2 (0.394); external: UF/IFAS cross-event concordance >= 0.686 and Helene/Idalia improve; NASS >= 0.627; StormEvents TC AUC >= 0.97."}

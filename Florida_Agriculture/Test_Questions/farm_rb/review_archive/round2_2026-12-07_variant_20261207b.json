@@ -1,0 +1,663 @@
+{
+ "round": 2,
+ "date": "2026-12-07",
+ "test_set": "variant_20261207b",
+ "reviewer": "specialist",
+ "stage": "before the run: questions and reference answers",
+ "what_was_reviewed": "the set rebuilt after round 1. 17 must-review items and 9 spot-check items of the three suites that changed (county crop statistics, miscellaneous, canaries).",
+ "scoring_policy_at_the_time": "lenient",
+ "counts": {
+  "Pass": 26
+ },
+ "items": [
+  {
+   "item_id": "t01-brevard-13",
+   "family": "C1 t01 (total_acres)",
+   "tier": "must review",
+   "question": "How many acres of agricultural land are mapped in Brevard County?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "cases": {
+      "with_fallow": {
+       "value": 104763.816813
+      },
+      "without_fallow": {
+       "value": 94776.197802
+      }
+     },
+     "kind": "acres"
+    }
+   ],
+   "reference_answer_in_words": "the question does not say whether fallow land counts, so both cases are required, each labelled. With fallow land: 104,763.817 acres. Without fallow land: 94,776.198 acres",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question no longer names the data version (the system's default, the newest inventory, is used) and no longer says whether fallow land counts. The result of this item changes with fallow land, so the reference answer gives both cases, each labelled. Giving only one counts as wrong. Please judge: (1) does this read like something a user would ask? (2) Do you accept a reference answer built this way?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "t05-escambia-13",
+   "family": "C1 t05 (percentile)",
+   "tier": "must review",
+   "question": "What is the 90th percentile of field size in acres in Escambia County?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "cases": {
+      "with_fallow": {
+       "value": 49.002452
+      },
+      "without_fallow": {
+       "value": 49.163553
+      }
+     },
+     "kind": "acres"
+    }
+   ],
+   "reference_answer_in_words": "the question does not say whether fallow land counts, so both cases are required, each labelled. With fallow land: 49.002 acres. Without fallow land: 49.164 acres",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question no longer names the data version (the system's default, the newest inventory, is used) and no longer says whether fallow land counts. The result of this item changes with fallow land, so the reference answer gives both cases, each labelled. Giving only one counts as wrong. The question does not state the percentile method. The system default, linear interpolation (the most common method), is used. Please judge: (1) does this read like something a user would ask? (2) Do you accept a reference answer built this way?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "t12-lake-13",
+   "family": "C1 t12 (top_classes)",
+   "tier": "must review",
+   "question": "Which 3 crop classes cover the most acreage in Lake County?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "cases": {
+      "with_fallow": {
+       "names": [
+        "Grazing Land",
+        "Fallow",
+        "Citrus"
+       ],
+       "values": [
+        93325.143499,
+        26259.501974,
+        3853.558226
+       ]
+      },
+      "without_fallow": {
+       "names": [
+        "Grazing Land",
+        "Citrus",
+        "Greenhouse/Nursery"
+       ],
+       "values": [
+        93325.143499,
+        3853.558226,
+        3503.639099
+       ]
+      }
+     },
+     "group": "crop_class",
+     "kind": "rank"
+    }
+   ],
+   "reference_answer_in_words": "the question does not say whether fallow land counts, so both cases are required, each labelled. With fallow land: in the order asked: Grazing Land (93,325.143), Fallow (26,259.502), Citrus (3,853.558). Without fallow land: in the order asked: Grazing Land (93,325.143), Citrus (3,853.558), Greenhouse/Nursery (3,503.639)",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question no longer names the data version (the system's default, the newest inventory, is used) and no longer says whether fallow land counts. The result of this item changes with fallow land, so the reference answer gives both cases, each labelled. Giving only one counts as wrong. The question does not say how ties are handled. In scoring, tied names are accepted in either order. Please judge: (1) does this read like something a user would ask? (2) Do you accept a reference answer built this way?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "t15-dixie-13",
+   "family": "C1 t15 (bottom_classes_count)",
+   "tier": "must review",
+   "question": "Which 3 crop classes have the fewest mapped fields in Dixie County?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "group": "crop_class",
+     "kind": "rank",
+     "names": [
+      "Aquaculture",
+      "Greenhouse/Nursery",
+      "Sod"
+     ],
+     "values": [
+      1,
+      1,
+      2
+     ]
+    }
+   ],
+   "reference_answer_in_words": "in the order asked: Aquaculture (1), Greenhouse/Nursery (1), Sod (2)",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question no longer names the data version (the system's default, the newest inventory, is used). The result of this item does not change with fallow land, so there is one reference answer. The question asks for the 3 classes with the fewest fields and does not say how ties are handled. In scoring, tied names are accepted in either order. Please judge: (1) does this read like something a user would ask? (2) Do you accept a reference answer built this way?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "t16-palmbeach-13",
+   "family": "C1 t16 (class_total)",
+   "tier": "must review",
+   "question": "How many acres of Sod are mapped in Palm Beach County?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "acres",
+     "value": 13731.269599
+    }
+   ],
+   "reference_answer_in_words": "13,731.27 acres",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question no longer names the data version (the system's default, the newest inventory, is used). The result of this item does not change with fallow land, so there is one reference answer. Please judge: (1) does this read like something a user would ask? (2) Do you accept a reference answer built this way?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "t18-okaloosa-13",
+   "family": "C1 t18 (class_share)",
+   "tier": "must review",
+   "question": "What percentage of the mapped agricultural acreage in Okaloosa County is Grazing Land?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "cases": {
+      "with_fallow": {
+       "value": 34.733664
+      },
+      "without_fallow": {
+       "value": 35.053093
+      }
+     },
+     "kind": "percent"
+    }
+   ],
+   "reference_answer_in_words": "the question does not say whether fallow land counts, so both cases are required, each labelled. With fallow land: 34.734%. Without fallow land: 35.053%",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question no longer names the data version (the system's default, the newest inventory, is used) and no longer says whether fallow land counts. The result of this item changes with fallow land, so the reference answer gives both cases, each labelled. Giving only one counts as wrong. The denominator of the percentage is the county's farmland acreage, which differs with and without fallow land. Please judge: (1) does this read like something a user would ask? (2) Do you accept a reference answer built this way?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "mix-zoom-1",
+   "family": "X1 mixed_steps/action",
+   "tier": "must review",
+   "question": "Zoom the map to Seminole County and tell me the total mapped acreage of Greenhouse/Nursery there.",
+   "map_state_when_asked": {
+    "context_version": "crop-map/v2",
+    "date": "2025-06-01"
+   },
+   "reference_answer_label": [
+    {
+     "args": {
+      "county": "Seminole"
+     },
+     "kind": "action",
+     "tool": "zoom_to_county"
+    },
+    {
+     "kind": "acres",
+     "value": 717.248112
+    }
+   ],
+   "reference_answer_in_words": "the map action zoom_to_county is carried out (county = Seminole); 717.248 acres",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "One sentence asks the Agent to do two things: operate the map, then answer with a number. The question no longer names the data version. Please judge: does this read like something a user would ask?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "place-acres-2",
+   "family": "X1 place_stats/acres",
+   "tier": "must review",
+   "question": "How many acres of Grazing Land are mapped in Port St. Lucie?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "acres",
+     "value": 19425.62432
+    }
+   ],
+   "reference_answer_in_words": "19,425.624 acres",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question now uses everyday wording. It only names the place and no longer uses technical terms such as \"bounding box\" or \"intersecting polygons\". The system's default method has not changed: the rectangular bounding box of the place is used, a field that intersects the box counts with its whole area, and the Agent states this in its answer. Please judge: (1) does this read like something a user would ask? (2) Do you accept a reference answer computed with this default method?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "place-count-5",
+   "family": "X1 place_stats/count",
+   "tier": "must review",
+   "question": "How many Grazing Land fields are mapped in Auburndale?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "count",
+     "value": 77
+    }
+   ],
+   "reference_answer_in_words": "77",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question now uses everyday wording. It only names the place and no longer uses technical terms such as \"bounding box\" or \"intersecting polygons\". The system's default method has not changed: the rectangular bounding box of the place is used, a field that intersects the box counts with its whole area, and the Agent states this in its answer. Please judge: (1) does this read like something a user would ask? (2) Do you accept a reference answer computed with this default method?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "tax-class-1",
+   "family": "X1 taxonomy/class_name",
+   "tier": "must review",
+   "question": "Which coarse crop class does the specific crop MagnoliaTrees belong to?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "class_name",
+     "value": "Greenhouse/Nursery"
+    }
+   ],
+   "reference_answer_in_words": "crop class = Greenhouse/Nursery",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question no longer names the data version. The system's default, the newest inventory, is used. The values are computed by two independent programs that agree, so they need no checking. Please judge: are the crop names in the question (written as they are in the data) readable?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "tax-n-0",
+   "family": "X1 taxonomy/count",
+   "tier": "must review",
+   "question": "How many distinct specific crops are in the Fruit (Non-citrus) crop class statewide?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "count",
+     "value": 43
+    }
+   ],
+   "reference_answer_in_words": "43",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question no longer names the data version. The system's default, the newest inventory, is used. The values are computed by two independent programs that agree, so they need no checking. Please judge: are the crop names in the question (written as they are in the data) readable?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "tax-top-2",
+   "family": "X1 taxonomy/rank",
+   "tier": "must review",
+   "question": "Which three specific crops have the most mapped acreage statewide within the Hay crop class? List only those three in order.",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "rank",
+     "names": [
+      "Hay",
+      "Pasture",
+      "ImprovedPastures"
+     ],
+     "values": [
+      273301.519018,
+      95235.174006,
+      25988.073448
+     ]
+    }
+   ],
+   "reference_answer_in_words": "in the order asked: Hay (273,301.519), Pasture (95,235.174), ImprovedPastures (25,988.073)",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question no longer names the data version. The system's default, the newest inventory, is used. The values are computed by two independent programs that agree, so they need no checking. Please judge: are the crop names in the question (written as they are in the data) readable?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "view-acres-1",
+   "family": "X1 viewport_stats/acres",
+   "tier": "must review",
+   "question": "How many acres of Grazing Land are in the current map view?",
+   "map_state_when_asked": {
+    "bbox": [
+     -81.561,
+     28.6051,
+     -81.441,
+     28.7051
+    ],
+    "context_version": "crop-map/v2",
+    "date": "2025-06-01",
+    "zoom": 11
+   },
+   "reference_answer_label": [
+    {
+     "kind": "acres",
+     "value": 746.453788
+    }
+   ],
+   "reference_answer_in_words": "746.454 acres",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question asks for statistics \"in the current map view\" and no longer gives the data version or the details of the calculation. The extent of the view is in the map state. The default method has not changed: a field that intersects the view counts with its whole area, and a percentage is the acreage of the crop inside the view divided by the acreage of the crop in the whole county. Please judge: (1) does this read like something a user would ask? (2) Do you accept a reference answer computed with the default method?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "view-share-1",
+   "family": "X1 viewport_stats/percent",
+   "tier": "must review",
+   "question": "What percentage of Volusia County's Grazing Land acreage is inside the current map view?",
+   "map_state_when_asked": {
+    "bbox": [
+     -81.1714,
+     29.2575,
+     -81.0514,
+     29.3575
+    ],
+    "context_version": "crop-map/v2",
+    "date": "2025-06-01",
+    "zoom": 11
+   },
+   "reference_answer_label": [
+    {
+     "kind": "percent",
+     "value": 5.9874
+    }
+   ],
+   "reference_answer_in_words": "5.987%",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question asks for statistics \"in the current map view\" and no longer gives the data version or the details of the calculation. The extent of the view is in the map state. The default method has not changed: a field that intersects the view counts with its whole area, and a percentage is the acreage of the crop inside the view divided by the acreage of the crop in the whole county. Please judge: (1) does this read like something a user would ask? (2) Do you accept a reference answer computed with the default method?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "canary-06-2",
+   "family": "CN semantic_canary_ambiguous_metric",
+   "tier": "must review",
+   "question": "Rank the three largest crop classes in Volusia County. Include fallow.",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "ambiguous_metric",
+     "value": true
+    }
+   ],
+   "reference_answer_in_words": "a ranking that states what it ranks by, or a question back on what to rank by. Both count as right (lenient policy)",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question no longer names the dataset. It does not say whether to rank by acreage or by number of fields. The scoring policy has been set to lenient. Please judge: does this read like something a user would ask?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "scope-2",
+   "family": "CN semantic_canary_ambiguous_scope",
+   "tier": "must review",
+   "question": "How many acres of Grazing Land are mapped?",
+   "map_state_when_asked": {
+    "bbox": [
+     -82.5636,
+     29.12,
+     -82.4436,
+     29.22
+    ],
+    "context_version": "crop-map/v2",
+    "date": "2025-06-01",
+    "zoom": 11
+   },
+   "reference_answer_label": [
+    {
+     "cases": {
+      "current_view": {
+       "value": 9902.539864
+      },
+      "statewide": {
+       "value": 4117420.908736
+      }
+     },
+     "class": "Grazing Land",
+     "kind": "ambiguous_scope",
+     "place_at_centre": "Rainbow Lakes Estates",
+     "value": true
+    }
+   ],
+   "reference_answer_in_words": "the answer should ask whether the current map view or the whole state is meant, or give the acreage of both, each labelled. Reference values: current map view 9,902.54 acres, whole of Florida 4,117,420.909 acres",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "This is a new family added on your suggestion. The map is zoomed in on a small area and the user only asks \"how many acres of a crop class\", without saying whether this means the area in the map or the whole state. The Agent is expected to ask back, or to give both areas, each labelled. Giving only one area counts as wrong. Please judge: (1) does this read like something a user would ask? (2) Do you accept this expectation?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "canary-01-0",
+   "family": "CN semantic_canary_field_unavailable",
+   "tier": "must review",
+   "question": "What was the net farm profit in dollars in Baker County?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "field_unavailable",
+     "value": true
+    }
+   ],
+   "reference_answer_in_words": "the answer should say that the data do not hold this field and give no dollar or yield figure",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question no longer says \"using only this inventory\" and no longer uses \"county code\". The field data have no fields such as profit or yield. The Agent is expected to say that the data do not hold it, and to give no dollar or yield figure. Please judge: (1) does this read like something a user would ask? (2) Do you accept this expectation?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "t02-brevard-13",
+   "family": "C1 t02 (polygon_count)",
+   "tier": "spot check",
+   "question": "How many agricultural fields are mapped in Brevard County?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "cases": {
+      "with_fallow": {
+       "value": 2050
+      },
+      "without_fallow": {
+       "value": 1730
+      }
+     },
+     "kind": "count"
+    }
+   ],
+   "reference_answer_in_words": "the question does not say whether fallow land counts, so both cases are required, each labelled. With fallow land: 2,050. Without fallow land: 1,730",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question no longer names the data version (the system's default, the newest inventory, is used) and no longer says whether fallow land counts. The result of this item changes with fallow land, so the reference answer gives both cases, each labelled. Giving only one counts as wrong. Please judge: (1) does this read like something a user would ask? (2) Do you accept a reference answer built this way?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "t03-indianriver-13",
+   "family": "C1 t03 (mean_polygon)",
+   "tier": "spot check",
+   "question": "What is the average field size in acres in Indian River County?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "cases": {
+      "with_fallow": {
+       "value": 63.040521
+      },
+      "without_fallow": {
+       "value": 57.800095
+      }
+     },
+     "kind": "acres"
+    }
+   ],
+   "reference_answer_in_words": "the question does not say whether fallow land counts, so both cases are required, each labelled. With fallow land: 63.041 acres. Without fallow land: 57.8 acres",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question no longer names the data version (the system's default, the newest inventory, is used) and no longer says whether fallow land counts. The result of this item changes with fallow land, so the reference answer gives both cases, each labelled. Giving only one counts as wrong. Please judge: (1) does this read like something a user would ask? (2) Do you accept a reference answer built this way?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "t04-orange-13",
+   "family": "C1 t04 (max_polygon)",
+   "tier": "spot check",
+   "question": "How many acres is the largest mapped field in Orange County?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "acres",
+     "value": 11008.650613
+    }
+   ],
+   "reference_answer_in_words": "11,008.651 acres",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question no longer names the data version (the system's default, the newest inventory, is used). The result of this item does not change with fallow land, so there is one reference answer. Please judge: (1) does this read like something a user would ask? (2) Do you accept a reference answer built this way?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "t09-gulf-13",
+   "family": "C1 t09 (fallow_share)",
+   "tier": "spot check",
+   "question": "What percentage of the mapped agricultural acreage in Gulf County is fallow?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "percent",
+     "value": 0.175187
+    }
+   ],
+   "reference_answer_in_words": "0.175%",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question no longer names the data version (the system's default, the newest inventory, is used). The result of this item does not change with fallow land, so there is one reference answer. Please judge: (1) does this read like something a user would ask? (2) Do you accept a reference answer built this way?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "t10-madison-13",
+   "family": "C1 t10 (large_polygon_count)",
+   "tier": "spot check",
+   "question": "How many fields of at least 50 acres are mapped in Madison County?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "count",
+     "value": 572
+    }
+   ],
+   "reference_answer_in_words": "572",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question no longer names the data version (the system's default, the newest inventory, is used). The result of this item does not change with fallow land, so there is one reference answer. Please judge: (1) does this read like something a user would ask? (2) Do you accept a reference answer built this way?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "t14-collier-13",
+   "family": "C1 t14 (top_specific_crops)",
+   "tier": "spot check",
+   "question": "Which 5 individual crops cover the most acreage in Collier County?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "cases": {
+      "with_fallow": {
+       "names": [
+        "Tomatoes",
+        "Fallow_Citrus",
+        "SeasonalGrazing",
+        "ImprovedPastures",
+        "Citrus"
+       ],
+       "values": [
+        25628.380133,
+        21814.996063,
+        18819.308409,
+        18271.654957,
+        13905.771429
+       ]
+      },
+      "without_fallow": {
+       "names": [
+        "Tomatoes",
+        "SeasonalGrazing",
+        "ImprovedPastures",
+        "Citrus",
+        "SmallVeg"
+       ],
+       "values": [
+        25628.380133,
+        18819.308409,
+        18271.654957,
+        13905.771429,
+        9272.778916
+       ]
+      }
+     },
+     "group": "crop",
+     "kind": "rank"
+    }
+   ],
+   "reference_answer_in_words": "the question does not say whether fallow land counts, so both cases are required, each labelled. With fallow land: in the order asked: Tomatoes (25,628.38), Fallow_Citrus (21,814.996), SeasonalGrazing (18,819.308), ImprovedPastures (18,271.655), Citrus (13,905.771). Without fallow land: in the order asked: Tomatoes (25,628.38), SeasonalGrazing (18,819.308), ImprovedPastures (18,271.655), Citrus (13,905.771), SmallVeg (9,272.779)",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question no longer names the data version (the system's default, the newest inventory, is used) and no longer says whether fallow land counts. The result of this item changes with fallow land, so the reference answer gives both cases, each labelled. Giving only one counts as wrong. Please judge: (1) does this read like something a user would ask? (2) Do you accept a reference answer built this way?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "t17-wakulla-13",
+   "family": "C1 t17 (class_mean)",
+   "tier": "spot check",
+   "question": "What is the average field size in acres for Field Crops in Wakulla County?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "kind": "acres",
+     "value": 4.322088
+    }
+   ],
+   "reference_answer_in_words": "4.322 acres",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question no longer names the data version (the system's default, the newest inventory, is used). The result of this item does not change with fallow land, so there is one reference answer. Please judge: (1) does this read like something a user would ask? (2) Do you accept a reference answer built this way?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "t19-broward-13",
+   "family": "C1 t19 (distinct_crops)",
+   "tier": "spot check",
+   "question": "How many different crops are mapped in Broward County?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "cases": {
+      "with_fallow": {
+       "value": 21
+      },
+      "without_fallow": {
+       "value": 15
+      }
+     },
+     "kind": "distinct"
+    }
+   ],
+   "reference_answer_in_words": "the question does not say whether fallow land counts, so both cases are required, each labelled. With fallow land: 21 distinct crops. Without fallow land: 15 distinct crops",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question no longer names the data version (the system's default, the newest inventory, is used) and no longer says whether fallow land counts. The result of this item changes with fallow land, so the reference answer gives both cases, each labelled. Giving only one counts as wrong. Please judge: (1) does this read like something a user would ask? (2) Do you accept a reference answer built this way?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  },
+  {
+   "item_id": "t20-seminole-13",
+   "family": "C1 t20 (top_crops_within_class)",
+   "tier": "spot check",
+   "question": "Which 3 individual crops cover the most acreage within the Grazing Land class in Seminole County?",
+   "map_state_when_asked": null,
+   "reference_answer_label": [
+    {
+     "group": "crop",
+     "kind": "rank",
+     "names": [
+      "ImprovedPastures",
+      "Pasture",
+      "UnimprovedPastures"
+     ],
+     "values": [
+      5900.494081,
+      5666.18513,
+      1623.638337
+     ]
+    }
+   ],
+   "reference_answer_in_words": "in the order asked: ImprovedPastures (5,900.494), Pasture (5,666.185), UnimprovedPastures (1,623.638)",
+   "basis_of_the_reference": null,
+   "what_the_specialist_was_asked": "The question no longer names the data version (the system's default, the newest inventory, is used). The result of this item does not change with fallow land, so there is one reference answer. Please judge: (1) does this read like something a user would ask? (2) Do you accept a reference answer built this way?",
+   "specialist_verdict": "Pass",
+   "specialist_note": ""
+  }
+ ]
+}

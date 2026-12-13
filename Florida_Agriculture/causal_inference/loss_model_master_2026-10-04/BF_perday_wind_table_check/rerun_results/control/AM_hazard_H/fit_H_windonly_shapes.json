@@ -1,0 +1,164 @@
+{
+ "W_p2_w0fit": {
+  "rma_loyo": {
+   "storm_spearman": 0.361,
+   "ratio": 1.016,
+   "bins": {
+    "[18, 25)": 0.99,
+    "[25, 33)": 1.19,
+    "[33, 42)": 0.81,
+    "[42, 100)": 1.06
+   }
+  },
+  "params": {
+   "w0": 7.83,
+   "rho": 2.0,
+   "gamma": 0.395
+  },
+  "stormevents_TC_auc_H": 0.978,
+  "ufifas_concord_H": 0.689,
+  "ufifas_by_event_H": {
+   "Debby": 0.64,
+   "Helene": 0.45,
+   "Ian": 0.72,
+   "Idalia": 0.46,
+   "Milton": 0.8
+  },
+  "nass_citrus_S": 0.644
+ },
+ "W_p3_w0fit": {
+  "rma_loyo": {
+   "storm_spearman": 0.356,
+   "ratio": 0.976,
+   "bins": {
+    "[18, 25)": 0.85,
+    "[25, 33)": 1.07,
+    "[33, 42)": 0.77,
+    "[42, 100)": 1.13
+   }
+  },
+  "params": {
+   "w0": 0.0,
+   "rho": 3.0,
+   "gamma": 0.462
+  },
+  "stormevents_TC_auc_H": 0.98,
+  "ufifas_concord_H": 0.689,
+  "ufifas_by_event_H": {
+   "Debby": 0.64,
+   "Helene": 0.45,
+   "Ian": 0.72,
+   "Idalia": 0.46,
+   "Milton": 0.8
+  },
+  "nass_citrus_S": 0.644
+ },
+ "W_pfree_w0fit": {
+  "rma_loyo": {
+   "storm_spearman": 0.361,
+   "ratio": 1.023,
+   "bins": {
+    "[18, 25)": 0.97,
+    "[25, 33)": 1.28,
+    "[33, 42)": 0.82,
+    "[42, 100)": 1.04
+   }
+  },
+  "params": {
+   "w0": 10.11,
+   "rho": 1.789,
+   "gamma": 0.403
+  },
+  "stormevents_TC_auc_H": 0.971,
+  "ufifas_concord_H": 0.689,
+  "ufifas_by_event_H": {
+   "Debby": 0.64,
+   "Helene": 0.45,
+   "Ian": 0.72,
+   "Idalia": 0.46,
+   "Milton": 0.8
+  },
+  "nass_citrus_S": 0.644
+ },
+ "W_p2_w0_18": {
+  "rma_loyo": {
+   "storm_spearman": 0.386,
+   "ratio": 0.732,
+   "bins": {
+    "[18, 25)": 0.12,
+    "[25, 33)": 0.75,
+    "[33, 42)": 0.77,
+    "[42, 100)": 1.17
+   }
+  },
+  "params": {
+   "w0": 18.0,
+   "rho": 2.0,
+   "gamma": 0.747
+  },
+  "stormevents_TC_auc_H": 0.864,
+  "ufifas_concord_H": 0.689,
+  "ufifas_by_event_H": {
+   "Debby": 0.64,
+   "Helene": 0.45,
+   "Ian": 0.72,
+   "Idalia": 0.45,
+   "Milton": 0.8
+  },
+  "nass_citrus_S": 0.64
+ },
+ "W_pfree_w0_18": {
+  "rma_loyo": {
+   "storm_spearman": 0.382,
+   "ratio": 0.945,
+   "bins": {
+    "[18, 25)": 0.64,
+    "[25, 33)": 1.37,
+    "[33, 42)": 0.89,
+    "[42, 100)": 1.01
+   }
+  },
+  "params": {
+   "w0": 18.0,
+   "rho": 1.092,
+   "gamma": 0.466
+  },
+  "stormevents_TC_auc_H": 0.864,
+  "ufifas_concord_H": 0.689,
+  "ufifas_by_event_H": {
+   "Debby": 0.64,
+   "Helene": 0.45,
+   "Ian": 0.72,
+   "Idalia": 0.45,
+   "Milton": 0.8
+  },
+  "nass_citrus_S": 0.64
+ },
+ "W_p1_w0fit": {
+  "rma_loyo": {
+   "storm_spearman": 0.379,
+   "ratio": 0.999,
+   "bins": {
+    "[18, 25)": 0.85,
+    "[25, 33)": 1.43,
+    "[33, 42)": 0.88,
+    "[42, 100)": 0.97
+   }
+  },
+  "params": {
+   "w0": 17.57,
+   "rho": 1.0,
+   "gamma": 0.426
+  },
+  "stormevents_TC_auc_H": 0.871,
+  "ufifas_concord_H": 0.689,
+  "ufifas_by_event_H": {
+   "Debby": 0.64,
+   "Helene": 0.45,
+   "Ian": 0.72,
+   "Idalia": 0.46,
+   "Milton": 0.8
+  },
+  "nass_citrus_S": 0.639
+ }
+}

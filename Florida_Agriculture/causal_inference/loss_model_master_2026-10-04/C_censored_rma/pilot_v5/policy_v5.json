@@ -1,0 +1,11 @@
+{
+  "frozen_utc": "2026-10-04",
+  "change": "Phenology weight evaluated on the STORM DAY instead of the month mean: for county-months with a tropical cyclone, p = value-in-field fraction on the closest-approach date of the strongest storm (from storm_county_wind_dose closest_time); for months without a cyclone, p = month mean (as v4). Daily curve from the same crop_calendar.json construction as v4 (amendment 1 included). Everything else = v4 E2 (eta learned).",
+  "runs": [
+    "E2 (v4, month-mean p) re-run as reference",
+    "E2_day (storm-day p)"
+  ],
+  "metrics_and_pass_rule": "policy_v2 set; plus the three motivating vegetable months (2017-09, 2022-09, 2024-10). Selection caveat as in v4: all variants have been compared on the same 21 years.",
+  "cost": "local CPU",
+  "amendment_1_before_results": "Daily curve had a gap between the maturity date and the first harvest month (cotton 0.02 on Sep 28, the Ian landfall day). Value now stays 1.0 for up to 21 days after maturity regardless of month, then follows harvest months. Run stopped at fold 2 before any result was read; log kept."
+}

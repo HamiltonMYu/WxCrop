@@ -1,0 +1,23 @@
+{
+ "n_panel": 24053,
+ "n_storm_rows": 1837,
+ "storm_spearman": 0.397,
+ "pooled_ratio": 1.018,
+ "wind_bins": {
+  "[18, 25)": 0.99,
+  "[25, 33)": 1.24,
+  "[33, 42)": 0.82,
+  "[42, 100)": 1.03
+ },
+ "groups": {
+  "citrus": 1.1,
+  "cotton": 1.05,
+  "grain_oilseed": 0.77,
+  "other_fruit": 1.27,
+  "peanut": 0.85,
+  "sugarcane": 8742377.5,
+  "tobacco": 1.17,
+  "vegetable": 0.85
+ },
+ "top20_within_2x": 0.85
+}

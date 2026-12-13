@@ -1,0 +1,35 @@
+{
+ "frozen": "2026-11-18, after the v1 numbers were reproduced (v1_reproduce_check.json) and before any v2 number was computed",
+ "why": "v1 (2026-10-11) compared county winds only on storm-counties whose best-track wind was >= 15 m/s (selection on the outcome, so forecast winds in counties the storm missed were not counted), gave no tier counts and no loss totals, and judged the forecast only against external labels. v2 re-evaluates the same forecast wind tables under the design used for the freeze and dry-heat forecast tests: reference = the index and loss driven by the observed (best-track) input; sample = every county of every storm; a no-forecast baseline beside the forecast.",
+ "no_new_forecast_reads": "daily_wind.csv and daily_wind_nbm.csv of 2026-10-11 are reused unchanged (copied from the old working copy; not committed). advisory_index.csv is rebuilt from the a-deck files to know, for every storm and lead, whether an advisory existed even when its forecast field never reached Florida.",
+ "parameters": "deployed product: AH_new_S/final_results.json final_params (AU refit of 2026-10-19: w0 4.73 m/s, a_rain 0.221, gamma 0.453, theta by group) and C_censored_rma/pilot_v5/phenology_daily.csv; H = ((w - w0)+/15)^2 exp(a r~), S_g = 1 - exp(-theta_g phi_g^gamma H). v1 used the pre-AU set (w0 4.68, a 0.225, gamma 0.43, older phenology); v1 is reproduced with that set in v1_reproduce_check.json. No refit.",
+ "harness": "as v1 eval_daily.py: the county daily wind of a source is the storm-field county p90 on the UTC days the source's field reaches 10 m/s in Florida, ERA5 daily maximum gust / 1.3 on every other day; rain r~ is the observed rain for every source (NHC advisories carry no rain), so the test isolates the wind forecast.",
+ "reference": "hurdat_daily: best-track wind field by UTC day, same wind-field code",
+ "sources": {
+  "ofcl_analysis": "tau = 0 of every advisory (what is known in real time)",
+  "strict_lead_L": "L in {0,24,48,72,96,120} h: the last advisory issued at least L h before the first >= 18 m/s wind in Florida (best-track onset); evaluated only on storms that have such an advisory (advisory_index.csv), including storms whose forecast field never reached Florida (those county-days fall back to ERA5/1.3, as the product would show a model wind)",
+  "fallback_lead_L": "the v1 ofcl_lead_L source on all 98 storms: the same advisory where it exists, otherwise the first advisory of the storm (a shorter lead); reported separately",
+  "baseline_era5_only": "no storm rule: ERA5 gust/1.3 every day (a model analysis, so an optimistic stand-in for a model forecast), on the same storm sets",
+  "baseline_nbm_L": "NBM gust/1.3 from the run issued L h before onset, 13 storms of 2021-2024, beside strict OFCL on the same storms"
+ },
+ "sample": "the 98 best-track storms of 2004-2024 that reach 10 m/s in Florida x all 67 counties. Storm window of a storm for a source = union of the UTC days on which the best-track field or that source's field has rows for the storm. County-storm value of a source = maximum over the window of its daily county value (wind, H, S_g). No filter on the best-track wind.",
+ "metrics": {
+  "1_ranking": "per storm, Spearman over the 67 counties of storm-maximum H (source vs reference): median and IQR over storms, (a) all storms where it is defined, (b) storms where either source reaches H >= 1 in a county; pooled Spearman over county-storms; county-storm wind MAE and bias (source - reference, m/s) over all county-storms and over county-storms where either source reaches 15 m/s",
+  "2_tiers": "H tiers of the product: elevated >= 1, likely >= 2, severe >= 4 (Agents/County_Daily_Index.py). County-storm frequency ratio (source count / reference count) for H >= 1, >= 2, >= 4; county-storm POD, FAR (false alarms / forecast yes), CSI for H >= 1 and H >= 2; storm-level hits, misses, false alarms for 'tier reached in at least one Florida county' at each of the three tiers; same-tier, within-one-tier, under and over shares on county-storms where either source is at or above elevated",
+  "3_loss": "rows = county x crop group x storm with insured liability in the storm month (AB_did_causal panel; storm month = loss_ym of storm_county_wind_dose.csv). S of a row = maximum over the storm window of daily S_g. Loss ratio = sum(S_source x liability) / sum(S_reference x liability); pooled Spearman of S_source with S_reference over rows; and the four v1 external-label metrics recomputed with the deployed parameters (UF/IFAS concordance, NASS citrus Spearman, cyclone-day AUC, RMA storm-month Spearman)",
+  "intervals": "bootstrap over storms, 1000 draws, seed 0: 95% interval of the ranking median (b), of the frequency ratios for H >= 1 and >= 2, and of the loss ratio"
+ },
+ "secondary_false_alarm_count": "storms outside the 98 are absent from the sample by construction. If the a-deck archive of all Atlantic storms 2004-2024 can be fetched in a few minutes: count the storms not among the 98 for which at least one official advisory has a forecast point at tau 24..72 h whose largest 34-kt wind radius reaches a Florida county cell (a point test on the forecast radii, 34 kt = 17.5 m/s; more liberal than a county p90 of 18 m/s). The same test is applied to the 98 for scale. If the fetch is not cheap, this is skipped and said so.",
+ "decision_rule": "none; this is a measurement. The v1 pre-registered criterion (72 h not worse than ERA5 on three external metrics) stays failed as reported in v1 and is not re-litigated.",
+ "v1_conclusions_to_check": [
+  "real-time analysis chain equals best track",
+  "forecasts usable to about a day before the first damaging wind",
+  "track error dominates from three days",
+  "NHC far better than NBM"
+ ],
+ "addendum_after_results_2026-11-18": {
+  "status": "added after the v2 tables were first computed; flagged as post hoc, the pre-registered tables are unchanged",
+  "sensitivity_zero_wind": "On best-track storm days for which a strict-lead forecast has no storm field (the forecast kept the storm out of Florida that day), the harness falls back to the ERA5 analysis of that day, which contains the real storm at reduced strength. In operation the fallback would be a model forecast that follows the official track. To bracket this, the strict-lead tables are recomputed with the county wind set to zero on those days (lower bound; the v1 wind-agreement table likewise used the forecast field alone, with no model wind on the days it was absent). Reported under sensitivity_zero_wind_where_no_forecast_field.",
+  "extra_wind_ranking": "pooled Spearman of county-storm maximum wind where either source reaches 15 m/s is reported beside the H ranking, because H shares the observed rain between forecast and reference and its ranking is therefore flattering to every source"
+ }
+}

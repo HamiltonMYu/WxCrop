@@ -1,0 +1,23 @@
+year,cdl_downloaded,csb_window,fsaid_base_year,three_source_possible,reason_if_missing
+2004,True,,2018,False,
+2005,False,,2018,False,public Florida CDL service unavailable for this year in this acquisition
+2006,False,,2018,False,public Florida CDL service unavailable for this year in this acquisition
+2007,False,,2018,False,public Florida CDL service unavailable for this year in this acquisition
+2008,True,2008-2015,2018,True,
+2009,True,2008-2015,2018,True,
+2010,True,2008-2015,2018,True,
+2011,True,2008-2015,2018,True,
+2012,True,2008-2015,2018,True,
+2013,True,2008-2015,2018,True,
+2014,True,2008-2015,2018,True,
+2015,True,2008-2015,2018,True,
+2016,True,2010-2017,2018,True,
+2017,True,2010-2017,2018,True,
+2018,True,2018-2025,2018,True,
+2019,True,2018-2025,2018,True,
+2020,True,2018-2025,2018,True,
+2021,True,2018-2025,2018,True,
+2022,True,2018-2025,2018,True,
+2023,True,2018-2025,2022,True,
+2024,True,2018-2025,2023,True,
+2025,True,2018-2025,2024,True,

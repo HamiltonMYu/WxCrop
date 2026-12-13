@@ -1,0 +1,26 @@
+{
+ "frozen": "2026-11-17, before any NBM field was read for this test",
+ "question": "How much does the deployed dry-heat forecast path (the last L days of the county P, PET and dd32 series filled with NOAA NBM rain and maximum temperature plus climatological PET, exactly as Agents/County_Daily_Drought._extension -> Agents/Hazard_Layers._gm_extended does for unpublished and forecast days) change the county dry-heat index Dz and its tier, relative to the all-observed gridMET series, for L = 1, 3, 5, 7 days?",
+ "data": {
+  "reference": "research series AP_drought_heat/county_daily_2003_2026.csv.gz (gridMET agricultural-cell county means, through 2026-10-09) -> Agents/County_Daily_Drought._features + _season_values on date d with no fill = the all-observed Dz_season. Checked against the research table daily_drought_2004_2026.npz (Dz_season) on every test date; the two must agree to 1e-6 or the discrepancy is reported.",
+  "forecast": "NOAA NBM core archive (noaa-nbm-grib2-pds), run issued 12Z of day d-L (if that cycle is missing, step back 6 h up to 4 times and record the actual issue). Daily rain = four 6-h APCP accumulations ending 06,12,18,24Z (product _nbm_rain_day); Tmax = 12-h TMAX ending 00Z d+1 (product _nbm_tmax_day); PET = 2004-2024 pentad climatology (product rule). Missing NBM field -> pentad climatology, as the product does; such days are flagged.",
+  "deployment_emulated": "research series through d-L, then the product's _extension(d-L+1, d) with Agents.Hazard_Layers patched so that (i) _GridMet.series returns no day after d-L, (ii) _utc_today() = d, (iii) _NBM.get_many uses the archived run above. No Agents code is modified; nothing is written to runtime/."
+ },
+ "dates": "1 April .. 31 August of 2021, 2022, 2023, 2024, 2025, every 5th day from 1 April (31 dates per year, 155 dates). Cap if NBM reads are too slow: every 10th day (pre-registered fallback, to be stated in README if used).",
+ "leads_days": [1, 3, 5, 7],
+ "variants_per_date_and_lead": {
+  "nbm_fill": "deployed path: forecast days d-L+1..d from NBM (+clim PET)",
+  "persistence": "no-forecast alternative: series stopped at d-L, Dz_season evaluated on d from the days through d-L only (what the product would show if it did not fill)",
+  "obs_fill_check": "aggregation check only, on 10 dates: _extension(d-L+1, d) with unpatched gridMET (observed days through the product's live aggregation) vs the research series rows; reported as MAE of P, PET, dd32, not used as a skill metric"
+ },
+ "metrics_per_lead": [
+  "county Dz_season MAE and bias (forecast - reference), all 67 counties x dates",
+  "per-date Spearman of county Dz_season across the 67 counties, median and IQR over dates (dates where the reference is constant across counties are skipped and counted)",
+  "tier agreement (Agents/County_Daily_Drought._tier: baseline <1.34, elevated 1.34-1.77, likely 1.77-2.78, severe >=2.78): share of county-dates in the same tier, share under-forecast (forecast tier lower), share over-forecast; the same restricted to county-dates whose reference tier >= 2 (elevated or above)",
+  "95% bootstrap interval (1000 resamples over dates) of the tier-agreement share, all county-dates and reference tier >= 2",
+  "direct forecast skill of the filled days: county daily P (mm) MAE and bias and dd32 (degC-day) MAE and bias of the NBM-filled day vs the research series, by horizon (days after issue, 1..7), pooled over all (date, lead) jobs that contain that horizon",
+  "the same Dz/tier metrics for the persistence variant"
+ ],
+ "decision_rule": "none pre-registered as pass/fail; this is a measurement. Report regardless. Interpretation note fixed in advance: Dz is a season-to-date mean of 120-day deficits, so replacing <=7 of >=120 days can change it little; the test therefore mainly measures whether the NBM fill is at least as close to the reference as stopping at the last observation (persistence).",
+ "not_done": ["end-to-end against insured losses (the fill touches <=7 of the season's days; the loss-model check of the season value is in AP_drought_heat)", "forecast of the 7 days beyond today (future), which the archive cannot verify at the time of use", "NBM runs other than 12Z"]
+}

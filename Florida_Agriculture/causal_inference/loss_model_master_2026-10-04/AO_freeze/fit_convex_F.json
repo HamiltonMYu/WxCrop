@@ -1,0 +1,94 @@
+{
+ "power": {
+  "rma_loyo": {
+   "spearman_exposed": 0.366,
+   "ratio_exposed": 0.996,
+   "citrus": 0.474,
+   "vegetable": 0.297
+  },
+  "params": {
+   "rho": 2.0,
+   "f0": 4.0,
+   "gamma": 2.95,
+   "theta": {
+    "citrus": 0.00407,
+    "cotton": 0.00766,
+    "grain_oilseed": 0.43151,
+    "other_fruit": 0.00664,
+    "peanut": 0.002,
+    "sugarcane": 0.00074,
+    "tobacco": 1.03961,
+    "vegetable": 0.01117
+   }
+  },
+  "events": {
+   "spearman": 0.73,
+   "dynamic_range": 11,
+   "median_ratio_big": 0.95,
+   "median_ratio_small": 22.09,
+   "model_M": [
+    549.1,
+    553.9,
+    459.5,
+    553.9,
+    404.8,
+    210.4,
+    412.4,
+    436.7,
+    384.7,
+    322.8,
+    436.7,
+    48.3,
+    65.6,
+    310.0,
+    384.7
+   ]
+  }
+ },
+ "logistic": {
+  "rma_loyo": {
+   "spearman_exposed": 0.368,
+   "ratio_exposed": 1.009,
+   "citrus": 0.484,
+   "vegetable": 0.299
+  },
+  "params": {
+   "rho": 1.5,
+   "f0": -9.5,
+   "gamma": 2.94,
+   "theta": {
+    "citrus": 0.00406,
+    "cotton": 0.00764,
+    "grain_oilseed": 0.40838,
+    "other_fruit": 0.00661,
+    "peanut": 0.00199,
+    "sugarcane": 0.00073,
+    "tobacco": 1.0012,
+    "vegetable": 0.01112
+   }
+  },
+  "events": {
+   "spearman": 0.73,
+   "dynamic_range": 12,
+   "median_ratio_big": 0.95,
+   "median_ratio_small": 22.07,
+   "model_M": [
+    549.4,
+    554.4,
+    459.8,
+    554.4,
+    404.9,
+    210.2,
+    412.6,
+    437.0,
+    384.8,
+    322.8,
+    437.0,
+    48.2,
+    65.4,
+    310.0,
+    384.8
+   ]
+  }
+ }
+}

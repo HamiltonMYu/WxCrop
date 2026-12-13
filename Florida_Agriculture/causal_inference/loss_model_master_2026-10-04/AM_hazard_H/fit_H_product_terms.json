@@ -1,0 +1,372 @@
+{
+ "baseline_rain_multiplier": {
+  "term": "baseline",
+  "inputs": [],
+  "rma_loyo": {
+   "storm_spearman": 0.397,
+   "ratio": 1.018,
+   "bins": {
+    "[18, 25)": 0.99,
+    "[25, 33)": 1.24,
+    "[33, 42)": 0.82,
+    "[42, 100)": 1.03
+   }
+  },
+  "params": {
+   "w0": 4.73,
+   "a": 0.221,
+   "c": 0.0,
+   "gamma": 0.453
+  },
+  "stormevents_TC_auc_H": 0.975,
+  "ufifas_concord_H": 0.694,
+  "share_rows_P_positive": 0.0
+ },
+ "windxrain": {
+  "term": "windxrain",
+  "inputs": [
+   "wind",
+   "rain"
+  ],
+  "rma_loyo": {
+   "storm_spearman": 0.396,
+   "ratio": 1.019,
+   "bins": {
+    "[18, 25)": 0.97,
+    "[25, 33)": 1.24,
+    "[33, 42)": 0.83,
+    "[42, 100)": 1.04
+   }
+  },
+  "params": {
+   "w0": 7.15,
+   "a": 0.15,
+   "c": 0.2017,
+   "gamma": 0.448
+  },
+  "stormevents_TC_auc_H": 0.974,
+  "ufifas_concord_H": 0.698,
+  "share_rows_P_positive": 0.136,
+  "c_perm": {
+   "obs_abs": 0.2017,
+   "null_p95_abs": 0.2154,
+   "p": 0.1
+  }
+ },
+ "windxponding": {
+  "term": "windxponding",
+  "inputs": [
+   "wind",
+   "ponding"
+  ],
+  "rma_loyo": {
+   "storm_spearman": 0.396,
+   "ratio": 1.011,
+   "bins": {
+    "[18, 25)": 0.95,
+    "[25, 33)": 1.25,
+    "[33, 42)": 0.82,
+    "[42, 100)": 1.04
+   }
+  },
+  "params": {
+   "w0": 7.76,
+   "a": 0.101,
+   "c": 0.403,
+   "gamma": 0.474
+  },
+  "stormevents_TC_auc_H": 0.975,
+  "ufifas_concord_H": 0.7,
+  "share_rows_P_positive": 0.123,
+  "c_perm": {
+   "obs_abs": 0.403,
+   "null_p95_abs": 0.1774,
+   "p": 0.0
+  }
+ },
+ "windxwet_hours": {
+  "term": "windxwet_hours",
+  "inputs": [
+   "wind",
+   "wet_hours"
+  ],
+  "rma_loyo": {
+   "storm_spearman": 0.4,
+   "ratio": 1.011,
+   "bins": {
+    "[18, 25)": 0.94,
+    "[25, 33)": 1.22,
+    "[33, 42)": 0.83,
+    "[42, 100)": 1.05
+   }
+  },
+  "params": {
+   "w0": 7.94,
+   "a": 0.165,
+   "c": 0.2962,
+   "gamma": 0.474
+  },
+  "stormevents_TC_auc_H": 0.97,
+  "ufifas_concord_H": 0.692,
+  "share_rows_P_positive": 0.148,
+  "c_perm": {
+   "obs_abs": 0.2962,
+   "null_p95_abs": 0.2181,
+   "p": 0.0
+  }
+ },
+ "rainxponding": {
+  "term": "rainxponding",
+  "inputs": [
+   "rain",
+   "ponding"
+  ],
+  "rma_loyo": {
+   "storm_spearman": 0.411,
+   "ratio": 1.026,
+   "bins": {
+    "[18, 25)": 0.98,
+    "[25, 33)": 1.3,
+    "[33, 42)": 0.82,
+    "[42, 100)": 1.03
+   }
+  },
+  "params": {
+   "w0": 7.23,
+   "a": 0.055,
+   "c": 0.3961,
+   "gamma": 0.497
+  },
+  "stormevents_TC_auc_H": 0.975,
+  "ufifas_concord_H": 0.701,
+  "share_rows_P_positive": 0.329,
+  "c_perm": {
+   "obs_abs": 0.3961,
+   "null_p95_abs": 0.1868,
+   "p": 0.0
+  }
+ },
+ "rainxwet_hours": {
+  "term": "rainxwet_hours",
+  "inputs": [
+   "rain",
+   "wet_hours"
+  ],
+  "rma_loyo": {
+   "storm_spearman": 0.42,
+   "ratio": 1.026,
+   "bins": {
+    "[18, 25)": 0.97,
+    "[25, 33)": 1.29,
+    "[33, 42)": 0.83,
+    "[42, 100)": 1.04
+   }
+  },
+  "params": {
+   "w0": 7.51,
+   "a": 0.076,
+   "c": 0.4178,
+   "gamma": 0.404
+  },
+  "stormevents_TC_auc_H": 0.973,
+  "ufifas_concord_H": 0.692,
+  "share_rows_P_positive": 0.356,
+  "c_perm": {
+   "obs_abs": 0.4178,
+   "null_p95_abs": 0.2715,
+   "p": 0.0
+  }
+ },
+ "pondingxwet_hours": {
+  "term": "pondingxwet_hours",
+  "inputs": [
+   "ponding",
+   "wet_hours"
+  ],
+  "rma_loyo": {
+   "storm_spearman": 0.406,
+   "ratio": 1.019,
+   "bins": {
+    "[18, 25)": 0.96,
+    "[25, 33)": 1.27,
+    "[33, 42)": 0.82,
+    "[42, 100)": 1.04
+   }
+  },
+  "params": {
+   "w0": 7.13,
+   "a": 0.1,
+   "c": 0.4352,
+   "gamma": 0.412
+  },
+  "stormevents_TC_auc_H": 0.976,
+  "ufifas_concord_H": 0.693,
+  "share_rows_P_positive": 0.366,
+  "c_perm": {
+   "obs_abs": 0.4352,
+   "null_p95_abs": 0.2442,
+   "p": 0.0
+  }
+ },
+ "windxrainxponding": {
+  "term": "windxrainxponding",
+  "inputs": [
+   "wind",
+   "rain",
+   "ponding"
+  ],
+  "rma_loyo": {
+   "storm_spearman": 0.399,
+   "ratio": 1.016,
+   "bins": {
+    "[18, 25)": 0.96,
+    "[25, 33)": 1.28,
+    "[33, 42)": 0.82,
+    "[42, 100)": 1.03
+   }
+  },
+  "params": {
+   "w0": 6.45,
+   "a": 0.104,
+   "c": 0.4301,
+   "gamma": 0.475
+  },
+  "stormevents_TC_auc_H": 0.976,
+  "ufifas_concord_H": 0.697,
+  "share_rows_P_positive": 0.098,
+  "c_perm": {
+   "obs_abs": 0.4301,
+   "null_p95_abs": 0.1629,
+   "p": 0.0
+  }
+ },
+ "windxrainxwet_hours": {
+  "term": "windxrainxwet_hours",
+  "inputs": [
+   "wind",
+   "rain",
+   "wet_hours"
+  ],
+  "rma_loyo": {
+   "storm_spearman": 0.399,
+   "ratio": 1.019,
+   "bins": {
+    "[18, 25)": 0.97,
+    "[25, 33)": 1.27,
+    "[33, 42)": 0.82,
+    "[42, 100)": 1.04
+   }
+  },
+  "params": {
+   "w0": 5.99,
+   "a": 0.157,
+   "c": 0.2803,
+   "gamma": 0.482
+  },
+  "stormevents_TC_auc_H": 0.975,
+  "ufifas_concord_H": 0.692,
+  "share_rows_P_positive": 0.102,
+  "c_perm": {
+   "obs_abs": 0.2803,
+   "null_p95_abs": 0.2003,
+   "p": 0.0
+  }
+ },
+ "windxpondingxwet_hours": {
+  "term": "windxpondingxwet_hours",
+  "inputs": [
+   "wind",
+   "ponding",
+   "wet_hours"
+  ],
+  "rma_loyo": {
+   "storm_spearman": 0.397,
+   "ratio": 1.013,
+   "bins": {
+    "[18, 25)": 0.95,
+    "[25, 33)": 1.26,
+    "[33, 42)": 0.82,
+    "[42, 100)": 1.04
+   }
+  },
+  "params": {
+   "w0": 6.53,
+   "a": 0.126,
+   "c": 0.4429,
+   "gamma": 0.5
+  },
+  "stormevents_TC_auc_H": 0.978,
+  "ufifas_concord_H": 0.692,
+  "share_rows_P_positive": 0.113,
+  "c_perm": {
+   "obs_abs": 0.4429,
+   "null_p95_abs": 0.192,
+   "p": 0.0
+  }
+ },
+ "rainxpondingxwet_hours": {
+  "term": "rainxpondingxwet_hours",
+  "inputs": [
+   "rain",
+   "ponding",
+   "wet_hours"
+  ],
+  "rma_loyo": {
+   "storm_spearman": 0.407,
+   "ratio": 1.025,
+   "bins": {
+    "[18, 25)": 0.97,
+    "[25, 33)": 1.29,
+    "[33, 42)": 0.82,
+    "[42, 100)": 1.03
+   }
+  },
+  "params": {
+   "w0": 6.18,
+   "a": 0.109,
+   "c": 0.3713,
+   "gamma": 0.419
+  },
+  "stormevents_TC_auc_H": 0.976,
+  "ufifas_concord_H": 0.691,
+  "share_rows_P_positive": 0.293,
+  "c_perm": {
+   "obs_abs": 0.3713,
+   "null_p95_abs": 0.1762,
+   "p": 0.0
+  }
+ },
+ "windxrainxpondingxwet_hours": {
+  "term": "windxrainxpondingxwet_hours",
+  "inputs": [
+   "wind",
+   "rain",
+   "ponding",
+   "wet_hours"
+  ],
+  "rma_loyo": {
+   "storm_spearman": 0.398,
+   "ratio": 1.017,
+   "bins": {
+    "[18, 25)": 0.97,
+    "[25, 33)": 1.27,
+    "[33, 42)": 0.81,
+    "[42, 100)": 1.03
+   }
+  },
+  "params": {
+   "w0": 5.49,
+   "a": 0.164,
+   "c": 0.2938,
+   "gamma": 0.478
+  },
+  "stormevents_TC_auc_H": 0.976,
+  "ufifas_concord_H": 0.692,
+  "share_rows_P_positive": 0.089,
+  "c_perm": {
+   "obs_abs": 0.2938,
+   "null_p95_abs": 0.1727,
+   "p": 0.0
+  }
+ }
+}

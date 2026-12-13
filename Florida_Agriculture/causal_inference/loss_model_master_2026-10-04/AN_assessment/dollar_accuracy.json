@@ -1,0 +1,29 @@
+{
+ "n_county_months_obs_gt_100k": 215,
+ "retrospective_u1": {
+  "same_decade_class": 0.693,
+  "adjacent_decade_class": 0.986,
+  "within_2x": 0.47,
+  "within_5x": 0.814,
+  "within_10x": 0.921,
+  "median_ratio": 0.948,
+  "moderate_H1_4": {
+   "n": 116,
+   "median_ratio": 0.587,
+   "share_below_half": 0.414
+  }
+ },
+ "daily_interface": {
+  "same_decade_class": 0.493,
+  "adjacent_decade_class": 0.953,
+  "within_2x": 0.358,
+  "within_5x": 0.66,
+  "within_10x": 0.828,
+  "median_ratio": 0.558,
+  "moderate_H1_4": {
+   "n": 116,
+   "median_ratio": 0.229,
+   "share_below_half": 0.681
+  }
+ }
+}

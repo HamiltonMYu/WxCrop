@@ -1,0 +1,74 @@
+{
+ "B+": {
+  "hurricane": {
+   "storm_spearman": 0.403,
+   "ratio": 1.015,
+   "vegetable": [
+    0.199,
+    0.86
+   ],
+   "cotton": [
+    0.464,
+    1.04
+   ],
+   "peanut": [
+    0.477,
+    0.85
+   ],
+   "grain_oilseed": [
+    0.393,
+    0.74
+   ],
+   "veg_Aug_Sep_ratio": 0.74,
+   "field_May_Jul_ratio": 0.84,
+   "claim_brier_H>=1": 0.1823,
+   "claim_brier_clim": 0.228,
+   "gamma": 0.579,
+   "ufifas": {
+    "concord": 0.703,
+    "by_event": {
+     "Debby": 0.61,
+     "Helene": 0.65,
+     "Ian": 0.71,
+     "Idalia": 0.55,
+     "Milton": 0.79
+    }
+   },
+   "phi_Sep1_veg_cotton_peanut": [
+    0.231,
+    0.885,
+    1.0
+   ],
+   "phi_Jan15_veg_cotton_peanut": [
+    0.911,
+    0.02,
+    0.02
+   ]
+  },
+  "freeze": {
+   "exposed_spearman": 0.331,
+   "ratio": 0.983,
+   "citrus": [
+    0.475,
+    1.12
+   ],
+   "vegetable": [
+    0.329,
+    0.83
+   ],
+   "other_fruit": [
+    0.261,
+    0.51
+   ],
+   "cotton": [
+    0.204,
+    1.23
+   ],
+   "peanut": [
+    0.09,
+    7.18
+   ],
+   "gamma": 2.161
+  }
+ }
+}

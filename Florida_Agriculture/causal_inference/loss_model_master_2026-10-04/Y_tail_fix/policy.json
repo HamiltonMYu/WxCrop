@@ -1,0 +1,7 @@
+{"frozen_utc":"2026-10-05","motivation":"U1_final under-predicts the largest county losses: of 131 storm county-months with observed indemnity >= $1M, 56 are under-predicted by >3x and only 4 over-predicted; Irma 0.52, Michael 0.48, Charley 0.62 at event level while Ian 0.95 and Milton 0.91.",
+ "hypotheses":{"H1_core_extent":"county p90 dose averages away the storm core; add frac_cells_ge33ms (share of county land at hurricane-force sustained wind) and w_h_max as hazards",
+               "H2_convex_wind":"response too flat at extreme wind; learn gamma on the wind dose under the zero-inflated model (rejected before ZI; retest)",
+               "H3_heteroscedastic_tail":"Gaussian latent has a fixed sigma=0.2; let sigma = sigma0 * (1 + s1 * eta) so high-hazard cells get a heavier upper tail (E[LC] rises with sigma above the deductible)",
+               "H4":"H1+H3"},
+ "evaluation":"LOYO 2004-2024 on the U1_final universe; policy_v2 checks + non-TC check; plus big-loss diagnostics: event ratios for Irma/Michael/Charley/Ian/Milton, share of storm county-months with obs>=$1M within 2x and 3x, count under-predicted >3x, and calibration of the top-20 county-months by observed dollars. Selection caveat as before.",
+ "cost":"local CPU"}

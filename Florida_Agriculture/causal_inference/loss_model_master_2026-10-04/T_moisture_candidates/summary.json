@@ -1,0 +1,392 @@
+{
+  "overall": {
+    "base_no_ponding": {
+      "pooled_ratio": 1.2648432473098277,
+      "wRMSE": 0.02994757271113225,
+      "wRMSE_zero": 0.03790934980143404
+    },
+    "aorc_temporal": {
+      "pooled_ratio": 1.2626778651576966,
+      "wRMSE": 0.02983520497701629,
+      "wRMSE_zero": 0.03790934980143404
+    },
+    "soil_moisture": {
+      "pooled_ratio": 1.2572556348302304,
+      "wRMSE": 0.029974012577605152,
+      "wRMSE_zero": 0.03790934980143404
+    },
+    "both": {
+      "pooled_ratio": 1.261706069501259,
+      "wRMSE": 0.02996592842026018,
+      "wRMSE_zero": 0.03790934980143404
+    }
+  },
+  "nonTC_months": {
+    "base_no_ponding": {
+      "obs_M": 245.14706013999998,
+      "pred_M": 352.9428443502502,
+      "wRMSE": 0.015659160315168442,
+      "wRMSE_zero": 0.015506355038286262
+    },
+    "aorc_temporal": {
+      "obs_M": 245.14706013999998,
+      "pred_M": 351.6854668964135,
+      "wRMSE": 0.015519573066647483,
+      "wRMSE_zero": 0.015506355038286262
+    },
+    "soil_moisture": {
+      "obs_M": 245.14706013999998,
+      "pred_M": 346.028809485715,
+      "wRMSE": 0.015672355215027415,
+      "wRMSE_zero": 0.015506355038286262
+    },
+    "both": {
+      "obs_M": 245.14706013999998,
+      "pred_M": 347.50548488779674,
+      "wRMSE": 0.0156624053610955,
+      "wRMSE_zero": 0.015506355038286262
+    }
+  },
+  "TC_months": {
+    "base_no_ponding": {
+      "ratio": 1.1966398979767625,
+      "wRMSE": 0.05431420760435948
+    },
+    "aorc_temporal": {
+      "ratio": 1.195630387283364,
+      "wRMSE": 0.054183598994846156
+    },
+    "soil_moisture": {
+      "ratio": 1.1970927485862342,
+      "wRMSE": 0.054362732469398545
+    },
+    "both": {
+      "ratio": 1.2009296199758255,
+      "wRMSE": 0.054353267683691996
+    }
+  },
+  "nonTC_by_group": {
+    "base_no_ponding": {
+      "citrus": {
+        "obs_M": 7.21517021,
+        "pred_M": 128.26417353189328
+      },
+      "cotton": {
+        "obs_M": 19.14160856,
+        "pred_M": 29.76493537604143
+      },
+      "grain_oilseed": {
+        "obs_M": 6.453640000000001,
+        "pred_M": 10.526075272875733
+      },
+      "other_fruit": {
+        "obs_M": 2.39960825,
+        "pred_M": 4.289689795170516
+      },
+      "peanut": {
+        "obs_M": 29.82272325,
+        "pred_M": 66.98353374584052
+      },
+      "sugarcane": {
+        "obs_M": 0.015185,
+        "pred_M": 1.6030531290013788
+      },
+      "tobacco": {
+        "obs_M": 5.7847703,
+        "pred_M": 4.646444020292228
+      },
+      "vegetable": {
+        "obs_M": 174.31435457,
+        "pred_M": 106.86493947913512
+      }
+    },
+    "aorc_temporal": {
+      "citrus": {
+        "obs_M": 7.21517021,
+        "pred_M": 121.57136585773243
+      },
+      "cotton": {
+        "obs_M": 19.14160856,
+        "pred_M": 28.880656044281608
+      },
+      "grain_oilseed": {
+        "obs_M": 6.453640000000001,
+        "pred_M": 10.360574561349843
+      },
+      "other_fruit": {
+        "obs_M": 2.39960825,
+        "pred_M": 4.150066246895177
+      },
+      "peanut": {
+        "obs_M": 29.82272325,
+        "pred_M": 66.30239648104128
+      },
+      "sugarcane": {
+        "obs_M": 0.015185,
+        "pred_M": 1.500099354023969
+      },
+      "tobacco": {
+        "obs_M": 5.7847703,
+        "pred_M": 4.562371856896468
+      },
+      "vegetable": {
+        "obs_M": 174.31435457,
+        "pred_M": 114.35793649419274
+      }
+    },
+    "soil_moisture": {
+      "citrus": {
+        "obs_M": 7.21517021,
+        "pred_M": 122.562512176949
+      },
+      "cotton": {
+        "obs_M": 19.14160856,
+        "pred_M": 30.893920816541545
+      },
+      "grain_oilseed": {
+        "obs_M": 6.453640000000001,
+        "pred_M": 10.90080759733428
+      },
+      "other_fruit": {
+        "obs_M": 2.39960825,
+        "pred_M": 4.809194484216855
+      },
+      "peanut": {
+        "obs_M": 29.82272325,
+        "pred_M": 67.11983915972093
+      },
+      "sugarcane": {
+        "obs_M": 0.015185,
+        "pred_M": 1.520986537803989
+      },
+      "tobacco": {
+        "obs_M": 5.7847703,
+        "pred_M": 4.4923167778718005
+      },
+      "vegetable": {
+        "obs_M": 174.31435457,
+        "pred_M": 103.7292319352766
+      }
+    },
+    "both": {
+      "citrus": {
+        "obs_M": 7.21517021,
+        "pred_M": 120.22515040383134
+      },
+      "cotton": {
+        "obs_M": 19.14160856,
+        "pred_M": 30.6417443092218
+      },
+      "grain_oilseed": {
+        "obs_M": 6.453640000000001,
+        "pred_M": 10.778435683785975
+      },
+      "other_fruit": {
+        "obs_M": 2.39960825,
+        "pred_M": 4.906364147398198
+      },
+      "peanut": {
+        "obs_M": 29.82272325,
+        "pred_M": 67.09638063426996
+      },
+      "sugarcane": {
+        "obs_M": 0.015185,
+        "pred_M": 1.4976795851618359
+      },
+      "tobacco": {
+        "obs_M": 5.7847703,
+        "pred_M": 4.254449933039401
+      },
+      "vegetable": {
+        "obs_M": 174.31435457,
+        "pred_M": 108.10528019108826
+      }
+    }
+  },
+  "params_full": {
+    "base_no_ponding": {
+      "theta_global": {
+        "w_h_p90": 0.5875,
+        "w_era_nontc": 0.015,
+        "r_max": 0.0411,
+        "r_sum": 0.049,
+        "r_sum_lag1": 0.0328
+      },
+      "theta_vegetable": {
+        "w_h_p90": 0.5792,
+        "w_era_nontc": 0.3416,
+        "r_max": 0.3209,
+        "r_sum": 0.0902,
+        "r_sum_lag1": 0.2052
+      },
+      "theta_citrus": {
+        "w_h_p90": 1.4438,
+        "w_era_nontc": 0.001,
+        "r_max": 0.0013,
+        "r_sum": 0.0007,
+        "r_sum_lag1": 0.0005
+      },
+      "tau": {
+        "w_h_p90": 21.201,
+        "w_era_nontc": 15.965,
+        "r_max": 27.014,
+        "r_sum": 99.084,
+        "r_sum_lag1": 99.521
+      }
+    },
+    "aorc_temporal": {
+      "theta_global": {
+        "w_h_p90": 0.5933,
+        "w_era_nontc": 0.0155,
+        "r_max": 0.0384,
+        "r_sum": 0.0209,
+        "r_sum_lag1": 0.0293,
+        "r7_max": 0.0,
+        "r14_max": 0.0063,
+        "wet10_run_max": 0.015,
+        "wet10_days": 0.0
+      },
+      "theta_vegetable": {
+        "w_h_p90": 0.6049,
+        "w_era_nontc": 0.3361,
+        "r_max": 0.2845,
+        "r_sum": 0.0026,
+        "r_sum_lag1": 0.172,
+        "r7_max": 0.0,
+        "r14_max": 0.0019,
+        "wet10_run_max": 0.1678,
+        "wet10_days": 0.0
+      },
+      "theta_citrus": {
+        "w_h_p90": 1.4472,
+        "w_era_nontc": 0.0011,
+        "r_max": 0.0013,
+        "r_sum": 0.0006,
+        "r_sum_lag1": 0.0005,
+        "r7_max": 0.0,
+        "r14_max": 0.0005,
+        "wet10_run_max": 0.0004,
+        "wet10_days": 0.0
+      },
+      "tau": {
+        "w_h_p90": 21.193,
+        "w_era_nontc": 15.965,
+        "r_max": 27.014,
+        "r_sum": 99.084,
+        "r_sum_lag1": 99.521,
+        "r7_max": 82.699,
+        "r14_max": 91.055,
+        "wet10_run_max": 1.0,
+        "wet10_days": 3.154
+      }
+    },
+    "soil_moisture": {
+      "theta_global": {
+        "w_h_p90": 0.5818,
+        "w_era_nontc": 0.0146,
+        "r_max": 0.0309,
+        "r_sum": 0.0447,
+        "r_sum_lag1": 0.0297,
+        "sm1_p90_max": 0.0467,
+        "sm1_frac42_max": 0.0,
+        "sat_days_l1": 0.0028,
+        "sm0_frac42_max": 0.0
+      },
+      "theta_vegetable": {
+        "w_h_p90": 0.6133,
+        "w_era_nontc": 0.3404,
+        "r_max": 0.3084,
+        "r_sum": 0.0916,
+        "r_sum_lag1": 0.2031,
+        "sm1_p90_max": 0.0397,
+        "sm1_frac42_max": 0.0,
+        "sat_days_l1": 0.0034,
+        "sm0_frac42_max": 0.0
+      },
+      "theta_citrus": {
+        "w_h_p90": 1.4405,
+        "w_era_nontc": 0.001,
+        "r_max": 0.0012,
+        "r_sum": 0.0007,
+        "r_sum_lag1": 0.0005,
+        "sm1_p90_max": 0.0251,
+        "sm1_frac42_max": 0.0,
+        "sat_days_l1": 0.0028,
+        "sm0_frac42_max": 0.0
+      },
+      "tau": {
+        "w_h_p90": 21.22,
+        "w_era_nontc": 15.965,
+        "r_max": 27.014,
+        "r_sum": 99.084,
+        "r_sum_lag1": 99.521,
+        "sm1_p90_max": 0.33,
+        "sm1_frac42_max": 0.125,
+        "sat_days_l1": 0.0,
+        "sm0_frac42_max": 0.113
+      }
+    },
+    "both": {
+      "theta_global": {
+        "w_h_p90": 0.5869,
+        "w_era_nontc": 0.0149,
+        "r_max": 0.0277,
+        "r_sum": 0.0205,
+        "r_sum_lag1": 0.0259,
+        "r7_max": 0.0,
+        "r14_max": 0.0067,
+        "wet10_run_max": 0.0119,
+        "wet10_days": 0.0069,
+        "sm1_p90_max": 0.0447,
+        "sm1_frac42_max": 0.0001,
+        "sat_days_l1": 0.0028,
+        "sm0_frac42_max": 0.0001
+      },
+      "theta_vegetable": {
+        "w_h_p90": 0.616,
+        "w_era_nontc": 0.34,
+        "r_max": 0.3291,
+        "r_sum": 0.0048,
+        "r_sum_lag1": 0.1967,
+        "r7_max": 0.0,
+        "r14_max": 0.0031,
+        "wet10_run_max": 0.0672,
+        "wet10_days": 0.0757,
+        "sm1_p90_max": 0.0353,
+        "sm1_frac42_max": 0.0001,
+        "sat_days_l1": 0.0039,
+        "sm0_frac42_max": 0.0001
+      },
+      "theta_citrus": {
+        "w_h_p90": 1.4417,
+        "w_era_nontc": 0.0011,
+        "r_max": 0.0012,
+        "r_sum": 0.0006,
+        "r_sum_lag1": 0.0005,
+        "r7_max": 0.0,
+        "r14_max": 0.0005,
+        "wet10_run_max": 0.0013,
+        "wet10_days": 0.0004,
+        "sm1_p90_max": 0.0247,
+        "sm1_frac42_max": 0.0001,
+        "sat_days_l1": 0.0028,
+        "sm0_frac42_max": 0.0001
+      },
+      "tau": {
+        "w_h_p90": 21.192,
+        "w_era_nontc": 15.965,
+        "r_max": 27.014,
+        "r_sum": 99.098,
+        "r_sum_lag1": 99.524,
+        "r7_max": 110.052,
+        "r14_max": 91.191,
+        "wet10_run_max": 3.0,
+        "wet10_days": 3.0,
+        "sm1_p90_max": 0.33,
+        "sm1_frac42_max": 0.11,
+        "sat_days_l1": 0.0,
+        "sm0_frac42_max": 0.099
+      }
+    }
+  }
+}

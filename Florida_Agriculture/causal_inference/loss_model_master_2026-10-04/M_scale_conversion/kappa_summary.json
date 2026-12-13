@@ -1,0 +1,101 @@
+{
+  "citrus_G": {
+    "n": 58,
+    "clusters": 7,
+    "median_ratio": 1.4613126276440178,
+    "median_ratio_ci95_cluster_bootstrap": [
+      1.2323493228679177,
+      1.9373889043363572
+    ],
+    "liability_weighted_geomean_ratio": 1.6259669367803624,
+    "geomean_ci95": [
+      1.3146971830794871,
+      2.0297515232394296
+    ]
+  },
+  "field_crops_L": {
+    "n": 210,
+    "clusters": 23,
+    "median_ratio": 1.7946372873237566,
+    "median_ratio_ci95_cluster_bootstrap": [
+      1.3477210392685601,
+      2.1700502800868846
+    ],
+    "liability_weighted_geomean_ratio": 1.8909554534959618,
+    "geomean_ci95": [
+      1.325475911187486,
+      2.498235307765567
+    ]
+  },
+  "pooled": {
+    "n": 268,
+    "clusters": 30,
+    "median_ratio": 1.6511059333547715,
+    "median_ratio_ci95_cluster_bootstrap": [
+      1.3631677331672214,
+      2.0033581132958407
+    ],
+    "liability_weighted_geomean_ratio": 1.768589332674428,
+    "geomean_ci95": [
+      1.440136861894128,
+      2.176336125104592
+    ]
+  },
+  "L_CORN": {
+    "n": 54,
+    "median_ratio": 1.289024589792505,
+    "ci95": [
+      0.9074103707014713,
+      2.0880670825292804
+    ]
+  },
+  "L_COTTON": {
+    "n": 87,
+    "median_ratio": 1.7109415227171068,
+    "ci95": [
+      1.3664760797040931,
+      1.9107449387175859
+    ]
+  },
+  "L_PEANUTS": {
+    "n": 31,
+    "median_ratio": 3.244876601005939,
+    "ci95": [
+      2.997858661700032,
+      4.902735944343918
+    ]
+  },
+  "L_SOYBEANS": {
+    "n": 38,
+    "median_ratio": 1.798928595905183,
+    "ci95": [
+      1.4089023448544282,
+      2.446852228339293
+    ]
+  },
+  "ratio_by_dose_bin_field_crops": [
+    {
+      "bin": "(33, 40]",
+      "n": 147.0,
+      "median_ratio": 1.617
+    },
+    {
+      "bin": "(40, 50]",
+      "n": 49.0,
+      "median_ratio": 1.864
+    },
+    {
+      "bin": "(50, 80]",
+      "n": 14.0,
+      "median_ratio": 2.079
+    }
+  ],
+  "recommended_kappa": {
+    "value": 1.65,
+    "ci95": [
+      1.36,
+      2.0
+    ],
+    "use": "d_prod = d_RMA / kappa; report both scales; kappa is for county-level damage fractions from the censored RMA model, positive-loss cells only"
+  }
+}

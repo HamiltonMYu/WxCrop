@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.nasa-graph-agent/florida-agriculture/crop-age-evidence-v2.schema.json",
+  "title": "Crop age/status evidence v2",
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "required": ["disp", "min", "est", "cls", "conf", "confidence_basis", "age_kind", "standing_status", "observation_window", "dataset_limited"],
+    "properties": {
+      "disp": {"type": ["string", "null"]},
+      "min": {"type": ["number", "null"], "minimum": 0},
+      "est": {"type": ["number", "null"], "minimum": 0},
+      "cls": {"type": "string"},
+      "legacy_cls": {"type": ["string", "null"]},
+      "conf": {"enum": ["low", "medium"]},
+      "confidence_basis": {"const": "heuristic screening confidence; not calibrated classification accuracy"},
+      "age_kind": {"enum": ["unknown", "estimated_onset", "estimated_range", "lower_bound", "not_applicable"]},
+      "standing_status": {"enum": ["standing_screen", "no_standing_screen", "uncertain"]},
+      "observation_window": {"type": "string", "minLength": 1},
+      "dataset_limited": {"type": "boolean"}
+    },
+    "allOf": [
+      {
+        "if": {"properties": {"age_kind": {"enum": ["unknown", "not_applicable"]}}},
+        "then": {"properties": {"min": {"type": "null"}, "est": {"type": "null"}}}
+      },
+      {
+        "if": {"properties": {"standing_status": {"const": "no_standing_screen"}}},
+        "then": {"properties": {"age_kind": {"const": "not_applicable"}}}
+      }
+    ]
+  }
+}

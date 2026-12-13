@@ -1,0 +1,60 @@
+{
+  "2023_by_crop": [
+    {
+      "crop": "Citrus",
+      "n": 3,
+      "cdl_dominant_match": 3,
+      "mean_cdl_expected_share": 0.9623481692010162,
+      "pooled_cdl_expected_share": 0.9659419387865075,
+      "csb_dominant_match": 3,
+      "mean_csb_coverage": 0.9686266845522361,
+      "cdl_csb_dominant_match": 3
+    },
+    {
+      "crop": "Cotton",
+      "n": 3,
+      "cdl_dominant_match": 2,
+      "mean_cdl_expected_share": 0.49782640138156625,
+      "pooled_cdl_expected_share": 0.4752415370149334,
+      "csb_dominant_match": 2,
+      "mean_csb_coverage": 0.8286349356758905,
+      "cdl_csb_dominant_match": 3
+    },
+    {
+      "crop": "Fallow_Citrus",
+      "n": 3,
+      "cdl_dominant_match": 0,
+      "mean_cdl_expected_share": 0.0,
+      "pooled_cdl_expected_share": 0.0,
+      "csb_dominant_match": 0,
+      "mean_csb_coverage": 0.8256677150098275,
+      "cdl_csb_dominant_match": 3
+    },
+    {
+      "crop": "Peanuts",
+      "n": 3,
+      "cdl_dominant_match": 3,
+      "mean_cdl_expected_share": 0.8528659472935788,
+      "pooled_cdl_expected_share": 0.8873803478786101,
+      "csb_dominant_match": 3,
+      "mean_csb_coverage": 0.8970705238867555,
+      "cdl_csb_dominant_match": 3
+    },
+    {
+      "crop": "Sugarcane",
+      "n": 3,
+      "cdl_dominant_match": 3,
+      "mean_cdl_expected_share": 0.9879859844155344,
+      "pooled_cdl_expected_share": 0.9910691660042975,
+      "csb_dominant_match": 3,
+      "mean_csb_coverage": 0.9443682197414457,
+      "cdl_csb_dominant_match": 3
+    }
+  ],
+  "all_years_cdl_csb_dominant_matches": 114,
+  "all_years_rows": 120,
+  "cdl_source_fsaid_rows": 6,
+  "min_csb_coverage": 0.6311039314846649,
+  "max_csb_coverage": 0.9836404315623195,
+  "median_best_boundary_iou": 0.3803389198625538
+}

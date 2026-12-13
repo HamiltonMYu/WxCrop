@@ -1,0 +1,55 @@
+{
+ "params": {
+  "rho": 0.45728714493297207,
+  "flash_share_c": 0.797440587516245,
+  "heat_coef": 0.11667643667833213,
+  "theta": {
+   "citrus": 0.018708350139744274,
+   "cotton": 0.32624140401307017,
+   "grain_oilseed": 0.1971152691202781,
+   "other_fruit": 0.013909311405895892,
+   "peanut": 0.30863517538036644,
+   "sugarcane": 0.0033543953289584096,
+   "tobacco": 0.04716933696350873,
+   "vegetable": 0.02434243647522387
+  },
+  "H30_z_stats": [
+   1.1182454678930072,
+   1.0046918558686442
+  ]
+ },
+ "perm_heat": {
+  "obs": 0.117,
+  "p95_abs": 0.064,
+  "p": 0.0
+ },
+ "perm_flash_share": {
+  "obs": 0.797,
+  "null_p95": 0.185,
+  "p": 0.0
+ },
+ "claim_layer": {
+  "kappa_claim": {
+   "citrus": 1.715,
+   "cotton": 2.369,
+   "grain_oilseed": 3.913,
+   "other_fruit": 1.915,
+   "peanut": 4.478,
+   "sugarcane": 0.0,
+   "tobacco": 1.708,
+   "vegetable": 2.44
+  },
+  "baseline_claim_prob": {
+   "citrus": 0.0,
+   "cotton": 0.0,
+   "grain_oilseed": 0.0,
+   "other_fruit": 0.0,
+   "peanut": 0.0,
+   "sugarcane": 0.0,
+   "tobacco": 0.0,
+   "vegetable": 0.058
+  },
+  "loyo_brier": 0.1365,
+  "brier_climatology": 0.227
+ }
+}

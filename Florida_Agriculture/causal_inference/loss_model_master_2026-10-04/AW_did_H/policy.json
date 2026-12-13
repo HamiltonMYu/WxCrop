@@ -1,0 +1,12 @@
+{
+ "written_before_run": "2026-10-22",
+ "question": "Does exposure to the adopted hurricane index H cause insured crop loss, and does the design-based effect agree with the fitted loss model? Same design as AB_did_causal, with the treatment defined on H instead of on wind alone, so the hurricane line matches the freeze (AO did_freeze) and dry-heat (AP did_freeze_drought) designs.",
+ "panel": "Florida county x crop group x loss month, 2004-2024, the panel of AB_did_causal and AM_hazard_H (same rows as fit_H.py, d_w not missing). Nine-state rows are not used: the nine-state panel carries no county-month rain, which H needs.",
+ "index": "H = ((w - w0)+/15)^2 exp(a r~) with w0, a refitted on this panel by fit_H_extra's H4b specification (pressure law, w0 free on (0,25)); r~ = standardised log1p of the county-month maximum daily rain.",
+ "treatment": "T_H = 1[H >= 2], the second tier of the map legend (tiers 1, 2, 4). Chosen before the run because H = 2 corresponds to 25 m/s at average rain, the threshold of AB.",
+ "outcome": "d_w (liability-weighted deductible-inverted damage fraction, weather-union causes), weight = liability.",
+ "fixed_effects": "county x group and loss month (the AB state x month term reduces to month in Florida); clustered by year (21).",
+ "estimates": ["ATT of T_H", "event study k = -3..+3", "dose response by H tier against H = 0: (0,1), [1,2), [2,4), >=4", "ATT by crop group", "ATT of the old treatment T = 1[w >= 25] on the same rows, for comparison", "model-implied ATT: same regression with the fitted S_g (full-sample H4b fit) as outcome"],
+ "acceptance": "pre-period coefficients indistinguishable from 0; ATT > 0 with CI excluding 0; dose response non-decreasing across tiers; model-implied ATT inside the design CI.",
+ "no_tuning": "the tier threshold, the bins and the specification are fixed here; no search over them."
+}

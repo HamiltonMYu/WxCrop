@@ -1,0 +1,29 @@
+{
+ "form": "spei120",
+ "Dcol": "D_phimean",
+ "nass_fl_field_crops": {
+  "n": 381,
+  "spearman_S_vs_dprod": 0.077,
+  "spearman_Dphi_vs_dprod": 0.119,
+  "by_crop": {
+   "CORN": [
+    0.355,
+    71
+   ],
+   "COTTON": [
+    -0.033,
+    106
+   ],
+   "PEANUTS": [
+    0.076,
+    180
+   ]
+  },
+  "dRMA_vs_dprod": 0.127
+ },
+ "usdm_season": {
+  "n": 1608,
+  "spearman_Dphi_vs_dsci": 0.594,
+  "spearman_S_peanut_vs_dsci": 0.594
+ }
+}

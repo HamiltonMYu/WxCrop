@@ -1,0 +1,1766 @@
+{
+ "run": "censored_rma_v6",
+ "model": "H1_core_extent",
+ "kappa": {
+  "value": 1.65,
+  "ci95": [
+   1.36,
+   2.0
+  ],
+  "use": "d_prod = d_RMA / kappa; report both scales; kappa is for county-level damage fractions from the censored RMA model, positive-loss cells only"
+ },
+ "months": [
+  {
+   "loss_month": "2004-01",
+   "counties": 41,
+   "central_usd": 843819.803760789,
+   "observed_usd": 343638.77,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2004-02",
+   "counties": 41,
+   "central_usd": 1016065.2143461725,
+   "observed_usd": 749476.48,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2004-03",
+   "counties": 41,
+   "central_usd": 688811.2183495755,
+   "observed_usd": 2528055.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2004-04",
+   "counties": 41,
+   "central_usd": 1306535.069754595,
+   "observed_usd": 714417.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2004-05",
+   "counties": 41,
+   "central_usd": 134208.0340666038,
+   "observed_usd": 1140026.95,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2004-06",
+   "counties": 41,
+   "central_usd": 1407189.378576887,
+   "observed_usd": 1157718.75,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2004-07",
+   "counties": 41,
+   "central_usd": 2021800.163422525,
+   "observed_usd": 157908.0,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2004-08",
+   "counties": 41,
+   "central_usd": 32290885.191050917,
+   "observed_usd": 47555419.2,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2004-09",
+   "counties": 41,
+   "central_usd": 86090763.71057488,
+   "observed_usd": 44753178.68,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2004-10",
+   "counties": 41,
+   "central_usd": 2597009.799951748,
+   "observed_usd": 851605.1,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2004-11",
+   "counties": 41,
+   "central_usd": 1112580.4102077456,
+   "observed_usd": 338409.95,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2004-12",
+   "counties": 41,
+   "central_usd": 1383233.4139234677,
+   "observed_usd": 116577.9,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2005-01",
+   "counties": 41,
+   "central_usd": 663960.0185862212,
+   "observed_usd": 1075186.8,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2005-02",
+   "counties": 41,
+   "central_usd": 1816406.7228448784,
+   "observed_usd": 72180.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2005-03",
+   "counties": 42,
+   "central_usd": 2496123.584242277,
+   "observed_usd": 246103.8,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2005-04",
+   "counties": 42,
+   "central_usd": 2230595.916456528,
+   "observed_usd": 1166186.05,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2005-05",
+   "counties": 42,
+   "central_usd": 1501394.0855027582,
+   "observed_usd": 399406.8,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2005-06",
+   "counties": 42,
+   "central_usd": 2190022.1733840806,
+   "observed_usd": 1008977.65,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2005-07",
+   "counties": 42,
+   "central_usd": 5592496.957347859,
+   "observed_usd": 408683.95,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2005-08",
+   "counties": 43,
+   "central_usd": 3607907.0277302284,
+   "observed_usd": 1588197.35,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2005-09",
+   "counties": 43,
+   "central_usd": 1911505.5319563106,
+   "observed_usd": 2127911.0,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2005-10",
+   "counties": 43,
+   "central_usd": 101087671.25507218,
+   "observed_usd": 69283461.8,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2005-11",
+   "counties": 43,
+   "central_usd": 1104127.7923581442,
+   "observed_usd": 35942.5,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2005-12",
+   "counties": 42,
+   "central_usd": 567484.211868216,
+   "observed_usd": 145400.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2006-01",
+   "counties": 42,
+   "central_usd": 952785.6203554455,
+   "observed_usd": 91059.66,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2006-02",
+   "counties": 42,
+   "central_usd": 1679116.7622880174,
+   "observed_usd": 109460.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2006-03",
+   "counties": 44,
+   "central_usd": 155131.82817950065,
+   "observed_usd": 0.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2006-04",
+   "counties": 44,
+   "central_usd": 297261.5547187929,
+   "observed_usd": 584476.7,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2006-05",
+   "counties": 44,
+   "central_usd": 520688.1253081078,
+   "observed_usd": 694822.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2006-06",
+   "counties": 44,
+   "central_usd": 2212029.8814761555,
+   "observed_usd": 322090.6,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2006-07",
+   "counties": 44,
+   "central_usd": 1064839.1951478473,
+   "observed_usd": 0.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2006-08",
+   "counties": 43,
+   "central_usd": 1904464.2447001326,
+   "observed_usd": 5150719.8,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2006-09",
+   "counties": 43,
+   "central_usd": 1557010.2698882932,
+   "observed_usd": 2268800.0,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2006-10",
+   "counties": 43,
+   "central_usd": 1527702.6407738253,
+   "observed_usd": 616.4,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2006-11",
+   "counties": 43,
+   "central_usd": 621004.222700123,
+   "observed_usd": 2034413.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2006-12",
+   "counties": 43,
+   "central_usd": 646866.4560764779,
+   "observed_usd": 1842452.3900000001,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2007-01",
+   "counties": 42,
+   "central_usd": 657138.967147522,
+   "observed_usd": 72342.40000000001,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2007-02",
+   "counties": 42,
+   "central_usd": 645613.7059860232,
+   "observed_usd": 1401372.5,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2007-03",
+   "counties": 42,
+   "central_usd": 368178.7834270221,
+   "observed_usd": 0.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2007-04",
+   "counties": 42,
+   "central_usd": 2009570.8598851245,
+   "observed_usd": 1559883.25,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2007-05",
+   "counties": 42,
+   "central_usd": 358211.2801878501,
+   "observed_usd": 23046.2,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2007-06",
+   "counties": 42,
+   "central_usd": 1998431.5442625685,
+   "observed_usd": 1725088.75,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2007-07",
+   "counties": 42,
+   "central_usd": 1554363.3825789467,
+   "observed_usd": 0.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2007-08",
+   "counties": 42,
+   "central_usd": 1432068.1403273488,
+   "observed_usd": 196180.62,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2007-09",
+   "counties": 42,
+   "central_usd": 1102374.3887504332,
+   "observed_usd": 352322.0,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2007-10",
+   "counties": 42,
+   "central_usd": 2340819.9910691986,
+   "observed_usd": 653892.44,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2007-11",
+   "counties": 42,
+   "central_usd": 1823300.2074765665,
+   "observed_usd": 0.0,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2007-12",
+   "counties": 42,
+   "central_usd": 983429.0082271912,
+   "observed_usd": 795.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2008-01",
+   "counties": 41,
+   "central_usd": 762225.01022027,
+   "observed_usd": 1115807.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2008-02",
+   "counties": 41,
+   "central_usd": 1014859.3784597158,
+   "observed_usd": 585238.5,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2008-03",
+   "counties": 41,
+   "central_usd": 1047140.6445131185,
+   "observed_usd": 352363.5,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2008-04",
+   "counties": 41,
+   "central_usd": 1376170.0991304177,
+   "observed_usd": 83285.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2008-05",
+   "counties": 41,
+   "central_usd": 538867.0314084763,
+   "observed_usd": 54263.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2008-06",
+   "counties": 41,
+   "central_usd": 1704700.0643437996,
+   "observed_usd": 42054.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2008-07",
+   "counties": 41,
+   "central_usd": 1565183.1149829451,
+   "observed_usd": 5747.0,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2008-08",
+   "counties": 41,
+   "central_usd": 17720543.653092295,
+   "observed_usd": 805910.6000000001,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2008-09",
+   "counties": 41,
+   "central_usd": 2845553.642286579,
+   "observed_usd": 359179.67,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2008-10",
+   "counties": 41,
+   "central_usd": 998584.1165993635,
+   "observed_usd": 712988.95,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2008-11",
+   "counties": 41,
+   "central_usd": 1705101.097465735,
+   "observed_usd": 130664.0,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2008-12",
+   "counties": 41,
+   "central_usd": 1020241.9243052432,
+   "observed_usd": 130149.5,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2009-01",
+   "counties": 41,
+   "central_usd": 926220.5307297546,
+   "observed_usd": 571296.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2009-02",
+   "counties": 41,
+   "central_usd": 702115.163438805,
+   "observed_usd": 303119.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2009-03",
+   "counties": 40,
+   "central_usd": 1271848.1525322837,
+   "observed_usd": 115764.5,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2009-04",
+   "counties": 40,
+   "central_usd": 1624580.4513219094,
+   "observed_usd": 1980027.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2009-05",
+   "counties": 40,
+   "central_usd": 1972090.3239395216,
+   "observed_usd": 7947336.82,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2009-06",
+   "counties": 40,
+   "central_usd": 2178332.6404641727,
+   "observed_usd": 204263.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2009-07",
+   "counties": 40,
+   "central_usd": 1667657.7091253381,
+   "observed_usd": 80377.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2009-08",
+   "counties": 40,
+   "central_usd": 1736134.0369210856,
+   "observed_usd": 24868.0,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2009-09",
+   "counties": 40,
+   "central_usd": 1883108.0129643758,
+   "observed_usd": 942091.5499999999,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2009-10",
+   "counties": 40,
+   "central_usd": 1853544.387641483,
+   "observed_usd": 4370300.18,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2009-11",
+   "counties": 40,
+   "central_usd": 1927978.6245430023,
+   "observed_usd": 1147128.95,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2009-12",
+   "counties": 40,
+   "central_usd": 1388299.734600753,
+   "observed_usd": 568429.3099999999,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2010-01",
+   "counties": 40,
+   "central_usd": 1742054.3905046966,
+   "observed_usd": 264306.52,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2010-02",
+   "counties": 40,
+   "central_usd": 1584163.418821157,
+   "observed_usd": 8113.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2010-03",
+   "counties": 39,
+   "central_usd": 3377283.409719385,
+   "observed_usd": 2344606.59,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2010-04",
+   "counties": 39,
+   "central_usd": 1874156.4548340803,
+   "observed_usd": 1565832.7999999998,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2010-05",
+   "counties": 39,
+   "central_usd": 1365744.4879541565,
+   "observed_usd": 2867593.1,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2010-06",
+   "counties": 39,
+   "central_usd": 1526654.472444839,
+   "observed_usd": 562086.6,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2010-07",
+   "counties": 39,
+   "central_usd": 1419324.148463122,
+   "observed_usd": 158268.8,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2010-08",
+   "counties": 40,
+   "central_usd": 2256621.808023145,
+   "observed_usd": 1507705.1600000001,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2010-09",
+   "counties": 40,
+   "central_usd": 2718455.8471357157,
+   "observed_usd": 1277978.25,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2010-10",
+   "counties": 40,
+   "central_usd": 966321.8159013719,
+   "observed_usd": 341433.0,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2010-11",
+   "counties": 40,
+   "central_usd": 812875.7426737968,
+   "observed_usd": 197999.1,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2010-12",
+   "counties": 41,
+   "central_usd": 1592736.220802627,
+   "observed_usd": 10600.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2011-01",
+   "counties": 42,
+   "central_usd": 1069375.35987489,
+   "observed_usd": 850604.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2011-02",
+   "counties": 42,
+   "central_usd": 1053184.7485001518,
+   "observed_usd": 0.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2011-03",
+   "counties": 41,
+   "central_usd": 2290876.828485776,
+   "observed_usd": 1235306.75,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2011-04",
+   "counties": 41,
+   "central_usd": 1428040.5832620154,
+   "observed_usd": 490356.5,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2011-05",
+   "counties": 41,
+   "central_usd": 35666.842656235836,
+   "observed_usd": 192657.75,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2011-06",
+   "counties": 41,
+   "central_usd": 1210244.965755756,
+   "observed_usd": 77745.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2011-07",
+   "counties": 41,
+   "central_usd": 3191600.8571109734,
+   "observed_usd": 0.0,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2011-08",
+   "counties": 41,
+   "central_usd": 3919469.2503228188,
+   "observed_usd": 2670027.0,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2011-09",
+   "counties": 41,
+   "central_usd": 3016158.928852789,
+   "observed_usd": 11496826.1,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2011-10",
+   "counties": 41,
+   "central_usd": 4634245.785418393,
+   "observed_usd": 8615737.8,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2011-11",
+   "counties": 41,
+   "central_usd": 1369790.750596025,
+   "observed_usd": 174863.75,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2011-12",
+   "counties": 41,
+   "central_usd": 302411.5032377528,
+   "observed_usd": 2007265.59,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2012-01",
+   "counties": 41,
+   "central_usd": 211421.18606365964,
+   "observed_usd": 2390822.0199999996,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2012-02",
+   "counties": 41,
+   "central_usd": 618902.0523159343,
+   "observed_usd": 5530810.9,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2012-03",
+   "counties": 40,
+   "central_usd": 2587019.127798593,
+   "observed_usd": 755417.7,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2012-04",
+   "counties": 40,
+   "central_usd": 1290907.0781468546,
+   "observed_usd": 5822725.050000001,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2012-05",
+   "counties": 40,
+   "central_usd": 2281723.9082777216,
+   "observed_usd": 1147682.0,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2012-06",
+   "counties": 40,
+   "central_usd": 11105224.827034827,
+   "observed_usd": 1717872.6800000002,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2012-07",
+   "counties": 40,
+   "central_usd": 4849858.098882329,
+   "observed_usd": 144270.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2012-08",
+   "counties": 40,
+   "central_usd": 7110673.065871687,
+   "observed_usd": 5621020.5600000005,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2012-09",
+   "counties": 40,
+   "central_usd": 5527186.459235454,
+   "observed_usd": 4382475.38,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2012-10",
+   "counties": 40,
+   "central_usd": 7730706.494272325,
+   "observed_usd": 2299749.25,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2012-11",
+   "counties": 40,
+   "central_usd": 1173094.5582549362,
+   "observed_usd": 153312.8,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2012-12",
+   "counties": 41,
+   "central_usd": 1756628.0615574312,
+   "observed_usd": 98998.5,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2013-01",
+   "counties": 41,
+   "central_usd": 239049.63226143658,
+   "observed_usd": 168144.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2013-02",
+   "counties": 41,
+   "central_usd": 2937687.1887759347,
+   "observed_usd": 1679892.95,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2013-03",
+   "counties": 41,
+   "central_usd": 3113183.7062636297,
+   "observed_usd": 1418138.2,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2013-04",
+   "counties": 41,
+   "central_usd": 2371149.277489588,
+   "observed_usd": 1664036.2,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2013-05",
+   "counties": 41,
+   "central_usd": 4297435.62649222,
+   "observed_usd": 790274.2899999999,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2013-06",
+   "counties": 41,
+   "central_usd": 6638958.849970829,
+   "observed_usd": 1235671.27,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2013-07",
+   "counties": 41,
+   "central_usd": 6093003.870092772,
+   "observed_usd": 3415109.88,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2013-08",
+   "counties": 41,
+   "central_usd": 5293909.610879652,
+   "observed_usd": 6064417.199999999,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2013-09",
+   "counties": 41,
+   "central_usd": 3425912.8409728454,
+   "observed_usd": 3278141.5,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2013-10",
+   "counties": 41,
+   "central_usd": 2161575.8929009624,
+   "observed_usd": 339783.0,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2013-11",
+   "counties": 41,
+   "central_usd": 2219024.0280061867,
+   "observed_usd": 2045239.4,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2013-12",
+   "counties": 41,
+   "central_usd": 625661.0680696082,
+   "observed_usd": 294070.05,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2014-01",
+   "counties": 41,
+   "central_usd": 976045.6302279658,
+   "observed_usd": 793544.1,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2014-02",
+   "counties": 41,
+   "central_usd": 685142.0048430072,
+   "observed_usd": 127596.9,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2014-03",
+   "counties": 41,
+   "central_usd": 2785351.0225208392,
+   "observed_usd": 519072.86,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2014-04",
+   "counties": 41,
+   "central_usd": 3773252.9562213905,
+   "observed_usd": 832117.44,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2014-05",
+   "counties": 41,
+   "central_usd": 3323602.2273606015,
+   "observed_usd": 1061068.28,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2014-06",
+   "counties": 41,
+   "central_usd": 2133959.4747229116,
+   "observed_usd": 1074553.86,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2014-07",
+   "counties": 41,
+   "central_usd": 2848694.8588748006,
+   "observed_usd": 1424878.55,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2014-08",
+   "counties": 41,
+   "central_usd": 2182881.854530004,
+   "observed_usd": 640947.9,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2014-09",
+   "counties": 41,
+   "central_usd": 2819592.1352169933,
+   "observed_usd": 1240867.5,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2014-10",
+   "counties": 41,
+   "central_usd": 3232137.3983038426,
+   "observed_usd": 1020188.1000000001,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2014-11",
+   "counties": 41,
+   "central_usd": 1841384.0355606384,
+   "observed_usd": 14276.6,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2014-12",
+   "counties": 41,
+   "central_usd": 1078427.4404480776,
+   "observed_usd": 337853.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2015-01",
+   "counties": 41,
+   "central_usd": 1026858.9036608499,
+   "observed_usd": 471172.4,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2015-02",
+   "counties": 41,
+   "central_usd": 1282595.8086439883,
+   "observed_usd": 354864.85,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2015-03",
+   "counties": 41,
+   "central_usd": 697771.234802943,
+   "observed_usd": 799409.7,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2015-04",
+   "counties": 41,
+   "central_usd": 1635512.9640694726,
+   "observed_usd": 2301102.45,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2015-05",
+   "counties": 41,
+   "central_usd": 1433094.4492215076,
+   "observed_usd": 566653.1499999999,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2015-06",
+   "counties": 41,
+   "central_usd": 1660453.3237439394,
+   "observed_usd": 410807.5,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2015-07",
+   "counties": 41,
+   "central_usd": 2355856.69042253,
+   "observed_usd": 1675417.1,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2015-08",
+   "counties": 41,
+   "central_usd": 2638868.870970255,
+   "observed_usd": 3367648.2,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2015-09",
+   "counties": 41,
+   "central_usd": 2924985.673249933,
+   "observed_usd": 3327834.16,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2015-10",
+   "counties": 41,
+   "central_usd": 2235735.0356770135,
+   "observed_usd": 5786243.890000001,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2015-11",
+   "counties": 41,
+   "central_usd": 1743752.9378975173,
+   "observed_usd": 3077941.46,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2015-12",
+   "counties": 41,
+   "central_usd": 1187642.2681280198,
+   "observed_usd": 1324438.4,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2016-01",
+   "counties": 40,
+   "central_usd": 1992221.5261027073,
+   "observed_usd": 2832160.25,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2016-02",
+   "counties": 40,
+   "central_usd": 1678018.2655225187,
+   "observed_usd": 722567.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2016-03",
+   "counties": 40,
+   "central_usd": 522869.0775429948,
+   "observed_usd": 994580.4,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2016-04",
+   "counties": 40,
+   "central_usd": 1046948.0944077806,
+   "observed_usd": 1646312.63,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2016-05",
+   "counties": 40,
+   "central_usd": 2369998.3146155495,
+   "observed_usd": 1671235.17,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2016-06",
+   "counties": 40,
+   "central_usd": 4330586.067220015,
+   "observed_usd": 1516565.04,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2016-07",
+   "counties": 40,
+   "central_usd": 2392811.279860764,
+   "observed_usd": 91500.5,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2016-08",
+   "counties": 40,
+   "central_usd": 2986180.6413482507,
+   "observed_usd": 696191.5700000001,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2016-09",
+   "counties": 40,
+   "central_usd": 5134499.822542993,
+   "observed_usd": 4562699.85,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2016-10",
+   "counties": 40,
+   "central_usd": 7698992.4916405305,
+   "observed_usd": 8790865.64,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2016-11",
+   "counties": 40,
+   "central_usd": 548133.2853677733,
+   "observed_usd": 0.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2016-12",
+   "counties": 40,
+   "central_usd": 625636.496718921,
+   "observed_usd": 1015305.8200000001,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2017-01",
+   "counties": 40,
+   "central_usd": 2497377.3863966977,
+   "observed_usd": 2873263.42,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2017-02",
+   "counties": 40,
+   "central_usd": 1525473.7676934958,
+   "observed_usd": 685441.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2017-03",
+   "counties": 38,
+   "central_usd": 832208.5537751182,
+   "observed_usd": 233196.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2017-04",
+   "counties": 38,
+   "central_usd": 2366856.697186563,
+   "observed_usd": 960328.2,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2017-05",
+   "counties": 38,
+   "central_usd": 2409942.7009688187,
+   "observed_usd": 1136874.9,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2017-06",
+   "counties": 38,
+   "central_usd": 9843414.49516341,
+   "observed_usd": 2520878.96,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2017-07",
+   "counties": 38,
+   "central_usd": 6973682.1023209505,
+   "observed_usd": 875935.29,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2017-08",
+   "counties": 38,
+   "central_usd": 4372501.97950512,
+   "observed_usd": 2373436.76,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2017-09",
+   "counties": 38,
+   "central_usd": 66698996.55358209,
+   "observed_usd": 108890227.45,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2017-10",
+   "counties": 38,
+   "central_usd": 4011451.7851579865,
+   "observed_usd": 2195191.7800000003,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2017-11",
+   "counties": 38,
+   "central_usd": 1852278.2503763605,
+   "observed_usd": 455523.75,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2017-12",
+   "counties": 39,
+   "central_usd": 452699.3391007896,
+   "observed_usd": 1977458.5,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2018-01",
+   "counties": 39,
+   "central_usd": 827955.1638108448,
+   "observed_usd": 413865.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2018-02",
+   "counties": 39,
+   "central_usd": 778423.3432524826,
+   "observed_usd": 1389080.2,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2018-03",
+   "counties": 39,
+   "central_usd": 1206502.2423071577,
+   "observed_usd": 943181.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2018-04",
+   "counties": 39,
+   "central_usd": 1821791.2768567842,
+   "observed_usd": 3808562.4499999997,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2018-05",
+   "counties": 39,
+   "central_usd": 2695710.056230378,
+   "observed_usd": 2146485.04,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2018-06",
+   "counties": 39,
+   "central_usd": 3531276.43729296,
+   "observed_usd": 3052616.4,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2018-07",
+   "counties": 39,
+   "central_usd": 3801552.1670553214,
+   "observed_usd": 900843.7,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2018-08",
+   "counties": 39,
+   "central_usd": 4451563.154766259,
+   "observed_usd": 2177128.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2018-09",
+   "counties": 39,
+   "central_usd": 6034089.715479845,
+   "observed_usd": 3748707.0,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2018-10",
+   "counties": 39,
+   "central_usd": 12758789.230873782,
+   "observed_usd": 25497401.47,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2018-11",
+   "counties": 39,
+   "central_usd": 2128459.5121269464,
+   "observed_usd": 769402.44,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2018-12",
+   "counties": 40,
+   "central_usd": 3524971.3290512934,
+   "observed_usd": 3082477.1899999995,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2019-01",
+   "counties": 40,
+   "central_usd": 2740275.034078032,
+   "observed_usd": 1897399.1,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2019-02",
+   "counties": 40,
+   "central_usd": 680817.9202580582,
+   "observed_usd": 1452137.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2019-03",
+   "counties": 40,
+   "central_usd": 452653.5744447271,
+   "observed_usd": 802770.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2019-04",
+   "counties": 40,
+   "central_usd": 2259023.38483922,
+   "observed_usd": 1902779.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2019-05",
+   "counties": 40,
+   "central_usd": 1130097.322224903,
+   "observed_usd": 171905.4,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2019-06",
+   "counties": 40,
+   "central_usd": 3013497.1869584136,
+   "observed_usd": 543262.6,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2019-07",
+   "counties": 40,
+   "central_usd": 3900533.4223499927,
+   "observed_usd": 84121.2,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2019-08",
+   "counties": 40,
+   "central_usd": 5175767.616541809,
+   "observed_usd": 727002.6,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2019-09",
+   "counties": 40,
+   "central_usd": 5127703.282776484,
+   "observed_usd": 2052679.0,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2019-10",
+   "counties": 40,
+   "central_usd": 3219527.239137471,
+   "observed_usd": 2359317.12,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2019-11",
+   "counties": 40,
+   "central_usd": 1921863.3685456626,
+   "observed_usd": 1765811.45,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2019-12",
+   "counties": 41,
+   "central_usd": 653986.2174275267,
+   "observed_usd": 2767800.9,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2020-01",
+   "counties": 41,
+   "central_usd": 845436.5811817701,
+   "observed_usd": 415529.85,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2020-02",
+   "counties": 41,
+   "central_usd": 2064442.0154320507,
+   "observed_usd": 233472.59999999998,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2020-03",
+   "counties": 41,
+   "central_usd": 884033.9461238361,
+   "observed_usd": 52128.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2020-04",
+   "counties": 41,
+   "central_usd": 2609005.0552669712,
+   "observed_usd": 3783490.5,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2020-05",
+   "counties": 41,
+   "central_usd": 1931359.2961690002,
+   "observed_usd": 1966709.0,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2020-06",
+   "counties": 41,
+   "central_usd": 4825521.344330287,
+   "observed_usd": 2207983.75,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2020-07",
+   "counties": 41,
+   "central_usd": 4307343.76364837,
+   "observed_usd": 104094.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2020-08",
+   "counties": 41,
+   "central_usd": 6432770.422184903,
+   "observed_usd": 1001259.65,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2020-09",
+   "counties": 41,
+   "central_usd": 19877629.618416317,
+   "observed_usd": 19708794.169999998,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2020-10",
+   "counties": 41,
+   "central_usd": 7743294.932998646,
+   "observed_usd": 5760254.18,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2020-11",
+   "counties": 41,
+   "central_usd": 9488732.541886512,
+   "observed_usd": 9364704.73,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2020-12",
+   "counties": 41,
+   "central_usd": 1759258.4919265031,
+   "observed_usd": 318026.85,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2021-01",
+   "counties": 41,
+   "central_usd": 373467.52094665426,
+   "observed_usd": 383301.05,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2021-02",
+   "counties": 41,
+   "central_usd": 1546883.6307493888,
+   "observed_usd": 398486.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2021-03",
+   "counties": 41,
+   "central_usd": 1082404.3781054583,
+   "observed_usd": 450331.85,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2021-04",
+   "counties": 41,
+   "central_usd": 2807334.8532552836,
+   "observed_usd": 7710254.8,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2021-05",
+   "counties": 41,
+   "central_usd": 1969862.3936545523,
+   "observed_usd": 211549.8,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2021-06",
+   "counties": 41,
+   "central_usd": 4917655.25099027,
+   "observed_usd": 1650257.23,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2021-07",
+   "counties": 41,
+   "central_usd": 8870043.287978504,
+   "observed_usd": 5511405.34,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2021-08",
+   "counties": 41,
+   "central_usd": 10672067.583003137,
+   "observed_usd": 6696403.93,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2021-09",
+   "counties": 41,
+   "central_usd": 7350785.161098694,
+   "observed_usd": 9723936.27,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2021-10",
+   "counties": 41,
+   "central_usd": 4640942.855457326,
+   "observed_usd": 10471735.77,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2021-11",
+   "counties": 41,
+   "central_usd": 3360153.843817468,
+   "observed_usd": 4054546.83,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2021-12",
+   "counties": 41,
+   "central_usd": 1899648.439169898,
+   "observed_usd": 2509187.54,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2022-01",
+   "counties": 41,
+   "central_usd": 1683496.512042895,
+   "observed_usd": 2462966.27,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2022-02",
+   "counties": 41,
+   "central_usd": 153949.7440564303,
+   "observed_usd": 278842.5,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2022-03",
+   "counties": 41,
+   "central_usd": 3902382.0749292476,
+   "observed_usd": 204881.0,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2022-04",
+   "counties": 41,
+   "central_usd": 3095955.066758958,
+   "observed_usd": 5715155.5,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2022-05",
+   "counties": 41,
+   "central_usd": 3740456.940486055,
+   "observed_usd": 573336.39,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2022-06",
+   "counties": 41,
+   "central_usd": 9091738.638431344,
+   "observed_usd": 729764.4,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2022-07",
+   "counties": 41,
+   "central_usd": 4747590.359354669,
+   "observed_usd": 2278563.04,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2022-08",
+   "counties": 42,
+   "central_usd": 7404194.444850337,
+   "observed_usd": 2995080.8200000003,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2022-09",
+   "counties": 42,
+   "central_usd": 208376422.37572557,
+   "observed_usd": 200740649.51,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2022-10",
+   "counties": 42,
+   "central_usd": 2464303.730441937,
+   "observed_usd": 1499262.75,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2022-11",
+   "counties": 42,
+   "central_usd": 46603891.597911835,
+   "observed_usd": 3764233.7,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2022-12",
+   "counties": 42,
+   "central_usd": 889794.0350117009,
+   "observed_usd": 374215.8,
+   "storm_month": false
+  },
+  {
+   "loss_month": "2023-01",
+   "counties": 42,
+   "central_usd": 520460.7681434607,
+   "observed_usd": 394560.0,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2023-02",
+   "counties": 42,
+   "central_usd": 1940118.7792357607,
+   "observed_usd": 62991.0,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2023-03",
+   "counties": 42,
+   "central_usd": 2351905.0202902257,
+   "observed_usd": 3004217.75,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2023-04",
+   "counties": 42,
+   "central_usd": 4048546.1364812125,
+   "observed_usd": 11774609.45,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2023-06",
+   "counties": 42,
+   "central_usd": 5402905.6974194795,
+   "observed_usd": 1510494.6199999999,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2023-07",
+   "counties": 42,
+   "central_usd": 6602202.335823704,
+   "observed_usd": 149944.0,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2023-08",
+   "counties": 43,
+   "central_usd": 11862891.7755903,
+   "observed_usd": 10454558.4,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2023-09",
+   "counties": 43,
+   "central_usd": 4468773.481592963,
+   "observed_usd": 19566986.599999998,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2023-10",
+   "counties": 43,
+   "central_usd": 4977367.308044868,
+   "observed_usd": 387943.0,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2023-11",
+   "counties": 43,
+   "central_usd": 4516247.53722663,
+   "observed_usd": 5624925.119999999,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2023-12",
+   "counties": 43,
+   "central_usd": 4930493.94041241,
+   "observed_usd": 2667083.41,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2024-01",
+   "counties": 42,
+   "central_usd": 5101057.449794287,
+   "observed_usd": 3869340.22,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2024-02",
+   "counties": 42,
+   "central_usd": 3921523.065528948,
+   "observed_usd": 8607767.969999999,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2024-03",
+   "counties": 42,
+   "central_usd": 2678225.5696577313,
+   "observed_usd": 24019555.75,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2024-04",
+   "counties": 42,
+   "central_usd": 5589254.468753224,
+   "observed_usd": 6892959.720000001,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2024-05",
+   "counties": 42,
+   "central_usd": 2200236.957716055,
+   "observed_usd": 1649170.6,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2024-07",
+   "counties": 42,
+   "central_usd": 4731789.18631036,
+   "observed_usd": 289655.88,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2024-08",
+   "counties": 41,
+   "central_usd": 13439862.042035248,
+   "observed_usd": 6689272.18,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2024-09",
+   "counties": 41,
+   "central_usd": 26976339.739370324,
+   "observed_usd": 18037814.700000003,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2024-10",
+   "counties": 41,
+   "central_usd": 126153033.39360535,
+   "observed_usd": 123274343.58000001,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2024-11",
+   "counties": 29,
+   "central_usd": 1715052.02815806,
+   "observed_usd": 7904.0,
+   "storm_month": true
+  },
+  {
+   "loss_month": "2024-12",
+   "counties": 41,
+   "central_usd": 1209398.3978958065,
+   "observed_usd": 1435148.05,
+   "storm_month": true
+  }
+ ],
+ "source_predictions_sha256": "ce80b384a62c86a6e77784638b33d539126198931e3992376b8166cb7ba793a9",
+ "warning": "Research model, county x month, insurance-equivalent scale. Not an observed loss map. Florida only."
+}

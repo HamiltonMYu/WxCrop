@@ -1,0 +1,125 @@
+{
+ "form": "spei90",
+ "base": {
+  "spearman_exposed": 0.352,
+  "ratio": 1.058,
+  "peanut": 0.166,
+  "cotton": 0.227,
+  "grain_oilseed": 0.107,
+  "citrus": -0.137,
+  "vegetable": 0.036
+ },
+ "base_params": {
+  "gamma": 0.335,
+  "rho": 0.288,
+  "theta": {
+   "citrus": 0.0034,
+   "cotton": 0.175,
+   "grain_oilseed": 0.0543,
+   "other_fruit": 0.0059,
+   "peanut": 0.1532,
+   "sugarcane": 0.0021,
+   "tobacco": 0.0216,
+   "vegetable": 0.0052
+  }
+ },
+ "z_heat": {
+  "coef": 0.103,
+  "perm_p95": 0.079,
+  "p": 0.02,
+  "expected": "+",
+  "sign_ok": true,
+  "loyo": {
+   "spearman_exposed": 0.357,
+   "ratio": 1.08,
+   "peanut": 0.178,
+   "cotton": 0.233,
+   "grain_oilseed": 0.123,
+   "citrus": -0.137,
+   "vegetable": 0.051
+  }
+ },
+ "z_vpd": {
+  "coef": 0.09,
+  "perm_p95": 0.068,
+  "p": 0.03,
+  "expected": "+",
+  "sign_ok": true,
+  "loyo": {
+   "spearman_exposed": 0.356,
+   "ratio": 1.075,
+   "peanut": 0.184,
+   "cotton": 0.25,
+   "grain_oilseed": 0.114,
+   "citrus": -0.131,
+   "vegetable": 0.045
+  }
+ },
+ "z_ante": {
+  "coef": -0.137,
+  "perm_p95": 0.156,
+  "p": 0.18,
+  "expected": "-",
+  "sign_ok": true,
+  "loyo": {
+   "spearman_exposed": 0.348,
+   "ratio": 1.052,
+   "peanut": 0.176,
+   "cotton": 0.239,
+   "grain_oilseed": 0.052,
+   "citrus": -0.11,
+   "vegetable": 0.011
+  }
+ },
+ "z_irr": {
+  "coef": -0.169,
+  "perm_p95": 0.372,
+  "p": 0.49,
+  "expected": "-",
+  "sign_ok": true,
+  "loyo": {
+   "spearman_exposed": 0.366,
+   "ratio": 1.059,
+   "peanut": 0.228,
+   "cotton": 0.279,
+   "grain_oilseed": 0.177,
+   "citrus": -0.138,
+   "vegetable": 0.033
+  }
+ },
+ "z_awc": {
+  "coef": 0.104,
+  "perm_p95": 0.594,
+  "p": 0.57,
+  "expected": "-",
+  "sign_ok": false,
+  "loyo": {
+   "spearman_exposed": 0.35,
+   "ratio": 1.054,
+   "peanut": 0.179,
+   "cotton": 0.244,
+   "grain_oilseed": 0.085,
+   "citrus": -0.134,
+   "vegetable": 0.035
+  }
+ },
+ "joint": {
+  "mods": [
+   "z_heat",
+   "z_vpd"
+  ],
+  "coefs": {
+   "z_heat": 0.102,
+   "z_vpd": 0.002
+  },
+  "loyo": {
+   "spearman_exposed": 0.355,
+   "ratio": 1.078,
+   "peanut": 0.17,
+   "cotton": 0.223,
+   "grain_oilseed": 0.112,
+   "citrus": -0.135,
+   "vegetable": 0.05
+  }
+ }
+}

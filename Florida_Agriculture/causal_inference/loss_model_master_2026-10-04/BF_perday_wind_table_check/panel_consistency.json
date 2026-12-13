@@ -1,0 +1,29 @@
+{
+ "storm_county_months": 2436,
+ "deployed": {
+  "rows": 2436,
+  "spearman": 0.9635,
+  "rows_either_ge_1": 690,
+  "spearman_either_ge_1": 0.9593,
+  "same_tier_either_ge_1": 0.8551,
+  "median_abs_diff_either_ge_1": 0.0,
+  "median_ratio_month_over_panel_either_ge_1": 1.0,
+  "n_ge_2_panel_and_month": [
+   335,
+   315
+  ]
+ },
+ "perday": {
+  "rows": 2436,
+  "spearman": 0.9573,
+  "rows_either_ge_1": 689,
+  "spearman_either_ge_1": 0.9592,
+  "same_tier_either_ge_1": 0.8578,
+  "median_abs_diff_either_ge_1": 0.0,
+  "median_ratio_month_over_panel_either_ge_1": 1.0,
+  "n_ge_2_panel_and_month": [
+   335,
+   317
+  ]
+ }
+}

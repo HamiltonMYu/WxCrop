@@ -1,0 +1,41 @@
+{
+  "cells": 101127,
+  "states": {
+    "AL": 7069,
+    "FL": 5307,
+    "GA": 15724,
+    "LA": 6249,
+    "MS": 7927,
+    "NC": 15601,
+    "SC": 5998,
+    "TX": 29668,
+    "VA": 7584
+  },
+  "counties": 617,
+  "coverage_levels": [
+    "L_cov_0.50",
+    "L_cov_0.55",
+    "L_cov_0.60",
+    "L_cov_0.65",
+    "L_cov_0.70",
+    "L_cov_0.75",
+    "L_cov_0.80",
+    "L_cov_0.85"
+  ],
+  "indemnity_rows": 374365,
+  "unmatched_rows": 0,
+  "unmatched_usd": 0.0,
+  "hurricane_usd_by_state": {
+    "AL": 74.2,
+    "FL": 635.5,
+    "GA": 347.3,
+    "LA": 74.9,
+    "MS": 7.2,
+    "NC": 553.6,
+    "SC": 76.1,
+    "TX": 124.5,
+    "VA": 12.5
+  },
+  "hurricane_usd_total_M": 1905.73376223,
+  "unmapped_commodities_liability_B": 34.157954759
+}

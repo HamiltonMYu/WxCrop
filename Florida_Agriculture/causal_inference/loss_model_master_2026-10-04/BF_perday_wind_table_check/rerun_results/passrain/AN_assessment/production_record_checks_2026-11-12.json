@@ -1,0 +1,357 @@
+{
+ "model": "check only, 2026-12-09, per-day wind with passage rain",
+ "citrus": {
+  "n": 110,
+  "seasons": [
+   2005,
+   2006,
+   2017,
+   2018,
+   2019,
+   2023,
+   2024,
+   2025
+  ],
+  "spearman": 0.635,
+  "pairs_ordered": {
+   "gap_ge_0.00": {
+    "share": 0.724,
+    "pairs": 5989
+   },
+   "gap_ge_0.10": {
+    "share": 0.78,
+    "pairs": 4384
+   },
+   "gap_ge_0.20": {
+    "share": 0.825,
+    "pairs": 3268
+   },
+   "gap_ge_0.30": {
+    "share": 0.867,
+    "pairs": 2048
+   }
+  },
+  "insurance_d_vs_production_pairs_ordered": {
+   "share": 0.769,
+   "pairs": 5400
+  },
+  "insurance_d_vs_production_spearman": 0.653,
+  "top_quartile": {
+   "n": 28,
+   "S_min": 0.445,
+   "mean_shortfall": 0.378,
+   "median_shortfall": 0.42
+  },
+  "bottom_quartile": {
+   "n": 28,
+   "S_max": 0.07,
+   "mean_shortfall": -0.318,
+   "median_shortfall": -0.363
+  },
+  "top3_predicted": [
+   {
+    "county": "DeSoto",
+    "season_end_year": 2023,
+    "S": 0.832,
+    "d_prod_obs": 0.644
+   },
+   {
+    "county": "Lee",
+    "season_end_year": 2023,
+    "S": 0.812,
+    "d_prod_obs": 0.751
+   },
+   {
+    "county": "Hardee",
+    "season_end_year": 2023,
+    "S": 0.737,
+    "d_prod_obs": 0.665
+   }
+  ],
+  "ian_season": {
+   "n": 11,
+   "spearman": 0.864,
+   "pairs_ordered": {
+    "share": 0.855,
+    "pairs": 55
+   }
+  },
+  "within_storm_season": {
+   "2004-05": {
+    "hurricanes": "Charley, Frances, Jeanne",
+    "counties": 18,
+    "model": 0.569,
+    "insurance": 0.732
+   },
+   "2005-06": {
+    "hurricanes": "Wilma",
+    "counties": 19,
+    "model": 0.719,
+    "insurance": 0.677
+   },
+   "2017-18": {
+    "hurricanes": "Irma",
+    "counties": 13,
+    "model": 0.705,
+    "insurance": 0.679
+   },
+   "2022-23": {
+    "hurricanes": "Ian",
+    "counties": 11,
+    "model": 0.855,
+    "insurance": 0.855
+   },
+   "2024-25": {
+    "hurricanes": "Milton",
+    "counties": 9,
+    "model": 0.361,
+    "insurance": 0.611
+   },
+   "all_five": {
+    "counties": 70,
+    "model": 0.659,
+    "insurance": 0.71,
+    "pairs": 493
+   }
+  },
+  "five_season_rule": {
+   "rule": "season max county wind >= 33 m/s in a citrus county of the record; shortfall against the most recent season without such wind, net of the county trend",
+   "seasons": [
+    2005,
+    2006,
+    2018,
+    2023,
+    2025
+   ],
+   "max_wind_by_season": {
+    "2005": 60.7,
+    "2006": 53.3,
+    "2017": 32.4,
+    "2018": 50.6,
+    "2019": 24.5,
+    "2023": 67.6,
+    "2024": 21.9,
+    "2025": 47.0
+   },
+   "n": 70,
+   "within_season_pairs": {
+    "share": 0.688,
+    "pairs": 493
+   },
+   "cross_season_pairs": {
+    "share": 0.667,
+    "pairs": 1922
+   },
+   "spearman_70": 0.451,
+   "by_season": {
+    "2004-05": {
+     "hurricanes": "Charley, Frances, Jeanne",
+     "baseline_season": "2003-04",
+     "max_county_wind": 60.7,
+     "counties": 18,
+     "model": 0.569,
+     "insurance": 0.732,
+     "terciles": {
+      "low": {
+       "n": 6,
+       "mean_shortfall": 0.269,
+       "weighted_shortfall": 0.26
+      },
+      "mid": {
+       "n": 6,
+       "mean_shortfall": 0.31,
+       "weighted_shortfall": 0.337
+      },
+      "high": {
+       "n": 6,
+       "mean_shortfall": 0.376,
+       "weighted_shortfall": 0.469
+      }
+     }
+    },
+    "2005-06": {
+     "hurricanes": "Wilma",
+     "baseline_season": "2003-04",
+     "max_county_wind": 53.3,
+     "counties": 19,
+     "model": 0.801,
+     "insurance": 0.783,
+     "terciles": {
+      "low": {
+       "n": 7,
+       "mean_shortfall": -0.045,
+       "weighted_shortfall": 0.026
+      },
+      "mid": {
+       "n": 6,
+       "mean_shortfall": 0.386,
+       "weighted_shortfall": 0.276
+      },
+      "high": {
+       "n": 6,
+       "mean_shortfall": 0.481,
+       "weighted_shortfall": 0.502
+      }
+     }
+    },
+    "2017-18": {
+     "hurricanes": "Irma",
+     "baseline_season": "2016-17",
+     "max_county_wind": 50.6,
+     "counties": 13,
+     "model": 0.705,
+     "insurance": 0.679,
+     "terciles": {
+      "low": {
+       "n": 5,
+       "mean_shortfall": 0.289,
+       "weighted_shortfall": 0.294
+      },
+      "mid": {
+       "n": 4,
+       "mean_shortfall": 0.205,
+       "weighted_shortfall": 0.171
+      },
+      "high": {
+       "n": 4,
+       "mean_shortfall": 0.486,
+       "weighted_shortfall": 0.445
+      }
+     }
+    },
+    "2022-23": {
+     "hurricanes": "Ian",
+     "baseline_season": "2021-22",
+     "max_county_wind": 67.6,
+     "counties": 11,
+     "model": 0.855,
+     "insurance": 0.855,
+     "terciles": {
+      "low": {
+       "n": 4,
+       "mean_shortfall": 0.405,
+       "weighted_shortfall": 0.471
+      },
+      "mid": {
+       "n": 3,
+       "mean_shortfall": 0.545,
+       "weighted_shortfall": 0.555
+      },
+      "high": {
+       "n": 4,
+       "mean_shortfall": 0.653,
+       "weighted_shortfall": 0.619
+      }
+     }
+    },
+    "2024-25": {
+     "hurricanes": "Milton",
+     "baseline_season": "2023-24",
+     "max_county_wind": 47.0,
+     "counties": 9,
+     "model": 0.361,
+     "insurance": 0.611,
+     "terciles": {
+      "low": {
+       "n": 3,
+       "mean_shortfall": 0.482,
+       "weighted_shortfall": 0.466
+      },
+      "mid": {
+       "n": 3,
+       "mean_shortfall": 0.145,
+       "weighted_shortfall": -0.02
+      },
+      "high": {
+       "n": 3,
+       "mean_shortfall": 0.288,
+       "weighted_shortfall": 0.251
+      }
+     }
+    },
+    "all_five": {
+     "counties": 70,
+     "pairs": 493,
+     "model": 0.688,
+     "insurance": 0.745,
+     "terciles": {
+      "low": {
+       "n": 25,
+       "mean_shortfall": 0.233,
+       "weighted_shortfall": 0.153
+      },
+      "mid": {
+       "n": 22,
+       "mean_shortfall": 0.321,
+       "weighted_shortfall": 0.304
+      },
+      "high": {
+       "n": 23,
+       "mean_shortfall": 0.459,
+       "weighted_shortfall": 0.482
+      }
+     }
+    }
+   }
+  }
+ },
+ "ufifas_within_storm": {
+  "Debby": {
+   "counties": 41,
+   "share": 0.676
+  },
+  "Helene": {
+   "counties": 49,
+   "share": 0.724
+  },
+  "Ian": {
+   "counties": 51,
+   "share": 0.685
+  },
+  "Idalia": {
+   "counties": 45,
+   "share": 0.579
+  },
+  "Milton": {
+   "counties": 51,
+   "share": 0.764
+  },
+  "all_five": {
+   "counties": 237,
+   "share": 0.691,
+   "pairs": 5536
+  }
+ },
+ "field_crops": {
+  "n_exposed": 194,
+  "counties": 17,
+  "spearman": 0.35,
+  "pairs_ordered": {
+   "gap_ge_0.00": {
+    "share": 0.621,
+    "pairs": 18715
+   },
+   "gap_ge_0.10": {
+    "share": 0.694,
+    "pairs": 6763
+   },
+   "gap_ge_0.20": {
+    "share": 0.696,
+    "pairs": 3406
+   }
+  },
+  "cotton": {
+   "n": 55,
+   "spearman": 0.487,
+   "pairs_ordered": {
+    "share": 0.663,
+    "pairs": 1485
+   }
+  },
+  "storm_free_shortfall_sd": 0.207,
+  "cotton_peanuts_within_storm_year": {
+   "share": 0.58,
+   "pairs": 649
+  }
+ }
+}

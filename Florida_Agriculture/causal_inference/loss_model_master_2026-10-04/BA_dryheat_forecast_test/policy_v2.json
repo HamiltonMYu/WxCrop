@@ -1,0 +1,42 @@
+{
+ "frozen": "2026-11-18, before any v2 number (tier counts, S, loss ratio, season-end fill) was computed. v1 (policy.json, eval_dryheat_forecast.json) is unchanged.",
+ "question": "v1 measured how much the deployed forecast fill (last L days from NBM rain, NBM maximum temperature and climatological PET) changes the county dry-heat index Dz. v2 adds the two layers v1 lacks, under the same design (reference = all-observed series, every 5th day of 1 April..31 August 2021-2025 with no event selection, persistence as the no-forecast baseline): (1) how often each tier is issued and with how many hits, misses and false alarms, (2) what the fill does to the loss percentage S of the deployed dry-heat loss model, and (3) whether the fill changes the agreement of the season value with insured losses.",
+ "sources_compared": {"nbm_fill": "deployed path, forecast days d-L+1..d", "persistence": "series stopped at d-L, season value evaluated on d (what the product would show without a fill)"},
+ "reference": "all-observed research series AP_drought_heat/county_daily_2003_2026.csv.gz through d",
+ "leads_days": [1, 3, 5, 7],
+ "data_v2": {
+  "index_tiers": "county_date_dz.csv of v1 (tier_ref, tier_nbm, tier_persist; tiers by Agents/County_Daily_Drought._tier: baseline <1.34, elevated 1.34-1.77, likely 1.77-2.78, severe >=2.78). No new computation of Dz.",
+  "series_reconstruction": "S is not a function of Dz alone: Agents/County_Daily_Drought._season_values computes S per crop group from the phenology-weighted season-to-date mean of the 120-day deficit, the phenology-weighted running Jun-Sep maxima of the 30-day deficit and of the heat z, with the parameters of AP_drought_heat/fit_D_season_spei120.json['params']. S is therefore computed by that function from the series itself. The forecast-filled series of each (date, lead) is rebuilt without new NBM reads: research series through d-L, then the L filled county days (P_nbm, PET_clim, dd32_nbm) that the v1 build wrote to filled_days.csv.gz. Check: the Dz_season returned for the rebuilt series must equal dz_nbm of county_date_dz.csv (max absolute difference reported; expected < 1e-9), the same for persistence and reference.",
+  "L0_check": "reference S (all-observed series -> _features -> _season_values) against the research table daily_drought_2004_2026.npz S on all 155 dates: max absolute difference reported.",
+  "liability": "AP_drought_heat/rma_drought_heat_county_group_month.csv.gz, liability of (county, crop group, month of d); dates in 2025 use the same month of 2024 (the product's _liab_shares rule). County-group pairs without a row have weight zero.",
+  "season_end_fill_for_item_3": "the loss model is fitted on the county x crop group x year season value (panel_season_spei120.csv.gz, 2004-2024), which equals S on 30 September. The v1 dates stop on 29 August, so item 3 needs new jobs: d = 30 September of 2021, 2022, 2023, 2024 with L = 1, 3, 5, 7 (16 jobs), built with the v1 function build_forecast_fill.one (same in-process patches, 12Z run of d-L, step back 6 h up to 4 times) by build_season_end_fill.py -> season_end_fills.csv.gz. These are the only new NBM reads of v2."
+ },
+ "metrics": {
+  "1_index_tiers_per_lead_and_source": [
+   "frequency ratio = (county-dates with source tier >= T) / (county-dates with reference tier >= T), for T = elevated, likely, severe; counts given beside it",
+   "county-date detection of 'at or above elevated': hits, misses, false alarms, POD = hits/(hits+misses), FAR = false alarms/(hits+false alarms), CSI = hits/(hits+misses+false alarms)",
+   "date-level detection of 'tier T reached anywhere in the state' for T = elevated, likely, severe: hits, misses, false alarms, correct negatives over the 155 dates; share of dates whose state top tier is the same; share whose source top tier is at least the reference top tier",
+   "same-tier and within-one-tier shares on the county-dates where the source or the reference is at or above elevated (union), with under and over shares",
+   "v1 numbers (Dz MAE, bias, per-date Spearman, same-tier shares with their bootstrap intervals) are copied from eval_dryheat_forecast.json into the v2 json unchanged"
+  ],
+  "2_loss_model_per_lead_and_source": [
+   "primary: liability-weighted loss ratio = sum(S_source * liability) / sum(S_reference * liability) over county x crop group x date",
+   "secondary: the same ratio unweighted over all 67 x 8 county-group pairs; the liability-weighted ratio by crop group",
+   "per-date Spearman between S_source and S_reference across county-group pairs with liability > 0 (median, quartiles over dates; dates where either side is constant are skipped and counted); the same across all 536 pairs",
+   "size of the change: liability-weighted mean of |S_source - S_reference| and of (S_source - S_reference), in percentage points of expected season value; the 99th percentile and the maximum of |S_source - S_reference| over insured pairs"
+  ],
+  "3_end_to_end_season_value": [
+   "rows: panel_season_spei120.csv.gz, years 2021-2024; exposed = reference season-end S > 0",
+   "Spearman of S(30 September) with the recorded damage fraction d on exposed rows and on all rows, and the liability-weighted ratio sum(S*liability)/sum(d*liability) on exposed rows, for: research table S, reference (all-observed, recomputed), NBM fill at L = 1, 3, 5, 7, persistence at L = 1, 3, 5, 7",
+   "largest and mean absolute change of the season-end Dz_season and of the season-end S caused by the fill, per lead",
+   "the same Spearman by crop group where a group has at least 20 exposed rows"
+  ],
+  "bootstrap": "1000 resamples of the 155 dates (seed 20261118): 95% interval of the frequency ratio (each T; resamples with no reference county-date at T are dropped and counted), of CSI for elevated and of the liability-weighted loss ratio, per lead and source"
+ },
+ "reading_rule_fixed_in_advance": {
+  "v1_conclusion_A_fill_leaves_the_index_essentially_unchanged": "holds in v2 terms if, at L = 7, the NBM-fill frequency ratio for 'at or above elevated' lies in [0.90, 1.10] and its liability-weighted loss ratio lies in [0.95, 1.05]",
+  "v1_conclusion_B_fill_beats_persistence_at_every_lead": "holds in v2 terms if, at each of the four leads, the NBM fill has the higher CSI for elevated and a liability-weighted loss ratio closer to 1 than persistence",
+  "note": "no pass/fail rule on the absolute skill; this is a measurement and is reported whatever it shows. Nothing is tuned after the numbers are seen."
+ },
+ "not_done": ["a rerun of the v1 NBM fills (the v1 intermediates are reused)", "forecasts beyond today, which the archive cannot verify", "NBM runs other than 12Z", "dollar conversion of S"]
+}

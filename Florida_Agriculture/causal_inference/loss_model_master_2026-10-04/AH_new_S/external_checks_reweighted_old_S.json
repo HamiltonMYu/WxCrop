@@ -1,0 +1,60 @@
+{
+ "equal": {
+  "nass_spearman": 0.577,
+  "ufifas_cross_event_concord": 0.66,
+  "ufifas_cross_event_spearman": 0.457,
+  "ufifas_by_event_spearman": {
+   "Debby": 0.48,
+   "Helene": 0.69,
+   "Ian": 0.56,
+   "Idalia": 0.57,
+   "Milton": 0.7
+  },
+  "stormevents_TC_auc": 0.907
+ },
+ "stormevents_weights": {
+  "nass_spearman": 0.569,
+  "ufifas_cross_event_concord": 0.674,
+  "ufifas_cross_event_spearman": 0.495,
+  "ufifas_by_event_spearman": {
+   "Debby": 0.56,
+   "Helene": 0.74,
+   "Ian": 0.6,
+   "Idalia": 0.67,
+   "Milton": 0.73
+  },
+  "stormevents_TC_auc": 0.941
+ },
+ "w_r_only": {
+  "nass_spearman": 0.55,
+  "ufifas_cross_event_concord": 0.678,
+  "ufifas_cross_event_spearman": 0.505,
+  "ufifas_by_event_spearman": {
+   "Debby": 0.59,
+   "Helene": 0.75,
+   "Ian": 0.6,
+   "Idalia": 0.68,
+   "Milton": 0.74
+  },
+  "stormevents_TC_auc": 0.935
+ },
+ "w_only": {
+  "nass_spearman": 0.592,
+  "ufifas_cross_event_concord": 0.603,
+  "ufifas_cross_event_spearman": 0.297,
+  "ufifas_by_event_spearman": {
+   "Debby": 0.64,
+   "Helene": 0.15,
+   "Ian": 0.67,
+   "Idalia": 0.42,
+   "Milton": 0.61
+  },
+  "stormevents_TC_auc": 0.946
+ },
+ "new_S_reference": {
+  "nass_spearman": 0.627,
+  "ufifas_cross_event_concord": 0.686,
+  "ufifas_cross_event_spearman": 0.508,
+  "stormevents_TC_auc": 0.978
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "well_counties_measured_prev": {
+  "main": "+0.0008 [-0.0025,+0.0041]",
+  "interaction": "+0.0198 [-0.0222,+0.0617]",
+  "interaction_perm": {
+   "obs": 0.019764669619046587,
+   "null_p95_abs": 0.0555959516980013,
+   "p_two_sided": 0.485
+  },
+  "n": 4914
+ },
+ "well_counties_proxy_prev": {
+  "main": "+0.0018 [-0.0036,+0.0072]",
+  "interaction": "-0.0108 [-0.0465,+0.0249]",
+  "interaction_perm": {
+   "obs": -0.010790563498378073,
+   "null_p95_abs": 0.053127638863360756,
+   "p_two_sided": 0.69
+  },
+  "n": 4914
+ },
+ "all_FL_proxy_prev": {
+  "main": "+0.0040 [-0.0001,+0.0081]",
+  "interaction": "-0.0134 [-0.0386,+0.0118]",
+  "interaction_perm": {
+   "obs": -0.013418400121070984,
+   "null_p95_abs": 0.03208813247926081,
+   "p_two_sided": 0.52
+  },
+  "n": 24053
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "hurricane_H4b": {
+  "n_distinct_optima": 1,
+  "optima": [
+   {
+    "loss": 159.2615,
+    "gamma": 0.43,
+    "a_rain": 0.224,
+    "w0": 4.68,
+    "theta_citrus": 0.0632,
+    "theta_cotton": 0.1141
+   }
+  ],
+  "reported_v21": {
+   "gamma": 0.43,
+   "a_rain": 0.224,
+   "w0": 4.68
+  }
+ },
+ "freeze_v6": {
+  "n_distinct_optima": 1,
+  "optima": [
+   {
+    "loss": 28.97398,
+    "gamma": 2.589,
+    "c_tcc": -0.242,
+    "theta_citrus": 0.0042,
+    "theta_vegetable": 0.01113
+   }
+  ],
+  "reported": {
+   "gamma": 2.587,
+   "c_tcc": -0.242
+  }
+ }
+}

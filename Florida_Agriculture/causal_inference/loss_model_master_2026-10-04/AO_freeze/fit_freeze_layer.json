@@ -1,0 +1,428 @@
+{
+ "n_winter_rows": 10099,
+ "n_exposed": 3941,
+ "base_loyo": {
+  "spearman_exposed": 0.363,
+  "ratio_exposed": 1.145,
+  "citrus": [
+   0.441,
+   1.23
+  ],
+  "vegetable": [
+   0.292,
+   1.02
+  ],
+  "other_fruit": [
+   0.178,
+   0.86
+  ]
+ },
+ "params": {
+  "theta": {
+   "citrus": 0.004201,
+   "cotton": 0.013667,
+   "grain_oilseed": 0.234638,
+   "other_fruit": 0.005992,
+   "peanut": 0.002706,
+   "sugarcane": 0.000487,
+   "tobacco": 0.971598,
+   "vegetable": 0.010706
+  },
+  "gamma": 2.485,
+  "rho": 2.0,
+  "tcc_coef": -0.243,
+  "tcc_mean": 0.1665,
+  "tcc_sd": 0.2208,
+  "F_def": "PRISM 4 km daily tmin: ag-weighted mean over county cells of max(T_design_cell(p05 winter 2004-2024) - Tmin_cell, 0), degC; night label = PRISM day - 1",
+  "form": "v6 PRISM: S_g = 1-exp(-theta_g phi_g^gamma F^2 exp(c_tcc z_TCC))",
+  "source_switch": "ERA5 -> PRISM 2026-10-11 (FAWN diagnostic; StormEvents AUC 0.981 -> 0.991)"
+ },
+ "interaction_z_warm": {
+  "coef": -0.281,
+  "perm_p95_abs": 0.191,
+  "p": 0.0,
+  "loyo": {
+   "spearman_exposed": 0.37,
+   "ratio_exposed": 1.113,
+   "citrus": [
+    0.479,
+    1.22
+   ],
+   "vegetable": [
+    0.275,
+    0.95
+   ],
+   "other_fruit": [
+    0.216,
+    0.82
+   ]
+  }
+ },
+ "interaction_z_gust": {
+  "coef": -0.236,
+  "perm_p95_abs": 0.19,
+  "p": 0.03,
+  "loyo": {
+   "spearman_exposed": 0.367,
+   "ratio_exposed": 1.145,
+   "citrus": [
+    0.47,
+    1.25
+   ],
+   "vegetable": [
+    0.282,
+    1.0
+   ],
+   "other_fruit": [
+    0.171,
+    0.84
+   ]
+  }
+ },
+ "interaction_z_hours": {
+  "coef": 0.278,
+  "perm_p95_abs": 0.4,
+  "p": 0.14,
+  "loyo": {
+   "spearman_exposed": 0.369,
+   "ratio_exposed": 1.121,
+   "citrus": [
+    0.488,
+    1.25
+   ],
+   "vegetable": [
+    0.26,
+    0.94
+   ],
+   "other_fruit": [
+    0.214,
+    0.83
+   ]
+  }
+ },
+ "claim_layer": {
+  "kappa_claim": {
+   "citrus": 4.801,
+   "cotton": 3.448,
+   "grain_oilseed": 0.0,
+   "other_fruit": 3.249,
+   "peanut": 4.171,
+   "sugarcane": 1.157,
+   "tobacco": 0.0,
+   "vegetable": 2.555
+  },
+  "baseline_claim_prob": {
+   "citrus": 0.009,
+   "cotton": 0.005,
+   "grain_oilseed": 0.009,
+   "other_fruit": 0.037,
+   "peanut": 0.001,
+   "sugarcane": 0.0,
+   "tobacco": 0.0,
+   "vegetable": 0.035
+  },
+  "loyo_brier_exposed": 0.05,
+  "brier_climatology_exposed": 0.0633,
+  "form": "v6 PRISM"
+ },
+ "params_v1_linear": {
+  "theta": {
+   "citrus": 0.0183,
+   "cotton": 0.0354,
+   "grain_oilseed": 0.1345,
+   "other_fruit": 0.035,
+   "peanut": 0.0069,
+   "sugarcane": 0.0028,
+   "tobacco": 0.6912,
+   "vegetable": 0.0435
+  },
+  "gamma": 1.454,
+  "F_def": "max(T_design_p05 - Tmin_coldest_cell, 0) degC, nightly; month max for RMA",
+  "note": "theta is per degC of design-exceedance"
+ },
+ "claim_layer_v1_linear": {
+  "kappa_claim": {
+   "citrus": 4.064,
+   "cotton": 1.96,
+   "grain_oilseed": 1.268,
+   "other_fruit": 2.352,
+   "peanut": 0.0,
+   "sugarcane": 0.781,
+   "tobacco": 0.0,
+   "vegetable": 2.167
+  },
+  "baseline_claim_prob": {
+   "citrus": 0.009,
+   "cotton": 0.008,
+   "grain_oilseed": 0.008,
+   "other_fruit": 0.029,
+   "peanut": 0.002,
+   "sugarcane": 0.0,
+   "tobacco": 0.0,
+   "vegetable": 0.029
+  },
+  "loyo_brier_exposed": 0.0593,
+  "brier_climatology_exposed": 0.0742,
+  "calibration": [
+   {
+    "dec": "(-0.001, 0.00223]",
+    "n": 493,
+    "pred": 0.001,
+    "obs": 0.002
+   },
+   {
+    "dec": "(0.00223, 0.00613]",
+    "n": 493,
+    "pred": 0.003,
+    "obs": 0.0
+   },
+   {
+    "dec": "(0.00613, 0.00858]",
+    "n": 492,
+    "pred": 0.008,
+    "obs": 0.016
+   },
+   {
+    "dec": "(0.00858, 0.00988]",
+    "n": 493,
+    "pred": 0.009,
+    "obs": 0.006
+   },
+   {
+    "dec": "(0.00988, 0.0461]",
+    "n": 492,
+    "pred": 0.019,
+    "obs": 0.018
+   },
+   {
+    "dec": "(0.0461, 0.141]",
+    "n": 493,
+    "pred": 0.09,
+    "obs": 0.057
+   },
+   {
+    "dec": "(0.141, 0.257]",
+    "n": 492,
+    "pred": 0.198,
+    "obs": 0.175
+   },
+   {
+    "dec": "(0.257, 0.539]",
+    "n": 493,
+    "pred": 0.318,
+    "obs": 0.371
+   }
+  ]
+ },
+ "params_v2_F2": {
+  "theta": {
+   "citrus": 0.00407,
+   "cotton": 0.00766,
+   "grain_oilseed": 0.43151,
+   "other_fruit": 0.00664,
+   "peanut": 0.002,
+   "sugarcane": 0.00074,
+   "tobacco": 1.03961,
+   "vegetable": 0.01117
+  },
+  "gamma": 2.95,
+  "rho": 2.0,
+  "F_def": "max(T_design_p05 - Tmin_coldest_cell, 0) degC, nightly; month max for RMA",
+  "form": "S_g = 1 - exp(-theta_g phi_g^gamma F^rho), rho=2 (2026-10-11, fit_convex_F)",
+  "event_check": {
+   "spearman": 0.73,
+   "dynamic_range": 11,
+   "median_ratio_big": 0.95,
+   "median_ratio_small": 22.09,
+   "model_M": [
+    549.1,
+    553.9,
+    459.5,
+    553.9,
+    404.8,
+    210.4,
+    412.4,
+    436.7,
+    384.7,
+    322.8,
+    436.7,
+    48.3,
+    65.6,
+    310.0,
+    384.7
+   ]
+  }
+ },
+ "claim_layer_v2_F2": {
+  "kappa_claim": {
+   "citrus": 4.809,
+   "cotton": 2.559,
+   "grain_oilseed": 0.0,
+   "other_fruit": 2.955,
+   "peanut": 0.0,
+   "sugarcane": 0.714,
+   "tobacco": 0.005,
+   "vegetable": 2.496
+  },
+  "baseline_claim_prob": {
+   "citrus": 0.011,
+   "cotton": 0.008,
+   "grain_oilseed": 0.009,
+   "other_fruit": 0.038,
+   "peanut": 0.002,
+   "sugarcane": 0.0,
+   "tobacco": 0.0,
+   "vegetable": 0.036
+  },
+  "loyo_brier_exposed": 0.0561,
+  "brier_climatology_exposed": 0.0742,
+  "calibration": [
+   {
+    "dec": "(-0.001, 0.00223]",
+    "n": 493,
+    "pred": 0.001,
+    "obs": 0.002
+   },
+   {
+    "dec": "(0.00223, 0.00597]",
+    "n": 493,
+    "pred": 0.002,
+    "obs": 0.0
+   },
+   {
+    "dec": "(0.00597, 0.00828]",
+    "n": 492,
+    "pred": 0.008,
+    "obs": 0.014
+   },
+   {
+    "dec": "(0.00828, 0.00949]",
+    "n": 516,
+    "pred": 0.009,
+    "obs": 0.014
+   },
+   {
+    "dec": "(0.00949, 0.0239]",
+    "n": 469,
+    "pred": 0.012,
+    "obs": 0.009
+   },
+   {
+    "dec": "(0.0239, 0.0792]",
+    "n": 493,
+    "pred": 0.047,
+    "obs": 0.063
+   },
+   {
+    "dec": "(0.0792, 0.243]",
+    "n": 492,
+    "pred": 0.151,
+    "obs": 0.167
+   },
+   {
+    "dec": "(0.243, 0.803]",
+    "n": 493,
+    "pred": 0.385,
+    "obs": 0.377
+   }
+  ],
+  "form": "P_g = 1-(1-b_g)exp(-k_g eta), eta = theta phi^gamma F^2"
+ },
+ "params_v5_era5": {
+  "theta": {
+   "citrus": 0.003543,
+   "cotton": 0.006302,
+   "grain_oilseed": 0.681006,
+   "other_fruit": 0.005494,
+   "peanut": 0.001577,
+   "sugarcane": 0.000646,
+   "tobacco": 0.997419,
+   "vegetable": 0.010169
+  },
+  "gamma": 3.553,
+  "rho": 2.0,
+  "tcc_coef": -0.445,
+  "tcc_mean": 0.198,
+  "tcc_sd": 0.2412,
+  "F_def": "max(T_design_p05 - Tmin_coldest_cell, 0) degC, nightly; month max for RMA",
+  "form": "S_g = 1-exp(-theta_g phi_g^gamma F^2 exp(c_tcc * (TCC_night_coldest_cell - mu)/sd)), v5 2026-10-11 (clear nights amplify)"
+ },
+ "claim_layer_v5_era5": {
+  "kappa_claim": {
+   "citrus": 5.276,
+   "cotton": 2.444,
+   "grain_oilseed": 0.0,
+   "other_fruit": 3.146,
+   "peanut": 0.0,
+   "sugarcane": 0.741,
+   "tobacco": 0.034,
+   "vegetable": 2.669
+  },
+  "baseline_claim_prob": {
+   "citrus": 0.011,
+   "cotton": 0.008,
+   "grain_oilseed": 0.009,
+   "other_fruit": 0.041,
+   "peanut": 0.002,
+   "sugarcane": 0.0,
+   "tobacco": 0.0,
+   "vegetable": 0.037
+  },
+  "loyo_brier_exposed": 0.0536,
+  "brier_climatology_exposed": 0.0742,
+  "form": "P_g = 1-(1-b_g)exp(-k_g eta), eta with F^2 and TCC multiplier"
+ },
+ "gate_v6": {
+  "thresholds_F_agmean": {
+   "elevated": 1.3079498058478713,
+   "likely": 4.634764763519899,
+   "severe": 6.026459714982362
+  },
+  "note": "quantiles of exposed county-month F (p50/p90/p97); claim probabilities in F_calibration_table_v6_prism.csv"
+ },
+ "params_v6_pre_AU": {
+  "theta": {
+   "citrus": 0.004202,
+   "cotton": 0.01365,
+   "grain_oilseed": 0.31538,
+   "other_fruit": 0.005995,
+   "peanut": 0.002717,
+   "sugarcane": 0.000488,
+   "tobacco": 1.003822,
+   "vegetable": 0.011131
+  },
+  "gamma": 2.587,
+  "rho": 2.0,
+  "tcc_coef": -0.242,
+  "tcc_mean": 0.1665,
+  "tcc_sd": 0.2208,
+  "F_def": "PRISM 4 km daily tmin: ag-weighted mean over county cells of max(T_design_cell(p05 winter 2004-2024) - Tmin_cell, 0), degC; night label = PRISM day - 1",
+  "form": "v6 PRISM: S_g = 1-exp(-theta_g phi_g^gamma F^2 exp(c_tcc z_TCC))",
+  "source_switch": "ERA5 -> PRISM 2026-10-11 (FAWN diagnostic; StormEvents AUC 0.981 -> 0.991)"
+ },
+ "claim_layer_v6_pre_AU": {
+  "kappa_claim": {
+   "citrus": 4.8,
+   "cotton": 3.451,
+   "grain_oilseed": 0.0,
+   "other_fruit": 3.248,
+   "peanut": 4.164,
+   "sugarcane": 1.154,
+   "tobacco": 0.001,
+   "vegetable": 2.562
+  },
+  "baseline_claim_prob": {
+   "citrus": 0.009,
+   "cotton": 0.005,
+   "grain_oilseed": 0.009,
+   "other_fruit": 0.037,
+   "peanut": 0.001,
+   "sugarcane": 0.0,
+   "tobacco": 0.0,
+   "vegetable": 0.035
+  },
+  "loyo_brier_exposed": 0.05,
+  "brier_climatology_exposed": 0.0633,
+  "form": "v6 PRISM"
+ }
+}

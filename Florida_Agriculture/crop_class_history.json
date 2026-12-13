@@ -1,0 +1,6017 @@
+{
+ "schema": "crop-class-history/v1",
+ "note": "classes[crop][base_year] = coarse classes of that crop's parcels in that release, largest acreage first",
+ "releases": [
+  {
+   "id": "fsaid7",
+   "version": "FSAID VII",
+   "base_year": 2018,
+   "artifact": "alg_4326_fsaid7.fgb",
+   "crops": 386
+  },
+  {
+   "id": "fsaid11",
+   "version": "FSAID XI",
+   "base_year": 2022,
+   "artifact": "alg_4326_fsaid11.fgb",
+   "crops": 416
+  },
+  {
+   "id": "fsaid12",
+   "version": "FSAID XII",
+   "base_year": 2023,
+   "artifact": "alg_4326.fgb",
+   "crops": 421
+  },
+  {
+   "id": "fsaid13",
+   "version": "FSAID XIII",
+   "base_year": 2024,
+   "artifact": "alg_4326_fsaid13.fgb",
+   "crops": 428
+  }
+ ],
+ "differing": [
+  "Carrots_Peanuts",
+  "Cucumber_Potatoes_Sorghum",
+  "DryBeans",
+  "Grass_Pasture",
+  "OtherGroves",
+  "RowCrops",
+  "TimberNursery",
+  "Tobacco",
+  "Tobacco_Rye"
+ ],
+ "classes": {
+  "Alfalfa": {
+   "2023": [
+    "Hay"
+   ],
+   "2024": [
+    "Hay"
+   ]
+  },
+  "Aquaculture": {
+   "2018": [
+    "Aquaculture"
+   ],
+   "2022": [
+    "Aquaculture"
+   ],
+   "2023": [
+    "Aquaculture"
+   ],
+   "2024": [
+    "Aquaculture"
+   ]
+  },
+  "Arugula_WaterCress": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "AsparagusFern": {
+   "2018": [
+    "Greenhouse/Nursery"
+   ],
+   "2022": [
+    "Greenhouse/Nursery"
+   ],
+   "2023": [
+    "Greenhouse/Nursery"
+   ],
+   "2024": [
+    "Greenhouse/Nursery"
+   ]
+  },
+  "Aspidistra": {
+   "2018": [
+    "Greenhouse/Nursery"
+   ],
+   "2022": [
+    "Greenhouse/Nursery"
+   ],
+   "2023": [
+    "Greenhouse/Nursery"
+   ],
+   "2024": [
+    "Greenhouse/Nursery"
+   ]
+  },
+  "Avocados": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Bahiagrass": {
+   "2022": [
+    "Hay"
+   ],
+   "2023": [
+    "Hay"
+   ],
+   "2024": [
+    "Hay"
+   ]
+  },
+  "Bamboo": {
+   "2022": [
+    "Greenhouse/Nursery"
+   ],
+   "2023": [
+    "Greenhouse/Nursery"
+   ],
+   "2024": [
+    "Greenhouse/Nursery"
+   ]
+  },
+  "Beans": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Beans_Corn": {
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Beans_Corn_Rye": {
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Beans_Cucumbers_SmallVeg": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Beans_Peanuts_Rye": {
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Beans_Peas": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Beans_Rye": {
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Bermudagrass": {
+   "2022": [
+    "Hay"
+   ],
+   "2023": [
+    "Hay"
+   ],
+   "2024": [
+    "Hay"
+   ]
+  },
+  "Berries": {
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Blackberries": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Blueberries": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "BokChoy_Cabbage": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Boniato": {
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Broccoli": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Broccoli_Broccoli_Corn": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Broccoli_Broccoli_Melon": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Broccoli_Broccoli_Sorghum": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Broccoli_Cabbage_Cabbage": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Broccoli_Cabbage_Corn": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Broccoli_Greens_Sorghum": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Broccoli_Potatoes_Sorghum": {
+   "2018": [
+    "Potatoes"
+   ],
+   "2022": [
+    "Potatoes"
+   ],
+   "2023": [
+    "Potatoes"
+   ],
+   "2024": [
+    "Potatoes"
+   ]
+  },
+  "Broccoli_Sorghum_Sorghum": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Broccoli_Spinach_Tomato": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Brushland_Shrub": {
+   "2018": [
+    "Other"
+   ],
+   "2022": [
+    "Other"
+   ],
+   "2023": [
+    "Other"
+   ],
+   "2024": [
+    "Other"
+   ]
+  },
+  "Cabbage": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Cabbage_Cabbage": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Cabbage_Cabbage_Corn": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Cabbage_Cabbage_Sorghum": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Cabbage_Corn": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Cabbage_Corn_Greens": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Cabbage_Corn_Potatoes": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Cabbage_Greens": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Cabbage_Greens_Sorghum": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Cabbage_Hay": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Cabbage_Kale": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Cabbage_Onions_Vegetables": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Cabbage_Potatoes": {
+   "2018": [
+    "Potatoes"
+   ],
+   "2022": [
+    "Potatoes"
+   ],
+   "2023": [
+    "Potatoes"
+   ],
+   "2024": [
+    "Potatoes"
+   ]
+  },
+  "Cabbage_Potatoes_Sorghum": {
+   "2018": [
+    "Potatoes"
+   ],
+   "2022": [
+    "Potatoes"
+   ],
+   "2023": [
+    "Potatoes"
+   ],
+   "2024": [
+    "Potatoes"
+   ]
+  },
+  "Cabbage_Radishes_Sorghum": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Cabbage_Sorghum": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Cabbage_Sorghum_Sorghum": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Cabbage_Vegetables": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Caimito": {
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Caladium": {
+   "2018": [
+    "Greenhouse/Nursery"
+   ],
+   "2022": [
+    "Greenhouse/Nursery"
+   ],
+   "2023": [
+    "Greenhouse/Nursery"
+   ],
+   "2024": [
+    "Greenhouse/Nursery"
+   ]
+  },
+  "Cantaloupe": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Cantaloupe_Peppers": {
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Cantaloupe_Potatoes_Watermelon": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Carambola": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Carrots": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Carrots_Corn": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Carrots_Peanuts": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Carrots_Potatoes": {
+   "2018": [
+    "Potatoes"
+   ]
+  },
+  "Carrots_Rye": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "CattleFeedingOperations": {
+   "2018": [
+    "Livestock"
+   ],
+   "2022": [
+    "Livestock"
+   ],
+   "2023": [
+    "Livestock"
+   ],
+   "2024": [
+    "Livestock"
+   ]
+  },
+  "Cauliflower_Greens_Sorghum": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Chestnuts": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Citrus": {
+   "2018": [
+    "Citrus"
+   ],
+   "2022": [
+    "Citrus"
+   ],
+   "2023": [
+    "Citrus"
+   ],
+   "2024": [
+    "Citrus"
+   ]
+  },
+  "Citrus_CUPS": {
+   "2024": [
+    "Citrus"
+   ]
+  },
+  "CollardGreens_Corn": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "CollardGreens_RedPeppers_Spinach": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "ContainerNursery": {
+   "2018": [
+    "Greenhouse/Nursery"
+   ],
+   "2022": [
+    "Greenhouse/Nursery"
+   ],
+   "2023": [
+    "Greenhouse/Nursery"
+   ],
+   "2024": [
+    "Greenhouse/Nursery"
+   ]
+  },
+  "CoontieFern": {
+   "2018": [
+    "Greenhouse/Nursery"
+   ],
+   "2022": [
+    "Greenhouse/Nursery"
+   ],
+   "2023": [
+    "Greenhouse/Nursery"
+   ],
+   "2024": [
+    "Greenhouse/Nursery"
+   ]
+  },
+  "Corn": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "CornSilage": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Corn_Cotton": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Corn_Cucumber_Potatoes": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Corn_Cucumbers": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Corn_Greens": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Corn_Hay": {
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Corn_Melons_Peanuts": {
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Corn_Oats": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Corn_Oats_Peanuts": {
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Corn_Pasture": {
+   "2018": [
+    "Field Crops"
+   ]
+  },
+  "Corn_Peanuts": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Corn_Peas_Peanuts": {
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Corn_Peas_Potatoes": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Corn_Peas_Rye": {
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Corn_Potatoes": {
+   "2018": [
+    "Potatoes"
+   ],
+   "2022": [
+    "Potatoes"
+   ],
+   "2023": [
+    "Potatoes"
+   ],
+   "2024": [
+    "Potatoes"
+   ]
+  },
+  "Corn_Potatoes_Vegetables": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Corn_Rye": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Corn_SmallGrains": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ]
+  },
+  "Corn_SnapBeans": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Corn_Sorghum_Rye": {
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Corn_Soybeans": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Corn_Spinach": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Corn_Strawberries": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Corn_Vegetables": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Corn_Wheat": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Cotton": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Cotton_Beans": {
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Cotton_Oats": {
+   "2018": [
+    "Field Crops"
+   ]
+  },
+  "Cotton_Peanuts": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Cotton_Peanuts_Soybeans": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Cotton_Rye": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Cotton_Wheat": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Cropland_Pastureland": {
+   "2018": [
+    "Other"
+   ],
+   "2022": [
+    "Other"
+   ],
+   "2023": [
+    "Other"
+   ],
+   "2024": [
+    "Other"
+   ]
+  },
+  "Cucumber_Eggplant_Squash": {
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Cucumber_Greens_Sorghum": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Cucumber_Melons": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Cucumber_MixedVegetables_Watermelon": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Cucumber_Potatoes_Sorghum": {
+   "2018": [
+    "Potatoes"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Potatoes"
+   ],
+   "2024": [
+    "Potatoes"
+   ]
+  },
+  "Cucumbers": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "CucumbersFall": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "CucumbersFall_CucumbersSpring": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "CucumbersFall_Melons": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "CucumbersFall_Strawberries": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "CucumbersFall_TomatoesSpring": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "CucumbersSpring": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "CucumbersSpring_Melons": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "CucumbersSpring_PeppersFall": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "CucumbersSpring_PeppersSpring": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "CucumbersSpring_Strawberries": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Cucumbers_SmallVeg": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Cucumbers_Strawberries": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Dairy": {
+   "2018": [
+    "Livestock"
+   ],
+   "2022": [
+    "Livestock"
+   ],
+   "2023": [
+    "Livestock"
+   ],
+   "2024": [
+    "Livestock"
+   ]
+  },
+  "DragonFruit": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Dragonfruit": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Dry Beans": {
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "DryBeans": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "DryBeans_Strawberries": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "DryBeans_SweetCorn": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "DryBeans_TomatoesSpring": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Eggplant_Peppers": {
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Eggplant_Strawberries": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Eggplant_Zucchini": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Eggplants_Peppers": {
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Fallow": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Aquaculture": {
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_AsparagusFern": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Aspidistra": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Avocados": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Bamboo": {
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Beans_Cucumbers_SmallVeg": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Beans_Peas": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Blackberries": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Blueberries": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Broccoli": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Brushland": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Cabbage": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_CabbagePalms": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Cabbage_Cabbage": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Cabbage_Cabbage_Corn": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Cabbage_Corn": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Cabbage_Potatoes": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Cabbage_Sorghum": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Caladium": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Cantaloupe": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Carambola": {
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Carrots_Corn": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Chestnuts": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Citrus": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_CollardGreens": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_ContainerNursery": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Corn": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Corn_Greens": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Corn_Pasture": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Corn_Potatoes": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Corn_Sorghum_Rye": {
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Corn_Soybeans": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Corn_Vegetables": {
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Cotton": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Cotton_Peanuts": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Cropland": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Cucumbers": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_CucumbersFall_CucumbersSpring": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_CucumbersFall_PeppersFall_PeppersFallPeppersSpring_PeppersSpring": {
+   "2018": [
+    "Fallow"
+   ]
+  },
+  "Fallow_CucumbersSpring_PeppersFall": {
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_CucumbersSpring_PeppersSpring": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_CucumbersSpring_Strawberries": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Cucumbers_SmallVeg": {
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Dairy": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_DryBeans": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Eggplant_Strawberries": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Eggplant_Zucchini": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Fern": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_FieldCorn": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_FieldCrops": {
+   "2018": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_FieldNursery": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_FruitTrees": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Fruit_Nuts": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Grains": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_GrapeFruit": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Grapes": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_GreenBeans": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_GreenBeans_Potatoes": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_GreenhouseNursery": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Greens": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Greens_Sorghum": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Hay": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Honeydew": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_HorseFarms": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_ImprovedPastures": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Leatherleaf": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Liriope": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Lychee": {
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_MagnoliaTrees": {
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Mangos": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Melons": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Melons_Peanuts": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Melons_PeppersFall": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Melons_SmallVegFall": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Melons_SmallVegFall_SmallVegFallMelons_SmallVegSpring": {
+   "2018": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Melons_SmallVegSpring_SmallVegFall": {
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Melons_Strawberries": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Melons_Tomatoes": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Melons_TomatoesFall": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Melons_TomatoesSpring": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Melons_Zucchini": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Millet_Rye": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_MixedVegetables": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_NurseriesVineyards": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Nursery": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Oats": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Olives": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Onions": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Ornamentals": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_OtherGroves": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_PalmNursery": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_PalmTrees": {
+   "2022": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Papaya_Mango": {
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Pasture": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Pasture_Potatoes": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Pastures": {
+   "2018": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Peaches": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Peanuts": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_PeanutsFall_SweetCorn": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_PeanutsSpring": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Peanuts_Rye": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Peas": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Peas_Zucchini": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Pecans": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Peppers": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_PeppersFall": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_PeppersFall_PeppersSpring": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_PeppersFall_TomatoesSpring": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_PeppersSpring": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_PeppersSpring_SmallVegFall": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_PeppersSpring_Strawberries": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Peppers_PoleBeans": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Peppers_Tomatoes": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Pittosporum": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Potatoes": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Potatoes_Sorghum": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Potatoes_Watermelon": {
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Pumpkins": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Rangeland": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_RowCrops": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Rye": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Rye_Watermelon": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_SeasonalGrazing": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_SmallVeg": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_SmallVegFall": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_SmallVegFall_SmallVegSpring": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_SmallVegFall_TomatoesSpring": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_SmallVegSpring": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_SmallVegSpring_Strawberries": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_SmallVegSum_Strawberries": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_SmallVeg_Strawberries": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_SmallVeg_Tomatoes": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Sod": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Sorghum": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Soybeans": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_SpecialtyFarms": {
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Squash": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Squash_Strawberries": {
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Squash_Zucchini": {
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Strawberries": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Strawberries_TomatoesSpring": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Sugarcane": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_SweetCorn": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Tomatoes": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_TomatoesFall": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_TomatoesFall_TomatoesSpring": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_TomatoesSpring": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_TreeCrops": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_TreeNurseries": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_TreeNursery": {
+   "2022": [
+    "Fallow"
+   ]
+  },
+  "Fallow_TropicalFishFarms": {
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_TropicalFruit": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Turf": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_UnimprovedPastures": {
+   "2018": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Vegetables": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Vegetables_Watermelon": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Watermelon": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_WoodlandPastures": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_Zucchini": {
+   "2018": [
+    "Fallow"
+   ],
+   "2022": [
+    "Fallow"
+   ],
+   "2023": [
+    "Fallow"
+   ],
+   "2024": [
+    "Fallow"
+   ]
+  },
+  "Fallow_melons": {
+   "2018": [
+    "Fallow"
+   ]
+  },
+  "FeedingOperations": {
+   "2018": [
+    "Livestock"
+   ],
+   "2022": [
+    "Livestock"
+   ],
+   "2023": [
+    "Livestock"
+   ],
+   "2024": [
+    "Livestock"
+   ]
+  },
+  "Fern": {
+   "2018": [
+    "Greenhouse/Nursery"
+   ],
+   "2022": [
+    "Greenhouse/Nursery"
+   ],
+   "2023": [
+    "Greenhouse/Nursery"
+   ],
+   "2024": [
+    "Greenhouse/Nursery"
+   ]
+  },
+  "FieldCorn": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "FieldCorn_Hay": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "FieldCrops": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "FieldNursery": {
+   "2018": [
+    "Greenhouse/Nursery"
+   ],
+   "2022": [
+    "Greenhouse/Nursery"
+   ],
+   "2023": [
+    "Greenhouse/Nursery"
+   ],
+   "2024": [
+    "Greenhouse/Nursery"
+   ]
+  },
+  "FieldPeas": {
+   "2018": [
+    "Field Crops"
+   ]
+  },
+  "GatorFarm": {
+   "2022": [
+    "Aquaculture"
+   ],
+   "2023": [
+    "Aquaculture"
+   ],
+   "2024": [
+    "Aquaculture"
+   ]
+  },
+  "Grains": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Grapes": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Grass_Pasture": {
+   "2018": [
+    "Other"
+   ],
+   "2022": [
+    "Grazing Land"
+   ],
+   "2023": [
+    "Grazing Land"
+   ],
+   "2024": [
+    "Grazing Land"
+   ]
+  },
+  "GreenBeans": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "GreenBeans_Melons_Zucchini": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "GreenBeans_Potatoes": {
+   "2018": [
+    "Potatoes"
+   ],
+   "2022": [
+    "Potatoes"
+   ],
+   "2023": [
+    "Potatoes"
+   ],
+   "2024": [
+    "Potatoes"
+   ]
+  },
+  "GreenBeans_Strawberries": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Greencovercrop_Potatoes_Sorghum": {
+   "2018": [
+    "Potatoes"
+   ]
+  },
+  "GreenhouseNursery": {
+   "2018": [
+    "Greenhouse/Nursery"
+   ],
+   "2022": [
+    "Greenhouse/Nursery"
+   ],
+   "2023": [
+    "Greenhouse/Nursery"
+   ],
+   "2024": [
+    "Greenhouse/Nursery"
+   ]
+  },
+  "Greens": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Greens_Greens_Sorghum": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Greens_Potatoes_Sorghum": {
+   "2018": [
+    "Potatoes"
+   ],
+   "2022": [
+    "Potatoes"
+   ],
+   "2023": [
+    "Potatoes"
+   ],
+   "2024": [
+    "Potatoes"
+   ]
+  },
+  "Greens_Sorghum": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Greens_Sorghum_Vegetables": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Greens_Sorghum_Zucchini": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Greens_Zucchini": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Guava": {
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Hay": {
+   "2018": [
+    "Hay"
+   ],
+   "2022": [
+    "Hay"
+   ],
+   "2023": [
+    "Hay"
+   ],
+   "2024": [
+    "Hay"
+   ]
+  },
+  "Hay_ImprovedPastures": {
+   "2018": [
+    "Hay"
+   ]
+  },
+  "Hay_Melons": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Hay_Oats": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Hay_Potatoes": {
+   "2018": [
+    "Potatoes"
+   ],
+   "2022": [
+    "Potatoes"
+   ],
+   "2023": [
+    "Potatoes"
+   ],
+   "2024": [
+    "Potatoes"
+   ]
+  },
+  "Herbaceous(DryPrairie)": {
+   "2018": [
+    "Other"
+   ],
+   "2022": [
+    "Other"
+   ],
+   "2023": [
+    "Other"
+   ],
+   "2024": [
+    "Other"
+   ]
+  },
+  "Herbs": {
+   "2018": [
+    "Greenhouse/Nursery"
+   ],
+   "2022": [
+    "Greenhouse/Nursery"
+   ],
+   "2023": [
+    "Greenhouse/Nursery"
+   ],
+   "2024": [
+    "Greenhouse/Nursery"
+   ]
+  },
+  "Honeydew": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "HorseFarms": {
+   "2018": [
+    "Livestock"
+   ],
+   "2022": [
+    "Livestock"
+   ],
+   "2023": [
+    "Livestock"
+   ],
+   "2024": [
+    "Livestock"
+   ]
+  },
+  "ImprovedPastures": {
+   "2018": [
+    "Grazing Land",
+    "Hay"
+   ],
+   "2022": [
+    "Grazing Land",
+    "Hay"
+   ],
+   "2023": [
+    "Grazing Land",
+    "Hay"
+   ],
+   "2024": [
+    "Grazing Land",
+    "Hay"
+   ]
+  },
+  "ImprovedPastures_Hay": {
+   "2022": [
+    "Grazing Land"
+   ],
+   "2023": [
+    "Grazing Land"
+   ],
+   "2024": [
+    "Grazing Land"
+   ]
+  },
+  "Kale": {
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Leatherleaf": {
+   "2018": [
+    "Greenhouse/Nursery"
+   ],
+   "2022": [
+    "Greenhouse/Nursery"
+   ],
+   "2023": [
+    "Greenhouse/Nursery"
+   ],
+   "2024": [
+    "Greenhouse/Nursery"
+   ]
+  },
+  "Lemons": {
+   "2018": [
+    "Citrus"
+   ],
+   "2022": [
+    "Citrus"
+   ],
+   "2023": [
+    "Citrus"
+   ],
+   "2024": [
+    "Citrus"
+   ]
+  },
+  "Ligustrum": {
+   "2018": [
+    "Greenhouse/Nursery"
+   ],
+   "2022": [
+    "Greenhouse/Nursery"
+   ],
+   "2023": [
+    "Greenhouse/Nursery"
+   ],
+   "2024": [
+    "Greenhouse/Nursery"
+   ]
+  },
+  "Liriope": {
+   "2018": [
+    "Greenhouse/Nursery"
+   ],
+   "2022": [
+    "Greenhouse/Nursery"
+   ],
+   "2023": [
+    "Greenhouse/Nursery"
+   ],
+   "2024": [
+    "Greenhouse/Nursery"
+   ]
+  },
+  "Livestock": {
+   "2018": [
+    "Livestock"
+   ],
+   "2022": [
+    "Livestock"
+   ],
+   "2023": [
+    "Livestock"
+   ],
+   "2024": [
+    "Livestock"
+   ]
+  },
+  "Longan": {
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Lychee": {
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Macadamia": {
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "MagnoliaTrees": {
+   "2018": [
+    "Greenhouse/Nursery"
+   ],
+   "2022": [
+    "Greenhouse/Nursery"
+   ],
+   "2023": [
+    "Greenhouse/Nursery"
+   ],
+   "2024": [
+    "Greenhouse/Nursery"
+   ]
+  },
+  "Mamey": {
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Mangos": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Melons": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Melons_Cucumbers_Peppers": {
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Melons_Peas_Strawberries": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Melons_PeppersFall": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Melons_SmallVegFall": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Melons_SmallVegSpring_SmallVegFall": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Melons_Strawberries": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Melons_TomatoesFall": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Melons_TomatoesSpring": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Melons_TomatoesSpring_TomatoesFall": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Melons_Zucchini": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Millet": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Millet_Peanuts": {
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Millet_Rye": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "MixedCrops": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ]
+  },
+  "MixedShrubs": {
+   "2018": [
+    "Other"
+   ],
+   "2022": [
+    "Other"
+   ]
+  },
+  "MixedUplandNonforested": {
+   "2018": [
+    "Other"
+   ],
+   "2022": [
+    "Other"
+   ]
+  },
+  "MixedVegetables_Sorghum": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "MixedVegetables_Watermelon_Watermelon": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "MushroomsSpring_MushroomsFall": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Mustardgreens_Potatoes_Sorghum": {
+   "2018": [
+    "Potatoes"
+   ],
+   "2022": [
+    "Potatoes"
+   ],
+   "2023": [
+    "Potatoes"
+   ],
+   "2024": [
+    "Potatoes"
+   ]
+  },
+  "NurseriesandVineyards": {
+   "2022": [
+    "Greenhouse/Nursery"
+   ]
+  },
+  "Nursery": {
+   "2018": [
+    "Greenhouse/Nursery"
+   ],
+   "2022": [
+    "Greenhouse/Nursery"
+   ],
+   "2023": [
+    "Greenhouse/Nursery"
+   ],
+   "2024": [
+    "Greenhouse/Nursery"
+   ]
+  },
+  "Oats": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Oats_Pasture": {
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Oats_Peanuts": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Oats_Soybeans": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Olives": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Onions": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Onions_Sorghum": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Onions_Sorghum_Vegetables": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Onions_Strawberries": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Onions_Vegetables": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "OpenLands": {
+   "2018": [
+    "Other"
+   ],
+   "2022": [
+    "Other"
+   ],
+   "2023": [
+    "Other"
+   ],
+   "2024": [
+    "Other"
+   ]
+  },
+  "OrientalVegetables": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Ornamentals": {
+   "2018": [
+    "Greenhouse/Nursery"
+   ],
+   "2022": [
+    "Greenhouse/Nursery"
+   ],
+   "2023": [
+    "Greenhouse/Nursery"
+   ],
+   "2024": [
+    "Greenhouse/Nursery"
+   ]
+  },
+  "OtherGroves": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Greenhouse/Nursery"
+   ],
+   "2023": [
+    "Greenhouse/Nursery"
+   ],
+   "2024": [
+    "Greenhouse/Nursery"
+   ]
+  },
+  "OtherHay_NonAlfalfa": {
+   "2018": [
+    "Hay"
+   ]
+  },
+  "PalmNursery": {
+   "2018": [
+    "Greenhouse/Nursery"
+   ],
+   "2022": [
+    "Greenhouse/Nursery"
+   ],
+   "2023": [
+    "Greenhouse/Nursery"
+   ],
+   "2024": [
+    "Greenhouse/Nursery"
+   ]
+  },
+  "Papaya": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Pasture": {
+   "2018": [
+    "Hay",
+    "Grazing Land"
+   ],
+   "2022": [
+    "Hay",
+    "Grazing Land"
+   ],
+   "2023": [
+    "Hay",
+    "Grazing Land"
+   ],
+   "2024": [
+    "Grazing Land",
+    "Hay"
+   ]
+  },
+  "Pasture_Peanuts": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Pasture_Potatoes": {
+   "2018": [
+    "Potatoes"
+   ]
+  },
+  "Pasture_Rye": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Peaches": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Peanuts": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "PeanutsFall_SweetCorn": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "PeanutsSpring": {
+   "2018": [
+    "Field Crops"
+   ]
+  },
+  "Peanuts_Rye": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Peanuts_Soybeans": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Peanuts_Wheat": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Peas": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Peas_Strawberries": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Peas_Zucchini": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Pecans": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Peppers": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "PeppersFall": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "PeppersFall_Squash_Zucchini": {
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "PeppersFall_Strawberries": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "PeppersFall_TomatoesSpring": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "PeppersSpring": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "PeppersSpring_PeppersFall": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "PeppersSpring_SmallVegFall": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "PeppersSpring_Strawberries": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "PeppersSpring_TomatoesFall_Zucchini": {
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Peppers_PoleBeans": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Peppers_Squash": {
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Peppers_Strawberries": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Peppers_Tomatoes": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "PerennialPeanuts": {
+   "2018": [
+    "Hay"
+   ],
+   "2022": [
+    "Hay"
+   ],
+   "2023": [
+    "Hay"
+   ],
+   "2024": [
+    "Hay"
+   ]
+  },
+  "Persimmon": {
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Pittosporum": {
+   "2018": [
+    "Greenhouse/Nursery"
+   ],
+   "2022": [
+    "Greenhouse/Nursery"
+   ],
+   "2023": [
+    "Greenhouse/Nursery"
+   ],
+   "2024": [
+    "Greenhouse/Nursery"
+   ]
+  },
+  "Pongamia": {
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Potatoes": {
+   "2018": [
+    "Potatoes"
+   ],
+   "2022": [
+    "Potatoes"
+   ],
+   "2023": [
+    "Potatoes"
+   ],
+   "2024": [
+    "Potatoes"
+   ]
+  },
+  "Potatoes_GreenBeans": {
+   "2022": [
+    "Potatoes"
+   ]
+  },
+  "Potatoes_Sorghum": {
+   "2018": [
+    "Potatoes"
+   ],
+   "2022": [
+    "Potatoes"
+   ],
+   "2023": [
+    "Potatoes"
+   ],
+   "2024": [
+    "Potatoes"
+   ]
+  },
+  "Potatoes_Watermelon": {
+   "2018": [
+    "Potatoes"
+   ],
+   "2022": [
+    "Potatoes"
+   ],
+   "2023": [
+    "Potatoes"
+   ],
+   "2024": [
+    "Potatoes"
+   ]
+  },
+  "Poultry": {
+   "2018": [
+    "Livestock"
+   ],
+   "2022": [
+    "Livestock"
+   ],
+   "2023": [
+    "Livestock"
+   ],
+   "2024": [
+    "Livestock"
+   ]
+  },
+  "PoultryBeesTropicalFish": {
+   "2018": [
+    "Livestock"
+   ],
+   "2022": [
+    "Livestock"
+   ],
+   "2023": [
+    "Livestock"
+   ],
+   "2024": [
+    "Livestock"
+   ]
+  },
+  "PoultryFeedingOperations": {
+   "2018": [
+    "Livestock"
+   ],
+   "2022": [
+    "Livestock"
+   ],
+   "2023": [
+    "Livestock"
+   ],
+   "2024": [
+    "Livestock"
+   ]
+  },
+  "Raddish_Lettuce": {
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Radish": {
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Rangeland": {
+   "2018": [
+    "Grazing Land"
+   ],
+   "2022": [
+    "Grazing Land"
+   ],
+   "2023": [
+    "Grazing Land"
+   ],
+   "2024": [
+    "Grazing Land"
+   ]
+  },
+  "ReclaimedLands": {
+   "2018": [
+    "Other"
+   ],
+   "2022": [
+    "Other"
+   ]
+  },
+  "RowCrops": {
+   "2018": [
+    "Other",
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Other"
+   ],
+   "2023": [
+    "Other"
+   ],
+   "2024": [
+    "Other"
+   ]
+  },
+  "Rye": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Rye_Oats": {
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Rye_Peas": {
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Rye_SmallGrains": {
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Rye_SnapBeans": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Rye_Sorghum": {
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Rye_Vegetables": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Rye_Watermelon": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Satsuma": {
+   "2022": [
+    "Citrus"
+   ],
+   "2023": [
+    "Citrus"
+   ],
+   "2024": [
+    "Citrus"
+   ]
+  },
+  "SeasonalGrazing": {
+   "2018": [
+    "Grazing Land"
+   ],
+   "2022": [
+    "Grazing Land"
+   ],
+   "2023": [
+    "Grazing Land"
+   ],
+   "2024": [
+    "Grazing Land"
+   ]
+  },
+  "ShrimpFarm": {
+   "2023": [
+    "Aquaculture"
+   ],
+   "2024": [
+    "Aquaculture"
+   ]
+  },
+  "Shrubland": {
+   "2018": [
+    "Other"
+   ],
+   "2022": [
+    "Other"
+   ]
+  },
+  "SmallGrains": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "SmallVeg": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "SmallVegFall": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "SmallVegFall_SmallVegSpring": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "SmallVegFall_SmallVegSpring_SmallVegSum": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "SmallVegFall_SmallVegSum": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "SmallVegFall_Strawberries": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "SmallVegFall_TomatoesSpring": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "SmallVegSpring": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "SmallVegSpring_Strawberries": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "SmallVegSum": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "SmallVegSum_Strawberries": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "SmallVeg_Strawberries": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "SmallVeg_Tomatoes": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "SnapBeans": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Sod": {
+   "2018": [
+    "Sod"
+   ],
+   "2022": [
+    "Sod"
+   ],
+   "2023": [
+    "Sod"
+   ],
+   "2024": [
+    "Sod"
+   ]
+  },
+  "Sorghum": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Sorghum_Rye": {
+   "2023": [
+    "Field Crops"
+   ]
+  },
+  "Sorghum_Turnips": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Sorghum_Vegetables": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Soybeans": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "Soybeans_Cotton": {
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "SpecialtyFarms": {
+   "2018": [
+    "Other"
+   ],
+   "2022": [
+    "Other"
+   ],
+   "2023": [
+    "Other"
+   ],
+   "2024": [
+    "Other"
+   ]
+  },
+  "SpringOnion_Vegetables": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Squash": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Squash_Strawberries": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Squash_Vegetables": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Squash_Watermelon": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Squash_Zucchini": {
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Strawberries": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Strawberries_Cucumbers": {
+   "2022": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Strawberries_Peppers": {
+   "2022": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Strawberries_Tomatoes": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Strawberries_TomatoesFall": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Strawberries_TomatoesSpring": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Strawberries_Zucchini": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Sugarcane": {
+   "2018": [
+    "Sugarcane"
+   ],
+   "2022": [
+    "Sugarcane"
+   ],
+   "2023": [
+    "Sugarcane"
+   ],
+   "2024": [
+    "Sugarcane"
+   ]
+  },
+  "SweetCorn": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "SweetCornCoverCrop": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "SweetCorn_Grains": {
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "SweetCorn_Zucchini": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "SweetPotatoes": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "TimberNursery": {
+   "2018": [
+    "Other"
+   ],
+   "2022": [
+    "Greenhouse/Nursery"
+   ],
+   "2023": [
+    "Greenhouse/Nursery"
+   ],
+   "2024": [
+    "Greenhouse/Nursery"
+   ]
+  },
+  "Tobacco": {
+   "2018": [
+    "Greenhouse/Nursery"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Greenhouse/Nursery"
+   ],
+   "2024": [
+    "Greenhouse/Nursery"
+   ]
+  },
+  "Tobacco_Rye": {
+   "2018": [
+    "Greenhouse/Nursery"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Greenhouse/Nursery"
+   ],
+   "2024": [
+    "Greenhouse/Nursery"
+   ]
+  },
+  "Tomatoes": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "TomatoesFall": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "TomatoesFall_TomatoesSpring": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "TomatoesSpring": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Tomatoes_Watermelon": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "TreeNurseries": {
+   "2018": [
+    "Greenhouse/Nursery"
+   ],
+   "2022": [
+    "Greenhouse/Nursery"
+   ],
+   "2023": [
+    "Greenhouse/Nursery"
+   ],
+   "2024": [
+    "Greenhouse/Nursery"
+   ]
+  },
+  "TropicalFishFarms": {
+   "2018": [
+    "Aquaculture"
+   ],
+   "2022": [
+    "Aquaculture"
+   ],
+   "2023": [
+    "Aquaculture"
+   ],
+   "2024": [
+    "Aquaculture"
+   ]
+  },
+  "TropicalFruit": {
+   "2018": [
+    "Fruit (Non-citrus)"
+   ],
+   "2022": [
+    "Fruit (Non-citrus)"
+   ],
+   "2023": [
+    "Fruit (Non-citrus)"
+   ],
+   "2024": [
+    "Fruit (Non-citrus)"
+   ]
+  },
+  "Turf": {
+   "2018": [
+    "Sod"
+   ]
+  },
+  "UnimprovedPastures": {
+   "2018": [
+    "Grazing Land"
+   ],
+   "2022": [
+    "Grazing Land"
+   ],
+   "2023": [
+    "Grazing Land"
+   ],
+   "2024": [
+    "Grazing Land"
+   ]
+  },
+  "Vegetables": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Vegetables_Watermelon": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Watercress": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Watermelon": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  },
+  "Wheat": {
+   "2018": [
+    "Field Crops"
+   ],
+   "2022": [
+    "Field Crops"
+   ],
+   "2023": [
+    "Field Crops"
+   ],
+   "2024": [
+    "Field Crops"
+   ]
+  },
+  "WildlifeStripCrops": {
+   "2018": [
+    "Other"
+   ],
+   "2022": [
+    "Other"
+   ],
+   "2023": [
+    "Other"
+   ],
+   "2024": [
+    "Other"
+   ]
+  },
+  "WinterWheat": {
+   "2018": [
+    "Field Crops"
+   ]
+  },
+  "WoodlandPastures": {
+   "2018": [
+    "Grazing Land"
+   ],
+   "2022": [
+    "Grazing Land"
+   ],
+   "2023": [
+    "Grazing Land"
+   ],
+   "2024": [
+    "Grazing Land"
+   ]
+  },
+  "Zucchini": {
+   "2018": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2022": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2023": [
+    "Vegetables (Fresh Market)"
+   ],
+   "2024": [
+    "Vegetables (Fresh Market)"
+   ]
+  }
+ }
+}

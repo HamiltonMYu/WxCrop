@@ -1,0 +1,5 @@
+{"frozen_utc":"2026-10-18","scope":"EXPERIMENT ONLY - no production file, parameter json, daily product or API is modified.",
+ "change":"phenology phi_g(t) for annuals: floor 0.02 -> phi0 + (1-phi0)*progress; H, a, w0, rho, kappa unchanged; refit theta_g and gamma on the FL county x group x month panel (LOYO 2004-2024).",
+ "variants":{"v5":"current (floor 0.02)","A_insurance":"RMA stage-1 fraction by crop: tomato .50, pepper .65, sweet corn .65; APH/no-stage crops 1.0","B_production":"budget establishment share of total cost: tomato .20, pepper .30, sweet corn .13, cabbage .15, potato .30, beans .20(est), cucurbits .30, peanut .24, cotton .22, corn/soy/grains .20, tobacco .25(assumed)"},
+ "metrics":"storm-month Spearman, pooled ratio, dose bins, per-group, vegetables in Aug-Sep storm months, vegetables 2017-09 ratio, fitted gamma; permutation of phi0 assignment across crops (60) for variant B.",
+ "pass":"storm Spearman not lower than v5 and Aug-Sep vegetable ratio closer to 1."}

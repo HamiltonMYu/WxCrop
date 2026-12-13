@@ -1,0 +1,77 @@
+{
+ "new_S": {
+  "storm_spearman": 0.411,
+  "storm_pooled_ratio": 0.945,
+  "top20_within_2x": 0.85,
+  "dose_bin_ratio": {
+   "[18, 25)": 0.61,
+   "[25, 33)": 1.43,
+   "[33, 42)": 0.9,
+   "[42, 100)": 1.0
+  }
+ },
+ "wind_only": {
+  "storm_spearman": 0.396,
+  "storm_pooled_ratio": 0.968,
+  "top20_within_2x": 0.85,
+  "dose_bin_ratio": {
+   "[18, 25)": 0.74,
+   "[25, 33)": 1.42,
+   "[33, 42)": 0.88,
+   "[42, 100)": 0.98
+  }
+ },
+ "wetness_proxy_only": {
+  "storm_spearman": 0.411,
+  "storm_pooled_ratio": 0.95,
+  "top20_within_2x": 0.85,
+  "dose_bin_ratio": {
+   "[18, 25)": 0.6,
+   "[25, 33)": 1.41,
+   "[33, 42)": 0.93,
+   "[42, 100)": 1.01
+  }
+ },
+ "wetness_NWM_h": {
+  "storm_spearman": 0.399,
+  "storm_pooled_ratio": 0.923,
+  "top20_within_2x": 0.85,
+  "dose_bin_ratio": {
+   "[18, 25)": 0.62,
+   "[25, 33)": 1.35,
+   "[33, 42)": 0.85,
+   "[42, 100)": 1.0
+  }
+ },
+ "full_fit_params": {
+  "theta": {
+   "citrus": 0.2971,
+   "cotton": 0.4291,
+   "grain_oilseed": 0.0483,
+   "other_fruit": 0.0925,
+   "peanut": 0.1829,
+   "sugarcane": 0.004,
+   "tobacco": 0.3371,
+   "vegetable": 0.2903
+  },
+  "gamma": 0.53,
+  "a_rain": 0.222,
+  "b_wetness": -0.055
+ },
+ "old_equal_weight_S": {
+  "storm_spearman": 0.351,
+  "note": "old S has no crop/phenology term; ranking only"
+ },
+ "new_S_vs_old_S_all_months_spearman_with_d_w": {
+  "new": 0.202,
+  "old": 0.144
+ },
+ "perm": {
+  "a_obs": 0.222,
+  "a_null_p95": 0.107,
+  "a_p": 0.0,
+  "b_obs": -0.055,
+  "b_null_p95": 0.087,
+  "b_p": 0.85
+ }
+}

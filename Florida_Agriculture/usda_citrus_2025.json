@@ -1,0 +1,26 @@
+{
+  "source": "USDA NASS Florida Commercial Citrus Inventory 2025 (preliminary), released 2025-08-29",
+  "url": "https://www.nass.usda.gov/Statistics_by_State/Florida/Publications/Citrus/Commercial_Citrus_Inventory/Commercial_Citrus_Inventory_Prelim/ccipr25.pdf",
+  "note": "Authoritative field-survey inventory. 'year_set' = the year the CURRENT trees were planted (tracked per block), i.e. real tree-cohort age. County acreage is total commercial citrus by inventory year.",
+  "statewide_total_ac_2025": 208186,
+  "statewide_net_loss_ac_2025": 66519,
+  "statewide_new_plantings_ac_2024": 7512,
+  "year_set_ac": {
+    "1982-1990": 22665, "1991-2000": 31564, "2001-2003": 11998, "2004-2006": 12875,
+    "2007-2009": 15109, "2010-2012": 15466, "2013-2015": 24538, "2016-2018": 28442,
+    "2019-2021": 24460, "2022": 5939, "2023": 5895, "2024": 7512
+  },
+  "set_2016_or_later_ac": 72248,
+  "county_total_ac": {
+    "Charlotte":   {"2022": 11541, "2023": 9435,  "2024": 4764,  "2025": 3423},
+    "Collier":     {"2022": 26169, "2023": 19403, "2024": 15305, "2025": 7333},
+    "DeSoto":      {"2022": 64641, "2023": 60845, "2024": 51800, "2025": 32892},
+    "Hardee":      {"2022": 41595, "2023": 38923, "2024": 36017, "2025": 26840},
+    "Hendry":      {"2022": 51260, "2023": 40187, "2024": 27813, "2025": 16012},
+    "Highlands":   {"2022": 52092, "2023": 49415, "2024": 40737, "2025": 37561},
+    "Indian River":{"2022": 11483, "2023": 8627,  "2024": 7251,  "2025": 6827},
+    "Lake":        {"2022": 4319,  "2023": 4062,  "2024": 3593,  "2025": 3404},
+    "Polk":        {"2022": 62005, "2023": 60131, "2024": 58516, "2025": 48473},
+    "St. Lucie":   {"2022": 18914, "2023": 17560, "2024": 16378, "2025": 15210}
+  }
+}

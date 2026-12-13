@@ -1,0 +1,68 @@
+{
+  "H1": {
+    "pooled_ratio": 1.2255700253191144,
+    "wRMSE": 0.02796980572852093,
+    "years_beat_zero": 16,
+    "storm_spearman": 0.4610473595466254,
+    "big_within_2x": 0.42748091603053434,
+    "big_under_3x": 54,
+    "band20_25_ratio": 0.7744800577927633,
+    "ev_Charley": 0.6857868714008406,
+    "ev_Irma": 0.6156135490564599,
+    "ev_Michael": 0.5017190941317398,
+    "ev_Ian": 1.0407517595583018,
+    "ev_Milton": 1.0242155349138669
+  },
+  "H5_ts_extent": {
+    "pooled_ratio": 1.2275913756464207,
+    "wRMSE": 0.02799245311888955,
+    "years_beat_zero": 16,
+    "storm_spearman": 0.4611811882816704,
+    "big_within_2x": 0.42748091603053434,
+    "big_under_3x": 55,
+    "band20_25_ratio": 0.7761168795700849,
+    "ev_Charley": 0.6574347728326065,
+    "ev_Irma": 0.6150805732479526,
+    "ev_Michael": 0.5027308135146005,
+    "ev_Ian": 1.0447724207714393,
+    "ev_Milton": 1.0197404288359102
+  },
+  "perm_seed1": {
+    "pooled_ratio": 1.2264293574560479,
+    "wRMSE": 0.028023784474461848,
+    "years_beat_zero": 16,
+    "storm_spearman": 0.4660764610024106,
+    "big_within_2x": 0.4198473282442748,
+    "big_under_3x": 53,
+    "band20_25_ratio": 0.7678757696502447,
+    "ev_Charley": 0.6726255900127096,
+    "ev_Irma": 0.5947232087351517,
+    "ev_Michael": 0.5041137993821326,
+    "ev_Ian": 1.043423056710403,
+    "ev_Milton": 1.0234129513969865
+  },
+  "perm_seed2": {
+    "pooled_ratio": 1.2199128602628793,
+    "wRMSE": 0.027903268905475512,
+    "years_beat_zero": 16,
+    "storm_spearman": 0.4651750763790298,
+    "big_within_2x": 0.42748091603053434,
+    "big_under_3x": 54,
+    "band20_25_ratio": 0.7653891487824073,
+    "ev_Charley": 0.6603605221011164,
+    "ev_Irma": 0.5924099430121822,
+    "ev_Michael": 0.49857155384959767,
+    "ev_Ian": 1.0363777096401467,
+    "ev_Milton": 1.0235284243751812
+  },
+  "H5_full_fit_theta_ts_extent": {
+    "citrus": 0.0,
+    "sugarcane": 0.0,
+    "peanut": 0.0,
+    "cotton": 0.0,
+    "grain_oilseed": 0.0,
+    "tobacco": 0.0,
+    "vegetable": 0.0,
+    "other_fruit": 0.0
+  }
+}

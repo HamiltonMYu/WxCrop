@@ -1,0 +1,51 @@
+{
+ "USGS_only_counties": {
+  "n": 4023,
+  "counties": 9,
+  "treated": 127,
+  "T_x_wt": "+0.1172 [+0.0324,+0.2021]",
+  "perm": {
+   "obs": 0.11724993415009345,
+   "null_p95_abs": 0.07178985798050594,
+   "p_two_sided": 0.0
+  }
+ },
+ "SWFWMD_only_counties": {
+  "n": 2800,
+  "counties": 9,
+  "treated": 103,
+  "T_x_wt": "+0.0547 [-0.0227,+0.1321]",
+  "perm": {
+   "obs": 0.054707884244748525,
+   "null_p95_abs": 0.04969113751720326,
+   "p_two_sided": 0.025
+  }
+ },
+ "both_source_counties": {
+  "n": 1703,
+  "counties": 4,
+  "treated": 46,
+  "T_x_wt": "-0.0177 [-0.1864,+0.1509]",
+  "perm": {
+   "obs": -0.017734359885105612,
+   "null_p95_abs": 0.060228844802392684,
+   "p_two_sided": 0.555
+  }
+ },
+ "all": {
+  "n": 8526,
+  "counties": 22,
+  "treated": 276,
+  "T_x_wt": "+0.0234 [-0.0403,+0.0871]",
+  "perm": {
+   "obs": 0.023426896352359405,
+   "null_p95_abs": 0.040093065537328686,
+   "p_two_sided": 0.27
+  }
+ },
+ "rain_response_by_source": {
+  "SWFWMD": 0.38,
+  "SWFWMD+USGS": 0.37,
+  "USGS": 0.52
+ }
+}

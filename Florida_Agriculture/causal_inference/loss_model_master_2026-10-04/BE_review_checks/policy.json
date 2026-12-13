@@ -1,0 +1,10 @@
+{
+ "frozen_utc": "2026-11-23",
+ "purpose": "Checks asked for by two mock reviews of the manuscript (2026-11-23). None of them changes a model, a parameter or a product. Written before any of them was computed.",
+ "checks": {
+  "loyo_uncertainty": "Rerun the leave-one-year-out fit of the adopted hurricane model exactly as AM_hazard_H/final_loyo_metrics.py and keep the per-row predictions. Resample the 21 years with replacement (2,000 draws) for the 95% interval of the pooled ratio of predicted to recorded loss and of the rank correlation over storm county-months (county wind >= 18 m/s). List the ratio of each left-out year.",
+  "brier_fully_held_out": "Payout-probability layer scored with every upstream parameter refitted in the fold: in each fold the hurricane model is fitted on the other years, eta of every row follows from that fit, the layer (k_g, b_g) is fitted on the other years and scored on the left-out year. Rows scored: monthly maximum of the released H >= 1, as in AN_assessment/fit_kappa_claim.py. Reference scores: frequency of the scored rows (as published) and frequency of the same kind of row in the other years (held out). The published variant (upstream parameters from the full sample) is recomputed alongside as a sanity value.",
+  "outside_record_intervals": "Share of county pairs ordered correctly against the two outside records, with a 95% interval from resampling counties with replacement (2,000 draws; a county carries all its seasons or storms, so the dependence between pairs that share a county is kept). Citrus production: pairs within a season, AN_assessment/citrus_within_season_70_2026-11-13.csv. UF/IFAS reports: pairs within a storm, AH_new_S/ufifas_county_event_vs_S.csv. Same pair rule as AN_assessment/production_record_checks_2026-11-12.py. Also the pooled share with each season or storm left out in turn."
+ },
+ "reporting_rule": "Every value is reported as computed. If a value would weaken a statement in the manuscript, the user is told before any text changes."
+}

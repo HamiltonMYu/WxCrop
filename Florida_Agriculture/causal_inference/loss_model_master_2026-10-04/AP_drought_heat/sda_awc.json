@@ -1,0 +1,1 @@
+{"format":"JSON+COLUMNNAME","query":"SELECT l.areasymbol, l.areaname, m.mukey, m.muacres, a.aws0100wta, a.aws0150wta, a.hydgrpdcd FROM legend l INNER JOIN mapunit m ON m.lkey = l.lkey INNER JOIN muaggatt a ON a.mukey = m.mukey WHERE l.areasymbol LIKE 'FL%%'"}

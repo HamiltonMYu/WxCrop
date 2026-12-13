@@ -1,0 +1,154 @@
+{
+ "stormevents_auc": {
+  "F_cold": 0.986,
+  "F_agcold": 0.988,
+  "F_agmean": 0.991,
+  "F_frac": 0.99
+ },
+ "F_cold": {
+  "base": {
+   "spearman_exposed": 0.359,
+   "ratio": 0.979,
+   "n_exposed": 4066,
+   "citrus": 0.487,
+   "vegetable": 0.294,
+   "other_fruit": 0.214,
+   "sugarcane": 0.072
+  },
+  "with_tcc": {
+   "spearman_exposed": 0.362,
+   "ratio": 0.976,
+   "n_exposed": 4066,
+   "citrus": 0.49,
+   "vegetable": 0.295,
+   "other_fruit": 0.21,
+   "sugarcane": 0.052
+  }
+ },
+ "F_agcold": {
+  "base": {
+   "spearman_exposed": 0.361,
+   "ratio": 0.982,
+   "n_exposed": 4054,
+   "citrus": 0.48,
+   "vegetable": 0.301,
+   "other_fruit": 0.218,
+   "sugarcane": 0.071
+  },
+  "with_tcc": {
+   "spearman_exposed": 0.364,
+   "ratio": 0.979,
+   "n_exposed": 4054,
+   "citrus": 0.483,
+   "vegetable": 0.301,
+   "other_fruit": 0.216,
+   "sugarcane": 0.054
+  }
+ },
+ "F_agmean": {
+  "base": {
+   "spearman_exposed": 0.327,
+   "ratio": 0.987,
+   "n_exposed": 5167,
+   "citrus": 0.471,
+   "vegetable": 0.329,
+   "other_fruit": 0.261,
+   "sugarcane": 0.075
+  },
+  "with_tcc": {
+   "spearman_exposed": 0.334,
+   "ratio": 0.992,
+   "n_exposed": 5167,
+   "citrus": 0.474,
+   "vegetable": 0.329,
+   "other_fruit": 0.262,
+   "sugarcane": 0.065
+  }
+ },
+ "F_frac": {
+  "base": {
+   "spearman_exposed": 0.33,
+   "ratio": 1.038,
+   "n_exposed": 5167,
+   "citrus": 0.465,
+   "vegetable": 0.33,
+   "other_fruit": 0.252,
+   "sugarcane": 0.079
+  },
+  "with_tcc": {
+   "spearman_exposed": 0.332,
+   "ratio": 1.03,
+   "n_exposed": 5167,
+   "citrus": 0.452,
+   "vegetable": 0.331,
+   "other_fruit": 0.257,
+   "sugarcane": 0.034
+  }
+ },
+ "modifiers_on_prism": {
+  "z_TCC": {
+   "coef": -0.243,
+   "perm_p95": 0.102,
+   "p": 0.0,
+   "expected": "-",
+   "sign_ok": true,
+   "loyo": {
+    "spearman_exposed": 0.334,
+    "ratio": 0.992,
+    "n_exposed": 5167,
+    "citrus": 0.474,
+    "vegetable": 0.329,
+    "other_fruit": 0.262,
+    "sugarcane": 0.065
+   }
+  },
+  "z_W10N": {
+   "coef": -0.262,
+   "perm_p95": 0.135,
+   "p": 0.0,
+   "expected": "+",
+   "sign_ok": false,
+   "loyo": {
+    "spearman_exposed": 0.338,
+    "ratio": 1.009,
+    "n_exposed": 5167,
+    "citrus": 0.479,
+    "vegetable": 0.317,
+    "other_fruit": 0.265,
+    "sugarcane": 0.047
+   }
+  },
+  "z_WARM14": {
+   "coef": -0.11,
+   "perm_p95": 0.156,
+   "p": 0.165,
+   "expected": "+",
+   "sign_ok": false,
+   "loyo": {
+    "spearman_exposed": 0.337,
+    "ratio": 0.97,
+    "n_exposed": 5167,
+    "citrus": 0.475,
+    "vegetable": 0.324,
+    "other_fruit": 0.266,
+    "sugarcane": 0.066
+   }
+  },
+  "z_SOIL": {
+   "coef": -0.02,
+   "perm_p95": 0.319,
+   "p": 0.9,
+   "expected": "-",
+   "sign_ok": true,
+   "loyo": {
+    "spearman_exposed": 0.334,
+    "ratio": 0.989,
+    "n_exposed": 5167,
+    "citrus": 0.473,
+    "vegetable": 0.331,
+    "other_fruit": 0.256,
+    "sugarcane": 0.066
+   }
+  }
+ }
+}

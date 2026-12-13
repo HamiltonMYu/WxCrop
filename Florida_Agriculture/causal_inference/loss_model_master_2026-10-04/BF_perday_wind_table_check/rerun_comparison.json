@@ -1,0 +1,1173 @@
+[
+ {
+  "section": "H index",
+  "quantity": "AUC of wind alone, cyclone county-days",
+  "paper": "0.980 (Methods, Table H)",
+  "published": 0.98,
+  "control": 0.98,
+  "perday": 0.974,
+  "passrain": 0.974,
+  "prevrain": 0.974,
+  "prevrise": 0.974
+ },
+ {
+  "section": "H index",
+  "quantity": "AUC of rain alone, cyclone county-days",
+  "paper": "0.871 (Methods, Table H)",
+  "published": 0.871,
+  "control": 0.871,
+  "perday": 0.871,
+  "passrain": 0.923,
+  "prevrain": 0.9,
+  "prevrise": 0.885
+ },
+ {
+  "section": "H index",
+  "quantity": "wind-only form, exponent 2, fitted w0: AUC, UF/IFAS order, left-out-year Spearman",
+  "paper": "0.978, 0.689 (Table H)",
+  "published": [
+   0.978,
+   0.689,
+   0.361
+  ],
+  "control": [
+   0.978,
+   0.689,
+   0.361
+  ],
+  "perday": [
+   0.972,
+   0.689,
+   0.361
+  ],
+  "passrain": [
+   0.972,
+   0.689,
+   0.361
+  ],
+  "prevrain": [
+   0.972,
+   0.689,
+   0.361
+  ],
+  "prevrise": [
+   0.972,
+   0.689,
+   0.361
+  ]
+ },
+ {
+  "section": "H index",
+  "quantity": "wind-only form, exponent 3, fitted w0: AUC, UF/IFAS order, left-out-year Spearman",
+  "paper": "0.980, 0.689 (Table H)",
+  "published": [
+   0.98,
+   0.689,
+   0.356
+  ],
+  "control": [
+   0.98,
+   0.689,
+   0.356
+  ],
+  "perday": [
+   0.974,
+   0.689,
+   0.356
+  ],
+  "passrain": [
+   0.974,
+   0.689,
+   0.356
+  ],
+  "prevrain": [
+   0.974,
+   0.689,
+   0.356
+  ],
+  "prevrise": [
+   0.974,
+   0.689,
+   0.356
+  ]
+ },
+ {
+  "section": "H index",
+  "quantity": "wind-only form, exponent 1, fitted w0: AUC, UF/IFAS order, left-out-year Spearman",
+  "paper": "0.871, 0.689 (Table H)",
+  "published": [
+   0.871,
+   0.689,
+   0.379
+  ],
+  "control": [
+   0.871,
+   0.689,
+   0.379
+  ],
+  "perday": [
+   0.832,
+   0.689,
+   0.379
+  ],
+  "passrain": [
+   0.832,
+   0.689,
+   0.379
+  ],
+  "prevrain": [
+   0.832,
+   0.689,
+   0.379
+  ],
+  "prevrise": [
+   0.832,
+   0.689,
+   0.379
+  ]
+ },
+ {
+  "section": "H index",
+  "quantity": "wind-only form, exponent 2, w0 = 18: AUC, UF/IFAS order, left-out-year Spearman",
+  "paper": "0.864 (Table H)",
+  "published": [
+   0.864,
+   0.689,
+   0.386
+  ],
+  "control": [
+   0.864,
+   0.689,
+   0.386
+  ],
+  "perday": [
+   0.822,
+   0.689,
+   0.386
+  ],
+  "passrain": [
+   0.822,
+   0.689,
+   0.386
+  ],
+  "prevrain": [
+   0.822,
+   0.689,
+   0.386
+  ],
+  "prevrise": [
+   0.822,
+   0.689,
+   0.386
+  ]
+ },
+ {
+  "section": "H index",
+  "quantity": "adopted form with rain multiplier: AUC, UF/IFAS order, left-out-year Spearman",
+  "paper": "0.98 (abstract, Results, Fig. 4a), 0.704, 0.397 (Table H)",
+  "published": [
+   0.981,
+   0.704,
+   0.397
+  ],
+  "control": [
+   0.981,
+   0.704,
+   0.397
+  ],
+  "perday": [
+   0.975,
+   0.694,
+   0.397
+  ],
+  "passrain": [
+   0.979,
+   0.705,
+   0.397
+  ],
+  "prevrain": [
+   0.977,
+   0.705,
+   0.397
+  ],
+  "prevrise": [
+   0.976,
+   0.705,
+   0.397
+  ]
+ },
+ {
+  "section": "H index",
+  "quantity": "rank of the adopted form among the eight forms: by AUC, by UF/IFAS order",
+  "paper": "best on both (Results)",
+  "published": [
+   1,
+   1
+  ],
+  "control": [
+   1,
+   1
+  ],
+  "perday": [
+   1,
+   2
+  ],
+  "passrain": [
+   1,
+   1
+  ],
+  "prevrain": [
+   1,
+   1
+  ],
+  "prevrise": [
+   1,
+   1
+  ]
+ },
+ {
+  "section": "tiers",
+  "quantity": "baseline: county-months, share with insured loss, share above $100k",
+  "paper": "16%",
+  "published": null,
+  "control": [
+   9519,
+   0.168,
+   0.068
+  ],
+  "perday": [
+   9523,
+   0.168,
+   0.068
+  ],
+  "passrain": [
+   9493,
+   0.168,
+   0.067
+  ],
+  "prevrain": [
+   9498,
+   0.168,
+   0.067
+  ],
+  "prevrise": [
+   9498,
+   0.168,
+   0.067
+  ]
+ },
+ {
+  "section": "tiers",
+  "quantity": "elevated: county-months, share with insured loss, share above $100k",
+  "paper": "",
+  "published": null,
+  "control": [
+   372,
+   0.344,
+   0.185
+  ],
+  "perday": [
+   366,
+   0.333,
+   0.172
+  ],
+  "passrain": [
+   385,
+   0.322,
+   0.164
+  ],
+  "prevrain": [
+   385,
+   0.322,
+   0.166
+  ],
+  "prevrise": [
+   385,
+   0.322,
+   0.166
+  ]
+ },
+ {
+  "section": "tiers",
+  "quantity": "likely: county-months, share with insured loss, share above $100k",
+  "paper": "",
+  "published": null,
+  "control": [
+   167,
+   0.509,
+   0.281
+  ],
+  "perday": [
+   169,
+   0.538,
+   0.331
+  ],
+  "passrain": [
+   172,
+   0.523,
+   0.314
+  ],
+  "prevrain": [
+   167,
+   0.533,
+   0.317
+  ],
+  "prevrise": [
+   167,
+   0.533,
+   0.317
+  ]
+ },
+ {
+  "section": "tiers",
+  "quantity": "severe: county-months, share with insured loss, share above $100k",
+  "paper": "81%, 66%",
+  "published": null,
+  "control": [
+   150,
+   0.813,
+   0.66
+  ],
+  "perday": [
+   150,
+   0.807,
+   0.633
+  ],
+  "passrain": [
+   158,
+   0.804,
+   0.639
+  ],
+  "prevrain": [
+   158,
+   0.804,
+   0.639
+  ],
+  "prevrise": [
+   158,
+   0.804,
+   0.639
+  ]
+ },
+ {
+  "section": "tiers",
+  "quantity": "quantiles of monthly maximum H, county-months with wind >= 17.5 m/s: n, p50, p75, p90",
+  "paper": "boundaries 1, 2, 4",
+  "published": null,
+  "control": [
+   1942,
+   1.15,
+   2.16,
+   4.37
+  ],
+  "perday": [
+   1911,
+   1.16,
+   2.19,
+   4.35
+  ],
+  "passrain": [
+   1911,
+   1.19,
+   2.27,
+   4.58
+  ],
+  "prevrain": [
+   1911,
+   1.18,
+   2.22,
+   4.58
+  ],
+  "prevrise": [
+   1911,
+   1.18,
+   2.22,
+   4.58
+  ]
+ },
+ {
+  "section": "case day",
+  "quantity": "DeSoto 2022-09-28: H, citrus S_g, citrus P_g",
+  "paper": "27.9, 83%, 98%",
+  "published": null,
+  "control": [
+   27.929,
+   0.8317,
+   0.982
+  ],
+  "perday": [
+   27.933,
+   0.8317,
+   0.983
+  ],
+  "passrain": [
+   27.933,
+   0.8317,
+   0.981
+  ],
+  "prevrain": [
+   27.933,
+   0.8317,
+   0.981
+  ],
+  "prevrise": [
+   27.933,
+   0.8317,
+   0.981
+  ]
+ },
+ {
+  "section": "case day",
+  "quantity": "Jackson 2022-09-28: H",
+  "paper": "0.20",
+  "published": null,
+  "control": 0.2,
+  "perday": 0.167,
+  "passrain": 0.167,
+  "prevrain": 0.167,
+  "prevrise": 0.167
+ },
+ {
+  "section": "outside records",
+  "quantity": "NASS citrus, pairs within season: share, pairs",
+  "paper": "68% of 493",
+  "published": [
+   0.684,
+   493
+  ],
+  "control": [
+   0.684,
+   493
+  ],
+  "perday": [
+   0.686,
+   493
+  ],
+  "passrain": [
+   0.688,
+   493
+  ],
+  "prevrain": [
+   0.688,
+   493
+  ],
+  "prevrise": [
+   0.688,
+   493
+  ]
+ },
+ {
+  "section": "outside records",
+  "quantity": "NASS citrus, 95% interval",
+  "paper": "59 to 76%",
+  "published": [
+   0.59,
+   0.76
+  ],
+  "control": [
+   0.59,
+   0.76
+  ],
+  "perday": [
+   0.6,
+   0.76
+  ],
+  "passrain": [
+   0.6,
+   0.76
+  ],
+  "prevrain": [
+   0.6,
+   0.76
+  ],
+  "prevrise": [
+   0.6,
+   0.76
+  ]
+ },
+ {
+  "section": "outside records",
+  "quantity": "NASS citrus, five seasons: season, max county wind",
+  "paper": "five seasons",
+  "published": [
+   2005,
+   2006,
+   2018,
+   2023,
+   2025
+  ],
+  "control": [
+   2005,
+   2006,
+   2018,
+   2023,
+   2025
+  ],
+  "perday": [
+   2005,
+   2006,
+   2018,
+   2023,
+   2025
+  ],
+  "passrain": [
+   2005,
+   2006,
+   2018,
+   2023,
+   2025
+  ],
+  "prevrain": [
+   2005,
+   2006,
+   2018,
+   2023,
+   2025
+  ],
+  "prevrise": [
+   2005,
+   2006,
+   2018,
+   2023,
+   2025
+  ]
+ },
+ {
+  "section": "outside records",
+  "quantity": "NASS citrus by season: model share",
+  "paper": "Ian season 82% (Supp. Table 1)",
+  "published": {
+   "2004-05": 0.569,
+   "2005-06": 0.801,
+   "2017-18": 0.705,
+   "2022-23": 0.818,
+   "2024-25": 0.361,
+   "all_five": 0.684
+  },
+  "control": {
+   "2004-05": 0.569,
+   "2005-06": 0.801,
+   "2017-18": 0.705,
+   "2022-23": 0.818,
+   "2024-25": 0.361,
+   "all_five": 0.684
+  },
+  "perday": {
+   "2004-05": 0.569,
+   "2005-06": 0.801,
+   "2017-18": 0.705,
+   "2022-23": 0.836,
+   "2024-25": 0.361,
+   "all_five": 0.686
+  },
+  "passrain": {
+   "2004-05": 0.569,
+   "2005-06": 0.801,
+   "2017-18": 0.705,
+   "2022-23": 0.855,
+   "2024-25": 0.361,
+   "all_five": 0.688
+  },
+  "prevrain": {
+   "2004-05": 0.569,
+   "2005-06": 0.801,
+   "2017-18": 0.705,
+   "2022-23": 0.855,
+   "2024-25": 0.361,
+   "all_five": 0.688
+  },
+  "prevrise": {
+   "2004-05": 0.569,
+   "2005-06": 0.801,
+   "2017-18": 0.705,
+   "2022-23": 0.855,
+   "2024-25": 0.361,
+   "all_five": 0.688
+  }
+ },
+ {
+  "section": "outside records",
+  "quantity": "NASS citrus, insurance records on the same pairs",
+  "paper": "75%",
+  "published": 0.745,
+  "control": 0.745,
+  "perday": 0.745,
+  "passrain": 0.745,
+  "prevrain": 0.745,
+  "prevrise": 0.745
+ },
+ {
+  "section": "outside records",
+  "quantity": "NASS citrus, shortfall of top and bottom third of predicted loss",
+  "paper": "48%, 15%",
+  "published": [
+   {
+    "n": 23,
+    "mean_shortfall": 0.459,
+    "weighted_shortfall": 0.482
+   },
+   {
+    "n": 25,
+    "mean_shortfall": 0.233,
+    "weighted_shortfall": 0.153
+   }
+  ],
+  "control": [
+   {
+    "n": 23,
+    "mean_shortfall": 0.459,
+    "weighted_shortfall": 0.482
+   },
+   {
+    "n": 25,
+    "mean_shortfall": 0.233,
+    "weighted_shortfall": 0.153
+   }
+  ],
+  "perday": [
+   {
+    "n": 23,
+    "mean_shortfall": 0.454,
+    "weighted_shortfall": 0.481
+   },
+   {
+    "n": 25,
+    "mean_shortfall": 0.237,
+    "weighted_shortfall": 0.156
+   }
+  ],
+  "passrain": [
+   {
+    "n": 23,
+    "mean_shortfall": 0.459,
+    "weighted_shortfall": 0.482
+   },
+   {
+    "n": 25,
+    "mean_shortfall": 0.233,
+    "weighted_shortfall": 0.153
+   }
+  ],
+  "prevrain": [
+   {
+    "n": 23,
+    "mean_shortfall": 0.459,
+    "weighted_shortfall": 0.482
+   },
+   {
+    "n": 25,
+    "mean_shortfall": 0.233,
+    "weighted_shortfall": 0.153
+   }
+  ],
+  "prevrise": [
+   {
+    "n": 23,
+    "mean_shortfall": 0.459,
+    "weighted_shortfall": 0.482
+   },
+   {
+    "n": 25,
+    "mean_shortfall": 0.233,
+    "weighted_shortfall": 0.153
+   }
+  ]
+ },
+ {
+  "section": "outside records",
+  "quantity": "UF/IFAS, pairs within storm: share, pairs",
+  "paper": "69% of 5,536",
+  "published": [
+   0.691,
+   5536
+  ],
+  "control": [
+   0.691,
+   5536
+  ],
+  "perday": [
+   0.681,
+   5536
+  ],
+  "passrain": [
+   0.691,
+   5536
+  ],
+  "prevrain": [
+   0.691,
+   5536
+  ],
+  "prevrise": [
+   0.691,
+   5536
+  ]
+ },
+ {
+  "section": "outside records",
+  "quantity": "UF/IFAS, 95% interval",
+  "paper": "64 to 73%",
+  "published": [
+   0.64,
+   0.73
+  ],
+  "control": [
+   0.64,
+   0.73
+  ],
+  "perday": [
+   0.63,
+   0.73
+  ],
+  "passrain": [
+   0.64,
+   0.73
+  ],
+  "prevrain": [
+   0.64,
+   0.73
+  ],
+  "prevrise": [
+   0.64,
+   0.73
+  ]
+ },
+ {
+  "section": "outside records",
+  "quantity": "UF/IFAS by storm",
+  "paper": "Idalia 58% to Milton 76%",
+  "published": {
+   "Debby": 0.673,
+   "Helene": 0.724,
+   "Ian": 0.688,
+   "Idalia": 0.579,
+   "Milton": 0.764
+  },
+  "control": {
+   "Debby": 0.673,
+   "Helene": 0.724,
+   "Ian": 0.688,
+   "Idalia": 0.579,
+   "Milton": 0.764
+  },
+  "perday": {
+   "Debby": 0.676,
+   "Helene": 0.701,
+   "Ian": 0.678,
+   "Idalia": 0.582,
+   "Milton": 0.744
+  },
+  "passrain": {
+   "Debby": 0.676,
+   "Helene": 0.724,
+   "Ian": 0.685,
+   "Idalia": 0.579,
+   "Milton": 0.764
+  },
+  "prevrain": {
+   "Debby": 0.676,
+   "Helene": 0.724,
+   "Ian": 0.685,
+   "Idalia": 0.579,
+   "Milton": 0.764
+  },
+  "prevrise": {
+   "Debby": 0.676,
+   "Helene": 0.724,
+   "Ian": 0.685,
+   "Idalia": 0.579,
+   "Milton": 0.764
+  }
+ },
+ {
+  "section": "payout",
+  "quantity": "k_g",
+  "paper": "Supp. parameter table",
+  "published": {
+   "citrus": 2.24,
+   "cotton": 2.337,
+   "grain_oilseed": 12.372,
+   "other_fruit": 2.091,
+   "peanut": 6.714,
+   "sugarcane": 0.001,
+   "tobacco": 2.384,
+   "vegetable": 1.621
+  },
+  "control": {
+   "citrus": 2.24,
+   "cotton": 2.337,
+   "grain_oilseed": 12.372,
+   "other_fruit": 2.091,
+   "peanut": 6.714,
+   "sugarcane": 0.001,
+   "tobacco": 2.384,
+   "vegetable": 1.621
+  },
+  "perday": {
+   "citrus": 2.287,
+   "cotton": 2.296,
+   "grain_oilseed": 12.451,
+   "other_fruit": 2.271,
+   "peanut": 6.73,
+   "sugarcane": 0.0,
+   "tobacco": 2.594,
+   "vegetable": 1.726
+  },
+  "passrain": {
+   "citrus": 2.212,
+   "cotton": 2.262,
+   "grain_oilseed": 12.138,
+   "other_fruit": 2.098,
+   "peanut": 6.602,
+   "sugarcane": 0.001,
+   "tobacco": 2.435,
+   "vegetable": 1.677
+  },
+  "prevrain": {
+   "citrus": 2.231,
+   "cotton": 2.266,
+   "grain_oilseed": 12.276,
+   "other_fruit": 2.107,
+   "peanut": 6.609,
+   "sugarcane": 0.003,
+   "tobacco": 2.553,
+   "vegetable": 1.689
+  },
+  "prevrise": {
+   "citrus": 2.232,
+   "cotton": 2.265,
+   "grain_oilseed": 12.276,
+   "other_fruit": 2.117,
+   "peanut": 6.609,
+   "sugarcane": 0.002,
+   "tobacco": 2.552,
+   "vegetable": 1.69
+  }
+ },
+ {
+  "section": "payout",
+  "quantity": "b_g",
+  "paper": "Supp. parameter table",
+  "published": {
+   "citrus": 0.002,
+   "cotton": 0.067,
+   "grain_oilseed": 0.072,
+   "other_fruit": 0.025,
+   "peanut": 0.104,
+   "sugarcane": 0.001,
+   "tobacco": 0.044,
+   "vegetable": 0.145
+  },
+  "control": {
+   "citrus": 0.002,
+   "cotton": 0.067,
+   "grain_oilseed": 0.072,
+   "other_fruit": 0.025,
+   "peanut": 0.104,
+   "sugarcane": 0.001,
+   "tobacco": 0.044,
+   "vegetable": 0.145
+  },
+  "perday": {
+   "citrus": 0.002,
+   "cotton": 0.067,
+   "grain_oilseed": 0.072,
+   "other_fruit": 0.024,
+   "peanut": 0.105,
+   "sugarcane": 0.001,
+   "tobacco": 0.043,
+   "vegetable": 0.144
+  },
+  "passrain": {
+   "citrus": 0.002,
+   "cotton": 0.067,
+   "grain_oilseed": 0.072,
+   "other_fruit": 0.025,
+   "peanut": 0.104,
+   "sugarcane": 0.001,
+   "tobacco": 0.044,
+   "vegetable": 0.144
+  },
+  "prevrain": {
+   "citrus": 0.002,
+   "cotton": 0.067,
+   "grain_oilseed": 0.072,
+   "other_fruit": 0.025,
+   "peanut": 0.105,
+   "sugarcane": 0.001,
+   "tobacco": 0.043,
+   "vegetable": 0.144
+  },
+  "prevrise": {
+   "citrus": 0.002,
+   "cotton": 0.067,
+   "grain_oilseed": 0.072,
+   "other_fruit": 0.025,
+   "peanut": 0.105,
+   "sugarcane": 0.001,
+   "tobacco": 0.043,
+   "vegetable": 0.144
+  }
+ },
+ {
+  "section": "payout",
+  "quantity": "storm county-months with H >= 1: n, Brier, Brier of the frequency",
+  "paper": "1,660, 0.177, 0.224",
+  "published": [
+   1660,
+   0.1774,
+   0.2235
+  ],
+  "control": [
+   1660,
+   0.1774,
+   0.2235
+  ],
+  "perday": [
+   1639,
+   0.177,
+   0.2249
+  ],
+  "passrain": [
+   1720,
+   0.1732,
+   0.222
+  ],
+  "prevrain": [
+   1707,
+   0.1735,
+   0.2226
+  ],
+  "prevrise": [
+   1707,
+   0.1735,
+   0.2226
+  ]
+ },
+ {
+  "section": "H index",
+  "quantity": "ponding, wet hours as multipliers beside rain: left-out-year Spearman",
+  "paper": "0.381, 0.378 (Table H)",
+  "published": {
+   "rain": 0.397,
+   "ponding": 0.379,
+   "wet_hours": 0.367
+  },
+  "control": {
+   "rain": 0.397,
+   "ponding": 0.379,
+   "wet_hours": 0.367
+  },
+  "perday": {
+   "rain": 0.397,
+   "ponding": 0.379,
+   "wet_hours": 0.367
+  },
+  "passrain": {
+   "rain": 0.397,
+   "ponding": 0.379,
+   "wet_hours": 0.367
+  },
+  "prevrain": {
+   "rain": 0.397,
+   "ponding": 0.379,
+   "wet_hours": 0.367
+  },
+  "prevrise": {
+   "rain": 0.397,
+   "ponding": 0.379,
+   "wet_hours": 0.367
+  }
+ },
+ {
+  "section": "payout",
+  "quantity": "largest gap between predicted and observed in ten groups",
+  "paper": "within 8 points",
+  "published": 0.073,
+  "control": 0.073,
+  "perday": 0.086,
+  "passrain": 0.063,
+  "prevrain": 0.067,
+  "prevrise": 0.067
+ },
+ {
+  "section": "payout",
+  "quantity": "every parameter held out: n, Brier, Brier of the frequency of other years",
+  "paper": "0.175, 0.227",
+  "published": [
+   1660,
+   0.1749,
+   0.2268
+  ],
+  "control": [
+   1660,
+   0.1749,
+   0.2268
+  ],
+  "perday": [
+   1639,
+   0.1766,
+   0.2283
+  ],
+  "passrain": [
+   1720,
+   0.1741,
+   0.2252
+  ],
+  "prevrain": [
+   1707,
+   0.1748,
+   0.2258
+  ],
+  "prevrise": [
+   1707,
+   0.1748,
+   0.2258
+  ]
+ },
+ {
+  "section": "payout",
+  "quantity": "left-out-year ratio of totals and Spearman (panel only, must not move)",
+  "paper": "1.02, 0.40",
+  "published": [
+   1.018,
+   0.397
+  ],
+  "control": [
+   1.018,
+   0.397
+  ],
+  "perday": [
+   1.018,
+   0.397
+  ],
+  "passrain": [
+   1.018,
+   0.397
+  ],
+  "prevrain": [
+   1.018,
+   0.397
+  ],
+  "prevrise": [
+   1.018,
+   0.397
+  ]
+ },
+ {
+  "section": "payout",
+  "quantity": "design effect on payout and model-implied effect",
+  "paper": "model +0.31 inside the design interval",
+  "published": [
+   0.3569,
+   0.3068,
+   true
+  ],
+  "control": [
+   0.3569,
+   0.3068,
+   true
+  ],
+  "perday": [
+   0.3569,
+   0.3105,
+   true
+  ],
+  "passrain": [
+   0.3569,
+   0.3065,
+   true
+  ],
+  "prevrain": [
+   0.3569,
+   0.3074,
+   true
+  ],
+  "prevrise": [
+   0.3569,
+   0.3075,
+   true
+  ]
+ },
+ {
+  "section": "dollars",
+  "quantity": "hurricane column: units above $100k, within 10x, 5x, 2x, median ratio",
+  "paper": "215, 92%, 80%, 40%, 0.75",
+  "published": [
+   215,
+   0.916,
+   0.8,
+   0.395,
+   0.747
+  ],
+  "control": [
+   215,
+   0.916,
+   0.8,
+   0.395,
+   0.747
+  ],
+  "perday": [
+   215,
+   0.916,
+   0.781,
+   0.395,
+   0.787
+  ],
+  "passrain": [
+   215,
+   0.935,
+   0.809,
+   0.405,
+   0.787
+  ],
+  "prevrain": [
+   215,
+   0.935,
+   0.809,
+   0.405,
+   0.787
+  ],
+  "prevrise": [
+   215,
+   0.935,
+   0.809,
+   0.405,
+   0.787
+  ]
+ },
+ {
+  "section": "dollars",
+  "quantity": "hurricane column: units at elevated or above, share with payout, ratio of totals",
+  "paper": "1,188, 28%, 0.92",
+  "published": [
+   1188,
+   0.284,
+   0.919
+  ],
+  "control": [
+   1188,
+   0.284,
+   0.919
+  ],
+  "perday": [
+   1188,
+   0.284,
+   0.897
+  ],
+  "passrain": [
+   1188,
+   0.284,
+   0.953
+  ],
+  "prevrain": [
+   1188,
+   0.284,
+   0.952
+  ],
+  "prevrise": [
+   1188,
+   0.284,
+   0.952
+  ]
+ }
+]

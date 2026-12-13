@@ -1,0 +1,96 @@
+{
+ "base": {
+  "spearman_exposed": 0.364,
+  "ratio": 1.003,
+  "citrus": 0.484,
+  "vegetable": 0.297,
+  "other_fruit": 0.201
+ },
+ "z_DH": {
+  "coef": 0.233,
+  "perm_p95_abs": 0.12,
+  "p": 0.0,
+  "expected_sign": "+",
+  "sign_ok": true,
+  "loyo": {
+   "spearman_exposed": 0.366,
+   "ratio": 0.94,
+   "citrus": 0.49,
+   "vegetable": 0.298,
+   "other_fruit": 0.206
+  }
+ },
+ "z_DHsum": {
+  "coef": 0.204,
+  "perm_p95_abs": 0.112,
+  "p": 0.0,
+  "expected_sign": "+",
+  "sign_ok": true,
+  "loyo": {
+   "spearman_exposed": 0.365,
+   "ratio": 0.908,
+   "citrus": 0.48,
+   "vegetable": 0.3,
+   "other_fruit": 0.184
+  }
+ },
+ "z_TMAXP": {
+  "coef": -0.1,
+  "perm_p95_abs": 0.148,
+  "p": 0.21,
+  "expected_sign": "-",
+  "sign_ok": true,
+  "loyo": {
+   "spearman_exposed": 0.368,
+   "ratio": 0.994,
+   "citrus": 0.494,
+   "vegetable": 0.291,
+   "other_fruit": 0.206
+  }
+ },
+ "z_DPD": {
+  "coef": -0.128,
+  "perm_p95_abs": 0.187,
+  "p": 0.175,
+  "expected_sign": "-",
+  "sign_ok": true,
+  "loyo": {
+   "spearman_exposed": 0.362,
+   "ratio": 1.028,
+   "citrus": 0.49,
+   "vegetable": 0.287,
+   "other_fruit": 0.192
+  }
+ },
+ "z_GUST": {
+  "coef": -0.184,
+  "perm_p95_abs": 0.166,
+  "p": 0.035,
+  "expected_sign": "+",
+  "sign_ok": false,
+  "loyo": {
+   "spearman_exposed": 0.369,
+   "ratio": 1.006,
+   "citrus": 0.5,
+   "vegetable": 0.295,
+   "other_fruit": 0.198
+  }
+ },
+ "joint": {
+  "mods": [
+   "z_DH",
+   "z_DHsum"
+  ],
+  "coefs": {
+   "z_DH": 0.175,
+   "z_DHsum": 0.07
+  },
+  "loyo": {
+   "spearman_exposed": 0.361,
+   "ratio": 0.902,
+   "citrus": 0.474,
+   "vegetable": 0.297,
+   "other_fruit": 0.19
+  }
+ }
+}

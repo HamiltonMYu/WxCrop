@@ -1,0 +1,236 @@
+{
+  "series": 839,
+  "county_crop_years": 14733,
+  "exposed_rows_dose_ge_25": 1640,
+  "exposed_rows_dose_ge_40": 126,
+  "spearman_anom_vs_dose_all": 0.02281685367868736,
+  "spearman_anom_vs_dose_exposed": -0.19320154915878682,
+  "mean_d_prod_by_dose_bin": [
+    {
+      "bin": "(-1, 10]",
+      "n": 5019,
+      "mean_d_prod": 0.031,
+      "median_d_prod": 0.018
+    },
+    {
+      "bin": "(10, 25]",
+      "n": 8074,
+      "mean_d_prod": -0.013,
+      "median_d_prod": -0.013
+    },
+    {
+      "bin": "(25, 33]",
+      "n": 1248,
+      "mean_d_prod": 0.025,
+      "median_d_prod": 0.021
+    },
+    {
+      "bin": "(33, 40]",
+      "n": 266,
+      "mean_d_prod": 0.111,
+      "median_d_prod": 0.091
+    },
+    {
+      "bin": "(40, 50]",
+      "n": 94,
+      "mean_d_prod": 0.095,
+      "median_d_prod": 0.068
+    },
+    {
+      "bin": "(50, 80]",
+      "n": 32,
+      "mean_d_prod": 0.08,
+      "median_d_prod": 0.061
+    }
+  ],
+  "events": {
+    "Michael GA 2018 | CORN": {
+      "n_counties": 47,
+      "spearman_anom_vs_dose": -0.022895467160037,
+      "mean_d_prod_dose_ge_40": 0.01112126203572368,
+      "mean_d_prod_dose_lt_25": -0.011088339536757643
+    },
+    "Michael GA 2018 | COTTON": {
+      "n_counties": 51,
+      "spearman_anom_vs_dose": -0.6491402714932127,
+      "mean_d_prod_dose_ge_40": 0.4232628610519651,
+      "mean_d_prod_dose_lt_25": 0.1580006580197769
+    },
+    "Michael GA 2018 | PEANUTS": {
+      "n_counties": 40,
+      "spearman_anom_vs_dose": -0.1855534709193246,
+      "mean_d_prod_dose_ge_40": 0.007859649705233965,
+      "mean_d_prod_dose_lt_25": -0.023606619039625545
+    },
+    "Michael GA 2018 | SOYBEANS": {
+      "n_counties": 13,
+      "spearman_anom_vs_dose": -0.5384615384615384,
+      "mean_d_prod_dose_ge_40": 0.21726245521542992,
+      "mean_d_prod_dose_lt_25": 0.015970145718156137
+    },
+    "Michael AL/FL 2018 | CORN": {
+      "n_counties": 158,
+      "spearman_anom_vs_dose": -0.3151355006439559,
+      "mean_d_prod_dose_ge_40": 0.0636203402044408,
+      "mean_d_prod_dose_lt_25": -0.001390252975075138
+    },
+    "Michael AL/FL 2018 | COTTON": {
+      "n_counties": 126,
+      "spearman_anom_vs_dose": -0.6800419947506562,
+      "mean_d_prod_dose_ge_40": 0.4426425964928997,
+      "mean_d_prod_dose_lt_25": 0.07415364906751823
+    },
+    "Michael AL/FL 2018 | PEANUTS": {
+      "n_counties": 77,
+      "spearman_anom_vs_dose": -0.0009201324990798674,
+      "mean_d_prod_dose_ge_40": -0.004486503030304925,
+      "mean_d_prod_dose_lt_25": 0.018908649537790652
+    },
+    "Michael AL/FL 2018 | SOYBEANS": {
+      "n_counties": 112,
+      "spearman_anom_vs_dose": -0.4746952085448531,
+      "mean_d_prod_dose_ge_40": 0.3017762206245646,
+      "mean_d_prod_dose_lt_25": 0.005278708487451996
+    },
+    "Helene GA 2024 | CORN": {
+      "n_counties": 32,
+      "spearman_anom_vs_dose": 0.3720674486803519,
+      "mean_d_prod_dose_ge_40": 0.035490961528481337,
+      "mean_d_prod_dose_lt_25": 0.44049427909538047
+    },
+    "Helene GA 2024 | COTTON": {
+      "n_counties": 48,
+      "spearman_anom_vs_dose": -0.32913590968302214,
+      "mean_d_prod_dose_ge_40": 0.233543013994051,
+      "mean_d_prod_dose_lt_25": null
+    },
+    "Helene GA 2024 | PEANUTS": {
+      "n_counties": 36,
+      "spearman_anom_vs_dose": -0.0913770913770914,
+      "mean_d_prod_dose_ge_40": 0.10738338389033292,
+      "mean_d_prod_dose_lt_25": 0.0014759022935577626
+    },
+    "Irma 2017 | CORN": {
+      "n_counties": 157,
+      "spearman_anom_vs_dose": -0.1585632463718214,
+      "mean_d_prod_dose_ge_40": null,
+      "mean_d_prod_dose_lt_25": -0.11811545865138286
+    },
+    "Irma 2017 | COTTON": {
+      "n_counties": 122,
+      "spearman_anom_vs_dose": -0.4064721218950436,
+      "mean_d_prod_dose_ge_40": null,
+      "mean_d_prod_dose_lt_25": -0.013818799163046956
+    },
+    "Irma 2017 | PEANUTS": {
+      "n_counties": 85,
+      "spearman_anom_vs_dose": -0.2348250928278288,
+      "mean_d_prod_dose_ge_40": null,
+      "mean_d_prod_dose_lt_25": -0.05932472355646677
+    },
+    "Irma 2017 | SOYBEANS": {
+      "n_counties": 141,
+      "spearman_anom_vs_dose": -0.040900942361518894,
+      "mean_d_prod_dose_ge_40": null,
+      "mean_d_prod_dose_lt_25": -0.1062156994623916
+    },
+    "Florence NC 2018 | CORN": {
+      "n_counties": 62,
+      "spearman_anom_vs_dose": -0.23728941603082268,
+      "mean_d_prod_dose_ge_40": 0.12971615910828715,
+      "mean_d_prod_dose_lt_25": 0.10830895650824549
+    },
+    "Florence NC 2018 | COTTON": {
+      "n_counties": 26,
+      "spearman_anom_vs_dose": -0.33196581196581193,
+      "mean_d_prod_dose_ge_40": null,
+      "mean_d_prod_dose_lt_25": 0.15942026495538808
+    },
+    "Florence NC 2018 | PEANUTS": {
+      "n_counties": 9,
+      "spearman_anom_vs_dose": -0.7999999999999999,
+      "mean_d_prod_dose_ge_40": null,
+      "mean_d_prod_dose_lt_25": null
+    },
+    "Florence NC 2018 | SOYBEANS": {
+      "n_counties": 58,
+      "spearman_anom_vs_dose": -0.5777169399243286,
+      "mean_d_prod_dose_ge_40": 0.4888888888888888,
+      "mean_d_prod_dose_lt_25": 0.016865834442220826
+    },
+    "Matthew NC 2016 | CORN": {
+      "n_counties": 63,
+      "spearman_anom_vs_dose": 0.09130184331797236,
+      "mean_d_prod_dose_ge_40": null,
+      "mean_d_prod_dose_lt_25": -0.06492342655339478
+    },
+    "Matthew NC 2016 | COTTON": {
+      "n_counties": 22,
+      "spearman_anom_vs_dose": -0.18012422360248448,
+      "mean_d_prod_dose_ge_40": null,
+      "mean_d_prod_dose_lt_25": 0.2684900042709548
+    },
+    "Matthew NC 2016 | PEANUTS": {
+      "n_counties": 11,
+      "spearman_anom_vs_dose": -0.45454545454545453,
+      "mean_d_prod_dose_ge_40": null,
+      "mean_d_prod_dose_lt_25": 0.11827203617906529
+    },
+    "Matthew NC 2016 | SOYBEANS": {
+      "n_counties": 60,
+      "spearman_anom_vs_dose": 0.25151780382816047,
+      "mean_d_prod_dose_ge_40": null,
+      "mean_d_prod_dose_lt_25": 0.09203871311718241
+    },
+    "Idalia 2023 | CORN": {
+      "n_counties": 165,
+      "spearman_anom_vs_dose": -0.04442182395430155,
+      "mean_d_prod_dose_ge_40": null,
+      "mean_d_prod_dose_lt_25": -0.08716457870691133
+    },
+    "Idalia 2023 | COTTON": {
+      "n_counties": 116,
+      "spearman_anom_vs_dose": -0.09197537934782252,
+      "mean_d_prod_dose_ge_40": 0.022809532321212467,
+      "mean_d_prod_dose_lt_25": 0.0006129159477714746
+    },
+    "Idalia 2023 | PEANUTS": {
+      "n_counties": 75,
+      "spearman_anom_vs_dose": 0.5301431052815547,
+      "mean_d_prod_dose_ge_40": -0.026763381690846355,
+      "mean_d_prod_dose_lt_25": 0.09392690850952862
+    },
+    "Idalia 2023 | SOYBEANS": {
+      "n_counties": 123,
+      "spearman_anom_vs_dose": -0.06177729217872177,
+      "mean_d_prod_dose_ge_40": null,
+      "mean_d_prod_dose_lt_25": -0.01147450050985017
+    }
+  },
+  "cross_source": {
+    "county_crop_years_both": 10898,
+    "exposed_dose_ge_33": 383,
+    "exposed_with_positive_rma": 340,
+    "spearman_d_rma_vs_d_prod_exposed": 0.39338555697933947,
+    "spearman_positive": 0.34965830278846677,
+    "median_ratio_d_rma_over_d_prod_positive(d_prod>0.05)": 1.7946372873237562,
+    "by_crop": {
+      "CORN": {
+        "n": 113,
+        "spearman": 0.1479608651421692
+      },
+      "COTTON": {
+        "n": 116,
+        "spearman": 0.5534954349893227
+      },
+      "PEANUTS": {
+        "n": 82,
+        "spearman": 0.3413107552936963
+      },
+      "SOYBEANS": {
+        "n": 72,
+        "spearman": 0.4928211512838111
+      }
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+ "deployed": {
+  "auc_all_county_days": 0.9813,
+  "auc_days_with_a_storm_field_in_florida": 0.908,
+  "county_days_by_tier": {
+   "baseline": 511411,
+   "elevated": 1445,
+   "likely": 662,
+   "severe": 439
+  },
+  "county_days_elevated_or_above": 2546,
+  "share_with_recorded_cyclone_by_tier": {
+   "baseline": 0.001,
+   "elevated": 0.342,
+   "likely": 0.476,
+   "severe": 0.54
+  },
+  "recorded_cyclone_county_days_at_elevated_or_above": 1046,
+  "recorded_cyclone_county_days": 1760,
+  "county_days_with_another_tier_than_deployed": 0,
+  "county_months_H_ge_1_2_4": [
+   1177,
+   530,
+   228
+  ],
+  "county_month_max_same_tier_as_deployed_where_either_ge_1": 1.0,
+  "lee_irma_2017-09-09..12": {
+   "wind_ms": [
+    13.9,
+    47.3,
+    47.3,
+    47.3
+   ],
+   "rain_z": [
+    -1.91,
+    2.39,
+    -2.27,
+    -4.3
+   ],
+   "H": [
+    0.24,
+    13.66,
+    4.88,
+    3.12
+   ]
+  }
+ },
+ "perday_own_rain": {
+  "auc_all_county_days": 0.9753,
+  "auc_days_with_a_storm_field_in_florida": 0.9227,
+  "county_days_by_tier": {
+   "baseline": 512303,
+   "elevated": 949,
+   "likely": 441,
+   "severe": 264
+  },
+  "county_days_elevated_or_above": 1654,
+  "share_with_recorded_cyclone_by_tier": {
+   "baseline": 0.002,
+   "elevated": 0.487,
+   "likely": 0.644,
+   "severe": 0.663
+  },
+  "recorded_cyclone_county_days_at_elevated_or_above": 921,
+  "recorded_cyclone_county_days": 1760,
+  "county_days_with_another_tier_than_deployed": 1331,
+  "county_months_H_ge_1_2_4": [
+   1163,
+   532,
+   224
+  ],
+  "county_month_max_same_tier_as_deployed_where_either_ge_1": 0.8964,
+  "lee_irma_2017-09-09..12": {
+   "wind_ms": [
+    17.0,
+    47.3,
+    40.5,
+    6.4
+   ],
+   "rain_z": [
+    -1.91,
+    2.39,
+    -2.27,
+    -4.3
+   ],
+   "H": [
+    0.44,
+    13.66,
+    3.44,
+    0.0
+   ]
+  }
+ },
+ "perday_passage_rain": {
+  "auc_all_county_days": 0.9787,
+  "auc_days_with_a_storm_field_in_florida": 0.9232,
+  "county_days_by_tier": {
+   "baseline": 511848,
+   "elevated": 1254,
+   "likely": 553,
+   "severe": 302
+  },
+  "county_days_elevated_or_above": 2109,
+  "share_with_recorded_cyclone_by_tier": {
+   "baseline": 0.001,
+   "elevated": 0.396,
+   "likely": 0.604,
+   "severe": 0.649
+  },
+  "recorded_cyclone_county_days_at_elevated_or_above": 1026,
+  "recorded_cyclone_county_days": 1760,
+  "county_days_with_another_tier_than_deployed": 1503,
+  "county_months_H_ge_1_2_4": [
+   1208,
+   551,
+   236
+  ],
+  "county_month_max_same_tier_as_deployed_where_either_ge_1": 0.9375,
+  "lee_irma_2017-09-09..12": {
+   "wind_ms": [
+    17.0,
+    47.3,
+    40.5,
+    6.4
+   ],
+   "rain_z": [
+    2.39,
+    2.39,
+    2.39,
+    -4.3
+   ],
+   "H": [
+    1.13,
+    13.66,
+    9.62,
+    0.0
+   ]
+  }
+ },
+ "perday_day_before_rain": {
+  "auc_all_county_days": 0.9775,
+  "auc_days_with_a_storm_field_in_florida": 0.9191,
+  "county_days_by_tier": {
+   "baseline": 511997,
+   "elevated": 1168,
+   "likely": 500,
+   "severe": 292
+  },
+  "county_days_elevated_or_above": 1960,
+  "share_with_recorded_cyclone_by_tier": {
+   "baseline": 0.002,
+   "elevated": 0.407,
+   "likely": 0.596,
+   "severe": 0.658
+  },
+  "recorded_cyclone_county_days_at_elevated_or_above": 965,
+  "recorded_cyclone_county_days": 1760,
+  "county_days_with_another_tier_than_deployed": 1501,
+  "county_months_H_ge_1_2_4": [
+   1201,
+   542,
+   236
+  ],
+  "county_month_max_same_tier_as_deployed_where_either_ge_1": 0.926,
+  "lee_irma_2017-09-09..12": {
+   "wind_ms": [
+    17.0,
+    47.3,
+    40.5,
+    6.4
+   ],
+   "rain_z": [
+    -0.76,
+    2.39,
+    2.39,
+    -4.3
+   ],
+   "H": [
+    0.56,
+    13.66,
+    9.62,
+    0.0
+   ]
+  }
+ }
+}

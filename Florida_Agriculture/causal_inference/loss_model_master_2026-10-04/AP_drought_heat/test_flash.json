@@ -1,0 +1,77 @@
+{
+ "base": {
+  "spearman_exposed": 0.545,
+  "ratio": 1.014,
+  "peanut": 0.335,
+  "cotton": 0.297,
+  "grain_oilseed": 0.249,
+  "year2023_spearman": 0.639,
+  "year2023_ratio": 0.38
+ },
+ "mult_z_F30": {
+  "coef": 0.242,
+  "perm_p95": 0.082,
+  "p": 0.0,
+  "loyo": {
+   "spearman_exposed": 0.577,
+   "ratio": 1.019,
+   "peanut": 0.485,
+   "cotton": 0.411,
+   "grain_oilseed": 0.328,
+   "year2023_spearman": 0.696,
+   "year2023_ratio": 0.43
+  }
+ },
+ "mult_z_F60": {
+  "coef": 0.25,
+  "perm_p95": 0.092,
+  "p": 0.0,
+  "loyo": {
+   "spearman_exposed": 0.56,
+   "ratio": 1.016,
+   "peanut": 0.417,
+   "cotton": 0.321,
+   "grain_oilseed": 0.277,
+   "year2023_spearman": 0.668,
+   "year2023_ratio": 0.45
+  }
+ },
+ "mult_z_H30": {
+  "coef": 0.198,
+  "perm_p95": 0.082,
+  "p": 0.0,
+  "loyo": {
+   "spearman_exposed": 0.571,
+   "ratio": 1.07,
+   "peanut": 0.466,
+   "cotton": 0.407,
+   "grain_oilseed": 0.309,
+   "year2023_spearman": 0.669,
+   "year2023_ratio": 0.47
+  }
+ },
+ "add_F30": {
+  "c": 0.625,
+  "loyo_exposed_union": {
+   "spearman_exposed": 0.578,
+   "ratio": 1.012,
+   "peanut": 0.49,
+   "cotton": 0.442,
+   "grain_oilseed": 0.355,
+   "year2023_spearman": 0.652,
+   "year2023_ratio": 0.42
+  }
+ },
+ "add_F60": {
+  "c": 0.694,
+  "loyo_exposed_union": {
+   "spearman_exposed": 0.554,
+   "ratio": 1.007,
+   "peanut": 0.404,
+   "cotton": 0.338,
+   "grain_oilseed": 0.283,
+   "year2023_spearman": 0.632,
+   "year2023_ratio": 0.44
+  }
+ }
+}

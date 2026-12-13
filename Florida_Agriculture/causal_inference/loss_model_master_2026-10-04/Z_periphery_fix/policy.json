@@ -1,0 +1,9 @@
+{"written": "2026-10-06 before any fit", "base": "U1+H1 (censored_rma_v6), LOYO 2004-2024, 21 folds, lam 0.1",
+ "candidates": {
+  "P1_group_tau": "per-crop-group hazard thresholds: tau[g,k] = p50 + (p95-p50)*sigmoid(a_k + b[g,k]), ridge lam on b; no new data",
+  "P2_duration": "H1 + h18_p90: county p90 over 1 km cells of hours with parametric sustained wind >= 18 m/s, max over storms in month; from the same HURDAT2 hourly field as the dose",
+  "P3_rain_spatial": "H1 + r50_max (county mean of daily rain restricted to cells >= 50 mm, month max) + r_bmax (max daily rain over ~25 km blocks holding >= 5% of county area, month max); from the cached reviewed AORC daily grids"},
+ "scales": "new features: tau search range [p50, p95] of the 2004-2024 county-month distribution, scale = p99 - p50 with the existing degenerate guard",
+ "nulls": "P2, P3: two within-county permutation seeds of the new feature(s); P1 has no new data, judged on LOYO only",
+ "acceptance": "all of: (1) 20-25 m/s band ratio moves toward 1 from 0.774 by more than the spread of the permutation runs (0.765-0.776); (2) Irma ratio rises; (3) pooled ratio, non-storm-month ratio, years_beat_zero and storm Spearman not worse than H1 beyond permutation spread; (4) P2/P3 only: fitted theta of the new feature > 0 in at least one group",
+ "if_none_pass": "record as data limitation; map stays censored_rma_v6"}

@@ -1,0 +1,6 @@
+{"frozen_utc":"2026-10-10",
+ "goal":"Define the weather-only hazard core H with a physically interpretable form, choosing among candidate forms by crop-free external labels, not by RMA fit alone.",
+ "candidates":{"H1_wind_only":"((w-w0)+/15)^rho", "H2_wind_x_rain":"((w-w0)+/15)^rho * exp(a r~)   [current v2 core]", "H3_wind_plus_rain":"((w-w0)+/15)^rho + c*((r-r0)+/50)*1[storm]", "H4_pressure":"((w-w0)+/15)^2 * exp(a r~)   [rho fixed at 2 = dynamic pressure]", "H5_ts_threshold":"((w-18)+/15)^rho * exp(a r~)   [w0 fixed at tropical-storm force]", "H6_cubic_power":"((w-w0)+/15)^3 * exp(a r~)   [rho fixed at 3 = wind power]"},
+ "fit":"each candidate's parameters are fitted jointly with theta_g, gamma on the FL county x group x month RMA panel (LOYO 2004-2024), because scale can only come from a loss label; H itself is then evaluated crop-free.",
+ "selection":"primary: StormEvents tropical-cyclone county-day AUC (crop-free) and UF/IFAS cross-event county concordance using H alone; secondary: RMA LOYO storm Spearman and 25-33 m/s bin calibration; NASS citrus via S_citrus. Prefer the simplest physically fixed form whose external metrics are within 0.01 of the best.",
+ "interaction_check":"a (rain multiplier) and c (additive rain) permutation nulls (shuffle rain within county, refit, 100)."}

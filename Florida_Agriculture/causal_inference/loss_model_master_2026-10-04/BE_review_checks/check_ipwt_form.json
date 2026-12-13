@@ -1,0 +1,15 @@
+{
+ "four_factors_equal_weights_as_in_manuscript": {
+  "n": 1837,
+  "storm_spearman": 0.351
+ },
+ "wind_and_rain_ipwt_form": {
+  "n": 1837,
+  "storm_spearman": 0.398
+ },
+ "wind_factor_alone": {
+  "n": 1837,
+  "storm_spearman": 0.32
+ },
+ "adopted_model_left_out_years": 0.397
+}

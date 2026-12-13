@@ -1,0 +1,274 @@
+{
+ "params": {
+  "c": 0.797440587516245,
+  "heat": 0.11667643667833213,
+  "heat_mu_sd": [
+   1.4553832390399561,
+   1.0375212776038283
+  ],
+  "tier_bounds": [
+   1.335244963401088,
+   1.7746930661500937,
+   2.779917681593446
+  ],
+  "multiplier_at_floor": 0.849
+ },
+ "heat_z": {
+  "10": {
+   "county_days": 46297,
+   "undefined_share": 0.0,
+   "max": 6.8,
+   "share_above_5": 0.0013,
+   "share_above_10": 0.0
+  },
+  "11": {
+   "county_days": 44220,
+   "undefined_share": 0.0,
+   "max": 20.4,
+   "share_above_5": 0.00984,
+   "share_above_10": 0.00066
+  },
+  "12": {
+   "county_days": 45694,
+   "undefined_share": 0.224,
+   "max": 33.2,
+   "share_above_5": 0.01184,
+   "share_above_10": 0.00133
+  },
+  "1": {
+   "county_days": 47771,
+   "undefined_share": 0.791,
+   "max": 216.9,
+   "share_above_5": 0.00615,
+   "share_above_10": 0.00082
+  },
+  "2": {
+   "county_days": 43550,
+   "undefined_share": 0.418,
+   "max": 14.7,
+   "share_above_5": 0.0068,
+   "share_above_10": 0.00014
+  },
+  "3": {
+   "county_days": 47771,
+   "undefined_share": 0.06,
+   "max": 137.6,
+   "share_above_5": 0.01591,
+   "share_above_10": 0.00404
+  },
+  "6": {
+   "county_days": 46230,
+   "undefined_share": 0.0,
+   "max": 4.8,
+   "share_above_5": 0.0,
+   "share_above_10": 0.0
+  },
+  "7": {
+   "county_days": 47771,
+   "undefined_share": 0.0,
+   "max": 5.1,
+   "share_above_5": 4e-05,
+   "share_above_10": 0.0
+  },
+  "8": {
+   "county_days": 47771,
+   "undefined_share": 0.0,
+   "max": 4.2,
+   "share_above_5": 0.0,
+   "share_above_10": 0.0
+  },
+  "9": {
+   "county_days": 46230,
+   "undefined_share": 0.0,
+   "max": 5.4,
+   "share_above_5": 0.00048,
+   "share_above_10": 0.0
+  }
+ },
+ "winter_A_artefacts": {
+  "county_days_dec_mar": 184786,
+  "Dz_above_6": 1125,
+  "Dz_above_100": 280,
+  "max": 50110547999.422295,
+  "largest_deployed_summer_value": 4.94,
+  "share_where_heat_changes_the_value_by_over_5pct": 0.1298
+ },
+ "usdm_weeks": {
+  "oct-dec": {
+   "county_weeks": 19363,
+   "severe_drought_weeks": 1217,
+   "Dz_A": {
+    "auc_d2": 0.82,
+    "spearman_dsci": 0.602
+   },
+   "Dz_A0": {
+    "auc_d2": 0.828,
+    "spearman_dsci": 0.612
+   },
+   "Dz_C": {
+    "auc_d2": 0.859,
+    "spearman_dsci": 0.58
+   },
+   "s120": {
+    "auc_d2": 0.882,
+    "spearman_dsci": 0.632
+   }
+  },
+  "jan-mar": {
+   "county_weeks": 19028,
+   "severe_drought_weeks": 2165,
+   "Dz_A": {
+    "auc_d2": 0.88,
+    "spearman_dsci": 0.602
+   },
+   "Dz_A0": {
+    "auc_d2": 0.9,
+    "spearman_dsci": 0.637
+   },
+   "Dz_C": {
+    "auc_d2": 0.882,
+    "spearman_dsci": 0.499
+   },
+   "s120": {
+    "auc_d2": 0.843,
+    "spearman_dsci": 0.671
+   }
+  },
+  "oct-mar": {
+   "county_weeks": 38391,
+   "severe_drought_weeks": 3382,
+   "Dz_A": {
+    "auc_d2": 0.842,
+    "spearman_dsci": 0.571
+   },
+   "Dz_A0": {
+    "auc_d2": 0.856,
+    "spearman_dsci": 0.594
+   },
+   "Dz_C": {
+    "auc_d2": 0.868,
+    "spearman_dsci": 0.544
+   },
+   "s120": {
+    "auc_d2": 0.858,
+    "spearman_dsci": 0.651
+   }
+  }
+ },
+ "usdm_half_year": {
+  "county_half_years": 1474,
+  "share_half_years_with_severe_drought_in_a_quarter_of_weeks": 0.13,
+  "Dz_A": {
+   "auc": 0.802,
+   "spearman_dsci": 0.604
+  },
+  "Dz_A0": {
+   "auc": 0.858,
+   "spearman_dsci": 0.719
+  },
+  "Dz_C": {
+   "auc": 0.912,
+   "spearman_dsci": 0.802
+  },
+  "april_september_deployed": {
+   "county_half_years": 1474,
+   "share_with_severe_drought_in_a_quarter_of_weeks": 0.135,
+   "auc": 0.765,
+   "spearman_dsci": 0.51
+  }
+ },
+ "unrounded": {
+  "auc_half_year_april_september": 0.7646507045029067,
+  "auc_half_year_october_march": 0.8583082027153309,
+  "auc_weeks": {
+   "oct-dec": 0.828408007324141,
+   "jan-mar": 0.8998407900429477,
+   "oct-mar": 0.8561720396676236
+  }
+ },
+ "tier_shares_end": {
+  "order": [
+   "baseline",
+   "elevated",
+   "likely",
+   "severe"
+  ],
+  "summer_30_sep_deployed": [
+   0.404,
+   0.286,
+   0.223,
+   0.087
+  ],
+  "winter_31_mar_A": [
+   0.487,
+   0.267,
+   0.138,
+   0.108
+  ],
+  "winter_31_mar_A0": [
+   0.591,
+   0.299,
+   0.111,
+   0.0
+  ],
+  "winter_31_mar_C": [
+   0.984,
+   0.016,
+   0.0,
+   0.0
+  ]
+ },
+ "tier_shares_all_days": {
+  "summer_deployed": [
+   0.703,
+   0.15,
+   0.113,
+   0.035
+  ],
+  "winter_A": [
+   0.772,
+   0.131,
+   0.071,
+   0.026
+  ],
+  "winter_A0": [
+   0.808,
+   0.134,
+   0.058,
+   0.0
+  ],
+  "winter_C": [
+   0.964,
+   0.033,
+   0.003,
+   0.0
+  ]
+ },
+ "end_quantiles_p50_p75_p90_max": {
+  "summer": [
+   1.46,
+   1.95,
+   2.64,
+   4.76
+  ],
+  "A": [
+   1.35,
+   1.76,
+   2.97,
+   50110547999.42
+  ],
+  "A0": [
+   1.22,
+   1.55,
+   1.8,
+   2.51
+  ],
+  "C": [
+   0.36,
+   0.64,
+   0.89,
+   1.66
+  ]
+ },
+ "same_tier_A_vs_A0_share_of_winter_days": 0.9419
+}

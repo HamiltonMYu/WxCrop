@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Agreement in the common coverage area</title><style>body{font:16px/1.8 system-ui;max-width:1100px;margin:30px auto;padding:0 18px;color:#193448;background:#f4f7fa}table{border-collapse:collapse;background:white;width:100%;font-size:14px}th,td{border-bottom:1px solid #d7e0e8;padding:10px;text-align:left}pre{white-space:pre-wrap;font:15px/1.8 system-ui}.note{padding:16px;background:#fff0ce}section{overflow:auto}</style><h1>How consistent are the three sources when only the common coverage area is considered?</h1><p class="note">The earlier “under 10%” is the screening retention share relative to the statewide FSAID area, not the agreement rate of the compared area. This page excludes uncovered areas and aligns the actual spatial extent.</p><p>FSAID is the 2023 version throughout. 2023 is the same-year comparison and 2024 is the cross-year comparison used by the current map. All shares are weighted by common valid area.</p><section><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Annual CDL/CSB year</th>
+      <th>Comparable parcels with common valid area</th>
+      <th>CDL/CSB fine-class agreement</th>
+      <th>Three-source class compatibility</th>
+      <th>Three-source fine-class agreement</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2023</td>
+      <td>49134</td>
+      <td>85.1%</td>
+      <td>63.4%</td>
+      <td>62.9%</td>
+    </tr>
+    <tr>
+      <td>2024</td>
+      <td>49134</td>
+      <td>79.5%</td>
+      <td>44.1%</td>
+      <td>43.2%</td>
+    </tr>
+  </tbody>
+</table></section><pre>Three-source agreement within the common coverage area: correcting the earlier statistical basis
+
+The earlier 6.4% (2024 map basis) is “the area passing screens such as 80% full-parcel coverage/compatibility ÷ the total area of the selected FSAID”. It is not the agreement rate of the compared part and should not be used to answer “are the three sources consistent”.
+This recalculation uses one common spatial extent: FSAID parcel ∩ CSB boundary ∩ valid CDL pixels. Uncovered areas do not enter the denominator. Only parcels whose FSAID class can be mapped and whose label is not a fallow status are compared. Crops and fallow statuses that cannot be compared are recorded separately and are not counted as agreement or error.
+The area agreement rate is weighted by the common valid area accumulated over parcels. It is not a parcel pass rate or an accuracy. Results with geometry-flagged parcels kept or excluded are reported separately.
+Three-source class compatibility: both the CSB label and the CDL pixel class belong to the comparable code set of the FSAID label. For broad classes or mixed crops it is looser than requiring identical fine codes across the three sources. The fine-code agreement metric is kept separately.
+Time basis: the same FSAID 2023 boundaries/labels are compared with 2023 annual data (same-year comparison) and with 2024 annual data (comparison routed as in the current map). The latter does not mean FSAID was measured in 2024.
+
+year | FSAID base | common-area parcels | common hectares | CDL/CSB exact | three-source compatible | three-source exact
+2023 | 2023 | 49,134 | 785,071 | 85.1% | 63.4% | 62.9%
+2024 | 2023 | 49,134 | 785,071 | 79.5% | 44.1% | 43.2%
+
+By crop group (each denominator is the common valid area of that group and excludes other parcels):
+year | crop | parcels | three-source compatible | CDL/CSB exact
+2023 | Aquaculture | 80 | 0.1% | 63.3%
+2023 | Citrus | 5,579 | 93.1% | 94.0%
+2023 | Field Crops | 8,592 | 58.2% | 81.8%
+2023 | Fruit (Non-citrus) | 1,611 | 44.6% | 77.4%
+2023 | Grazing Land | 21,466 | 37.7% | 72.5%
+2023 | Greenhouse/Nursery | 16 | 0.0% | 52.0%
+2023 | Hay | 7,130 | 38.1% | 73.4%
+2023 | Potatoes | 461 | 50.6% | 82.1%
+2023 | Sod | 491 | 7.4% | 82.5%
+2023 | Sugarcane | 1,609 | 85.5% | 95.8%
+2023 | Vegetables (Fresh Market) | 2,099 | 6.9% | 76.9%
+2024 | Aquaculture | 80 | 3.1% | 48.5%
+2024 | Citrus | 5,579 | 59.2% | 74.1%
+2024 | Field Crops | 8,592 | 21.9% | 81.3%
+2024 | Fruit (Non-citrus) | 1,611 | 36.1% | 67.7%
+2024 | Grazing Land | 21,466 | 51.3% | 78.3%
+2024 | Greenhouse/Nursery | 16 | 21.0% | 89.3%
+2024 | Hay | 7,130 | 7.4% | 82.0%
+2024 | Potatoes | 461 | 30.2% | 75.2%
+2024 | Sod | 491 | 7.8% | 72.6%
+2024 | Sugarcane | 1,609 | 65.4% | 83.5%
+2024 | Vegetables (Fresh Market) | 2,099 | 6.8% | 74.7%
+
+This is source compatibility on a truly common spatial basis, not three independent validations: CSB labels come from CDL. Daily maturity, plant survival and economic value are still not verified.
+Computation: 204,459 exact spatial intersections, zero extraction failures, peak memory 1020 MiB. The original data were reused locally, with no new downloads and no paid API calls. 8 parcel×year groups were recomputed independently by pixel-by-pixel exhaustive intersection and passed.
+The original screening table remains valid as the coverage/model-inclusion retention record, but is no longer treated as an agreement rate. conditional_agreement.csv is a different parcel main-class statistic: it looks only at compared parcels, but the spatial coverage of the two sources may differ, so it must not be conflated with the intersection-area metric in this report.
+</pre></html>

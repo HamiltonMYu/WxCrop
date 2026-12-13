@@ -1,0 +1,15 @@
+# Secrets and per-machine settings
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Created while the app runs
+runtime/
+Florida_Agriculture/causal_inference/loss_model_master_2026-10-04/AO_freeze/prism_tmin/
+Florida_Agriculture/causal_inference/loss_model_master_2026-10-04/AP_drought_heat/gridmet/*.npz
+!Florida_Agriculture/causal_inference/loss_model_master_2026-10-04/AP_drought_heat/gridmet/*climatology*.npz
+
+# Private Python fetched by the start scripts when none is installed
+.uv/

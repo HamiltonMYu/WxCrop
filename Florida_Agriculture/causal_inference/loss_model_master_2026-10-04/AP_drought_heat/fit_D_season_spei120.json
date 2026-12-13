@@ -1,0 +1,529 @@
+{
+ "form": "spei120",
+ "rows": 2027,
+ "D_max": {
+  "spearman_exposed": 0.494,
+  "ratio": 1.012,
+  "peanut": 0.135,
+  "cotton": -0.012,
+  "grain_oilseed": 0.061,
+  "citrus": -0.316,
+  "vegetable": -0.095
+ },
+ "D_mean": {
+  "spearman_exposed": 0.524,
+  "ratio": 1.016,
+  "peanut": 0.219,
+  "cotton": 0.141,
+  "grain_oilseed": 0.2,
+  "citrus": -0.287,
+  "vegetable": -0.028
+ },
+ "D_phimean": {
+  "spearman_exposed": 0.544,
+  "ratio": 1.014,
+  "peanut": 0.322,
+  "cotton": 0.275,
+  "grain_oilseed": 0.249,
+  "citrus": -0.275,
+  "vegetable": -0.018
+ },
+ "D_phimean_z_heat": {
+  "coef": -0.006,
+  "perm_p95": 0.051,
+  "p": 0.89,
+  "expected": "+",
+  "sign_ok": false,
+  "loyo": {
+   "spearman_exposed": 0.536,
+   "ratio": 1.02,
+   "peanut": 0.273,
+   "cotton": 0.233,
+   "grain_oilseed": 0.215,
+   "citrus": -0.275,
+   "vegetable": -0.027
+  }
+ },
+ "D_phimean_z_vpd": {
+  "coef": -0.002,
+  "perm_p95": 0.073,
+  "p": 0.98,
+  "expected": "+",
+  "sign_ok": false,
+  "loyo": {
+   "spearman_exposed": 0.538,
+   "ratio": 1.021,
+   "peanut": 0.277,
+   "cotton": 0.242,
+   "grain_oilseed": 0.222,
+   "citrus": -0.277,
+   "vegetable": -0.02
+  }
+ },
+ "D_phimean_z_irr": {
+  "coef": -0.078,
+  "perm_p95": 0.183,
+  "p": 0.49,
+  "expected": "-",
+  "sign_ok": true,
+  "loyo": {
+   "spearman_exposed": 0.556,
+   "ratio": 1.014,
+   "peanut": 0.346,
+   "cotton": 0.312,
+   "grain_oilseed": 0.331,
+   "citrus": -0.276,
+   "vegetable": -0.026
+  }
+ },
+ "params": {
+  "structure": "C: dose = D_phimean + c*F30, heat multiplier",
+  "rho": 0.45728714493297207,
+  "flash_share_c": 0.797440587516245,
+  "heat_coef": 0.11667643667833213,
+  "theta": {
+   "citrus": 0.018708350139744274,
+   "cotton": 0.32624140401307017,
+   "grain_oilseed": 0.1971152691202781,
+   "other_fruit": 0.013909311405895892,
+   "peanut": 0.30863517538036644,
+   "sugarcane": 0.0033543953289584096,
+   "tobacco": 0.04716933696350873,
+   "vegetable": 0.02434243647522387
+  },
+  "H30_z_stats": [
+   1.1182454678930072,
+   1.0046918558686442
+  ]
+ },
+ "params_v3_pre_AU": {
+  "structure": "C: dose = D_phimean + c*F30, heat multiplier",
+  "rho": 0.45382149886692297,
+  "flash_share_c": 0.7462343527435193,
+  "heat_coef": 0.1160190583078637,
+  "theta": {
+   "citrus": 0.019175761019398285,
+   "cotton": 0.33583944046923814,
+   "grain_oilseed": 0.20234527873899533,
+   "other_fruit": 0.01424869330133812,
+   "peanut": 0.3177747186547963,
+   "sugarcane": 0.0034335983076395336,
+   "tobacco": 0.04831097919866274,
+   "vegetable": 0.025015512772612457
+  },
+  "H30_z_stats": [
+   1.1129389895955109,
+   1.0089657605443636
+  ]
+ },
+ "claim_layer_v3_pre_AU": {
+  "kappa_claim": {
+   "citrus": 1.714,
+   "cotton": 2.37,
+   "grain_oilseed": 3.908,
+   "other_fruit": 1.917,
+   "peanut": 4.478,
+   "sugarcane": 0.0,
+   "tobacco": 1.711,
+   "vegetable": 2.5
+  },
+  "baseline_claim_prob": {
+   "citrus": 0.0,
+   "cotton": 0.0,
+   "grain_oilseed": 0.0,
+   "other_fruit": 0.0,
+   "peanut": 0.0,
+   "sugarcane": 0.0,
+   "tobacco": 0.0,
+   "vegetable": 0.057
+  },
+  "loyo_brier": 0.1365,
+  "brier_climatology": 0.227
+ },
+ "claim_layer": {
+  "kappa_claim": {
+   "citrus": 1.715,
+   "cotton": 2.369,
+   "grain_oilseed": 3.913,
+   "other_fruit": 1.915,
+   "peanut": 4.478,
+   "sugarcane": 0.0,
+   "tobacco": 1.708,
+   "vegetable": 2.44
+  },
+  "baseline_claim_prob": {
+   "citrus": 0.0,
+   "cotton": 0.0,
+   "grain_oilseed": 0.0,
+   "other_fruit": 0.0,
+   "peanut": 0.0,
+   "sugarcane": 0.0,
+   "tobacco": 0.0,
+   "vegetable": 0.058
+  },
+  "loyo_brier": 0.1365,
+  "brier_climatology": 0.227
+ },
+ "v3_perm": {
+  "heat": {
+   "obs": 0.117,
+   "p95_abs": 0.064,
+   "p": 0.0
+  },
+  "flash_share": {
+   "obs": 0.797,
+   "null_p95": 0.185,
+   "p": 0.0
+  }
+ },
+ "gate": {
+  "index": "Dz = (SPEI120+ + c*SPEI30+) * exp(c2 z_heat30): weather-only slow+flash deficit with heat amplification (crop-free)",
+  "D": {
+   "usdm_D2_auc": 0.858,
+   "spearman_dsci": 0.652,
+   "rma_claim_auc_growing_months": 0.565,
+   "rma_claim_by_quintile": [
+    0.163,
+    0.13,
+    0.202,
+    0.204,
+    0.244
+   ],
+   "rma_big_claim_auc": 0.578
+  },
+  "Dz": {
+   "usdm_D2_auc": 0.84,
+   "spearman_dsci": 0.632,
+   "rma_claim_auc_growing_months": 0.6,
+   "rma_claim_by_quintile": [
+    0.102,
+    0.159,
+    0.218,
+    0.207,
+    0.257
+   ],
+   "rma_big_claim_auc": 0.626
+  },
+  "tiers_Dz": {
+   "elevated": 0.5,
+   "likely": 1.0,
+   "severe": 2.0
+  },
+  "z_stats_heat_daily": [
+   0.16603603554313645,
+   2.0547844947492644
+  ],
+  "rma_table": [
+   {
+    "bin": "(-1e-09, 0.5]",
+    "n": 1099,
+    "p_claim": 0.106,
+    "p_big": 0.023
+   },
+   {
+    "bin": "(0.5, 1.0]",
+    "n": 1276,
+    "p_claim": 0.173,
+    "p_big": 0.046
+   },
+   {
+    "bin": "(1.0, 1.5]",
+    "n": 905,
+    "p_claim": 0.217,
+    "p_big": 0.053
+   },
+   {
+    "bin": "(1.5, 2.0]",
+    "n": 634,
+    "p_claim": 0.205,
+    "p_big": 0.058
+   },
+   {
+    "bin": "(2.0, 3.0]",
+    "n": 797,
+    "p_claim": 0.215,
+    "p_big": 0.068
+   },
+   {
+    "bin": "(3.0, 100.0]",
+    "n": 353,
+    "p_claim": 0.343,
+    "p_big": 0.119
+   }
+  ],
+  "usdm_table": [
+   {
+    "bin": "(-1e-09, 0.5]",
+    "n": 39723,
+    "p_D2plus": 0.015
+   },
+   {
+    "bin": "(0.5, 1.0]",
+    "n": 15513,
+    "p_D2plus": 0.064
+   },
+   {
+    "bin": "(1.0, 1.5]",
+    "n": 10502,
+    "p_D2plus": 0.135
+   },
+   {
+    "bin": "(1.5, 2.0]",
+    "n": 7095,
+    "p_D2plus": 0.235
+   },
+   {
+    "bin": "(2.0, 3.0]",
+    "n": 5833,
+    "p_D2plus": 0.383
+   },
+   {
+    "bin": "(3.0, 100.0]",
+    "n": 924,
+    "p_D2plus": 0.624
+   }
+  ]
+ },
+ "v1_params": {
+  "Dcol": "D_phimean",
+  "rho": 0.155,
+  "theta": {
+   "citrus": 0.0305,
+   "cotton": 0.4802,
+   "grain_oilseed": 0.2973,
+   "other_fruit": 0.0198,
+   "peanut": 0.4713,
+   "sugarcane": 0.0053,
+   "tobacco": 0.0708,
+   "vegetable": 0.0315
+  }
+ },
+ "claim_layer_v1": {
+  "kappa_claim": {
+   "citrus": 1.728,
+   "cotton": 1.617,
+   "grain_oilseed": 2.291,
+   "other_fruit": 0.0,
+   "peanut": 2.092,
+   "sugarcane": 0.0,
+   "tobacco": 1.71,
+   "vegetable": 5.08
+  },
+  "baseline_claim_prob": {
+   "citrus": 0.0,
+   "cotton": 0.209,
+   "grain_oilseed": 0.295,
+   "other_fruit": 0.033,
+   "peanut": 0.497,
+   "sugarcane": 0.0,
+   "tobacco": 0.0,
+   "vegetable": 0.0
+  },
+  "loyo_brier": 0.1441,
+  "brier_climatology": 0.2264,
+  "calibration": [
+   {
+    "dec": "(-0.000999999707, 0.0417]",
+    "n": 325,
+    "pred": 0.025,
+    "obs": 0.055
+   },
+   {
+    "dec": "(0.0417, 0.0877]",
+    "n": 325,
+    "pred": 0.057,
+    "obs": 0.037
+   },
+   {
+    "dec": "(0.0877, 0.45]",
+    "n": 324,
+    "pred": 0.145,
+    "obs": 0.13
+   },
+   {
+    "dec": "(0.45, 0.573]",
+    "n": 325,
+    "pred": 0.531,
+    "obs": 0.48
+   },
+   {
+    "dec": "(0.573, 0.686]",
+    "n": 324,
+    "pred": 0.607,
+    "obs": 0.633
+   },
+   {
+    "dec": "(0.686, 0.802]",
+    "n": 325,
+    "pred": 0.756,
+    "obs": 0.745
+   }
+  ]
+ },
+ "v2_tests": {
+  "joint_z_F30": {
+   "coef": 0.156,
+   "perm_p95": 0.099,
+   "p": 0.0
+  },
+  "joint_z_H30": {
+   "coef": 0.121,
+   "perm_p95": 0.069,
+   "p": 0.0
+  },
+  "loyo_F30_only": {
+   "spearman_exposed": 0.577,
+   "ratio": 1.019,
+   "peanut": 0.485,
+   "cotton": 0.411,
+   "grain_oilseed": 0.328
+  },
+  "loyo_F30_H30": {
+   "spearman_exposed": 0.581,
+   "ratio": 1.065,
+   "peanut": 0.515,
+   "cotton": 0.441,
+   "grain_oilseed": 0.34
+  }
+ },
+ "gate_season": {
+  "Dz_season": {
+   "usdm_season_auc_D2_quarter_of_weeks": 0.763,
+   "spearman_dsci_season": 0.528,
+   "rma_fieldcrop_season_claim_auc": 0.64,
+   "rma_big_claim_auc": 0.712,
+   "n_usdm": 1541,
+   "n_rma": 425,
+   "rma_claim_by_quintile": [
+    0.671,
+    0.612,
+    0.812,
+    0.776,
+    0.894
+   ]
+  },
+  "slow_only": {
+   "usdm_season_auc_D2_quarter_of_weeks": 0.867,
+   "spearman_dsci_season": 0.783,
+   "rma_fieldcrop_season_claim_auc": 0.585,
+   "rma_big_claim_auc": 0.612,
+   "n_usdm": 1541,
+   "n_rma": 425,
+   "rma_claim_by_quintile": [
+    0.671,
+    0.765,
+    0.694,
+    0.765,
+    0.871
+   ]
+  },
+  "tiers_Dz_season": {
+   "elevated": 1.335244963401088,
+   "likely": 1.7746930661500937,
+   "severe": 2.779917681593446
+  },
+  "heat_z_stats_season": [
+   1.4553832390399561,
+   1.0375212776038283
+  ],
+  "table": [
+   {
+    "bin": "(-1e-09, 0.25]",
+    "n": 3,
+    "p_claim": 0.0,
+    "p_big": 0.0,
+    "n_usdm": 4,
+    "p_usdm_drought": 0.0,
+    "dsci": 12.25
+   },
+   {
+    "bin": "(0.25, 0.5]",
+    "n": 6,
+    "p_claim": 0.333,
+    "p_big": 0.333,
+    "n_usdm": 14,
+    "p_usdm_drought": 0.0,
+    "dsci": 10.14
+   },
+   {
+    "bin": "(0.5, 0.75]",
+    "n": 35,
+    "p_claim": 0.771,
+    "p_big": 0.343,
+    "n_usdm": 71,
+    "p_usdm_drought": 0.0,
+    "dsci": 12.98
+   },
+   {
+    "bin": "(0.75, 1.0]",
+    "n": 64,
+    "p_claim": 0.641,
+    "p_big": 0.188,
+    "n_usdm": 188,
+    "p_usdm_drought": 0.02,
+    "dsci": 26.04
+   },
+   {
+    "bin": "(1.0, 1.5]",
+    "n": 148,
+    "p_claim": 0.73,
+    "p_big": 0.318,
+    "n_usdm": 528,
+    "p_usdm_drought": 0.13,
+    "dsci": 45.47
+   },
+   {
+    "bin": "(1.5, 100.0]",
+    "n": 169,
+    "p_claim": 0.84,
+    "p_big": 0.609,
+    "n_usdm": 736,
+    "p_usdm_drought": 0.26,
+    "dsci": 104.81
+   }
+  ],
+  "quantile_table": [
+   {
+    "bin": "(-1e-09, 0.99]",
+    "n": 107,
+    "p_claim": 0.654,
+    "p_big": 0.243,
+    "mean_loss_cost": 0.002,
+    "p_usdm_quarter_weeks_D2": 0.01
+   },
+   {
+    "bin": "(0.99, 1.335]",
+    "n": 106,
+    "p_claim": 0.679,
+    "p_big": 0.236,
+    "mean_loss_cost": 0.002,
+    "p_usdm_quarter_weeks_D2": 0.12
+   },
+   {
+    "bin": "(1.335, 1.775]",
+    "n": 106,
+    "p_claim": 0.811,
+    "p_big": 0.481,
+    "mean_loss_cost": 0.005,
+    "p_usdm_quarter_weeks_D2": 0.13
+   },
+   {
+    "bin": "(1.775, 2.78]",
+    "n": 63,
+    "p_claim": 0.841,
+    "p_big": 0.667,
+    "mean_loss_cost": 0.008,
+    "p_usdm_quarter_weeks_D2": 0.21
+   },
+   {
+    "bin": "(2.78, 100.0]",
+    "n": 43,
+    "p_claim": 0.907,
+    "p_big": 0.744,
+    "mean_loss_cost": 0.009,
+    "p_usdm_quarter_weeks_D2": 0.64
+   }
+  ]
+ },
+ "v4_retracted": "non-irrigated share modifier: global optimum coefficient \u22120.08 (wrong sign, all LOYO folds negative); the +0.28 from test_practice_modifier.py was an optimizer local solution. Not adopted; v3 restored."
+}

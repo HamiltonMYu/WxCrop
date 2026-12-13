@@ -1,0 +1,72 @@
+{
+  "tau": {
+    "w_max": 21.5662,
+    "r_max": 27.0136,
+    "h_max": 6.5574,
+    "d_hours": 7.1625
+  },
+  "scale": {
+    "w_max": 16.311,
+    "r_max": 115.2818,
+    "h_max": 17.3408,
+    "d_hours": 78.6102
+  },
+  "theta_global": {
+    "w_max": 0.1933,
+    "r_max": 0.1114,
+    "h_max": 0.027,
+    "d_hours": 0.0
+  },
+  "theta_by_group": {
+    "citrus": {
+      "w_max": 0.7879,
+      "r_max": 0.0068,
+      "h_max": 0.1161,
+      "d_hours": 0.0
+    },
+    "sugarcane": {
+      "w_max": 0.1226,
+      "r_max": 0.083,
+      "h_max": 0.0258,
+      "d_hours": 0.0
+    },
+    "peanut": {
+      "w_max": 0.1746,
+      "r_max": 0.1871,
+      "h_max": 0.0333,
+      "d_hours": 0.0
+    },
+    "cotton": {
+      "w_max": 0.3516,
+      "r_max": 0.1913,
+      "h_max": 0.0274,
+      "d_hours": 0.0
+    },
+    "grain_oilseed": {
+      "w_max": 0.1382,
+      "r_max": 0.1628,
+      "h_max": 0.0192,
+      "d_hours": 0.0
+    },
+    "tobacco": {
+      "w_max": 0.0921,
+      "r_max": 0.289,
+      "h_max": 0.0216,
+      "d_hours": 0.0
+    },
+    "vegetable": {
+      "w_max": 0.1807,
+      "r_max": 0.3556,
+      "h_max": 0.0084,
+      "d_hours": 0.0
+    },
+    "other_fruit": {
+      "w_max": 0.1431,
+      "r_max": 0.0699,
+      "h_max": 0.03,
+      "d_hours": 0.0
+    }
+  },
+  "sigma": 0.1664,
+  "final_penalized_nll": 7901.031404389456
+}

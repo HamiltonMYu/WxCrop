@@ -1,0 +1,7 @@
+{"frozen_utc":"2026-10-11",
+ "modifiers":{"TCC":"ERA5 total cloud cover, mean over the night window (12Z..11Z) at the coldest cell; clear sky = radiative freeze; expected sign on loss: NEGATIVE (cloudy nights are milder for the same Tmin? no — Tmin already conditions; given Tmin, clear = radiative with strong surface inversion so crop-level colder than 2 m: expected NEGATIVE coefficient on TCC)",
+   "W10N":"ERA5 10 m wind speed mean over the night at coldest cell; expected POSITIVE (advective type) — note v4 daily-max gust came out negative; this re-tests with night-mean wind",
+   "WARM14":"ERA5 2 m temperature mean over the 14 days before the night, county ag-weighted, as anomaly vs county winter climatology; expected POSITIVE (active growth, de-hardened)",
+   "CHILL30":"hours with T<=7 C in the 30 days before the night, county ag-weighted; expected NEGATIVE (cold acclimation)",
+   "SOIL":"ERA5 swvl1 (0-7 cm volumetric soil water) at the coldest hour, county ag-weighted, anomaly vs county winter climatology; expected NEGATIVE (wet soil releases heat); test stratified by freeze type: effect expected in radiative (TCC<0.3, W10N<2.5 m/s) nights only; also the rain-driven water-table proxy (AE) as alternative"},
+ "test":"S = 1-exp(-theta phi^gamma F^2 exp(sum c z)); each modifier alone with within-county permutation (100), winter panel LOYO; stratified SOIL test; joint model of survivors. Adopt per policy_v4 rule (beyond permutation, pre-registered sign, exposed-row LOYO Spearman not falling)."}

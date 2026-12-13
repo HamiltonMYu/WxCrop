@@ -1,0 +1,225 @@
+{
+ "links": {
+  "exp": "1-exp(-x)",
+  "hyperbolic": "x/(1+x)",
+  "logistic": "tanh(x/2)"
+ },
+ "hurricane": {
+  "rows": 24053,
+  "exposed": 1837,
+  "by_link": {
+   "exp": {
+    "loyo": {
+     "storm_spearman": 0.397,
+     "ratio": 1.018,
+     "bins": {
+      "[18, 25)": 0.99,
+      "[25, 33)": 1.24,
+      "[33, 42)": 0.82,
+      "[42, 100)": 1.03
+     }
+    },
+    "theta": {
+     "citrus": 0.0638,
+     "cotton": 0.1158,
+     "grain_oilseed": 0.012,
+     "other_fruit": 0.0218,
+     "peanut": 0.0506,
+     "sugarcane": 0.001,
+     "tobacco": 0.0852,
+     "vegetable": 0.0659
+    },
+    "gamma": 0.453
+   },
+   "hyperbolic": {
+    "loyo": {
+     "storm_spearman": 0.396,
+     "ratio": 1.013,
+     "bins": {
+      "[18, 25)": 0.94,
+      "[25, 33)": 1.33,
+      "[33, 42)": 0.85,
+      "[42, 100)": 1.0
+     }
+    },
+    "theta": {
+     "citrus": 0.1023,
+     "cotton": 0.2349,
+     "grain_oilseed": 0.0143,
+     "other_fruit": 0.0289,
+     "peanut": 0.0845,
+     "sugarcane": 0.0011,
+     "tobacco": 0.1413,
+     "vegetable": 0.1052
+    },
+    "gamma": 0.544
+   },
+   "logistic": {
+    "loyo": {
+     "storm_spearman": 0.396,
+     "ratio": 1.014,
+     "bins": {
+      "[18, 25)": 1.0,
+      "[25, 33)": 1.18,
+      "[33, 42)": 0.8,
+      "[42, 100)": 1.05
+     }
+    },
+    "theta": {
+     "citrus": 0.093,
+     "cotton": 0.1557,
+     "grain_oilseed": 0.0205,
+     "other_fruit": 0.0355,
+     "peanut": 0.0729,
+     "sugarcane": 0.0017,
+     "tobacco": 0.1225,
+     "vegetable": 0.0963
+    },
+    "gamma": 0.415
+   }
+  }
+ },
+ "freeze": {
+  "rows": 10099,
+  "exposed": 5167,
+  "form": "F_agmean squared, z_TCC multiplier",
+  "by_link": {
+   "exp": {
+    "loyo": {
+     "spearman_exposed": 0.334,
+     "ratio": 0.992,
+     "n_exposed": 5167,
+     "citrus": 0.474,
+     "vegetable": 0.329,
+     "other_fruit": 0.262,
+     "sugarcane": 0.065
+    },
+    "theta": {
+     "citrus": 0.0042,
+     "cotton": 0.0137,
+     "grain_oilseed": 0.2369,
+     "other_fruit": 0.006,
+     "peanut": 0.0027,
+     "sugarcane": 0.0005,
+     "tobacco": 0.9848,
+     "vegetable": 0.0107
+    },
+    "gamma": 2.491,
+    "c_tcc": -0.243
+   },
+   "hyperbolic": {
+    "loyo": {
+     "spearman_exposed": 0.334,
+     "ratio": 1.0,
+     "n_exposed": 5167,
+     "citrus": 0.473,
+     "vegetable": 0.328,
+     "other_fruit": 0.259,
+     "sugarcane": 0.063
+    },
+    "theta": {
+     "citrus": 0.0044,
+     "cotton": 0.0148,
+     "grain_oilseed": 0.2191,
+     "other_fruit": 0.0069,
+     "peanut": 0.0027,
+     "sugarcane": 0.0005,
+     "tobacco": 0.9741,
+     "vegetable": 0.0119
+    },
+    "gamma": 2.425,
+    "c_tcc": -0.282
+   },
+   "logistic": {
+    "loyo": {
+     "spearman_exposed": 0.334,
+     "ratio": 0.98,
+     "n_exposed": 5167,
+     "citrus": 0.475,
+     "vegetable": 0.329,
+     "other_fruit": 0.264,
+     "sugarcane": 0.066
+    },
+    "theta": {
+     "citrus": 0.008,
+     "cotton": 0.0251,
+     "grain_oilseed": 0.3713,
+     "other_fruit": 0.0106,
+     "peanut": 0.0051,
+     "sugarcane": 0.001,
+     "tobacco": 0.976,
+     "vegetable": 0.0193
+    },
+    "gamma": 2.466,
+    "c_tcc": -0.215
+   }
+  }
+ },
+ "dry_heat": {
+  "rows": 2027,
+  "exposed": 2027,
+  "form": "structure C of finalize_v3",
+  "by_link": {
+   "exp": {
+    "loyo": {
+     "spearman_exposed": 0.577,
+     "ratio": 1.053,
+     "peanut": 0.503,
+     "cotton": 0.454,
+     "grain_oilseed": 0.362
+    },
+    "theta": {
+     "citrus": 0.0187,
+     "cotton": 0.3262,
+     "grain_oilseed": 0.1971,
+     "other_fruit": 0.0139,
+     "peanut": 0.3086,
+     "sugarcane": 0.0034,
+     "tobacco": 0.0472,
+     "vegetable": 0.0243
+    },
+    "rho": 0.457
+   },
+   "hyperbolic": {
+    "loyo": {
+     "spearman_exposed": 0.58,
+     "ratio": 1.051,
+     "peanut": 0.503,
+     "cotton": 0.458,
+     "grain_oilseed": 0.366
+    },
+    "theta": {
+     "citrus": 0.0185,
+     "cotton": 0.4042,
+     "grain_oilseed": 0.225,
+     "other_fruit": 0.0137,
+     "peanut": 0.3812,
+     "sugarcane": 0.0033,
+     "tobacco": 0.0496,
+     "vegetable": 0.0256
+    },
+    "rho": 0.503
+   },
+   "logistic": {
+    "loyo": {
+     "spearman_exposed": 0.575,
+     "ratio": 1.052,
+     "peanut": 0.502,
+     "cotton": 0.451,
+     "grain_oilseed": 0.36
+    },
+    "theta": {
+     "citrus": 0.0371,
+     "cotton": 0.5548,
+     "grain_oilseed": 0.3525,
+     "other_fruit": 0.0267,
+     "peanut": 0.5266,
+     "sugarcane": 0.0063,
+     "tobacco": 0.0866,
+     "vegetable": 0.0466
+    },
+    "rho": 0.424
+   }
+  }
+ }
+}

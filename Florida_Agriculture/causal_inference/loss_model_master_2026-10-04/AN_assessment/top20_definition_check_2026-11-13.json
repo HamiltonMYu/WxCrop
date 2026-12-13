@@ -1,0 +1,218 @@
+{
+ "start_full_fit_AN": {
+  "top20_rows_within_2x": 0.9,
+  "top20_county_months_within_2x": 0.85,
+  "county_month_top20": [
+   {
+    "county_code": "027",
+    "loss_ym": "2022-09",
+    "ratio": 1.02
+   },
+   {
+    "county_code": "051",
+    "loss_ym": "2022-09",
+    "ratio": 0.71
+   },
+   {
+    "county_code": "105",
+    "loss_ym": "2022-09",
+    "ratio": 0.77
+   },
+   {
+    "county_code": "027",
+    "loss_ym": "2024-10",
+    "ratio": 0.56
+   },
+   {
+    "county_code": "051",
+    "loss_ym": "2005-10",
+    "ratio": 0.88
+   },
+   {
+    "county_code": "055",
+    "loss_ym": "2022-09",
+    "ratio": 0.83
+   },
+   {
+    "county_code": "051",
+    "loss_ym": "2017-09",
+    "ratio": 0.79
+   },
+   {
+    "county_code": "111",
+    "loss_ym": "2005-10",
+    "ratio": 0.67
+   },
+   {
+    "county_code": "049",
+    "loss_ym": "2022-09",
+    "ratio": 0.97
+   },
+   {
+    "county_code": "111",
+    "loss_ym": "2004-09",
+    "ratio": 1.04
+   },
+   {
+    "county_code": "105",
+    "loss_ym": "2024-10",
+    "ratio": 0.83
+   },
+   {
+    "county_code": "027",
+    "loss_ym": "2017-09",
+    "ratio": 0.72
+   },
+   {
+    "county_code": "021",
+    "loss_ym": "2022-09",
+    "ratio": 0.58
+   },
+   {
+    "county_code": "021",
+    "loss_ym": "2024-10",
+    "ratio": 0.19
+   },
+   {
+    "county_code": "055",
+    "loss_ym": "2024-10",
+    "ratio": 0.54
+   },
+   {
+    "county_code": "105",
+    "loss_ym": "2017-09",
+    "ratio": 0.57
+   },
+   {
+    "county_code": "051",
+    "loss_ym": "2022-11",
+    "ratio": 0.75
+   },
+   {
+    "county_code": "021",
+    "loss_ym": "2017-09",
+    "ratio": 1.28
+   },
+   {
+    "county_code": "051",
+    "loss_ym": "2024-10",
+    "ratio": 0.17
+   },
+   {
+    "county_code": "111",
+    "loss_ym": "2004-08",
+    "ratio": 0.11
+   }
+  ],
+  "storm_spearman": 0.397,
+  "pooled_ratio": 1.018
+ },
+ "start_default_AM": {
+  "top20_rows_within_2x": 0.9,
+  "top20_county_months_within_2x": 0.85,
+  "county_month_top20": [
+   {
+    "county_code": "027",
+    "loss_ym": "2022-09",
+    "ratio": 1.02
+   },
+   {
+    "county_code": "051",
+    "loss_ym": "2022-09",
+    "ratio": 0.71
+   },
+   {
+    "county_code": "105",
+    "loss_ym": "2022-09",
+    "ratio": 0.77
+   },
+   {
+    "county_code": "027",
+    "loss_ym": "2024-10",
+    "ratio": 0.56
+   },
+   {
+    "county_code": "051",
+    "loss_ym": "2005-10",
+    "ratio": 0.88
+   },
+   {
+    "county_code": "055",
+    "loss_ym": "2022-09",
+    "ratio": 0.83
+   },
+   {
+    "county_code": "051",
+    "loss_ym": "2017-09",
+    "ratio": 0.79
+   },
+   {
+    "county_code": "111",
+    "loss_ym": "2005-10",
+    "ratio": 0.67
+   },
+   {
+    "county_code": "049",
+    "loss_ym": "2022-09",
+    "ratio": 0.97
+   },
+   {
+    "county_code": "111",
+    "loss_ym": "2004-09",
+    "ratio": 1.04
+   },
+   {
+    "county_code": "105",
+    "loss_ym": "2024-10",
+    "ratio": 0.83
+   },
+   {
+    "county_code": "027",
+    "loss_ym": "2017-09",
+    "ratio": 0.72
+   },
+   {
+    "county_code": "021",
+    "loss_ym": "2022-09",
+    "ratio": 0.58
+   },
+   {
+    "county_code": "021",
+    "loss_ym": "2024-10",
+    "ratio": 0.19
+   },
+   {
+    "county_code": "055",
+    "loss_ym": "2024-10",
+    "ratio": 0.54
+   },
+   {
+    "county_code": "105",
+    "loss_ym": "2017-09",
+    "ratio": 0.57
+   },
+   {
+    "county_code": "051",
+    "loss_ym": "2022-11",
+    "ratio": 0.75
+   },
+   {
+    "county_code": "021",
+    "loss_ym": "2017-09",
+    "ratio": 1.28
+   },
+   {
+    "county_code": "051",
+    "loss_ym": "2024-10",
+    "ratio": 0.17
+   },
+   {
+    "county_code": "111",
+    "loss_ym": "2004-08",
+    "ratio": 0.11
+   }
+  ],
+  "storm_spearman": 0.397,
+  "pooled_ratio": 1.018
+ }
+}

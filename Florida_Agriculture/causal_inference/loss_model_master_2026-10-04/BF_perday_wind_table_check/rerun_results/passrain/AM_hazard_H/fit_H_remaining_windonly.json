@@ -1,0 +1,27 @@
+{
+ "multiplier": "none",
+ "rma_loyo": {
+  "storm_spearman": 0.361,
+  "ratio": 1.016,
+  "bins": {
+   "[18, 25)": 0.99,
+   "[25, 33)": 1.19,
+   "[33, 42)": 0.81,
+   "[42, 100)": 1.06
+  }
+ },
+ "params": {
+  "w0": 7.83,
+  "gamma": 0.395
+ },
+ "stormevents_TC_auc_H": 0.972,
+ "ufifas_concord_H": 0.689,
+ "ufifas_by_event_H": {
+  "Debby": 0.64,
+  "Helene": 0.45,
+  "Ian": 0.72,
+  "Idalia": 0.46,
+  "Milton": 0.8
+ },
+ "nass_citrus_S": 0.643
+}

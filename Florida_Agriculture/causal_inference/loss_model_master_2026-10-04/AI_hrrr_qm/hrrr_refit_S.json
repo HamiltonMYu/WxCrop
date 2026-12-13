@@ -1,0 +1,82 @@
+{
+ "HRRR_p90_refit": {
+  "loyo": {
+   "storm_spearman": 0.398,
+   "ratio": 0.912,
+   "bins_by_hurdat_dose": {
+    "[18, 25)": 0.85,
+    "[25, 33)": 1.14,
+    "[33, 42)": 0.8,
+    "[42, 100)": 0.9
+   }
+  },
+  "params": {
+   "w0": 3.88,
+   "a": 0.483,
+   "gamma": 0.778,
+   "theta": {
+    "citrus": 0.1148,
+    "cotton": 0.2232,
+    "grain_oilseed": 0.0186,
+    "other_fruit": 0.027,
+    "peanut": 0.083,
+    "sugarcane": 0.0017,
+    "tobacco": 0.1139,
+    "vegetable": 0.1052
+   }
+  },
+  "note": "external checks below use sampled HRRR days (storm windows fully sampled)"
+ },
+ "HURDAT_refit_same_rows": {
+  "loyo": {
+   "storm_spearman": 0.401,
+   "ratio": 1.045,
+   "bins_by_hurdat_dose": {
+    "[18, 25)": 0.96,
+    "[25, 33)": 1.24,
+    "[33, 42)": 0.9,
+    "[42, 100)": 1.08
+   }
+  },
+  "params": {
+   "w0": 5.54,
+   "a": 0.287,
+   "gamma": 0.448,
+   "theta": {
+    "citrus": 0.0768,
+    "cotton": 0.157,
+    "grain_oilseed": 0.011,
+    "other_fruit": 0.0186,
+    "peanut": 0.0399,
+    "sugarcane": 0.0015,
+    "tobacco": 0.0681,
+    "vegetable": 0.0516
+   }
+  },
+  "note": "external checks below use sampled HRRR days (storm windows fully sampled)"
+ },
+ "HRRR_refit_external": {
+  "ufifas_concord": 0.684,
+  "by_event": {
+   "Debby": 0.61,
+   "Helene": 0.44,
+   "Ian": 0.66,
+   "Idalia": 0.64,
+   "Milton": 0.73
+  },
+  "nass_2017plus": 0.674,
+  "nass_median_ratio_S/kappa_to_dprod": 0.81
+ },
+ "HURDAT_v2.1_external": {
+  "ufifas_concord": 0.703,
+  "by_event": {
+   "Debby": 0.61,
+   "Helene": 0.64,
+   "Ian": 0.71,
+   "Idalia": 0.55,
+   "Milton": 0.79
+  },
+  "nass_2017plus": 0.753,
+  "nass_median_ratio_S/kappa_to_dprod": 0.68
+ }
+}

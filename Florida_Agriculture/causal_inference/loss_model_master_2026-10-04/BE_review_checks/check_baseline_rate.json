@@ -1,0 +1,15 @@
+{
+ "all_county_months": 10208,
+ "baseline_tier_H_below_1": {
+  "county_months": 9523,
+  "share_with_insured_weather_loss": 0.1683
+ },
+ "no_storm_wind_w_h_p90_equals_0": {
+  "county_months": 7772,
+  "share_with_insured_weather_loss": 0.1575
+ },
+ "lowest_bin_H_below_0.1": {
+  "county_months": 2723,
+  "share_with_insured_weather_loss": 0.1711
+ }
+}

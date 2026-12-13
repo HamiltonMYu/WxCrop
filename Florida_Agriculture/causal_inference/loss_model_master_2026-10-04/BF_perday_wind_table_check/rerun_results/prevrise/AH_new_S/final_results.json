@@ -1,0 +1,296 @@
+{
+ "final_loyo": {
+  "storm_spearman": 0.394,
+  "storm_pooled_ratio": 1.021,
+  "top20_within_2x": 0.85,
+  "dose_bin_ratio": {
+   "[18, 25)": 0.94,
+   "[25, 33)": 1.32,
+   "[33, 42)": 0.85,
+   "[42, 100)": 1.03
+  }
+ },
+ "final_params": {
+  "theta": {
+   "citrus": 0.0638,
+   "cotton": 0.1158,
+   "grain_oilseed": 0.012,
+   "other_fruit": 0.0219,
+   "peanut": 0.0506,
+   "sugarcane": 0.001,
+   "tobacco": 0.0854,
+   "vegetable": 0.0658
+  },
+  "gamma": 0.453,
+  "a_rain": 0.221,
+  "w0_ms": 4.73,
+  "rho": 2.0,
+  "r_standardization": {
+   "mean_log1p_rmax": 3.3283956712581846,
+   "sd_log1p_rmax": 0.7472443311320328
+  },
+  "form": "S_g = 1-exp(-theta_g phi_g^gamma H), H = ((w-w0)+/15)^2 exp(a r~)  [v2.1, pressure law]"
+ },
+ "final_group_ratio_storm": {
+  "citrus": 1.12,
+  "cotton": 0.99,
+  "grain_oilseed": 0.75,
+  "other_fruit": 1.25,
+  "peanut": 0.8,
+  "sugarcane": 8597209.49,
+  "tobacco": 1.12,
+  "vegetable": 0.84
+ },
+ "by_year_storm_ratio": {
+  "2004": 0.98,
+  "2005": 1.06,
+  "2006": 0.57,
+  "2007": 1.17,
+  "2008": 7.74,
+  "2009": 0.66,
+  "2012": 1.46,
+  "2013": 3.28,
+  "2016": 1.17,
+  "2017": 0.79,
+  "2018": 0.86,
+  "2019": 0.73,
+  "2020": 1.25,
+  "2021": 0.61,
+  "2022": 1.24,
+  "2023": 0.84,
+  "2024": 0.67
+ },
+ "daily_product_check": {
+  "storm_spearman_monthmax_daily_S_vs_d_w": 0.425,
+  "storm_pooled_ratio": 1.017,
+  "share_days_S_gt_0.01_citrus": 0.062,
+  "max_daily_S_citrus": 0.863
+ },
+ "example_2017-09-10": [
+  [
+   "021",
+   0.653,
+   0.372,
+   50.6
+  ],
+  [
+   "043",
+   0.605,
+   0.335,
+   47.9
+  ],
+  [
+   "071",
+   0.585,
+   0.32,
+   47.3
+  ],
+  [
+   "086",
+   0.583,
+   0.319,
+   46.8
+  ],
+  [
+   "051",
+   0.583,
+   0.319,
+   46.4
+  ]
+ ],
+ "example_2022-09-28": [
+  [
+   "115",
+   0.863,
+   0.698,
+   64.7
+  ],
+  [
+   "015",
+   0.83,
+   0.655,
+   66.1
+  ],
+  [
+   "027",
+   0.814,
+   0.637,
+   62.8
+  ],
+  [
+   "071",
+   0.791,
+   0.61,
+   67.6
+  ],
+  [
+   "049",
+   0.728,
+   0.543,
+   54.4
+  ]
+ ],
+ "example_2024-10-10": [
+  [
+   "103",
+   0.567,
+   0.442,
+   48.6
+  ],
+  [
+   "057",
+   0.551,
+   0.427,
+   47.7
+  ],
+  [
+   "081",
+   0.446,
+   0.337,
+   51.4
+  ],
+  [
+   "105",
+   0.421,
+   0.317,
+   43.6
+  ],
+  [
+   "115",
+   0.378,
+   0.281,
+   52.3
+  ]
+ ],
+ "final_params_v2": {
+  "theta": {
+   "citrus": 0.1229,
+   "cotton": 0.2101,
+   "grain_oilseed": 0.0223,
+   "other_fruit": 0.0404,
+   "peanut": 0.091,
+   "sugarcane": 0.0018,
+   "tobacco": 0.1562,
+   "vegetable": 0.1247
+  },
+  "gamma": 0.455,
+  "a_rain": 0.209,
+  "w0_ms": 10.0,
+  "rho": 1.611,
+  "r_standardization": {
+   "mean_log1p_rmax": 3.3283956712581846,
+   "sd_log1p_rmax": 0.7472443311320328
+  }
+ },
+ "claim_layer_v21": {
+  "kappa_claim": {
+   "citrus": 2.232,
+   "cotton": 2.265,
+   "grain_oilseed": 12.276,
+   "other_fruit": 2.117,
+   "peanut": 6.609,
+   "sugarcane": 0.002,
+   "tobacco": 2.552,
+   "vegetable": 1.69
+  },
+  "baseline_claim_prob": {
+   "citrus": 0.002,
+   "cotton": 0.067,
+   "grain_oilseed": 0.072,
+   "other_fruit": 0.025,
+   "peanut": 0.105,
+   "sugarcane": 0.001,
+   "tobacco": 0.043,
+   "vegetable": 0.144
+  },
+  "form": "P_g = 1 - (1 - b_g) * exp(-k_g * eta_g); eta_g = theta_g phi_g^gamma H_month_max",
+  "loyo_storm_months_H_ge_1": {
+   "n": 1707,
+   "brier": 0.1735,
+   "brier_climatology": 0.2226,
+   "calibration_deciles": [
+    {
+     "dec": "(-0.0009995, 0.106]",
+     "n": 171,
+     "pred": 0.062,
+     "obs": 0.041
+    },
+    {
+     "dec": "(0.106, 0.154]",
+     "n": 171,
+     "pred": 0.133,
+     "obs": 0.14
+    },
+    {
+     "dec": "(0.154, 0.189]",
+     "n": 170,
+     "pred": 0.17,
+     "obs": 0.153
+    },
+    {
+     "dec": "(0.189, 0.228]",
+     "n": 171,
+     "pred": 0.208,
+     "obs": 0.187
+    },
+    {
+     "dec": "(0.228, 0.27]",
+     "n": 171,
+     "pred": 0.247,
+     "obs": 0.246
+    },
+    {
+     "dec": "(0.27, 0.332]",
+     "n": 170,
+     "pred": 0.299,
+     "obs": 0.312
+    },
+    {
+     "dec": "(0.332, 0.4]",
+     "n": 171,
+     "pred": 0.367,
+     "obs": 0.392
+    },
+    {
+     "dec": "(0.4, 0.503]",
+     "n": 170,
+     "pred": 0.449,
+     "obs": 0.465
+    },
+    {
+     "dec": "(0.503, 0.679]",
+     "n": 171,
+     "pred": 0.58,
+     "obs": 0.637
+    },
+    {
+     "dec": "(0.679, 1.0]",
+     "n": 171,
+     "pred": 0.839,
+     "obs": 0.772
+    }
+   ]
+  }
+ },
+ "final_params_v21_pre_AU": {
+  "theta": {
+   "citrus": 0.0632,
+   "cotton": 0.1141,
+   "grain_oilseed": 0.0119,
+   "other_fruit": 0.0217,
+   "peanut": 0.0501,
+   "sugarcane": 0.001,
+   "tobacco": 0.0827,
+   "vegetable": 0.0656
+  },
+  "gamma": 0.43,
+  "a_rain": 0.225,
+  "w0_ms": 4.68,
+  "rho": 2.0,
+  "r_standardization": {
+   "mean_log1p_rmax": 3.3283956712581846,
+   "sd_log1p_rmax": 0.7472443311320328
+  },
+  "form": "S_g = 1-exp(-theta_g phi_g^gamma H), H = ((w-w0)+/15)^2 exp(a r~)  [v2.1, pressure law]"
+ }
+}

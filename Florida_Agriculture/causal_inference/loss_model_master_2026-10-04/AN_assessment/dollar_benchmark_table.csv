@@ -1,0 +1,6 @@
+method,spearman_all,spearman_top50,within2x_obs_gt100k,median_ratio,sum_abs_err_M
+assessment $ (ours),0.67,0.59,0.36,0.56,503
+U1 retrospective (v6),0.69,0.71,0.47,0.95,471
+liability only,0.56,0.46,0.37,0.81,1026
+H x liability,0.62,0.63,0.37,0.71,712
+old equal-weight S x liability,0.62,0.55,0.28,0.35,832

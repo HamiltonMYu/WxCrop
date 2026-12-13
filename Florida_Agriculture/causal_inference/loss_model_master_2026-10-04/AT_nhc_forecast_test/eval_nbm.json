@@ -1,0 +1,369 @@
+{
+ "era5_analysis": {
+  "ufifas_concord": 0.64,
+  "by_event": {
+   "Debby": 0.63,
+   "Helene": 0.26,
+   "Ian": 0.69,
+   "Idalia": 0.54,
+   "Milton": 0.72
+  },
+  "TC_auc_all_days": 0.962
+ },
+ "best_track": {
+  "ufifas_concord": 0.695,
+  "by_event": {
+   "Debby": 0.61,
+   "Helene": 0.54,
+   "Ian": 0.68,
+   "Idalia": 0.56,
+   "Milton": 0.77
+  },
+  "TC_auc_all_days": 0.963
+ },
+ "nbm_0": {
+  "ufifas_concord": 0.627,
+  "by_event": {
+   "Debby": 0.13,
+   "Helene": 0.08,
+   "Ian": 0.56,
+   "Idalia": 0.62,
+   "Milton": 0.68
+  },
+  "TC_auc_all_days": 0.957
+ },
+ "ofcl_0": {
+  "ufifas_concord": 0.697,
+  "by_event": {
+   "Debby": 0.53,
+   "Helene": 0.64,
+   "Ian": 0.59,
+   "Idalia": 0.57,
+   "Milton": 0.8
+  },
+  "TC_auc_all_days": 0.963
+ },
+ "nbm_24": {
+  "ufifas_concord": 0.603,
+  "by_event": {
+   "Debby": -0.41,
+   "Helene": -0.09,
+   "Ian": 0.47,
+   "Idalia": 0.6,
+   "Milton": 0.73
+  },
+  "TC_auc_all_days": 0.944
+ },
+ "ofcl_24": {
+  "ufifas_concord": 0.688,
+  "by_event": {
+   "Debby": 0.59,
+   "Helene": 0.58,
+   "Ian": 0.38,
+   "Idalia": 0.53,
+   "Milton": 0.71
+  },
+  "TC_auc_all_days": 0.961
+ },
+ "nbm_48": {
+  "ufifas_concord": 0.626,
+  "by_event": {
+   "Debby": -0.44,
+   "Helene": 0.36,
+   "Ian": 0.46,
+   "Idalia": 0.47,
+   "Milton": 0.73
+  },
+  "TC_auc_all_days": 0.929
+ },
+ "ofcl_48": {
+  "ufifas_concord": 0.601,
+  "by_event": {
+   "Debby": 0.63,
+   "Helene": 0.7,
+   "Ian": 0.35,
+   "Idalia": 0.2,
+   "Milton": 0.67
+  },
+  "TC_auc_all_days": 0.961
+ },
+ "nbm_72": {
+  "ufifas_concord": 0.624,
+  "by_event": {
+   "Debby": -0.55,
+   "Helene": -0.16,
+   "Ian": 0.54,
+   "Idalia": 0.55,
+   "Milton": 0.71
+  },
+  "TC_auc_all_days": 0.913
+ },
+ "ofcl_72": {
+  "ufifas_concord": 0.666,
+  "by_event": {
+   "Debby": 0.63,
+   "Helene": 0.26,
+   "Ian": 0.36,
+   "Idalia": 0.56,
+   "Milton": 0.81
+  },
+  "TC_auc_all_days": 0.962
+ },
+ "nbm_96": {
+  "ufifas_concord": 0.629,
+  "by_event": {
+   "Debby": -0.5,
+   "Helene": -0.11,
+   "Ian": 0.57,
+   "Idalia": 0.49,
+   "Milton": 0.71
+  },
+  "TC_auc_all_days": 0.908
+ },
+ "ofcl_96": {
+  "ufifas_concord": 0.644,
+  "by_event": {
+   "Debby": 0.63,
+   "Helene": 0.26,
+   "Ian": 0.69,
+   "Idalia": 0.54,
+   "Milton": 0.8
+  },
+  "TC_auc_all_days": 0.962
+ },
+ "nbm_120": {
+  "ufifas_concord": 0.592,
+  "by_event": {
+   "Debby": 0.5,
+   "Helene": -0.0,
+   "Ian": -0.31,
+   "Idalia": -0.06,
+   "Milton": 0.67
+  },
+  "TC_auc_all_days": 0.869
+ },
+ "ofcl_120": {
+  "ufifas_concord": 0.64,
+  "by_event": {
+   "Debby": 0.63,
+   "Helene": 0.26,
+   "Ian": 0.69,
+   "Idalia": 0.54,
+   "Milton": 0.72
+  },
+  "TC_auc_all_days": 0.961
+ },
+ "agreement_with_best_track": {
+  "lead_0": {
+   "storms": [
+    "AL012022",
+    "AL032021",
+    "AL042024",
+    "AL052021",
+    "AL062021",
+    "AL062024",
+    "AL092021",
+    "AL092022",
+    "AL092024",
+    "AL102023",
+    "AL132021",
+    "AL142024",
+    "AL172022"
+   ],
+   "ofcl": {
+    "n": 547,
+    "spearman": 0.859,
+    "MAE": 4.15,
+    "bias": -3.04,
+    "tier_agree": 0.59,
+    "tier_under": 0.353
+   },
+   "nbm_gust_div1.3": {
+    "n": 547,
+    "spearman": 0.6,
+    "MAE": 11.28,
+    "bias": -11.24,
+    "tier_agree": 0.333,
+    "tier_under": 0.664
+   },
+   "era5_analysis": {
+    "n": 547,
+    "spearman": 0.756,
+    "MAE": 8.33,
+    "bias": -8.32,
+    "tier_agree": 0.391,
+    "tier_under": 0.607
+   }
+  },
+  "lead_24": {
+   "storms": [
+    "AL012022",
+    "AL032021",
+    "AL042024",
+    "AL052021",
+    "AL062021",
+    "AL062024",
+    "AL092021",
+    "AL092022",
+    "AL092024",
+    "AL102023",
+    "AL142024",
+    "AL172022"
+   ],
+   "ofcl": {
+    "n": 525,
+    "spearman": 0.803,
+    "MAE": 4.88,
+    "bias": -3.08,
+    "tier_agree": 0.55,
+    "tier_under": 0.347
+   },
+   "nbm_gust_div1.3": {
+    "n": 525,
+    "spearman": 0.461,
+    "MAE": 12.7,
+    "bias": -12.7,
+    "tier_agree": 0.31,
+    "tier_under": 0.69
+   },
+   "era5_analysis": {
+    "n": 525,
+    "spearman": 0.777,
+    "MAE": 8.19,
+    "bias": -8.18,
+    "tier_agree": 0.385,
+    "tier_under": 0.613
+   }
+  },
+  "lead_48": {
+   "storms": [
+    "AL052021",
+    "AL062021",
+    "AL062024",
+    "AL092022",
+    "AL092024",
+    "AL102023",
+    "AL142024"
+   ],
+   "ofcl": {
+    "n": 327,
+    "spearman": 0.442,
+    "MAE": 7.88,
+    "bias": -2.71,
+    "tier_agree": 0.416,
+    "tier_under": 0.355
+   },
+   "nbm_gust_div1.3": {
+    "n": 327,
+    "spearman": 0.354,
+    "MAE": 13.81,
+    "bias": -13.81,
+    "tier_agree": 0.251,
+    "tier_under": 0.749
+   },
+   "era5_analysis": {
+    "n": 327,
+    "spearman": 0.821,
+    "MAE": 8.39,
+    "bias": -8.38,
+    "tier_agree": 0.355,
+    "tier_under": 0.642
+   }
+  },
+  "lead_72": {
+   "storms": [
+    "AL052021",
+    "AL062021",
+    "AL092022",
+    "AL102023",
+    "AL142024"
+   ],
+   "ofcl": {
+    "n": 258,
+    "spearman": 0.673,
+    "MAE": 5.66,
+    "bias": -2.42,
+    "tier_agree": 0.508,
+    "tier_under": 0.318
+   },
+   "nbm_gust_div1.3": {
+    "n": 258,
+    "spearman": 0.467,
+    "MAE": 13.74,
+    "bias": -13.74,
+    "tier_agree": 0.291,
+    "tier_under": 0.709
+   },
+   "era5_analysis": {
+    "n": 258,
+    "spearman": 0.807,
+    "MAE": 8.62,
+    "bias": -8.61,
+    "tier_agree": 0.341,
+    "tier_under": 0.659
+   }
+  },
+  "lead_96": {
+   "storms": [
+    "AL052021",
+    "AL062021",
+    "AL092022",
+    "AL142024"
+   ],
+   "ofcl": {
+    "n": 201,
+    "spearman": 0.701,
+    "MAE": 5.89,
+    "bias": -4.21,
+    "tier_agree": 0.488,
+    "tier_under": 0.403
+   },
+   "nbm_gust_div1.3": {
+    "n": 201,
+    "spearman": 0.599,
+    "MAE": 15.36,
+    "bias": -15.36,
+    "tier_agree": 0.274,
+    "tier_under": 0.726
+   },
+   "era5_analysis": {
+    "n": 201,
+    "spearman": 0.848,
+    "MAE": 9.45,
+    "bias": -9.44,
+    "tier_agree": 0.303,
+    "tier_under": 0.697
+   }
+  },
+  "lead_120": {
+   "storms": [
+    "AL052021",
+    "AL062021"
+   ],
+   "ofcl": {
+    "n": 72,
+    "spearman": 0.012,
+    "MAE": 12.83,
+    "bias": -12.61,
+    "tier_agree": 0.417,
+    "tier_under": 0.569
+   },
+   "nbm_gust_div1.3": {
+    "n": 72,
+    "spearman": 0.114,
+    "MAE": 13.68,
+    "bias": -13.68,
+    "tier_agree": 0.403,
+    "tier_under": 0.597
+   },
+   "era5_analysis": {
+    "n": 72,
+    "spearman": 0.552,
+    "MAE": 7.44,
+    "bias": -7.41,
+    "tier_agree": 0.403,
+    "tier_under": 0.597
+   }
+  }
+ }
+}

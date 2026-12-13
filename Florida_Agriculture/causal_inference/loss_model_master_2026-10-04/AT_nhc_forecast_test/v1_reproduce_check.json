@@ -1,0 +1,162 @@
+{
+ "params": {
+  "theta": {
+   "citrus": 0.0632,
+   "cotton": 0.1141,
+   "grain_oilseed": 0.0119,
+   "other_fruit": 0.0217,
+   "peanut": 0.0501,
+   "sugarcane": 0.001,
+   "tobacco": 0.0827,
+   "vegetable": 0.0656
+  },
+  "gamma": 0.43,
+  "a_rain": 0.225,
+  "w0_ms": 4.68,
+  "rho": 2.0,
+  "r_standardization": {
+   "mean_log1p_rmax": 3.3283956712581846,
+   "sd_log1p_rmax": 0.7472443311320328
+  },
+  "form": "S_g = 1-exp(-theta_g phi_g^gamma H), H = ((w-w0)+/15)^2 exp(a r~)  [v2.1, pressure law]"
+ },
+ "phenology": "AU_phi0_adoption/pre_phi0_backup/pilot_v5/phenology_daily.csv",
+ "sources": {
+  "era5_only": {
+   "ufifas_concord": {
+    "v1_json": 0.64,
+    "rerun": 0.64
+   },
+   "nass_spearman": {
+    "v1_json": 0.575,
+    "rerun": 0.575
+   },
+   "TC_auc": {
+    "v1_json": 0.962,
+    "rerun": 0.962
+   },
+   "rma_storm_spearman": {
+    "v1_json": 0.407,
+    "rerun": 0.407
+   }
+  },
+  "hurdat_daily": {
+   "ufifas_concord": {
+    "v1_json": 0.695,
+    "rerun": 0.695
+   },
+   "nass_spearman": {
+    "v1_json": 0.613,
+    "rerun": 0.613
+   },
+   "TC_auc": {
+    "v1_json": 0.972,
+    "rerun": 0.972
+   },
+   "rma_storm_spearman": {
+    "v1_json": 0.423,
+    "rerun": 0.423
+   }
+  },
+  "ofcl_analysis": {
+   "ufifas_concord": {
+    "v1_json": 0.7,
+    "rerun": 0.7
+   },
+   "nass_spearman": {
+    "v1_json": 0.603,
+    "rerun": 0.603
+   },
+   "TC_auc": {
+    "v1_json": 0.971,
+    "rerun": 0.971
+   },
+   "rma_storm_spearman": {
+    "v1_json": 0.43,
+    "rerun": 0.43
+   }
+  },
+  "strict_lead_0": {
+   "ufifas_concord": {
+    "v1_json": 0.697,
+    "rerun": 0.697
+   },
+   "nass_spearman": {
+    "v1_json": 0.541,
+    "rerun": 0.541
+   },
+   "TC_auc": {
+    "v1_json": 0.971,
+    "rerun": 0.971
+   },
+   "rma_storm_spearman": {
+    "v1_json": 0.367,
+    "rerun": 0.367
+   }
+  },
+  "strict_lead_24": {
+   "ufifas_concord": {
+    "v1_json": 0.688,
+    "rerun": 0.688
+   },
+   "nass_spearman": {
+    "v1_json": 0.45,
+    "rerun": 0.45
+   },
+   "TC_auc": {
+    "v1_json": 0.953,
+    "rerun": 0.953
+   },
+   "rma_storm_spearman": {
+    "v1_json": 0.36,
+    "rerun": 0.36
+   }
+  },
+  "strict_lead_72": {
+   "ufifas_concord": {
+    "v1_json": 0.666,
+    "rerun": 0.666
+   },
+   "nass_spearman": {
+    "v1_json": 0.53,
+    "rerun": 0.53
+   },
+   "TC_auc": {
+    "v1_json": 0.929,
+    "rerun": 0.929
+   },
+   "rma_storm_spearman": {
+    "v1_json": 0.329,
+    "rerun": 0.329
+   }
+  },
+  "ofcl_lead_48": {
+   "ufifas_concord": {
+    "v1_json": 0.589,
+    "rerun": 0.589
+   },
+   "nass_spearman": {
+    "v1_json": 0.417,
+    "rerun": 0.417
+   },
+   "TC_auc": {
+    "v1_json": 0.952,
+    "rerun": 0.952
+   },
+   "rma_storm_spearman": {
+    "v1_json": 0.316,
+    "rerun": 0.316
+   }
+  }
+ },
+ "agreement_analysis": {
+  "n_storm_county": {
+   "v1_json": 2193,
+   "rerun": 2193
+  },
+  "MAE_ofcl": {
+   "v1_json": 1.58,
+   "rerun": 1.58
+  }
+ }
+}

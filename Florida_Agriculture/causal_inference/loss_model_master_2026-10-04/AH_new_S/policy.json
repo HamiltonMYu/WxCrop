@@ -1,0 +1,13 @@
+{"frozen_utc":"2026-10-09",
+ "scope":"Hurricane-only daily index S_storm, county x crop group, interpretable as expected insurance-scale damage fraction of standing crop value.",
+ "formula":"S_g = 1 - exp(-eta_g);  eta_g = theta_g * phi_g(t)^gamma * R(w) * exp(a*r~ + b*h~)",
+ "terms":{"R(w)":"relu(w - 18)/15: wind dose above tropical-storm force, =1 at hurricane force (33 m/s); fixed, from AB dose-response (zero below 18, ~linear above)",
+          "phi_g(t)":"crop-group phenology weight in [0,1] (value in field), exponent gamma fitted (U1 had ~0.3)",
+          "theta_g":"crop susceptibility per group (8), fitted",
+          "r~":"standardized log1p daily-max rain of the month (same-storm rain)",
+          "h~":"standardized root-zone saturation state: measured well anomaly where >=2 shallow wells (AD), else well-calibrated rain-driven proxy (AE); flagged",
+          "exp(a r~ + b h~)":"vulnerability multiplier: rain and saturated soil lower the wind damage threshold (AB §6, AD §3); a, b fitted; equivalent to scaling effective wind"},
+ "county_map_value":"S_county = sum_g V_g S_g / sum_g V_g with FSAID standing value V_g; parcel value = S_g of its crop group",
+ "fit":"FL county x group x month panel 2004-2024 (AB), liability-weighted squared error on d_w, leave-one-year-out; 11 parameters (8 theta, gamma, a, b)",
+ "validation":"storm-month (w>=18) Spearman with d_w, pooled ratio, top-20 county-months within 2x, dose-bin calibration; permutation nulls for a and b (shuffle r~ / h~ within county, refit, 100 draws); baselines on same panel: old equal-weight 4-factor S (monthly max of daily S), wind-only form (a=b=0), NWM-h wetness instead of wells/proxy, proxy-only wetness (statewide-consistent)",
+ "pass":"a>0 and b>0 beyond permutation; storm-month Spearman >= old S and >= wind-only; calibration within 0.8-1.25 in the 25-42 m/s bins"}
