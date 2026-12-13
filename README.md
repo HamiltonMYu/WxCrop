@@ -30,6 +30,8 @@ WxCrop runs entirely on your computer and opens in your browser. Nothing you do 
 
 The first start sets everything up by itself and takes several minutes: a private copy of Python if your computer has none, the Python packages, and on request the Codex CLI that answers the chat with your own ChatGPT subscription. Later starts take seconds. The page opens at `http://127.0.0.1:8200`. Keep the window open while you use WxCrop and close it to stop. The **Connections** button on the page shows what is connected. No data key is needed, every weather source is public. Without the chat tool the maps and loss estimates work and only the chat is off.
 
+If the Codex CLI is not installed, the start script installs it for your user account. It does not go into the WxCrop folder, so deleting the folder removes WxCrop and its private Python and leaves Codex in place. To remove Codex as well, uninstall it yourself. Its program files are in `%LOCALAPPDATA%\Programs\OpenAI\Codex` and `%USERPROFILE%\.codex\packages` on Windows, and in `~/.local/bin` and `~/.codex/packages` on macOS and Linux.
+
 If macOS refuses to open the `.command` file because it came from the internet, right-click it, choose **Open**, then **Open** again. If Windows shows a blue SmartScreen box, press **More info**, then **Run anyway**.
 
 ## What is in the repository
