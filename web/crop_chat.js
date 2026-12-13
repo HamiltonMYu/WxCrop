@@ -60,7 +60,7 @@
 
   // ── Markdown (bold + tables), mirrors hurricane_chat.js ──────────────────────
   function renderMarkdown(text) {
-    text = text.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+    text = escHtml(text).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");   // the text is escaped first: only the markup built here is HTML
     const lines = text.split("\n");
     let html = "", inTable = false, rows = [];
     for (const line of lines) {

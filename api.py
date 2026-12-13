@@ -10,7 +10,7 @@ from pydantic import BaseModel
 
 # WxCrop API: the crop stack of NASA-Graph-Agent (weather layers + crop map + hazard lines + crop chat),
 # split out on 2026-10-19. No dataset-search router, no Neo4j.
-app = FastAPI(title="WxCrop API", version="1.0.0")
+app = FastAPI(title="WxCrop API", version="1.0.0", docs_url=None, redoc_url=None, openapi_url=None)   # no interactive API pages
 
 @app.middleware("http")
 async def _per_query_cost_circuit_breaker(request: Request, call_next):
@@ -256,12 +256,34 @@ def _daily_module(hazard: str):
     return module
 
 
+MAX_COMPUTE_JOBS = int(os.getenv("WXCROP_MAX_COMPUTE_JOBS", "4"))   # computations of a date that run at the same time, over the three hazards
+
+
+def _check_compute_request(date: str) -> None:
+    """Only dates of the research period up to the end of the forecast window, and a cap on the computations that run at once."""
+    import datetime as _dt
+    try:
+        day = _dt.date.fromisoformat(date)
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail="invalid date; use YYYY-MM-DD") from exc
+    last = _dt.date.today() + _dt.timedelta(days=7)
+    if not (_dt.date(2004, 1, 1) <= day <= last):
+        raise HTTPException(status_code=400, detail=f"date outside the supported period 2004-01-01 to {last.isoformat()}")
+    from Agents import County_Daily_Index, County_Daily_Freeze, County_Daily_Drought
+    modules = (County_Daily_Index, County_Daily_Freeze, County_Daily_Drought)
+    if any(m.JOBS.get(date, {}).get("status") == "running" for m in modules):
+        return   # a computation of this date is under way already, the call only reads its status
+    if sum(1 for m in modules for job in list(m.JOBS.values()) if job.get("status") == "running") >= MAX_COMPUTE_JOBS:
+        raise HTTPException(status_code=429, detail="Several computations are running. Try again in a minute.")
+
+
 @app.post("/v1/crop/storm-index/compute")
 def crop_storm_index_compute(date: str, hazard: str = "hurricane") -> dict:
     """Compute and cache the missing days of the 30-day window of a date in the background (about 5 s per day, four at a time)."""
     import re
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", date):
         raise HTTPException(status_code=400, detail="invalid date; use YYYY-MM-DD")
+    _check_compute_request(date)
     module = _daily_module(hazard)
     try:
         module.start_job(date)

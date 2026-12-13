@@ -226,7 +226,14 @@
     idle(info); setHazardStatus(`${_hazardLabels[key]} · not computed for ${selectedDate} yet`);
     btn.onclick = async () => {
       btn.disabled = true; msg.textContent = "Starting the computation…";
-      try { await fetch(`/api/v1/crop/storm-index/compute?date=${selectedDate}&hazard=${_activeHazard}`, {method: "POST"}); } catch (_) {}
+      try {
+        const started = await fetch(`/api/v1/crop/storm-index/compute?date=${selectedDate}&hazard=${_activeHazard}`, {method: "POST"});
+        if (!started.ok) {   // the server refuses a date outside the period, too many requests, or too many computations at once
+          let reason = started.status === 429 ? "Too many computations are running. Try again in a minute." : "The computation was not started.";
+          try { const body = await started.json(); if (body && typeof body.detail === "string") reason = body.detail; } catch (_) {}
+          msg.textContent = reason; btn.disabled = false; return;
+        }
+      } catch (_) {}
       if (_lossPoll) clearInterval(_lossPoll);
       _lossPoll = setInterval(async () => {
         if (!_hazardVisible.has(key) || selectedDate !== fmtDate(_date)) { hideLossCompute(); return; }
