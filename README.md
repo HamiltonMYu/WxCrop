@@ -32,6 +32,8 @@ The first start sets everything up by itself and takes several minutes: a privat
 
 If the Codex CLI is not installed, the start script installs it for your user account. It does not go into the WxCrop folder, so deleting the folder removes WxCrop and its private Python and leaves Codex in place. To remove Codex as well, uninstall it yourself. Its program files are in `%LOCALAPPDATA%\Programs\OpenAI\Codex` and `%USERPROFILE%\.codex\packages` on Windows, and in `~/.local/bin` and `~/.codex/packages` on macOS and Linux.
 
+The packages that the first start downloads are cached by pip, and by uv when a private Python was set up, in their cache folders under your user directory. Deleting the WxCrop folder leaves those caches in place. `pip cache purge` and `uv cache clean` clear them.
+
 If macOS refuses to open the `.command` file because it came from the internet, right-click it, choose **Open**, then **Open** again. If Windows shows a blue SmartScreen box, press **More info**, then **Run anyway**.
 
 ## What is in the repository
