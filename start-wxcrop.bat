@@ -70,11 +70,13 @@ echo.
 echo Sign in with your ChatGPT account in the browser window that opens ...
 call codex login
 if errorlevel 1 echo The sign-in was not completed. The chat stays off and the maps work. Start WxCrop again to retry.
+if not errorlevel 1 echo Signed in. If the page does not open or the chat stays off, close this window and double-click start-wxcrop.bat again.
 goto :run
 
 :nocodex
 echo Note: the Codex CLI was not found, so the chat is switched off. The maps work without it.
 echo       The Connections button on the page shows how to add it.
+echo       If you just installed it, close this window and double-click start-wxcrop.bat again.
 
 :run
 echo Starting WxCrop. Keep this window open while you use it. Close it to stop.

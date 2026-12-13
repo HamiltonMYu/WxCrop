@@ -75,11 +75,13 @@ if command -v codex >/dev/null 2>&1; then
   if ! codex login status >/dev/null 2>&1; then
     say ""
     say "Sign in with your ChatGPT account in the browser window that opens ..."
-    codex login || say "The sign-in was not completed. The chat stays off and the maps work. Start WxCrop again to retry."
+    if codex login; then say "Signed in. If the page does not open or the chat stays off, close this window and start WxCrop again."
+    else say "The sign-in was not completed. The chat stays off and the maps work. Start WxCrop again to retry."; fi
   fi
 else
   say "Note: the Codex CLI was not found, so the chat is switched off. The maps work without it."
   say "      The Connections button on the page shows how to add it."
+  say "      If you just installed it, close this window and start WxCrop again."
 fi
 
 say "Starting WxCrop. Keep this window open while you use it. Close it, or press Ctrl+C, to stop."
