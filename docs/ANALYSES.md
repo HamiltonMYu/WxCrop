@@ -1,6 +1,6 @@
 # Analyses
 
-Every analysis behind WxCrop lives in its own folder under `Florida_Agriculture/causal_inference/loss_model_master_2026-10-04/`. A folder holds its notes (`README.md`), the rules written before the run (`policy.json`, where the analysis had one), the scripts, and the result files. The notes are the original research notes, translated into English.
+Every analysis behind WxCrop lives in its own folder under `Florida_demo/causal_inference/loss_model_master_2026-10-04/`. A folder holds its notes (`README.md`), the rules written before the run (`policy.json`, where the analysis had one), the scripts, and the result files. The notes are the original research notes, translated into English.
 
 ## How to read a folder
 

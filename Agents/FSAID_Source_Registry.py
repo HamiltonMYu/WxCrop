@@ -10,7 +10,7 @@ from pathlib import Path
 from typing import Any, Iterable, Mapping
 
 
-DATA_DIR = Path(__file__).resolve().parent.parent / "Florida_Agriculture"
+DATA_DIR = Path(__file__).resolve().parent.parent / "Florida_demo"
 REGISTRY_PATH = DATA_DIR / "fsaid_source_registry.json"
 _ACTIVE_SOURCE: contextvars.ContextVar["FSAIDSelection | None"] = contextvars.ContextVar(
     "active_fsaid_source", default=None

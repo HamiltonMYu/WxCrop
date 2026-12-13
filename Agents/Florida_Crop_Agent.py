@@ -7,7 +7,7 @@ Data: versioned FSAID statewide agricultural lands (ALG), reprojected to WGS84 a
 Crop type comes from the CROP2023 field; growth stage is inferred client-side from the
 date + crop_calendar.json.
 
-The runtime is read-only. Data build/migration scripts live under Florida_Agriculture/.
+The runtime is read-only. Data build/migration scripts live under Florida_demo/.
 
 API:
   get_crop_parcels(bbox, limit) -> GeoJSON FeatureCollection (parcels within the map-view bbox)
@@ -21,7 +21,7 @@ from typing import Any, Dict, Tuple
 
 from Agents.FSAID_Source_Registry import select_source
 
-_DATA_DIR = Path(__file__).resolve().parent.parent / "Florida_Agriculture"
+_DATA_DIR = Path(__file__).resolve().parent.parent / "Florida_demo"
 _FGB = _DATA_DIR / "alg_4326.fgb"
 _CALENDAR = _DATA_DIR / "crop_calendar.json"
 _VALUE_AGE = _DATA_DIR / "crop_value_age.csv"

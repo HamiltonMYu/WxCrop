@@ -33,7 +33,7 @@ Features that were removed are recorded in [`docs/RETIRED_FEATURES.md`](../docs/
 | [`FSAID_Source_Registry.py`](FSAID_Source_Registry.py) | Versioned FSAID selection with disclosed temporal gap filling. |
 | [`County_Crop_State.py`](County_Crop_State.py) | County crop composition from complete, versioned FSAID attributes. |
 | [`Crop_State_Agent.py`](Crop_State_Agent.py) | Crop state of a parcel on a date, from the map calendar: lifecycle, growth stage and seasonal progress. |
-| [`Crop_Key_Fallback.py`](Crop_Key_Fallback.py) | Calendar key for FSAID parcels whose baked-in cal_key is "Unknown": looked up from the FSAID crop name in Florida_Agriculture/crop_mapping.json (the same table the .fgb builds use), so crop names added to the table take effect without rebuilding the parcel files. |
+| [`Crop_Key_Fallback.py`](Crop_Key_Fallback.py) | Calendar key for FSAID parcels whose baked-in cal_key is "Unknown": looked up from the FSAID crop name in Florida_demo/crop_mapping.json (the same table the .fgb builds use), so crop names added to the table take effect without rebuilding the parcel files. |
 | [`Crop_Value_Agent.py`](Crop_Value_Agent.py) | Deterministic parcel Value-at-Risk service for crop-damage synthesis. |
 | [`Crop_Source_Audit.py`](Crop_Source_Audit.py) | Version-gated crop ingest rules; one-shot, use-driven metadata checks. |
 | [`Crop_Source_Query.py`](Crop_Source_Query.py) | Bounded, read-only point queries of the frozen statewide source comparison. |

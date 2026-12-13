@@ -1,0 +1,4 @@
+{"frozen_utc":"2026-10-09",
+ "age_source":"Florida_demo/crop_age.json: per-FSAID-parcel estimated establishment year from Landsat greening onset (heuristic, medium confidence); joined to FSAID-13 citrus parcels (A). County citrus age for year y = acre-weighted mean of (y - est_year) over citrus parcels standing in 2023-24; also share of acres with age <= 8 (young) and >= 30 (old).",
+ "tests":"(1) TAP county x program-year (H): excess TAP ~ dose, dose x age, dose x share_old; (2) FL RMA citrus county x month DiD (AB design): T x age, T x share_old, T x share_young with piecewise-linear wind + rain controls; static attribute permuted across counties (200). Physical expectation: older trees (taller canopy, HLB-weakened) and very young trees (shallow roots) more wind-vulnerable than mid-age; test both signs.",
+ "pass":"interaction beyond county-permutation null with a sign consistent with the stated expectation; reported either way."}

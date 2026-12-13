@@ -1,4 +1,4 @@
-"""Calendar key for FSAID parcels whose baked-in cal_key is "Unknown": looked up from the FSAID crop name in Florida_Agriculture/crop_mapping.json
+"""Calendar key for FSAID parcels whose baked-in cal_key is "Unknown": looked up from the FSAID crop name in Florida_demo/crop_mapping.json
 (the same table the .fgb builds use), so crop names added to the table take effect without rebuilding the parcel files."""
 from __future__ import annotations
 
@@ -6,7 +6,7 @@ import json
 from functools import lru_cache
 from pathlib import Path
 
-_PATH = Path(__file__).resolve().parent.parent / "Florida_Agriculture" / "crop_mapping.json"
+_PATH = Path(__file__).resolve().parent.parent / "Florida_demo" / "crop_mapping.json"
 
 
 @lru_cache(maxsize=1)

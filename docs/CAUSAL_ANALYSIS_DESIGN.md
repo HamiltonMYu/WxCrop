@@ -1,6 +1,6 @@
 # The causal analysis of the hazard indices, step by step
 
-This file explains the design that the Methods of the manuscript (Hazard indices) refer to in a few sentences. Step 1 covers the first two questions of the Methods (inputs and form), Step 2 the third (real damage) and Step 3 the fourth (further factors). Step 4 covers the loss model (Loss model subsection of the Methods), which shares the first two questions through the index and takes a variation of the third and fourth. The records of each run are in `Florida_Agriculture/causal_inference/loss_model_master_2026-10-04/` (written `LM/` below), and each analysis there has a `policy.json` with its rules and a `README.md` with its results.
+This file explains the design that the Methods of the manuscript (Hazard indices) refer to in a few sentences. Step 1 covers the first two questions of the Methods (inputs and form), Step 2 the third (real damage) and Step 3 the fourth (further factors). Step 4 covers the loss model (Loss model subsection of the Methods), which shares the first two questions through the index and takes a variation of the third and fourth. The records of each run are in `Florida_demo/causal_inference/loss_model_master_2026-10-04/` (written `LM/` below), and each analysis there has a `policy.json` with its rules and a `README.md` with its results.
 
 The full four-question record of the freeze and dry-heat indices, in the same notation, is in `FREEZE_DRYHEAT_INDEX_METHODS.md`.
 

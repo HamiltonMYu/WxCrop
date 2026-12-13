@@ -21,7 +21,7 @@ from typing import Any, Dict, Mapping
 
 
 _ROOT = Path(__file__).resolve().parent.parent
-_DATA_DIR = _ROOT / "Florida_Agriculture"
+_DATA_DIR = _ROOT / "Florida_demo"
 _VALUE_FILE = _DATA_DIR / "crop_economic_value.csv"
 _VALUE_AGE_FILE = _DATA_DIR / "crop_value_age.csv"
 

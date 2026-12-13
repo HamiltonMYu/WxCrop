@@ -6,7 +6,7 @@ Source: NOAA National Hurricane Center ATCF files (public, anonymous)
   - https://ftp.nhc.noaa.gov/atcf/btk/b<id>.dat            best track so far (used for the hours of the day before the latest advisory)
 
 The wind field is the same parametric profile used for the HURDAT county wind dose in the loss model (monotone through RMW, R64, R50, R34,
-Willoughby-Rahn RMW when missing), taken as the daily (UTC) maximum sustained wind. Backtest and limits: Florida_Agriculture/causal_inference/
+Willoughby-Rahn RMW when missing), taken as the daily (UTC) maximum sustained wind. Backtest and limits: Florida_demo/causal_inference/
 loss_model_master_2026-10-04/AT_nhc_forecast_test/README.md (county-wind error 4-6 m/s at 0-96 h vs 11-15 m/s for NBM gust/1.3; track error limits long leads).
 
 Use: `nhc_first_forecast_layer("wind", day)` returns the NHC-derived layer on days when an active Atlantic storm puts >= 10 m/s on Florida,

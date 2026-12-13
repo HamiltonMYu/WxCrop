@@ -10,7 +10,7 @@ from pathlib import Path
 from typing import Any, Dict, Mapping
 
 
-_CALENDAR_PATH = Path(__file__).resolve().parent.parent / "Florida_Agriculture" / "crop_calendar.json"
+_CALENDAR_PATH = Path(__file__).resolve().parent.parent / "Florida_demo" / "crop_calendar.json"
 
 
 def _text(value: Any) -> str | None:
@@ -163,7 +163,7 @@ def enrich_parcel_crop_state(
     for url in enriched.get("calendar_phenology_source_urls") or []:
         if url not in refs:
             refs.append(url)
-    if "Florida_Agriculture/crop_calendar.json" not in refs:
-        refs.append("Florida_Agriculture/crop_calendar.json")
+    if "Florida_demo/crop_calendar.json" not in refs:
+        refs.append("Florida_demo/crop_calendar.json")
     enriched["crop_state_source_refs"] = refs
     return enriched

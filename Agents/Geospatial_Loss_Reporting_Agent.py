@@ -14,7 +14,7 @@ _ROOT = Path(__file__).resolve().parent.parent
 
 
 # --- County x month results of the censored-RMA model (loss_model_master_2026-10-04/N_map_module), the retrospective comparison in assess_storm_risk. ---
-_CENSORED_RMA_RUNS_DIR = _ROOT / "Florida_Agriculture" / "causal_inference" / "loss_model_master_2026-10-04" / "N_map_module" / "runs"
+_CENSORED_RMA_RUNS_DIR = _ROOT / "Florida_demo" / "causal_inference" / "loss_model_master_2026-10-04" / "N_map_module" / "runs"
 
 
 def load_censored_rma_month(run: str, month: str) -> Dict[str, Any]:
@@ -52,7 +52,7 @@ def load_censored_rma_month(run: str, month: str) -> Dict[str, Any]:
 
 
 # --- Hurricane loss index S_storm, county x crop-group x day (loss_model_master_2026-10-04/AH_new_S). Append-only; remove this block to unplug. ---
-_STORM_INDEX_DIR = _ROOT / "Florida_Agriculture" / "causal_inference" / "loss_model_master_2026-10-04"
+_STORM_INDEX_DIR = _ROOT / "Florida_demo" / "causal_inference" / "loss_model_master_2026-10-04"
 _STORM_INDEX_CACHE: Dict[str, Any] = {}
 _STORM_INDEX_KAPPA = {"value": 1.65, "ci95": [1.36, 2.0]}
 _STORM_INDEX_MIN_INSURED_SHARE = 0.2

@@ -397,7 +397,7 @@ class AorcPrecipProvider:
 
 # Colour stops of the single-variable layers (wind, precip, tmin, cloud, deficit, heat) are historical quantiles pooled over all Florida land cells and
 # all days of the record (Q50, Q75, Q90, Q95, Q99; Q99 caps the scale; zero is its own bottom stop and, for zero-heavy layers, the quantiles are taken over the
-# positive values only). Sources and values: Updates/2026-10-19.md and Florida_Agriculture/legend_quantiles/. The index layers (hindex, findex, dindex) keep their tier thresholds.
+# positive values only). Sources and values: Updates/2026-10-19.md and Florida_demo/legend_quantiles/. The index layers (hindex, findex, dindex) keep their tier thresholds.
 WEATHER_RENDER_SCALES: dict[str, dict[str, Any]] = {
     "hindex": {"title": "Hurricane hazard H", "stops": (0, 0.5, 1, 2, 4, 8, 16), "colors": ((241, 245, 249), (186, 230, 253), (56, 189, 248), (250, 204, 21), (249, 115, 22), (220, 38, 38), (88, 28, 135)), "transparent_below": 0.05},
     "tmin": {"title": "PRISM minimum temperature of the night, low on the next morning (°C)", "stops": (-3.5, 0, 2, 6.5, 12, 16.5), "colors": ((76, 29, 149), (59, 130, 246), (147, 197, 253), (52, 211, 153), (250, 204, 21), (239, 68, 68)), "transparent_below": -60},

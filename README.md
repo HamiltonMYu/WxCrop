@@ -43,9 +43,9 @@ If macOS refuses to open the `.command` file because it came from the internet, 
 | `local_app.py`, `api.py` | The local server and the FastAPI backend: weather layers, parcels and calendars, hazard indices, loss assessment, chat |
 | `Agents/` | Weather readers (ERA5, HRRR, AORC, PRISM, gridMET, NBM, NHC), hazard layers, crop phenology, loss models, chat tools |
 | `web/` | The single-page front end (Leaflet) |
-| `Florida_Agriculture/` | Crop calendars, crop value tables, FSAID parcel files, their sources and build scripts |
-| `Florida_Agriculture/causal_inference/loss_model_master_2026-10-04/` | The analysis record: one folder per analysis, listed in [`docs/ANALYSES.md`](docs/ANALYSES.md) |
-| `Florida_Agriculture/Test_Questions/farm_rb/review_archive/` | The specialist review of the assistant's answers |
+| `Florida_demo/` | Crop calendars, crop value tables, FSAID parcel files, their sources and build scripts |
+| `Florida_demo/causal_inference/loss_model_master_2026-10-04/` | The analysis record: one folder per analysis, listed in [`docs/ANALYSES.md`](docs/ANALYSES.md) |
+| `Florida_demo/Test_Questions/farm_rb/review_archive/` | The specialist review of the assistant's answers |
 | `docs/` | Data sources and processing, parcel vulnerability rules, causal design, dollar outputs |
 | `test_cases/` | Unit tests: `python -m unittest discover -s test_cases` |
 
@@ -53,7 +53,7 @@ Two caches are created while the app runs and are not part of the repository: PR
 
 ## Paper
 
-The method and its tests are described in the manuscript (arXiv:2610.40641). Every number in the paper traces to a result file in this repository.
+The method and its tests are described in the manuscript ([arXiv:2610.40641](https://arxiv.org/abs/2610.40641)). Every number in the paper traces to a result file in this repository.
 
 ## License
 

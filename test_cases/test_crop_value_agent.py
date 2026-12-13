@@ -103,7 +103,7 @@ class CropValueAgentTests(unittest.TestCase):
         self.assertEqual(parcel["valuation"]["status"], "missing")
 
     def test_active_crop_taxonomy_has_automatic_coverage_except_documented_gap(self):
-        data = Path(__file__).resolve().parent.parent / "Florida_Agriculture" / "crop_lifecycle.csv"
+        data = Path(__file__).resolve().parent.parent / "Florida_demo" / "crop_lifecycle.csv"
         uncovered = set()
         active_acres = 0.0
         covered_acres = 0.0

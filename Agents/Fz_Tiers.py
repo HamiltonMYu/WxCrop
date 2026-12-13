@@ -9,7 +9,7 @@ from pathlib import Path
 
 ELEVATED, LIKELY, SEVERE = 1.3, 4.8, 6.2
 THRESHOLDS = {"elevated": ELEVATED, "likely": LIKELY, "severe": SEVERE}
-TABLE = Path(__file__).resolve().parents[1] / "Florida_Agriculture/causal_inference/loss_model_master_2026-10-04/AO_freeze/Fz_calibration_table_v6.csv"
+TABLE = Path(__file__).resolve().parents[1] / "Florida_demo/causal_inference/loss_model_master_2026-10-04/AO_freeze/Fz_calibration_table_v6.csv"
 COLORS = {"baseline": "#bfdbfe", "elevated": "#facc15", "likely": "#f97316", "severe": "#b91c1c"}
 
 

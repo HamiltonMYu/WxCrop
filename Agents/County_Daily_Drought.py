@@ -30,7 +30,7 @@ import numpy as np
 from Agents.County_Daily_Index import NotCached, FORECAST_TTL_S
 
 ROOT = Path(__file__).resolve().parent.parent
-AP = ROOT / "Florida_Agriculture" / "causal_inference" / "loss_model_master_2026-10-04" / "AP_drought_heat"
+AP = ROOT / "Florida_demo" / "causal_inference" / "loss_model_master_2026-10-04" / "AP_drought_heat"
 CACHE_DIR = ROOT / "runtime" / "county_daily_drought"
 ENGINE_VERSION = "2026-12-10.2"   # the index of October to March dates is that of their own half-year
 _LOCKS: Dict[str, threading.Lock] = {}
@@ -139,7 +139,7 @@ def _ag_cells():
     lon, lat = Transformer.from_crs(5070, 4326, always_xy=True).transform(x, y); lab = labels[rows, cols]
     try:
         import pyogrio
-        g = pyogrio.read_dataframe(ROOT / "Florida_Agriculture" / "alg_4326_fsaid13.fgb", columns=["ALG_ID"], read_geometry=True).to_crs(5070)
+        g = pyogrio.read_dataframe(ROOT / "Florida_demo" / "alg_4326_fsaid13.fgb", columns=["ALG_ID"], read_geometry=True).to_crs(5070)
         ag = rasterize(((geom, 1) for geom in g.geometry), out_shape=labels.shape, transform=affine, fill=0, dtype="uint8")[rows, cols].astype(bool)
     except Exception:
         ag = np.ones(len(rows), bool)

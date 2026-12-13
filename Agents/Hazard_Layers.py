@@ -25,7 +25,7 @@ from Agents.On_Demand_Weather import (
 )
 
 ROOT = Path(__file__).resolve().parents[1]
-LM = ROOT / "Florida_Agriculture" / "causal_inference" / "loss_model_master_2026-10-04"
+LM = ROOT / "Florida_demo" / "causal_inference" / "loss_model_master_2026-10-04"
 ARCO_URL = "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3"
 HRRR_START = date(2014, 7, 30)
 _LOCK = threading.Lock()
@@ -206,7 +206,7 @@ class HurdatFirstWindProvider:
     def __init__(self, base=None) -> None:
         self.base = base or WindAnyDateProvider(); self._storms = None; self._lock = threading.Lock(); self._cache: dict = {}
 
-    path = ROOT / "Florida_Agriculture" / "causal_inference" / "exposure_pilot_2026-09-05" / "raw" / "nhc_hurdat2" / "hurdat2-1851-2025-02272026.txt"
+    path = ROOT / "Florida_demo" / "causal_inference" / "exposure_pilot_2026-09-05" / "raw" / "nhc_hurdat2" / "hurdat2-1851-2025-02272026.txt"
 
     def _load(self):
         with self._lock:

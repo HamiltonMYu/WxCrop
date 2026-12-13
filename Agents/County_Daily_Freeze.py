@@ -120,7 +120,7 @@ def _cellmap():
     pc = ((lon - tr.c) / tr.a).astype(int); pr = ((lat - tr.f) / tr.e).astype(int); ok = (pc >= 0) & (pc < Wd) & (pr >= 0) & (pr < H)
     try:
         import pyogrio
-        g = pyogrio.read_dataframe(ROOT / "Florida_Agriculture" / "alg_4326.fgb", columns=["ALG_ID"], read_geometry=True).to_crs(5070)
+        g = pyogrio.read_dataframe(ROOT / "Florida_demo" / "alg_4326.fgb", columns=["ALG_ID"], read_geometry=True).to_crs(5070)
         ag = rasterize(((geom, 1) for geom in g.geometry), out_shape=labels.shape, transform=affine, fill=0, dtype="uint8")[rows, cols].astype(float)
     except Exception:
         ag = np.ones(len(rows))

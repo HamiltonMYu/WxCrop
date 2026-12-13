@@ -43,7 +43,7 @@ from Agents.Map_Answer_Reliability import (
 
 os.environ.setdefault("OGR_ORGANIZE_POLYGONS", "SKIP")
 
-_DATA_DIR = Path(__file__).resolve().parent.parent / "Florida_Agriculture"
+_DATA_DIR = Path(__file__).resolve().parent.parent / "Florida_demo"
 _FGB = _DATA_DIR / "alg_4326.fgb"  # static-resource anchor; parcels are selected per request
 
 # ── System prompt ─────────────────────────────────────────────────────────────
@@ -2569,7 +2569,7 @@ _CLASS_HISTORY = None
 
 def _other_release_classes(crop: str, classes) -> list:
     """Releases of the inventory other than the selected one that file this specific crop under different coarse classes
-    (Florida_Agriculture/crop_class_history.json, built from the installed releases by build_crop_class_history.py)."""
+    (Florida_demo/crop_class_history.json, built from the installed releases by build_crop_class_history.py)."""
     global _CLASS_HISTORY
     if _CLASS_HISTORY is None:
         try:

@@ -10,7 +10,7 @@ from unittest.mock import patch
 import pandas as pd
 
 from Agents import Crop_Chat_Agent as agent
-from Florida_Agriculture.sat_age.age_schema import canonicalize_row
+from Florida_demo.sat_age.age_schema import canonicalize_row
 
 
 def setUpModule():

@@ -5,7 +5,7 @@ from pathlib import Path
 from Agents import Crop_Tool_Selections as views
 
 SRC = {'fsaid_dataset': 'FSAID XIII', 'fsaid_base_year': 2024, 'fsaid_artifact_sha256': 'x'}
-DATA = Path(__file__).resolve().parent.parent / 'Florida_Agriculture'
+DATA = Path(__file__).resolve().parent.parent / 'Florida_demo'
 
 
 def packet(result):

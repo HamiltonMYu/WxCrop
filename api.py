@@ -141,7 +141,7 @@ def v1_weather_snapshot(layer: str, date: str) -> JSONResponse:
 
 # ── Crop Viewer module (FSAID Florida agriculture) ───────────────────────────
 # Pluggable/detachable module: remove these routes + Agents/Florida_Crop_Agent.py +
-# Florida_Agriculture/ + web/crop.js + the 3 additions in index.html to fully remove it.
+# Florida_demo/ + web/crop.js + the 3 additions in index.html to fully remove it.
 
 @app.get("/v1/crop/source-audit")
 def crop_source_audit() -> dict:

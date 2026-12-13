@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class PhenologyTests(unittest.TestCase):
     def test_no_perennial_calendar_zero_or_one(self):
-        cal = json.loads((ROOT / 'Florida_Agriculture/crop_calendar.json').read_text())
+        cal = json.loads((ROOT / 'Florida_demo/crop_calendar.json').read_text())
         for key, cfg in cal['calendars'].items():
             if cfg['type'] != 'perennial':
                 continue
@@ -40,7 +40,7 @@ class PhenologyTests(unittest.TestCase):
 
     @unittest.skipUnless(shutil.which('node'), 'Node.js is needed to run the browser code')
     def test_browser_backend_parity_and_null_handling(self):
-        registry = json.loads((ROOT / 'Florida_Agriculture/crop_calendar.json').read_text())
+        registry = json.loads((ROOT / 'Florida_demo/crop_calendar.json').read_text())
         crop_groups = [(key if key in ('Citrus', 'Blueberries') else 'OtherFruitTree', alias)
                        for key, entry in registry['phenology']['entries'].items()
                        for alias in entry['aliases']]
@@ -51,7 +51,7 @@ class PhenologyTests(unittest.TestCase):
         # Run actual frontend helpers, not a separately reimplemented JS formula.
         script = r'''
 const fs = require('fs');
-const _cal = JSON.parse(fs.readFileSync('Florida_Agriculture/crop_calendar.json'));
+const _cal = JSON.parse(fs.readFileSync('Florida_demo/crop_calendar.json'));
 const src = fs.readFileSync('web/crop.js', 'utf8');
 const helpers = src.slice(src.indexOf('  function regionSpec('), src.indexOf('  // ── Popup'));
 const _va = {Citrus: {profile: '1', fix_floor: .67, fix_ceiling: .88}};
@@ -98,7 +98,7 @@ process.stdout.write(JSON.stringify(cases.map(([k,c,m]) => perennialPhenology(k,
             self.assertEqual(result['sources'], [])
 
     def test_source_registry_has_no_invented_value_fractions(self):
-        data = json.loads((ROOT / 'Florida_Agriculture/crop_calendar.json').read_text())
+        data = json.loads((ROOT / 'Florida_demo/crop_calendar.json').read_text())
         aliases = set()
         for key, entry in data['phenology']['entries'].items():
             self.assertIsNone(entry['value_fraction'], key)
