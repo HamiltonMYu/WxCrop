@@ -61,3 +61,31 @@ This file holds the details that the Methods of the manuscript (Data preparation
 ## 4. Where each analysis in the Methods is recorded
 
 The form of each index, the difference-in-differences checks, the tests of additional factors and the loss-model steps are recorded in `LM/` as follows. The hurricane index form is in `AM_hazard_H/`, its difference-in-differences check on the index tier in `AW_did_H/`, the earlier wind-dose check in `AB_did_causal/`, and the tests of ponding, wet hours, water table, wind duration, drainage, interval and tree age in `AB_did_causal/`, `AC_water_table/`, `AD_usgs_wells/`, `AE_bucket_proxy/`, `AF_wind_duration/`, `AG_drainage_interval/`, `AJ_wmd_wells/` and `AK_tree_age/`. The freeze index is in `AO_freeze/` and the dry-heat index in `AP_drought_heat/`. The loss model is in `AH_new_S/`, `AN_assessment/`, `AQ_initial_value/`, `AU_phi0_adoption/`, `V_rma_label_variants/`, `Y_tail_fix/`, `Z_periphery_fix/` and `T_moisture_candidates/`. The permutation tests were rerun with 200 permutations (files `perm200_*`), and the leave-one-year-out metrics of the adopted model are in `AM_hazard_H/final_loyo_metrics.json`.
+
+## 5. References of the sources not numbered in the paper
+
+The paper cites the weather datasets and a few agency reports by number and keeps the rest of the sources of its Table 1 here, so that each source has a full reference. Access dates are those of the downloads recorded in this repository.
+
+**Growing calendars** (section 2, `crop_calendar.json`)
+- Brown, S. P., Saraceno, T., Williams, L. and Treadwell, D. Florida Vegetable Gardening Guide (SP 103), 2025 revision. UF/IFAS EDIS VH021, planting-date Table 1. https://edis.ifas.ufl.edu/publication/VH021, doi:10.32473/edis-vh021-2009 (accessed 2026).
+- USDA National Agricultural Statistics Service, Florida Field Office. Florida Agricultural Statistics, Annual Statistical Bulletin 2024: Vegetables, Melons and Berries, planting and harvesting seasons chart (July 2024).
+- USDA National Agricultural Statistics Service. Vegetables: Usual Planting and Harvesting Dates, Agriculture Handbook 507, Florida rows (May 2007 edition, 2007).
+- USDA National Agricultural Statistics Service. Usual Planting and Harvesting Dates for U.S. Field Crops, Agricultural Handbook 628, Florida statewide dates (October 2010 edition, the current edition when the calendar was compiled). https://esmis.nal.usda.gov/concern/publications/vm40xr56k
+
+**Enterprise budgets** (establishment-cost shares, `crop_initial_value.csv`)
+- University of Florida Institute of Food and Agricultural Sciences. Enterprise budgets for Florida crops: EDIS documents FE436, FE1087, FE1088, HS1317 and HS1446, and Southwest Florida Research and Education Center budget workbooks. Budgets of 2003 to 2026, https://ask.ifas.ufl.edu/ and https://swfrec.ifas.ufl.edu/ (FE436 archived at https://doi.org/10.32473/edis-fe436-2003; accessed 2026).
+- University of Georgia Department of Agricultural and Applied Economics. Crop enterprise budgets: irrigated cotton and peanuts, 2018 and 2022. https://agecon.uga.edu/extension/budgets.html (accessed 2026).
+- Alabama Cooperative Extension System, Auburn University. 2018 enterprise planning budget summaries for major row crops in Alabama: irrigated cotton, north and south Alabama. https://ssl.acesag.auburn.edu/agriculture/business-management/budgets/2018/rowcrops.php (accessed 2026).
+
+**County crop values and production** (section 2, `crop_economic_value.csv`)
+- USDA National Agricultural Statistics Service. 2022 Census of Agriculture, Volume 1, Chapter 2: County Level Data, Florida (2024). https://www.nass.usda.gov/Publications/AgCensus/2022/ (accessed October 2026).
+- USDA National Agricultural Statistics Service. Quick Stats database (2025). https://quickstats.nass.usda.gov/ (accessed October 2026).
+
+**Crop labels** (Cropland Data Layer and Crop Sequence Boundaries)
+- Boryan, C., Yang, Z., Mueller, R. and Craig, M. Monitoring US agriculture: the US Department of Agriculture, National Agricultural Statistics Service, Cropland Data Layer program. Geocarto International 26(5), 341-358 (2011). doi:10.1080/10106049.2011.562309
+- Hunt, K. A., Abernethy, J., Beeson, P., Bowman, M., Wallander, S. and Williams, R. Crop sequence boundaries using USDA National Agricultural Statistics Service historic cropland data layers. Statistical Journal of the IAOS 40 (2024). doi:10.3233/sji-230078
+
+**UF/IFAS post-storm reports** (section 3)
+- Court, C. D., Qiao, X., Saha, B. B., He, F. and McDaid, K. Estimated Agricultural Losses Resulting from Hurricane Ian. UF/IFAS Department of Food and Resource Economics (February 2023). https://fred.ifas.ufl.edu/media/fredifasufledu/economic-impact-analysis/reports/FRE-Final-Hurricane-Ian-Report.pdf
+- Court, C. D., Qiao, X., Koeneke, R. and McDaid, K. Estimated Agricultural Losses Resulting from Hurricane Debby. UF/IFAS Department of Food and Resource Economics (June 2025). https://fred.ifas.ufl.edu/media/fredifasufledu/economic-impact-analysis/reports/FRE-Final-Hurricane-Debby-Report.pdf
+- Court, C. D., Qiao, X., Koeneke, R. and McDaid, K. Estimated Agricultural Losses Resulting from Hurricane Helene. UF/IFAS Department of Food and Resource Economics (July 2025). https://fred.ifas.ufl.edu/media/fredifasufledu/economic-impact-analysis/reports/FRE-Hurricane-Helene-Final-Report.pdf
