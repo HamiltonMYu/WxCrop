@@ -22,7 +22,7 @@ class CodexCLIBackendSafetyTests(unittest.TestCase):
         tools = [{'type': 'function', 'function': {'name': 'query', 'description': 'test', 'parameters': {'type': 'object'}}}]
         with patch.object(backend, '_run_structured', return_value={
                 'kind': 'answer', 'tool_calls': [], 'structured_answer': draft}) as run:
-            response = backend.create_chat_completion(model='gpt-5.6-sol', messages=[], tools=tools,
+            response = backend.create_chat_completion(model=backend.codex_model_name(), messages=[], tools=tools,
                                                        response_format=audit.answer_format(crop))
         self.assertEqual(json.loads(response.choices[0].message.content), draft)
         self.assertIn('structured_answer', run.call_args.args[1]['properties'])
@@ -34,7 +34,7 @@ class CodexCLIBackendSafetyTests(unittest.TestCase):
         with patch.object(backend, '_run_structured', return_value={
                 'kind': 'answer', 'tool_calls': [], 'structured_answer': {'wrong': True}}):
             with self.assertRaises(backend.CodexCLIBackendError):
-                backend.create_chat_completion(model='gpt-5.6-sol', messages=[], tools=tools, response_format=fmt)
+                backend.create_chat_completion(model=backend.codex_model_name(), messages=[], tools=tools, response_format=fmt)
 
     def test_codex_backend_requires_explicit_test_mode(self):
         with patch.dict(os.environ, {
@@ -66,14 +66,14 @@ class CodexCLIBackendSafetyTests(unittest.TestCase):
         self.assertNotIn('reasoning_effort', seen)
         self.assertEqual(seen['model'], 'gpt-5.6-sol')
 
-    def test_supported_model_aliases_are_explicit(self):
-        with patch.dict(os.environ, {backend.CODEX_MODEL_ENV: "codex-5.3"}, clear=False):
-            self.assertEqual(backend.codex_model_name(), "gpt-5.3-codex-spark")
+    def test_any_model_name_is_passed_through(self):
+        with patch.dict(os.environ, {backend.CODEX_MODEL_ENV: "gpt-9-future"}, clear=False):
+            self.assertEqual(backend.codex_model_name(), "gpt-9-future")
         with patch.dict(os.environ, {backend.CODEX_MODEL_ENV: "gpt-5.6-sol"}, clear=False):
             self.assertEqual(backend.codex_model_name(), "gpt-5.6-sol")
-        with patch.dict(os.environ, {backend.CODEX_MODEL_ENV: "gpt-5.3-codex"}, clear=False):
-            with self.assertRaises(backend.CodexCLIBackendError):
-                backend.codex_model_name()
+        env = {k: v for k, v in os.environ.items() if k != backend.CODEX_MODEL_ENV}
+        with patch.dict(os.environ, env, clear=True):
+            self.assertEqual(backend.codex_model_name(), backend.CODEX_DEFAULT_MODEL)
 
     def test_authentication_rejects_non_chatgpt_login(self):
         result = SimpleNamespace(returncode=0, stdout="Logged in using an API key", stderr="")
@@ -112,6 +112,18 @@ class CodexCLIBackendSafetyTests(unittest.TestCase):
         self.assertEqual(run.call_args.kwargs["input"], "test prompt")
         self.assertNotIn("OPENAI_API_KEY", run.call_args.kwargs["env"])
         self.assertNotIn("CODEX_API_KEY", run.call_args.kwargs["env"])
+
+    def test_default_model_leaves_the_choice_to_the_cli(self):
+        result = SimpleNamespace(returncode=0, stdout='{"ok":true}', stderr="")
+        with patch.object(
+            backend, "verify_chatgpt_authentication", return_value="/usr/bin/codex"
+        ), patch.object(backend.subprocess, "run", return_value=result) as run:
+            backend._run_structured(
+                "test prompt",
+                {"type": "object", "properties": {"ok": {"type": "boolean"}}, "required": ["ok"]},
+                backend.CODEX_DEFAULT_MODEL,
+            )
+        self.assertNotIn("--model", run.call_args.args[0])
 
     def test_planner_output_maps_to_chat_completion_shape(self):
         planner_schema = {

@@ -36,15 +36,9 @@ CODEX_TIMEOUT_ENV = "CROP_CHAT_CODEX_TIMEOUT_SECONDS"
 OPENAI_BACKEND = "openai_api"
 CODEX_BACKEND = "codex_cli"
 
-_MODEL_ALIASES = {
-    "gpt-5.6-sol": "gpt-5.6-sol",
-    "5.6-sol": "gpt-5.6-sol",
-    "sol": "gpt-5.6-sol",
-    "gpt-5.3-codex-spark": "gpt-5.3-codex-spark",
-    "5.3-codex-spark": "gpt-5.3-codex-spark",
-    "codex-5.3": "gpt-5.3-codex-spark",
-    "5.3": "gpt-5.3-codex-spark",
-}
+# Any model name is passed to the Codex CLI as given. When none is set the CLI chooses its own default model,
+# so the local app always runs on the newest model the user's subscription offers.
+CODEX_DEFAULT_MODEL = "codex-default"
 _REASONING_LEVELS = frozenset({"low", "medium", "high", "xhigh"})
 _TRUE_VALUES = frozenset({"1", "true", "yes", "on"})
 _AUTH_LOCK = threading.Lock()
@@ -80,14 +74,9 @@ def backend_name() -> str:
 
 
 def codex_model_name() -> str:
-    requested = str(os.getenv(CODEX_MODEL_ENV, "gpt-5.6-sol")).strip().casefold()
-    model = _MODEL_ALIASES.get(requested)
-    if not model:
-        raise CodexCLIBackendError(
-            f"Unsupported {CODEX_MODEL_ENV}={requested!r}; supported models are "
-            "gpt-5.6-sol and gpt-5.3-codex-spark."
-        )
-    return model
+    """The model the user asked for in CROP_CHAT_CODEX_MODEL, or CODEX_DEFAULT_MODEL when the CLI picks its own."""
+    requested = str(os.getenv(CODEX_MODEL_ENV, "")).strip()
+    return requested or CODEX_DEFAULT_MODEL
 
 
 def _reasoning_effort() -> str:
@@ -205,8 +194,7 @@ def _run_structured(prompt: str, schema: Dict[str, Any], model: str) -> Dict[str
             "--ignore-rules",
             "--sandbox",
             "read-only",
-            "--model",
-            model,
+            *([] if model == CODEX_DEFAULT_MODEL else ["--model", model]),
             "--config",
             f'model_reasoning_effort="{reasoning}"',
             "--cd",
@@ -427,6 +415,7 @@ __all__ = [
     "TEST_MODE_ENV",
     "USER_SUBSCRIPTION_ENV",
     "backend_name",
+    "CODEX_DEFAULT_MODEL",
     "codex_model_name",
     "create_chat_completion",
     "verify_chatgpt_authentication",

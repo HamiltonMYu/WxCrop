@@ -19,7 +19,7 @@
       if (panel) panel.insertAdjacentElement("beforebegin", note); else anchor.insertAdjacentElement("afterend", note);
     }
     note.style.cssText = "margin-left:10px;font-size:.78rem;color:" + (s.ready ? "#3d6b4f" : "#b3261e");
-    note.textContent = s.ready ? "Local · chat uses " + s.billing + " (" + s.model + ")" : "Local · chat is off";
+    note.textContent = s.ready ? "Local · chat uses " + s.billing + (s.model ? " (" + s.model + ")" : "") : "Local · chat is off";
     note.title = s.ready ? "This page runs on your own machine. The chat is answered through " + s.billing + "." : s.message;
   }
   window.addEventListener("wxcrop:connections-changed", init);   // connections.js: a login was checked again

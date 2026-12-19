@@ -76,9 +76,9 @@ def status() -> dict:
     """What the page shows about the chat backend of this local install."""
     backend = os.getenv("CROP_CHAT_LLM_BACKEND", "openai_api")
     if backend == "codex_cli":
-        from Agents.Codex_CLI_Chat_Backend import codex_model_name
+        from Agents.Codex_CLI_Chat_Backend import CODEX_DEFAULT_MODEL, codex_model_name
         ready, message = codex_login_status()
-        return {"mode": "local", "llm_backend": backend, "billing": "your ChatGPT subscription", "model": codex_model_name(),
+        return {"mode": "local", "llm_backend": backend, "billing": "your ChatGPT subscription", "model": "" if codex_model_name() == CODEX_DEFAULT_MODEL else codex_model_name(),
                 "ready": ready, "message": message}
     return {"mode": "local", "llm_backend": backend, "billing": "the OPENAI_API_KEY in .env", "model": os.getenv("CROP_CHAT_MODEL", "gpt-6-sol"),
             "ready": bool(os.getenv("OPENAI_API_KEY")), "message": "" if os.getenv("OPENAI_API_KEY") else "OPENAI_API_KEY is not set in .env"}
